@@ -1,0 +1,235 @@
+{
+ "day": "2026-12-14",
+ "title": "Mon 14 Dec 2026",
+ "legend": "3.2x their normal = 3.2 times that channel's usual views.",
+ "sections": [
+  {
+   "id": "roblox",
+   "title": "Roblox games taking off",
+   "items": [
+    {
+     "id": "dont-slip",
+     "section": "roblox",
+     "subject": "dont slip",
+     "headline": "DONT SLIP is picking up",
+     "verdict": "Build it: nothing like it on All Out yet",
+     "why": "A month-old Roblox game: edge along thin walls over a pool while anomalies come at you. Three channels beat their normal on it in five days.",
+     "action": "build",
+     "proof": [
+      "K2uS5fqdK_w",
+      "Jkhcp3Xk3W0",
+      "2gxi9jWEN84"
+     ],
+     "game": {
+      "name": "DONT SLIP",
+      "roblox": 128907779901494
+     },
+     "search": [
+      "roblox dont slip",
+      "dont slip roblox game"
+     ],
+     "onAllOut": "none",
+     "onAllOutChecked": true,
+     "pitches": [
+      {
+       "audience": "allout-game",
+       "title": "Wall Walkers",
+       "line": "Edge along thin walls over the pool while hazards come at you; the last one still up wins.",
+       "format": "survive-a-hazard",
+       "formatPattern": "Survive [a hazard] in [game]",
+       "formatProof": [
+        {
+         "id": "EQyS3xaCKdc",
+         "channel": "mrchanoman",
+         "multiple": 7.3,
+         "source": "https://www.youtube.com/watch?v=EQyS3xaCKdc",
+         "sweep": "2026-12-14-month"
+        },
+        {
+         "id": "zbwa650CyGQ",
+         "channel": "jjmaizen1",
+         "multiple": 11.6,
+         "source": "https://www.youtube.com/watch?v=zbwa650CyGQ",
+         "sweep": "2026-12-14-month"
+        }
+       ]
+      }
+     ],
+     "found": "2026-12-14",
+     "age": 1,
+     "proofRows": [
+      {
+       "id": "K2uS5fqdK_w",
+       "title": "DONT SLIP.",
+       "channel": "xkarutaclanx",
+       "multiple": 3.2,
+       "badge": "3.2x their normal",
+       "url": "https://www.youtube.com/watch?v=K2uS5fqdK_w",
+       "thumbnail": "https://i.ytimg.com/vi_webp/K2uS5fqdK_w/sddefault.webp",
+       "posted": "2026-12-10",
+       "run": "2026-12-14-ssundee"
+      },
+      {
+       "id": "Jkhcp3Xk3W0",
+       "title": "The Most TERRIFYING Anomaly in the Poolrooms.. (DONT SLIP)",
+       "channel": "fusionzgamer",
+       "multiple": 2.9,
+       "badge": "2.9x their normal",
+       "url": "https://www.youtube.com/watch?v=Jkhcp3Xk3W0",
+       "thumbnail": "https://i.ytimg.com/vi_webp/Jkhcp3Xk3W0/sddefault.webp",
+       "posted": "2026-12-09",
+       "run": "2026-12-14-ssundee"
+      },
+      {
+       "id": "2gxi9jWEN84",
+       "title": "ROBLOX DON'T SLIP...",
+       "channel": "shadroblox",
+       "multiple": 2.2,
+       "badge": "2.2x their normal",
+       "url": "https://www.youtube.com/watch?v=2gxi9jWEN84",
+       "thumbnail": "https://i.ytimg.com/vi_webp/2gxi9jWEN84/sddefault.webp",
+       "posted": "2026-12-14",
+       "run": "2026-12-14-ssundee"
+      }
+     ],
+     "channelsSoFar": {
+      "count": 84,
+      "label": "have posted on it",
+      "url": "https://www.youtube.com/results?search_query=roblox%20dont%20slip&sp=CAMSBAgEEAE%3D",
+      "read_at": "2026-12-15"
+     },
+     "flagged": false,
+     "beatingChannels": 3
+    }
+   ],
+   "empty": null
+  },
+  {
+   "id": "shorts",
+   "title": "Roblox Short concepts",
+   "items": [],
+   "empty": "Nothing new worth chasing today."
+  },
+  {
+   "id": "trends",
+   "title": "Trends to build around",
+   "items": [],
+   "empty": "Nothing new worth chasing today."
+  },
+  {
+   "id": "games",
+   "title": "Other games taking off",
+   "items": [
+    {
+     "id": "put-out-the-sun",
+     "section": "games",
+     "subject": "put out the sun",
+     "headline": "Put Out The Sun is picking up",
+     "verdict": "Video: a new co-op job game for a crew",
+     "why": "Out on Steam since 9 Dec. A crew is hired to put out the sun, and three channels beat their normal on it within days.",
+     "action": "play",
+     "proof": [
+      "B6pHBeNldr4",
+      "7GQkmbPGRbM",
+      "QV35kvWabWw"
+     ],
+     "game": {
+      "name": "Put Out The Sun",
+      "steam": 5575420
+     },
+     "search": [
+      "put out the sun game",
+      "put out the sun"
+     ],
+     "pitches": [
+      {
+       "audience": "ssundee",
+       "title": "Our Crew Has One Job: Put Out The Sun",
+       "line": "He and the crew take the job together and try to keep each other alive until it is done.",
+       "format": "survive-a-hazard",
+       "formatPattern": "Survive [a hazard] in [game]",
+       "formatProof": [
+        {
+         "id": "EQyS3xaCKdc",
+         "channel": "mrchanoman",
+         "multiple": 7.3,
+         "source": "https://www.youtube.com/watch?v=EQyS3xaCKdc",
+         "sweep": "2026-12-14-month"
+        },
+        {
+         "id": "zbwa650CyGQ",
+         "channel": "jjmaizen1",
+         "multiple": 11.6,
+         "source": "https://www.youtube.com/watch?v=zbwa650CyGQ",
+         "sweep": "2026-12-14-month"
+        }
+       ]
+      }
+     ],
+     "found": "2026-12-14",
+     "age": 1,
+     "proofRows": [
+      {
+       "id": "B6pHBeNldr4",
+       "title": "We Got Hired to Put Out the Sun",
+       "channel": "beckbroplays",
+       "multiple": 4.5,
+       "badge": "4.5x their normal",
+       "url": "https://www.youtube.com/watch?v=B6pHBeNldr4",
+       "thumbnail": "https://i.ytimg.com/vi_webp/B6pHBeNldr4/sddefault.webp",
+       "posted": "2026-12-08",
+       "run": "2026-12-14-ssundee"
+      },
+      {
+       "id": "7GQkmbPGRbM",
+       "title": "i literally put out the sun",
+       "channel": "graystillplays",
+       "multiple": 2.4,
+       "badge": "2.4x their normal",
+       "url": "https://www.youtube.com/watch?v=7GQkmbPGRbM",
+       "thumbnail": "https://i.ytimg.com/vi_webp/7GQkmbPGRbM/sddefault.webp",
+       "posted": "2026-12-14",
+       "run": "2026-12-14-month"
+      },
+      {
+       "id": "QV35kvWabWw",
+       "title": "I was hired to extinguish the sun",
+       "channel": "blitz",
+       "multiple": 2.1,
+       "badge": "2.1x their normal",
+       "url": "https://www.youtube.com/watch?v=QV35kvWabWw",
+       "thumbnail": "https://i.ytimg.com/vi_webp/QV35kvWabWw/sddefault.webp",
+       "posted": "2026-12-11",
+       "run": "2026-12-14-ssundee"
+      }
+     ],
+     "channelsSoFar": {
+      "count": 69,
+      "label": "have posted on it",
+      "url": "https://www.youtube.com/results?search_query=put%20out%20the%20sun%20game&sp=CAMSBAgEEAE%3D",
+      "read_at": "2026-12-15"
+     },
+     "flagged": false,
+     "beatingChannels": 3
+    }
+   ],
+   "empty": null
+  }
+ ],
+ "alreadyMade": [],
+ "excluded": {
+  "total": 375,
+  "byReason": {
+   "publisher": 19,
+   "trailer": 42,
+   "tutorial": 190,
+   "news": 42,
+   "codes": 16,
+   "announcement": 9,
+   "mod": 29,
+   "review": 25,
+   "music": 3
+  }
+ },
+ "headline": "DONT SLIP is picking up"
+}

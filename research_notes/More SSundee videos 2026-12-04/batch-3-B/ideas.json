@@ -1,0 +1,566 @@
+[
+  {
+    "id": "cops-robbers-swap",
+    "title": "3 Cops vs 3 Robbers in Roblox Jailbreak (Then We SWAP)",
+    "alt_titles": [
+      "Cops and Robbers Is BACK, in Roblox Jailbreak",
+      "Whoever Robs The Most Wins in Roblox Jailbreak"
+    ],
+    "game": "Jailbreak",
+    "priority": "more",
+    "format": "two crews swap badges, most points over both halves",
+    "tags": [
+      "Roblox",
+      "Cops and robbers"
+    ],
+    "when": "Play today",
+    "why_now": "Cops and robbers is the frame in his catalogue that has worked in every game he made it in: nearly all of his cops-and-robbers titles ran above his normal at the time (see the number). The Fortnite ones ran at {m:4acJl68sAOs} and {m:N0edfYewR1A}, the Among Us minigame at {m:nLHvygwyVMU}, and the oldest Minecraft one higher still ({m:3HDL-AAAiV8}). He has not made one since Among Us. Each time, it was played in the game his channel was on at the time. Today that is Roblox, and Roblox has had a game built for exactly this for years: [Jailbreak](https://www.roblox.com/games/606849621/Jailbreak), which still has players and whose page says a new robbery is coming this month.",
+    "beats": [
+      "Six friends on a private Jailbreak server: three robbers, three cops.",
+      "Twenty minutes. Robbers score a point for every robbery they finish; cops score a point for every arrest.",
+      "An arrested robber starts again from the prison, so the first job is always the breakout.",
+      "Half time: swap badges and play the same twenty minutes again.",
+      "Most points over both halves wins. The losing crew plays one last round as robbers on foot."
+    ],
+    "thumbnail": "Three avatars in orange jumpsuits sprint out of a bank with money bags while three in police caps slide a car sideways across the road in front of them. Text: SWAP SIDES.",
+    "caution": "Strong on his record, thin on today's evidence. The old ones had help that will not be there: the first Minecraft ones were collabs with the biggest creators of the day, and the Fortnite ones came when custom Fortnite maps were at their height. Other channels' cops-and-robbers and heist videos on Roblox are running under their own normal, and the heist videos doing well right now are on a new game for an older audience, which does not carry over. He has never posted Jailbreak, so the game itself is untested on his channel, and the estimate on the card sits just under his normal because nothing he has posted lately is like it. Check that a private server is to hand and that six fit. Arrests only, kept cartoon.",
+    "attrs": {
+      "platform": "Roblox",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 6,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "4acJl68sAOs",
+    "big": "estimate",
+    "proof": [
+      "N0edfYewR1A",
+      "3HDL-AAAiV8",
+      "nLHvygwyVMU"
+    ],
+    "trend_match": "jailbreak|prison life|cops? ?(and|&|vs|n) ?robbers?",
+    "trend_label": "Cops-and-robbers videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "roblox jailbreak cops vs robbers",
+      "cops and robbers roblox"
+    ],
+    "own": {
+      "label": "His cops-and-robbers videos",
+      "match": "cops? ?(and|&|vs|n) ?robbers?"
+    },
+    "hooks": [
+      {
+        "label": "Team-against-team titles",
+        "match": "\\b[1-4]v[1-4]\\b|\\bvs\\b"
+      },
+      {
+        "label": "Prison and police titles",
+        "match": "prison|\\bjail\\b|police|\\bcops?\\b"
+      }
+    ],
+    "contest": "Three against three: a point for every finished robbery and a point for every arrest, the crews swap sides at half time, and the crew with the most points wins.",
+    "players": {
+      "roblox": 606849621
+    },
+    "detail": [
+      "It opens in the prison yard. The robbers have to break out before they can score at all, and the cops know which way they will come, so the first two minutes are a scramble at the fence.",
+      "The middle is the chase. The robbers split up to hit different places at once and the cops have to choose who to follow. Every arrest sends a robber back to the yard, so the same breakout gets funnier each time it happens. At half time the scoreboard goes up and the crews trade badges: the best robber now has to catch people who are using the tricks he just showed them.",
+      "The last ten minutes are the second half closing out. The crew that is behind has to gamble on the biggest robbery on the map with every cop waiting for it. The tension is the scoreboard in the corner; the laughs are the getaways that go wrong."
+    ],
+    "options": [
+      {
+        "name": "One cop only",
+        "text": "One friend polices the whole server while the rest rob. Everyone takes a turn with the badge, and the cop with the most arrests wins."
+      },
+      {
+        "name": "Bounty on the leader",
+        "text": "Whoever has finished the most robberies is marked, and arresting that player counts double. Most points still wins, but the lead keeps changing hands."
+      },
+      {
+        "name": "Best of three",
+        "text": "Three shorter matches with a swap after each. The crew that wins two takes the series."
+      },
+      {
+        "name": "No cars for losers",
+        "text": "After the first half, the crew that is behind loses its cars for the second. If they still win, it is the better story."
+      },
+      {
+        "name": "Another game",
+        "text": "The same scoring fits Prison Life on Roblox, or a cops-and-robbers island in Fortnite, which is where his best ones were made."
+      }
+    ]
+  },
+  {
+    "id": "pixelmon-one-hour",
+    "title": "We Have ONE HOUR To Catch a Pokemon Team, Then We BATTLE (Minecraft)",
+    "alt_titles": [
+      "Pixelmon Is BACK: Catch For an Hour, Then Fight",
+      "Whoever Catches The Best Pokemon in Minecraft Wins"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "timed catch, then a knockout tournament",
+    "tags": [
+      "Minecraft",
+      "Pixelmon"
+    ],
+    "when": "Play today",
+    "why_now": "Pixelmon was one of the steadier things he ever made: most of his Pixelmon videos ran above his normal at the time (see the number), one of the best at {m:2TwrTHYMsDU}, and the ones that ended in a battle between friends were still above it at the end of the run ({m:DgH4o3lDzFQ}, {m:HKfqqmpO10s}). He has not made one in years. Pokemon in Minecraft is still being made on family Minecraft channels, at about those channels' own normal: Acenix's video from last month has {v:zNpRsX99Inw} and Bionic's has {v:0JEZcspTrtk}. And it can be played tonight with [Cobblemon, a free public Pokemon mod](https://modrinth.com/mod/cobblemon).",
+    "beats": [
+      "Four friends spawn together in a fresh world with the mod and nothing else.",
+      "One hour on the clock to catch and train a team. Anything goes: a legendary counts if you can find one.",
+      "At the bell everyone walks to the arena. No more catching, no more items.",
+      "Semi-finals drawn at random, then a final.",
+      "The winner takes the best creature from each loser as a trophy."
+    ],
+    "thumbnail": "Four friends in a ring, each holding up one creature in a ball of light, a huge clock above them, and one friend's creature visibly tiny next to the rest. Text: ONE HOUR.",
+    "caution": "Thin. The record is a long series from years ago, for an audience that has mostly moved on, and his one recent Pokemon video in Minecraft ran at {m:eVWgIa_tl_M} of his normal. That one was sold on spending money, not on a contest, but it is the latest reading and it is a bad one. Other channels' Pokemon-in-Minecraft videos run at about their own normal, so nothing outside is pulling it, and the ones doing best use a twist of their own. The mod he used back then was not checked; Cobblemon is a different mod, so run it once before recording and agree the battle rules. Pokemon is someone else's brand: keep the title and thumbnail to what is in the game.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "collection-hunt",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 1
+    },
+    "lead": "DgH4o3lDzFQ",
+    "big": "estimate",
+    "proof": [
+      "2TwrTHYMsDU",
+      "HKfqqmpO10s",
+      "zNpRsX99Inw"
+    ],
+    "trend_match": "^(?=.*minecraft)(?=.*pok[eé]mon)|pixelmon|cobblemon",
+    "trend_label": "Pokemon-in-Minecraft videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "cobblemon with friends",
+      "minecraft pixelmon challenge"
+    ],
+    "own": {
+      "label": "His Pixelmon videos",
+      "match": "pixelmon"
+    },
+    "hooks": [
+      {
+        "label": "Pokemon titles",
+        "match": "pok[eé]mon"
+      },
+      {
+        "label": "One-on-one and three-way battle titles",
+        "match": "1v1v1|\\b1 ?v ?1\\b"
+      }
+    ],
+    "contest": "Everyone has the same hour to catch a team, then a knockout tournament: the last trainer standing wins.",
+    "detail": [
+      "It opens with the clock starting and four friends running in four directions. The early minutes are quick decisions: grab the first thing that moves, or walk past it and gamble on something rare further out.",
+      "The middle is the hunt, cut between the four of them. Someone finds a monster far too strong to catch and tries anyway. Someone else spends half the hour on one creature and has nothing else. The turn is the bell: catching stops, and everyone has to show what they have got.",
+      "The last ten minutes are the tournament. Teams that looked great fall apart, and the friend who seemed to be catching junk turns out to have had a plan. The laughs are in the reveal of each team; the tension is the final."
+    ],
+    "options": [
+      {
+        "name": "Random starters",
+        "text": "Everyone is handed one random creature at the start and may only catch others of its type. Same tournament at the end."
+      },
+      {
+        "name": "Draft, no catching",
+        "text": "Skip the hunt: lay out a pool and pick in turns, with the last pick choosing twice in a row. Then the knockout."
+      },
+      {
+        "name": "Teams of two",
+        "text": "Pairs share the hour and field one team between them, so they argue over every slot. The winning pair takes it."
+      },
+      {
+        "name": "Winner stays on",
+        "text": "No bracket: the champion keeps fighting challengers until beaten, and the longest unbeaten run wins."
+      },
+      {
+        "name": "Loser lets go",
+        "text": "Whoever goes out first has to release their best catch on camera before the final starts."
+      }
+    ]
+  },
+  {
+    "id": "tnt-wars-back",
+    "title": "TNT WARS Is Back: First Base To Blow Up LOSES",
+    "alt_titles": [
+      "We Built TNT Cannons To Destroy Each Other's Base (Minecraft)",
+      "TNT Wars, But The Losers Get BIGGER TNT"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "cannon duel across a wall, first to three rounds",
+    "tags": [
+      "Minecraft",
+      "TNT Wars"
+    ],
+    "when": "Play today",
+    "why_now": "TNT Wars is another of his old Minecraft game modes that beat his normal nearly every time: {m:Re-rb8NOWvM} for the last one, {m:c8vn_cY89-E} and {m:4uQIQpvrGQ4} before it. He stopped making it when he stopped making Minecraft minigames, not because it had faded. September showed that his present audience will turn up for a Minecraft format from that time: bringing back lucky blocks ran at {m:Mzf8Y7rc6xs} of his normal at the time. TNT Wars needs no map made for it: two bases, a wall, and the modded TNT he already used in April.",
+    "beats": [
+      "Four friends, two teams, two small bases facing each other across a tall wall.",
+      "Each base has a core block. Lose it and you lose the round.",
+      "A few minutes to build a cannon from the TNT you are given, then fire at will. No crossing the wall.",
+      "After every round the losing team picks one new kind of TNT from the mod for themselves.",
+      "The first team to win three rounds takes it."
+    ],
+    "thumbnail": "Two blocky bases either side of a wall, a huge glowing TNT block in mid-air over the top of it, and his face on one side realising where it will land. Text: INCOMING.",
+    "caution": "Thin. A handful of old videos from his Minecraft minigame years, and his TNT titles since then have mostly run under his normal: April's modded TNT video ran at {m:L42I4t8F1IE}. That one was a speedrun with no opponent, but it is the latest reading. The lucky block return is one test, and it is already backing another idea in this set. Nobody else we hold is posting TNT Wars. Check that the TNT mod from April still loads, and keep the bases small so a round is over in minutes.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "Re-rb8NOWvM",
+    "big": "estimate",
+    "proof": [
+      "c8vn_cY89-E",
+      "4uQIQpvrGQ4",
+      "Mzf8Y7rc6xs"
+    ],
+    "trend_match": "tnt wars?|tnt cannon",
+    "trend_label": "TNT Wars videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "minecraft tnt wars",
+      "minecraft tnt cannon battle"
+    ],
+    "own": {
+      "label": "His TNT Wars videos",
+      "match": "tnt wars?"
+    },
+    "hooks": [
+      {
+        "label": "TNT titles",
+        "match": "\\btnt\\b"
+      },
+      {
+        "label": "Brought-back and OG titles",
+        "match": "\\bog\\b|brought back|is back\\b|returns?\\b"
+      }
+    ],
+    "contest": "Two against two across a wall: a round ends when one base's core is blown up, and the first pair to win three rounds takes it.",
+    "detail": [
+      "It opens with both teams building blind. Nobody can see over the wall, so the first shots are guesses, and the first cannon usually blows up the people who built it.",
+      "The middle is the arms race. Once one team finds the range, the other has to choose between repairing and shooting back. Losing a round hands that team a nastier kind of TNT, so the side that is behind keeps getting more dangerous. The turn is the first shot with the new TNT, when nobody, including the team firing it, knows how big it will be.",
+      "The last ten minutes are the deciding round, with both bases already full of holes and the biggest TNT of the day in play. The laughs come from cannons that misfire. The tension comes from two cores that are each one good hit from gone."
+    ],
+    "options": [
+      {
+        "name": "One against one",
+        "text": "A straight duel with one builder per side, for a faster and meaner video. The first to win three rounds takes it."
+      },
+      {
+        "name": "Everyone for themselves",
+        "text": "Four small islands in a square, one core each and no teams. The last core standing wins."
+      },
+      {
+        "name": "Winner gets bigger",
+        "text": "Flip the catch-up rule so the round winner picks the new TNT, and see whether anyone can stop a runaway. First to three still wins."
+      },
+      {
+        "name": "Rounds on a clock",
+        "text": "Every round stops at the bell and the base with the least damage takes it, so hiding and repairing become a real plan."
+      },
+      {
+        "name": "Last shot forfeit",
+        "text": "The losing team has to stand inside their own base while the winners fire one final shot of their choosing."
+      }
+    ]
+  },
+  {
+    "id": "storage-wars-blind-bids",
+    "title": "Storage Wars, But We Bid BLIND (Whoever Profits Most Wins)",
+    "alt_titles": [
+      "I Paid Everything For an EMPTY Locker",
+      "Whoever Makes The Most Money in Storage Wars Wins"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "blind auction, most profit wins",
+    "tags": [
+      "Minecraft",
+      "Storage Wars"
+    ],
+    "when": "Play today",
+    "why_now": "Storage Wars as a contest between friends was one of his biggest Fortnite formats: the gameshow version ran at {m:DaaJFhELZmY} of his normal at the time and the first one at {m:YrfaC-D6gLE}. Since then he has kept the idea going as buying abandoned lockers, last December in a Minecraft minigame he already has, and those have run at or under his normal: the latest two at {m:IvBo3g4ceD4} and {m:kAPCdg2MgVM}. Those were sold on what was inside the lockers. The Fortnite ones were sold on friends bidding against each other, and that is the part to bring back: the same minigame and the same lockers, but a fixed budget, bids made blind, and a winner.",
+    "beats": [
+      "Five friends, the Storage Wars minigame he has used before, and the same starting money each.",
+      "Each locker door opens for a few seconds, then shuts. Bids are typed in secret and shown together.",
+      "The winner pays their bid whatever is inside. Some lockers are packed and some hold a single chicken.",
+      "After the last locker everyone sells what they won at the shop.",
+      "Most money at the end wins. The poorest has to take one last locker unseen."
+    ],
+    "thumbnail": "A row of roller doors, one half open on a blinding gold glow, the one beside it open on a single chicken, and his face between them holding an empty wallet. Text: I BID EVERYTHING.",
+    "caution": "Thin, and his own recent record is against it. The big numbers are from Fortnite years ago, and its last outing there ran at {m:_fI0LDsIMF0} of his normal. Since then his storage videos have run at or under his normal, one as low as {m:HpYZrb1CKGI}. So this is a bet that the contest between friends was the part that worked, and nothing recent proves it. Other channels' titles with the word abandoned in them are running above their own normal, but most of those are not auctions. It needs the Minecraft minigame he used last time and one person to run the auction; check both before the day.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "modded-or-custom-rules",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "DaaJFhELZmY",
+    "big": "estimate",
+    "proof": [
+      "YrfaC-D6gLE",
+      "IvBo3g4ceD4",
+      "kAPCdg2MgVM"
+    ],
+    "trend_match": "storage (wars|units?|lockers?)|auction",
+    "trend_label": "Storage auction videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "storage wars minecraft",
+      "storage wars game with friends"
+    ],
+    "own": {
+      "label": "His storage auction videos",
+      "match": "storage (wars|units?|lockers?)"
+    },
+    "hooks": [
+      {
+        "label": "Abandoned titles",
+        "match": "abandoned"
+      },
+      {
+        "label": "Buying titles",
+        "match": "\\bi bought\\b|\\bbuying\\b"
+      }
+    ],
+    "contest": "Everyone against everyone: each player gets the same money to bid on lockers nobody can see into, and whoever has the most after selling what they won is the winner.",
+    "detail": [
+      "It opens on the first door. Everyone gets a few seconds to look, the door drops, and five friends type a number without knowing what the others think they saw. The first reveal sets the tone: somebody always bids nearly everything on the first locker.",
+      "The middle is the bidding war. Players start bluffing out loud, talking a bad locker up to make a rival overpay, or going quiet on a good one. The turn comes about halfway, when one friend is nearly out of money and has to choose between sitting out and going all in on a door they barely saw.",
+      "The last ten minutes are the sale. Everyone carries what they won to the shop and the totals come up one at a time, poorest first. The laughs are the empty lockers and the chicken. The tension is that nobody knows who is ahead until the last total."
+    ],
+    "options": [
+      {
+        "name": "Pairs, one wallet",
+        "text": "Two teams of two share a budget and have a few seconds to agree every bid out loud. The richest pair wins."
+      },
+      {
+        "name": "One locker each",
+        "text": "Every player may win only one locker all game, so the question is when to spend. The most valuable single locker wins."
+      },
+      {
+        "name": "The long look",
+        "text": "Before each bid one player gets a longer look inside and may tell the others anything, true or not. Most profit still wins."
+      },
+      {
+        "name": "Poorest buys blind",
+        "text": "After every locker the poorest player must take the next one unseen at a fixed price. It can save them or finish them."
+      },
+      {
+        "name": "Fortnite version",
+        "text": "Run it on a storage wars island in Fortnite with loot in the lockers, then settle it in a fight with whatever each player bought. The last one standing wins."
+      }
+    ]
+  },
+  {
+    "id": "risk-race-for-president",
+    "title": "Whoever Conquers America First Becomes President (Risk)",
+    "alt_titles": [
+      "I Betrayed Everyone To Win America in Risk",
+      "One Hour To Take Over The USA (Risk)"
+    ],
+    "game": "RISK: Global Domination",
+    "priority": "more",
+    "format": "map conquest on a clock, most ground wins",
+    "tags": [
+      "PC game",
+      "Versus"
+    ],
+    "when": "Play today",
+    "why_now": "He went back to Risk in April and it ran at {m:eaYYo7hOBII} of his normal at the time, a little above it, on the same hook as his first one years ago, which ran at {m:UqjB6DtwFak}: take over the United States and become President. Both were sold on him taking over. Neither was sold as a race between friends with a clock and a winner named at the bell, and that is what is new here. The game is free and [has players on Steam](https://store.steampowered.com/app/1128810/RISK_Global_Domination/).",
+    "beats": [
+      "Five friends on the United States map, fast dice, one hour on the clock.",
+      "Alliances are allowed, and so is breaking them. Every deal has to be said out loud.",
+      "At the half-hour bell the player in last place picks one alliance on the board that has to end at once.",
+      "Whoever holds the most states when the hour ends is President. If only one player is left sooner, it ends there.",
+      "The President names a forfeit for the first player knocked out."
+    ],
+    "thumbnail": "A map of the United States split into five bright colours, his colour a single tiny state in the corner with a crown on it, and four friends' faces crowding in from the edges. Text: MR PRESIDENT?",
+    "caution": "Thin. Three videos, and the middle one ran under his normal ({m:NGzhNqlw07w}); April's return was only just above it. A board game on a map is slower to watch than most of what he posts, so it needs the clock and hard cuts. Nobody else we hold is posting it as a video. A card game idea is already in the set; this is a different kind of game, but it sits on the same shelf.",
+    "attrs": {
+      "platform": "Other game",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "eaYYo7hOBII",
+    "proof": [
+      "UqjB6DtwFak",
+      "NGzhNqlw07w"
+    ],
+    "trend_match": "[(]risk[)]|risk:|risk global domination",
+    "trend_label": "Risk videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "risk global domination with friends",
+      "risk game betrayal"
+    ],
+    "own": {
+      "label": "His Risk videos",
+      "match": "[(]risk[)]|risk:"
+    },
+    "hooks": [
+      {
+        "label": "President titles",
+        "match": "president"
+      },
+      {
+        "label": "Take-over titles",
+        "match": "t(ake|akes|ook|aking) over|conquer"
+      }
+    ],
+    "contest": "Everyone against everyone on the map of the United States: whoever holds the most states when the hour is up wins, or the last one left if it ends sooner.",
+    "players": {
+      "steam": 1128810
+    },
+    "detail": [
+      "It opens with the map being carved up and the first deals being made. Everyone is friendly for a few minutes, and the viewer can already see who is lying.",
+      "The middle is the alliances. Two players squeeze a third, a border is left empty on a promise, and then somebody breaks their word on camera. The turn is the half-time bell, when the player in last place gets to end one alliance on the board and the strongest pair suddenly have to fight each other.",
+      "The last ten minutes are the count. With the clock running down, everyone stops defending and grabs whatever states they can reach, and the lead changes on the final few turns. The laughs come from the betrayals; the tension comes from the clock in the corner."
+    ],
+    "options": [
+      {
+        "name": "Secret missions",
+        "text": "Use the game's mission mode so that every player has a hidden goal, and the first to complete theirs wins. Nobody knows who is close."
+      },
+      {
+        "name": "Two teams",
+        "text": "Two alliances fixed from the start, and the team holding the most states at the bell wins. The only question is which partner cracks first."
+      },
+      {
+        "name": "World map, short clock",
+        "text": "Swap to the classic world map and halve the time for a faster, messier video. Most territories at the bell wins."
+      },
+      {
+        "name": "Knocked-out adviser",
+        "text": "The first player knocked out comes back as an adviser to anyone they choose, and shares the win if that player takes it."
+      },
+      {
+        "name": "A three-map series",
+        "text": "Play three maps over three videos and add up the states held at each bell. The biggest total wins the series."
+      }
+    ]
+  },
+  {
+    "id": "shellshock-last-place-ruler",
+    "title": "Last Place Gets AIMBOT in ShellShock Live",
+    "alt_titles": [
+      "The Loser Is Allowed To CHEAT (ShellShock Live)",
+      "Whoever Is Losing Gets The Ruler in ShellShock Live"
+    ],
+    "game": "ShellShock Live",
+    "priority": "more",
+    "format": "open handicap: the cheat goes to last place",
+    "tags": [
+      "PC game",
+      "Versus"
+    ],
+    "when": "Play today",
+    "why_now": "He went back to ShellShock Live in April and it ran at {m:OBQAt4R80rA} of his normal at the time. On this game the cheat is the video: every ShellShock video of his that beat his normal was a cheat video, with the ruler or an aimbot ({m:OWwIWtvBCZc}, {m:JxTLZtTJREM}, {m:V6-vePEkJ0g}), and the plain ones did not. Those were sold on him cheating on the quiet. Here the cheat is out in the open and it moves: whoever is in last place gets it, so the worst player is suddenly the most dangerous one and nobody can hide at the bottom. The game [still has players on Steam](https://store.steampowered.com/app/326460/ShellShock_Live/).",
+    "beats": [
+      "Four friends, five matches, everyone against everyone.",
+      "Match one is clean. After it, whoever finished last gets the ruler: a real ruler held on the screen to line up shots.",
+      "The ruler moves after every match to whoever is bottom of the table.",
+      "The other three may gang up on the ruler holder, or use the cover to settle scores with each other.",
+      "Most match wins after five takes it. A tie is settled by a one-shot duel."
+    ],
+    "thumbnail": "A tiny tank at the bottom of a scoreboard with a giant glowing ruler laid across the screen, its shot curving perfectly onto three shocked tanks above it. Text: LAST PLACE CHEATS.",
+    "caution": "The record is for the secret cheat, and this takes the secret away: there is no reveal at the end, so the contest has to carry it. A hidden-cheater idea is already in the set on Minecraft; this is the open version on a different game, but take one if they feel alike. Three of his cheat videos on this game ran under his normal, the latest before April at {m:Ec6FcX6J9e4}, so the hook has missed before. The estimate on the card is under his normal: the model marks down a PC game outside Roblox and Minecraft, though April's video on this same game ran above it. Few people are on the game and nobody else we hold is posting it.",
+    "attrs": {
+      "platform": "Other game",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "OBQAt4R80rA",
+    "proof": [
+      "OWwIWtvBCZc",
+      "JxTLZtTJREM",
+      "V6-vePEkJ0g"
+    ],
+    "trend_match": "shell ?shock",
+    "trend_label": "ShellShock Live videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "shellshock live",
+      "shellshock live with friends"
+    ],
+    "own": {
+      "label": "His ShellShock Live videos",
+      "match": "shell ?shock"
+    },
+    "hooks": [
+      {
+        "label": "Aimbot and ruler titles",
+        "match": "aim ?-?bot|ruler"
+      },
+      {
+        "label": "Cheating titles",
+        "match": "\\bcheat"
+      }
+    ],
+    "contest": "Everyone against everyone over five matches: whoever is in last place gets the ruler for the next match, and the most match wins takes it.",
+    "players": {
+      "steam": 326460
+    },
+    "detail": [
+      "The first match is played straight, and it matters more than it looks. Nobody wants to come last on purpose, but everybody knows the ruler is going to whoever does.",
+      "From the second match the ruler is in play. The friend holding it stops guessing angles and starts landing every shot, and the other three have to decide whether to gang up on him or use the cover to go after each other. The turn comes when the ruler holder climbs off the bottom of the table and has to hand it to the friend he has just been bullying.",
+      "The last match decides it, with the ruler in the hands of whoever needed it most. The laughs come from the trash talk when a bad player suddenly cannot miss. The tension comes from the table, because every match changes who gets the help."
+    ],
+    "options": [
+      {
+        "name": "Teams of two",
+        "text": "Two against two, and the losing pair shares the ruler for the next match. The first pair to win three matches takes it."
+      },
+      {
+        "name": "Winner picks weapons",
+        "text": "The match winner chooses the one weapon everyone must use next, while last place still gets the ruler. Most wins after five matches."
+      },
+      {
+        "name": "Ruler auction",
+        "text": "Before each match the players bid their own match points for the ruler and the highest bidder pays. Most points left at the end wins."
+      },
+      {
+        "name": "One long war",
+        "text": "A single long match on one map, with the ruler passing every few turns to whoever has the least health. The last tank alive wins."
+      },
+      {
+        "name": "Forfeit for bottom",
+        "text": "Whoever finishes bottom of the table plays the next video's first match with half the screen covered."
+      }
+    ]
+  }
+]

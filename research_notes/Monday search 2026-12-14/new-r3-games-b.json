@@ -1,0 +1,557 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-hacker-hunt",
+  "title": "Hacker Hunt",
+  "format": "catch the secret cheater mid-race",
+  "tags": ["Versus", "4 to 12 players"],
+  "topic": {
+   "name": "Catching hackers (the Minecraft server videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "alternatives": ["A normal race or fight where one player secretly has a cheat, and everyone else scores by catching them"],
+   "match": "catching hackers|hacking on .{0,20}smp|hacker hunt",
+   "search": ["catching hackers on my minecraft server", "i secretly cheated in a tournament"]
+  },
+  "pitch": "Every round is an ordinary race or brawl, except one player has been handed a secret cheat. Win the round, or catch the cheater first.",
+  "video_title": "One Of Us Is HACKING And We Have To Catch Him",
+  "alt_titles": ["I Hacked And Nobody Noticed", "Catch The Hacker Before He Wins"],
+  "contest": "Everyone against everyone: catch the secret cheater for the most points, or be the cheater and win the round without being caught.",
+  "why_now": "The lead is painful's Catching Hackers on My Minecraft Server!, {v:IIN0KPvXR3g}, {m:IIN0KPvXR3g} its channel's normal on ViewStats, two days old when read, and his own video of the same name before it reached {v:2jUb28lKnKM}, {m:2jUb28lKnKM} its channel's normal: the newer one is far bigger, so this is still rising. sonnydeacle's Catching hackers on sunnysmp.net has {v:oZ-4Z_Ix3UU}, {m:oZ-4Z_Ix3UU} its channel's normal, and authies' Hacking on Donut SMP Until DrDonut Bans Me has {v:IFWobECoPiA}, {m:IFWobECoPiA} its channel's normal. Why they did well: the moment a player is caught doing something impossible, and the cheater trying to look normal. Strike the servers and their audiences: what is left is spotting the impossible move, and that is a game we can build.",
+  "beats": [
+   "Four to twelve players start an ordinary round: a short race, a king of the hill or a brawl.",
+   "One player, chosen in secret, gets one cheat: a double jump, a speed burst, walls they can pass through.",
+   "Anyone can press Report on another player at any time. A right report wins big points; a wrong one freezes the reporter for ten seconds.",
+   "The cheater scores by winning the round without being reported.",
+   "Five rounds with a new cheater and a new cheat each time; most points wins the match."
+  ],
+  "thumbnail": "His avatar floating straight up through a wall during a race, three friends pointing at him with a big red REPORT button behind them.",
+  "lead": "IIN0KPvXR3g",
+  "proof": ["2jUb28lKnKM", "oZ-4Z_Ix3UU", "IFWobECoPiA"],
+  "attrs": {
+   "platform": "All Out",
+   "format": "social-deduction",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "catching hackers|hacking on .{0,20}smp",
+  "trend_label": "Catching hackers videos",
+  "trend_topic": "catching hackers|hacking on .{0,20}smp",
+  "search": ["catching hackers on my minecraft server", "i secretly cheated in a tournament"],
+  "own": {
+   "label": "Hacker and cheater videos",
+   "match": "\\bhack(er|ers|ing)\\b|\\bcheat(er|ers|ing)\\b"
+  },
+  "hooks": [
+   {"label": "\"One of us\" titles", "match": "\\bone of us\\b"},
+   {"label": "Catch titles", "match": "\\bcatch(ing)?\\b"}
+  ],
+  "case": "Hidden-role games already hold players on All Out ({ao:660dbd382928ad7252a47ec9}, {ao:6a6ddd77a8f39eab96e15d7a}). Ours keeps a real contest in every round, so even the players who never catch anyone are racing to win.",
+  "on_all_out": "Hidden-role games are common there ({ao:660dbd382928ad7252a47ec9}, {ao:6a6ddd77a8f39eab96e15d7a}), and a new game about cheating is busy ({ao:6b14e3199bfb937f454cb878}). Nothing found by name hides a cheat inside a normal race. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "660dbd382928ad7252a47ec9",
+    "why": "One hidden player among the lobby",
+    "differs": "There the hidden player removes others. Ours has no killing: the cheater just plays the round better than they should, and you catch them by watching how they move while you race."
+   },
+   {
+    "id": "6a6ddd77a8f39eab96e15d7a",
+    "why": "Find the hidden player and vote them out",
+    "differs": "No meetings or votes: any player can report at any moment, and a wrong guess costs the guesser."
+   },
+   {
+    "id": "6b14e3199bfb937f454cb878",
+    "why": "A game about cheating, read from its name only",
+    "differs": "By its name that game is about cheating unseen. Ours is about catching a cheater in a race, with a new cheat every round. A play-check is needed."
+   }
+  ],
+  "holds": "Every round has a new cheater and a new cheat, so players learn to spot each one and the cheater has to learn to hide it. Being the cheater is the treat everyone waits for.",
+  "risk": "If the cheats are too strong, the cheater is obvious in seconds; too weak and nobody notices. Each cheat needs tuning so it is caught about half the time.",
+  "too_close": "No real server names, no hack-client looks or names, and nothing that teaches real cheating. Our cheats are game powers with silly names.",
+  "outside": [
+   {"label": "YouTube", "text": "Catching-hacker videos ran above normal on three channels this month: {m:IIN0KPvXR3g} and {m:2jUb28lKnKM} for painful, {m:oZ-4Z_Ix3UU} for sonnydeacle and {m:IFWobECoPiA} for authies."},
+   {"label": "Against", "text": "sonnydeacle's huge score is on a small channel's video and is about a month old; the newer videos run much nearer their channels' normal (see the numbers). The pull also rests on real servers and real cheaters, which a built game cannot copy."}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "Three short round types, six cheats, a Report button and a points board. The cheats must look odd but not impossible to spot."
+  },
+  "loop": {
+   "do": "Race and fight like normal while watching for a move that should not be possible, then hit Report.",
+   "get": "A caught cheater or a frozen wrong guess every round, and a turn as the cheater.",
+   "again": "A new cheat and a new cheater each round, and a match is five quick rounds."
+  },
+  "detail": [
+   "The first round teaches itself: a short race, a pop-up saying one of you has a cheat, and a Report button. Most first-timers report the fastest player and get frozen, which teaches them to look for the move, not the speed.",
+   "In the middle of a match players start to know the cheats, so the cheater has to use theirs where nobody is looking. The best rounds end with two players reporting each other at once.",
+   "The match ends after five rounds with a points board. Being the cheater once per match is guaranteed, so everyone stays for their turn."
+  ],
+  "options": [
+   {"name": "One race only", "text": "The first version: one race track and three cheats. It proves the catch is fun before more round types are built. Most points over five races wins."},
+   {"name": "Two cheaters", "text": "In bigger lobbies two players cheat and do not know about each other. Catching both is worth a bonus; the most points still wins."},
+   {"name": "Cheat shop", "text": "The cheater picks from three cheats at the start, trading power for how easy it is to spot. Same scoring."},
+   {"name": "Snow coat", "text": "A winter course where the cheat might be skates on ice that nobody else can use. Won the same way."},
+   {"name": "A new cheat every week", "text": "One new cheat each week, with a board for most catches. It gives players something new to learn to spot."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-shuffle-run",
+  "title": "Shuffle Run",
+  "format": "race through a reshuffled course",
+  "tags": ["Race", "2 to 8 players"],
+  "topic": {
+   "name": "Randomizer races (the Elden Ring, Souls and Zelda randomizer videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "the randomizer mods' makers and the games' publishers; racing a shuffled game is nobody's",
+   "alternatives": ["A race through rooms and chests that are shuffled every round, so nobody can learn the route"],
+   "match": "randomi[sz]e[rd]?",
+   "search": ["randomizer race", "elden ring randomizer race"]
+  },
+  "pitch": "A race where every door, chest and shortcut is shuffled each round. Nobody knows the way, so the fastest thinker wins, not the one who learned the map.",
+  "video_title": "We Raced Through A Map That SHUFFLES Every Time",
+  "alt_titles": ["Every Chest Is Random, First Out Wins", "Nobody Knows The Way"],
+  "contest": "Everyone races at once through a course shuffled for that round; first to the exit wins the round and most round wins takes the match.",
+  "why_now": "The lead is yojosherino's Randomizing these three Souls games together was a mistake, {v:IZMQW0JG8pM}, {m:IZMQW0JG8pM} its channel's normal on ViewStats, six days old when read. It follows star0chris's This Elden Ring randomizer race tested our friendship..., {v:9dZMump3aLk}, {m:9dZMump3aLk} its channel's normal, and the newest is majinphil's Zelda but it's Randomized with DONKEY KONG, {v:vPnxoLltpIA}, {m:vPnxoLltpIA} its channel's normal, two days old. Three channels in two weeks, the newest still above normal. Why they did well: friends racing side by side through a game neither of them can predict, and the luck of what each chest gives. Strike the Souls and Zelda audiences: what is left is the shuffled race, and that carries.",
+  "beats": [
+   "Two to eight players start in the same room with five doors.",
+   "Every round the doors, chests and shortcuts are shuffled. A chest might hold a grappling hook, a jump boost or a rubber chicken.",
+   "Some doors lead closer to the exit and some loop back; you learn by trying.",
+   "Items from chests open certain doors, so a lucky chest can be a shortcut.",
+   "First out wins the round; best of five rounds wins."
+  ],
+  "thumbnail": "Two players at two different doors of a room full of question-mark doors, one pulling a grappling hook from a chest and the other a rubber chicken.",
+  "lead": "IZMQW0JG8pM",
+  "proof": ["9dZMump3aLk", "vPnxoLltpIA"],
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "trend_match": "randomi[sz]e[rd]?",
+  "trend_label": "Randomizer videos",
+  "trend_topic": "randomi[sz]e[rd]?",
+  "search": ["randomizer race", "elden ring randomizer race"],
+  "own": {
+   "label": "Random-items and randomizer videos",
+   "match": "randomi[sz]e[rd]?|random items?"
+  },
+  "hooks": [
+   {"label": "Race titles", "match": "\\brace\\b"},
+   {"label": "Random titles", "match": "\\brandom"}
+  ],
+  "case": "Courses and runs are played on All Out ({ao:6ab2f6838d5c1ffb552147dd}, {ao:6aa9b57426dcc38d3d68ebd9}). Ours changes the course every round, so a new player is not beaten by someone who knows the route.",
+  "on_all_out": "Run and obby games are there ({ao:6ab2f6838d5c1ffb552147dd}, {ao:6aa9b57426dcc38d3d68ebd9}, {ao:6b131eedbcf7a47c8742ddff}). Nothing found by name shuffles its course every round. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {"id": "6ab2f6838d5c1ffb552147dd", "why": "A run to the end of a course", "differs": "A fixed course rewards learning it; ours is shuffled every round, so nobody can learn it."},
+   {"id": "6aa9b57426dcc38d3d68ebd9", "why": "Players make and run obstacle courses"},
+   {"id": "6b131eedbcf7a47c8742ddff", "why": "A race between players", "differs": "A straight race; ours is a maze of guesses and chest items."}
+  ],
+  "holds": "No two rounds are the same, and the chest items make funny moments every time. A board of round wins and new items each week give players a reason to return.",
+  "risk": "Pure luck feels unfair. Each shuffle has to keep some sense, such as a colour hint over doors that lead forward, so a sharp player wins more often than a lucky one.",
+  "too_close": "No names, bosses, items or looks from Elden Ring, Dark Souls or Zelda, and no use of the word randomizer in the game's name.",
+  "outside": [
+   {"label": "YouTube", "text": "Randomizer races ran above normal on three channels inside two weeks: {m:IZMQW0JG8pM} for yojosherino, {m:9dZMump3aLk} for star0chris and {m:vPnxoLltpIA} for majinphil."},
+   {"label": "Against", "text": "These channels make videos for older fans of hard games, and much of the draw is seeing a known game broken. A kids' audience has no known game to break, so the shuffle has to be fun on its own."}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "A set of rooms that snap together, a shuffler, about twelve chest items and doors they open. The hint system is the part to get right."
+  },
+  "loop": {
+   "do": "Pick a door, open a chest, use what you get to find a shortcut.",
+   "get": "A surprise item and a step closer or a loop back every few seconds.",
+   "again": "The next round is a new shuffle, and a round lasts about two minutes."
+  },
+  "detail": [
+   "A first round is five doors and a race. New players learn in a minute that chests matter, because the player who found the grappling hook is already gone.",
+   "By the middle of a match players read the hints and gamble on items: open one more chest or run for the door you know. Rubber chickens and other joke items keep the luck funny rather than unfair.",
+   "The match ends after five rounds. The last round shuffles in a few traps, so the leader can still lose it."
+  ],
+  "options": [
+   {"name": "Ten rooms, one exit", "text": "The first version: ten rooms, six items, one exit. Proves the shuffle is fun. First out wins."},
+   {"name": "Pairs", "text": "Teams of two who can split up and call out what they found. First pair out wins."},
+   {"name": "Steal a chest", "text": "Players can grab the item a rival just found. Same race, first out wins."},
+   {"name": "Winter shuffle", "text": "A snow coat with sleds as a chest item. Won the same way."},
+   {"name": "Daily seed", "text": "One shuffle a day that everyone races, with a board for the fastest time."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-boss-rush",
+  "title": "Boss Rush",
+  "format": "squads race the same boss gauntlet",
+  "tags": ["Versus", "2 to 8 players"],
+  "topic": {
+   "name": "Boss rush videos (every boss in a row)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "alternatives": ["Two squads fighting the same row of bosses side by side, first to clear the last one wins"],
+   "match": "boss rush|every boss|all boss(es)?",
+   "search": ["boss rush every game", "i killed all bosses"]
+  },
+  "pitch": "Two squads, two identical arenas, the same row of short boss fights. Beat the last boss before the other squad does.",
+  "video_title": "Who Can Beat EVERY Boss First?",
+  "alt_titles": ["Boss Rush Race Against My Friends", "Five Bosses, One Winner"],
+  "contest": "Squad against squad on the same row of bosses; the first squad to beat the last boss wins.",
+  "why_now": "The lead is soapyyyy's I Made a Boss Rush with EVERY Game Ever. Help., {v:OWqYyGqxLuw}, {m:OWqYyGqxLuw} its channel's normal on ViewStats, six days old when read. The new Silksong expansion has boss videos running high right now, such as crankytemplar's all-bosses run at {v:Ej5HupBxCTA}, {m:Ej5HupBxCTA} its channel's normal, three days old, and tyafkin_games' I KILLED ALL Bosses in Minecraft Survival had {v:4YSTEs8ECYg}, {m:4YSTEs8ECYg} its channel's normal a month ago. Why they did well: one big fight after another with no walking between, and the question of whether the next one is the one that stops you. Strike the Silksong release (a one-off) and each game's own fans: what is left is a fast row of boss fights, and racing a rival squad through it adds the contest. The Silksong videos are full playthroughs, not friends racing.",
+  "beats": [
+   "Two squads of up to four each get the same arena, side by side, with a window to see the other.",
+   "Five short bosses in a row, each with one big attack to dodge and one weak spot.",
+   "A downed player respawns at the next boss, so nobody sits out for long.",
+   "Beating a boss early sends a small hazard into the other squad's arena.",
+   "The first squad to beat the fifth boss wins."
+  ],
+  "thumbnail": "A giant cartoon snowman boss towering over his squad while the rival squad, through a glass wall, is already on a bigger boss.",
+  "lead": "OWqYyGqxLuw",
+  "proof": ["Ej5HupBxCTA", "4YSTEs8ECYg"],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "trend_match": "boss rush|every boss|all boss(es)?",
+  "trend_label": "Boss rush videos",
+  "trend_topic": "boss rush|every boss|all boss(es)?",
+  "search": ["boss rush every game", "i killed all bosses"],
+  "own": {
+   "label": "Boss videos",
+   "match": "\\bboss(es)?\\b"
+  },
+  "hooks": [
+   {"label": "Every boss titles", "match": "\\bevery boss|all boss"},
+   {"label": "Who can titles", "match": "\\bwho can\\b"}
+  ],
+  "case": "A boss-hunting game is already busy on All Out ({ao:6b14ee779bfb937f454cbe98}), only days after going public. Ours is a race between squads, so a fight that takes too long is a loss and every boss is a moment.",
+  "on_all_out": "A new boss-hunting game is busy there ({ao:6b14ee779bfb937f454cbe98}) and a smaller one shoots a boss ({ao:6ae2608cd0bb23f61c4d2d27}). Nothing found by name races two squads through the same bosses. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {"id": "6b14ee779bfb937f454cbe98", "why": "Hunting one huge boss", "differs": "By its tags it grows a player over time against one titan. Ours is five short fights in a row and a race against another squad, done in one sitting."},
+   {"id": "6ae2608cd0bb23f61c4d2d27", "why": "A boss to shoot down"}
+  ],
+  "holds": "Bosses are cheap to add one at a time, and the order can change each day. Squads want a rematch after a close finish.",
+  "risk": "Boss fights take craft to make readable on a phone. If one boss is much harder than the rest, every race is decided there.",
+  "too_close": "No bosses, looks or names from Silksong, Minecraft or any other game. Our bosses are our own, and stay cartoon and not gory.",
+  "outside": [
+   {"label": "YouTube", "text": "Boss-rush and all-bosses videos ran above normal on several channels: {m:OWqYyGqxLuw} for soapyyyy, {m:Ej5HupBxCTA} for crankytemplar and {m:4YSTEs8ECYg} for tyafkin_games."},
+   {"label": "Against", "text": "Much of this month's boss interest is one game's new expansion, which will pass. Only soapyyyy's video is a boss rush in our sense, and none are friends racing each other."}
+  ],
+  "build": {
+   "size": "large",
+   "text": "Five bosses with one attack and one weak spot each, two mirrored arenas and a hazard sender. Start with three bosses."
+  },
+  "loop": {
+   "do": "Dodge the boss's big attack and hit its weak spot with your squad.",
+   "get": "A boss down every minute or so, and a hazard thrown at the other squad.",
+   "again": "Close finishes, and a different boss order each day."
+  },
+  "detail": [
+   "The first boss is the lesson: a big slow attack with a warning, and a glowing weak spot. A new player has dodged and hit it within a minute and sees through the glass how far the other squad has got.",
+   "The middle bosses add a second idea each, and the hazards start flying between arenas. A squad that is behind can catch up by beating a boss quickly and sending trouble across.",
+   "The fifth boss is the race's finish. Ties are rare, and the losing squad usually asks for one more."
+  ],
+  "options": [
+   {"name": "Three bosses", "text": "The first version: three bosses, two squads. Proves the race works. First to beat the third wins."},
+   {"name": "Solo ladder", "text": "Everyone for themselves, eight small arenas. First to beat the last boss wins."},
+   {"name": "Shuffled order", "text": "The bosses come in a random order each match. Same win."},
+   {"name": "Winter boss", "text": "A seasonal boss swapped into the row each month. Won the same way."},
+   {"name": "Weekly record", "text": "A board for the fastest clear of the week's order."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-horde-swap",
+  "title": "Horde Swap",
+  "format": "survive a horde, send it to rivals",
+  "tags": ["Versus", "2 to 8 players"],
+  "topic": {
+   "name": "Zombie horde and survivors-like games (Resilient, Surroundead, The Spell Brigade)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "each game's developers; fighting a horde is nobody's",
+   "alternatives": ["Each player in their own arena against a horde, where every kill streak sends extra monsters to a rival"],
+   "match": "zombies?|horde|spell brigade|surroundead",
+   "search": ["millions of zombies", "spell brigade"]
+  },
+  "pitch": "Everyone fights their own horde of cartoon zombies with weapons that fire by themselves. Every streak you pull off drops extra zombies into a rival's arena. Last one standing wins.",
+  "video_title": "Every Zombie I Kill Gets Sent To My Friends",
+  "alt_titles": ["Last One Standing Against A MILLION Zombies", "I Flooded My Friends With Zombies"],
+  "contest": "Everyone against everyone, each in their own arena: send your extra zombies to rivals, and the last player standing wins.",
+  "why_now": "The lead is tacticatgaming's Can You Build a Colony in a Zombie Apocalypse?, {v:lvNKKW3DZrk}, {m:lvNKKW3DZrk} its channel's normal on ViewStats, six days old when read. Horde videos are running above normal on several channels this week: thatguypredz's Surroundead video at {v:TE3LuG2v57A}, {m:TE3LuG2v57A} its channel's normal, and idlecub's Upgrading my Turrets to Shoot MILLIONS OF ZOMBIES! at {v:tx0A3CLiuIQ}, {m:tx0A3CLiuIQ} its channel's normal, both three days old, and morerectrixx's video on The Spell Brigade (co-op wizards against hordes) at {v:hkwWPublGGE}, {m:hkwWPublGGE} its channel's normal. {f:w14-spell-brigade}. Why they did well: huge numbers on screen and an upgrade every minute. Strike each game's own audience: what is left is a horde that keeps growing and upgrades that keep up, and sending your extra to a friend makes it a contest.",
+  "beats": [
+   "Two to eight players, each in a small arena with a weapon that fires by itself.",
+   "Zombies pour in. Kills give coins; coins buy an upgrade from three every level.",
+   "A kill streak fills a meter. When it is full, a wave of extra zombies drops into a rival's arena.",
+   "Knocked-out players pick which rival gets the next wave of extras.",
+   "The last player standing wins."
+  ],
+  "thumbnail": "His avatar in a ring of cartoon zombies, an arrow sending a big green wave through a portal into his friend's arena.",
+  "lead": "lvNKKW3DZrk",
+  "proof": ["TE3LuG2v57A", "tx0A3CLiuIQ", "hkwWPublGGE"],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "trend_match": "zombies?|horde|spell brigade|surroundead",
+  "trend_label": "Zombie horde videos",
+  "trend_topic": "zombies?|horde|spell brigade|surroundead",
+  "search": ["millions of zombies", "spell brigade"],
+  "own": {
+   "label": "Zombie videos",
+   "match": "\\bzombies?\\b"
+  },
+  "hooks": [
+   {"label": "Big number titles", "match": "\\bmillions?\\b|\\b1,000,000\\b"},
+   {"label": "Sent to friends titles", "match": "\\bsen(d|t)\\b"}
+  ],
+  "case": "Surviving waves is played on All Out ({ao:6accd67f8947156ee7045949}, {ao:6a103125781ea90f02780a6a}). Ours turns it into a fight between players: your skill decides how much trouble lands on your friends.",
+  "on_all_out": "Wave-survival games are there ({ao:6accd67f8947156ee7045949}, {ao:6a103125781ea90f02780a6a}, {ao:6ac14627de6a4c0c7519247a}) and a player-against-player tower defence ({ao:6a89a0266d74098fc8a9b7cc}). Nothing found by name sends your horde to another player. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {"id": "6accd67f8947156ee7045949", "why": "Survive a huge crowd of enemies", "differs": "Everyone faces the same crowd; in ours the crowd you face is partly made by your friends."},
+   {"id": "6a103125781ea90f02780a6a", "why": "Survive waves in an arena"},
+   {"id": "6ac14627de6a4c0c7519247a", "why": "A survivors-style monster game", "differs": "Co-op or solo by its name; ours is everyone against everyone with hordes passed between arenas."},
+   {"id": "6a89a0266d74098fc8a9b7cc", "why": "Player against player defence", "differs": "Towers and lanes there; ours is moving and dodging with weapons that fire by themselves."}
+  ],
+  "holds": "Every match the upgrades combine differently, and the swap makes rivalries. Unlocking new weapons between matches gives a reason to come back.",
+  "risk": "Big crowds are heavy on phones. The zombie count has to look huge while staying light, or the game will stutter exactly when it should be exciting.",
+  "too_close": "No names, looks or spells from The Spell Brigade, Surroundead or Resilient. Zombies stay cartoon, nothing gory.",
+  "outside": [
+   {"label": "YouTube", "text": "Horde videos ran above normal on four channels within a week: {m:lvNKKW3DZrk} for tacticatgaming, {m:TE3LuG2v57A} for thatguypredz, {m:tx0A3CLiuIQ} for idlecub and {m:hkwWPublGGE} for morerectrixx."},
+   {"label": "Against", "text": "Most of these are only modestly above normal (see the numbers), and they are spread over several different games, so this is a steady kind of video rather than one breaking game."}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "Small arenas, cheap crowds, six weapons that fire by themselves, a pick-one-of-three upgrade and the send meter."
+  },
+  "loop": {
+   "do": "Move and dodge through the horde while your weapons fire, then pick an upgrade.",
+   "get": "An upgrade every level and a wave sent to a rival when your meter fills.",
+   "again": "A match lasts a few minutes and the upgrades combine differently every time."
+  },
+  "detail": [
+   "The first minute is movement and coins: weapons fire by themselves, so a new player only has to dodge and pick upgrades. The send meter fills during the first big streak and the first wave flies to a rival.",
+   "The middle is upgrade choices and revenge. Players who are hit start sending back, and the arenas fill.",
+   "The end is two players with the meter swinging between them. Knocked-out players choose who gets the extras, so they stay in it to the last second."
+  ],
+  "options": [
+   {"name": "Two players", "text": "The first version: a duel of two arenas. Proves the swap is fun. Last one standing wins."},
+   {"name": "Teams of two", "text": "Pairs share an arena and a meter. Last pair standing wins."},
+   {"name": "Choose your target", "text": "You aim each wave at a named player rather than the next in line. Same win."},
+   {"name": "Snowmen", "text": "A winter coat with snowmen in place of zombies. Won the same way."},
+   {"name": "Weekly weapon", "text": "One new weapon each week and a board for most waves sent."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-beat-dash",
+  "title": "Beat Dash",
+  "format": "one-button rhythm platform duel",
+  "tags": ["Race", "2 to 8 players"],
+  "topic": {
+   "name": "Geometry Dash",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "RobTop Games",
+   "alternatives": ["A one-button jump race to music, played side by side, where each death sends you back to the last checkpoint"],
+   "match": "geometry dash",
+   "search": ["geometry dash", "geometry dash 1v1"]
+  },
+  "pitch": "One button, one song, a course that scrolls to the beat. Everyone runs the same level at the same time and the furthest wins.",
+  "video_title": "Whoever Gets Furthest Wins (One Button)",
+  "alt_titles": ["I Can Only Press ONE Button", "Race To The Beat Against My Friends"],
+  "contest": "Everyone runs the same level at once; first to the end wins, or the furthest when the song stops.",
+  "why_now": "The lead is ant_gam3r's Geometry Dash but Every Orb is GREEN, {v:q73qWuz7Jys}, {m:q73qWuz7Jys} its channel's normal on ViewStats, five days old when read. theosgd's A General Ladder To Improving in Geometry Dash, a guide rather than friends playing, ran at {m:RaEyuJl8-cA} its channel's normal with {v:RaEyuJl8-cA} two weeks ago. {f:w14-gd-players}. Why they did well: a game that is easy to start and hard to finish, where every death is your own fault and the next try is instant. Strike the game's own fans and its levels: what is left is a one-button race to music, and side by side with friends it becomes a contest. Thin: the big score is a guide on a small channel, and there is one player reading, so we cannot say it is rising.",
+  "beats": [
+   "Two to eight players on the same scrolling level, shown as ghosts of each other.",
+   "One button: jump. The obstacles land on the beat of the song.",
+   "A death sends you back to the last checkpoint, a few seconds behind.",
+   "Pick-ups on harder paths give a short shield.",
+   "First to the end wins; if nobody finishes, the furthest when the song stops wins."
+  ],
+  "thumbnail": "Eight glowing cubes mid-jump over spikes in a neon level, his cube in front by a hair.",
+  "lead": "q73qWuz7Jys",
+  "proof": ["RaEyuJl8-cA"],
+  "players": {"steam": 322170, "note": "Steam is only part of Geometry Dash's players; most play on phones."},
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "trend_match": "geometry dash",
+  "trend_label": "Geometry Dash videos",
+  "trend_topic": "geometry dash",
+  "search": ["geometry dash", "geometry dash 1v1"],
+  "own": {
+   "label": "One-button and rhythm game videos",
+   "match": "geometry dash|one button|rhythm"
+  },
+  "hooks": [
+   {"label": "Furthest or first titles", "match": "\\b(furthest|first)\\b"},
+   {"label": "One button titles", "match": "\\bone button\\b"}
+  ],
+  "case": "Jump games are played on All Out ({ao:6acc57a773afe96a9ce26d64}, {ao:6ab2f6838d5c1ffb552147dd}). Ours is one button, so it plays the same on a phone and a computer, and a match is one song long.",
+  "on_all_out": "Jump and run games are there ({ao:6acc57a773afe96a9ce26d64}, {ao:6ab2f6838d5c1ffb552147dd}, {ao:6b0730bf02a4506434e5a49d}). Nothing found by name is a rhythm game or a one-button race. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {"id": "6acc57a773afe96a9ce26d64", "why": "Climbing and jumping", "differs": "A climb at your own pace; ours scrolls to the music and everyone races the same level at once."},
+   {"id": "6ab2f6838d5c1ffb552147dd", "why": "A run past obstacles", "differs": "Full movement there; ours is one button timed to a song."},
+   {"id": "6b0730bf02a4506434e5a49d", "why": "Jumping games, read from its name"}
+  ],
+  "holds": "Every level is learnable, so players come back to beat their own best and a friend's. New songs and levels each week are cheap to add.",
+  "risk": "Geometry Dash owns this feel, and players may see ours as a copy. The look, music and level parts have to be clearly our own, and the race with friends has to be the reason to play.",
+  "too_close": "No cube icons, portals, orbs, level names, music or look from Geometry Dash. Our runner is a character, not a cube.",
+  "outside": [
+   {"label": "Steam", "text": "{f:w14-gd-players}."},
+   {"label": "YouTube", "text": "Two Geometry Dash videos ran above normal: {m:q73qWuz7Jys} for ant_gam3r and {m:RaEyuJl8-cA} for theosgd."},
+   {"label": "Against", "text": "Neither video is friends racing, one is a guide, and both channels are small: {v:q73qWuz7Jys} on the newer one. There is no rise we can show."}
+  ],
+  "build": {
+   "size": "small",
+   "text": "One runner, a level made of a few dozen parts placed to a song, ghosts of other players and checkpoints. The jump must feel exact on a phone."
+  },
+  "loop": {
+   "do": "Tap to jump over spikes on the beat.",
+   "get": "A checkpoint passed or a death every few seconds, and a place on the bar at the top.",
+   "again": "A level is one song, and the next try starts at once."
+  },
+  "detail": [
+   "The first level is slow and short, and the bar at the top shows where everyone is. A new player dies, sees a friend pull ahead, and tries again from the checkpoint within a second.",
+   "In the middle of a match levels get faster and paths split: a harder high path with a shield, or the safe low one. That choice is where races are won.",
+   "A match is three songs, each scored on finishing order. The last song is the hardest, so the lead can change on the final jump."
+  ],
+  "options": [
+   {"name": "Duel", "text": "The first version: two players, three levels. First to the end of each level scores; most wins."},
+   {"name": "Elimination", "text": "Eight players, and the furthest-back player is out at each checkpoint. Last runner left wins."},
+   {"name": "Make a level", "text": "Players build a short level and the lobby races it. The fastest finisher wins."},
+   {"name": "Snow level", "text": "A winter level with a holiday song. Won the same way."},
+   {"name": "Song of the week", "text": "A new level every week with a board for the fastest clear."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-secret-passages",
+  "title": "Secret Passages",
+  "format": "hide and seek with hidden doors",
+  "tags": ["Hide and seek", "4 to 12 players"],
+  "topic": {
+   "name": "Hide and seek with secret rooms",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "alternatives": ["A house full of hidden doors and passages that move each round, for hiders to find and seekers to uncover"],
+   "match": "hide (and|&|n) seek",
+   "search": ["hide and seek but with secret rooms", "gmod hide and seek"]
+  },
+  "pitch": "Hide and seek in a house where bookcases swing open, rugs lift and paintings slide. Hiders find the secret doors; seekers learn to find them faster.",
+  "video_title": "Hide And Seek But The House Has SECRET DOORS",
+  "alt_titles": ["I Found A Secret Room Nobody Knew About", "Hide And Seek In A House Full Of Secrets"],
+  "contest": "Hiders against seekers: the last hider found wins the round, and the seeker who finds the most hiders wins the match.",
+  "why_now": "The lead is gentoi's Gmod Hide & Seek video, {v:sDI1jDeg-jI}, {m:sDI1jDeg-jI} its channel's normal on ViewStats, a day old when read. The secret-room twist is the one that ran furthest above normal: overstrand's Hide & Seek BUT with SECRET ROOMS, {v:zpftGIZ2XKw}, {m:zpftGIZ2XKw} its channel's normal, about a month ago. Hide and seek is a steady format rather than a rising one, with new outliers each week. Why they did well: the hider who disappears into a wall, and the seeker who walks past them. Strike each channel's audience and the Garry's Mod and Minecraft maps: what is left is hidden doors, and a game can make those its whole point.",
+  "beats": [
+   "One or two seekers count while up to ten hiders run into a big house.",
+   "Some walls, bookcases, rugs and paintings are secret doors. Hiders find them by trying.",
+   "Doors move to new places every round.",
+   "Seekers can knock on walls to hear if they are hollow, with a short wait between knocks.",
+   "The last hider found wins the round; the seeker with most finds wins the match."
+  ],
+  "thumbnail": "A bookcase swung half open with his avatar squeezed behind it, a seeker standing right in front looking the other way.",
+  "lead": "sDI1jDeg-jI",
+  "proof": ["zpftGIZ2XKw"],
+  "attrs": {
+   "platform": "All Out",
+   "format": "hide-and-seek",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "hide (and|&|n) seek",
+  "trend_label": "Hide and seek videos",
+  "trend_topic": "hide (and|&|n) seek",
+  "search": ["hide and seek but with secret rooms", "gmod hide and seek"],
+  "own": {
+   "label": "Hide and seek videos",
+   "match": "hide (and|&|n) seek"
+  },
+  "hooks": [
+   {"label": "Secret room titles", "match": "\\bsecret (room|door|passage)s?\\b"},
+   {"label": "\"But\" rule titles", "match": "\\bbut\\b"}
+  ],
+  "case": "Hide and seek already holds players on All Out ({ao:69656dbdda5626277f25de72}, {ao:66a7eee64183dc70ad924539}). Ours adds hidden doors that move every round, so the hiding spots are something to discover, not a list to learn.",
+  "on_all_out": "Several hide-and-seek games are there ({ao:69656dbdda5626277f25de72}, {ao:66a7eee64183dc70ad924539}, {ao:6b00879a2d42e48d46bf5cc4}, {ao:6af3a45e3bab03b112da50b7}). Nothing found by name builds its hiding around secret doors. These were read from their names and figures, not played; a play-check is needed.",
+  "all_out_like": [
+   {"id": "69656dbdda5626277f25de72", "why": "Hide by blending in", "differs": "There you hide by your colour; ours hides you behind walls that open."},
+   {"id": "66a7eee64183dc70ad924539", "why": "Plain hide and seek", "differs": "Ours is built around hidden doors that move every round."},
+   {"id": "6b00879a2d42e48d46bf5cc4", "why": "Hide as an object", "differs": "No disguises in ours; the house itself does the hiding."},
+   {"id": "6af3a45e3bab03b112da50b7", "why": "Hide and seek in 3D"}
+  ],
+  "holds": "Moving doors mean a new house every round, and finding a new passage is a small thrill every time. A new house each month is a reason to come back.",
+  "risk": "All Out already has hide and seek that players like, so ours has to show its doors in the first round or it reads as one more of the same.",
+  "too_close": "No maps or rooms copied from Garry's Mod or Minecraft maps, and a name that does not echo the existing hide-and-seek games.",
+  "outside": [
+   {"label": "YouTube", "text": "Hide and seek ran above normal for gentoi ({m:sDI1jDeg-jI}) this week, and the secret-room version for overstrand ({m:zpftGIZ2XKw}) a month ago."},
+   {"label": "Against", "text": "Only one secret-room video is in the sweeps, and it is a month old. Hide and seek is steady, not rising, and All Out has several already."}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One big house, about twenty places a secret door can sit, a shuffler, and a knock with a sound. The doors must open fast and look right."
+  },
+  "loop": {
+   "do": "Run, try walls and bookcases, and slip into a passage before the seeker turns.",
+   "get": "A new hiding place found or a hider caught every few seconds.",
+   "again": "The doors move every round and a round is two minutes."
+  },
+  "detail": [
+   "A first round shows the trick at once: a hider pushes a bookcase and it opens. Everyone spends the first minute pushing everything, and the seeker learns to listen for doors.",
+   "In the middle of a match the seekers knock on walls and the hiders move between passages, so a hider who is found may already have slipped to the next one. Found hiders become seekers, so nobody waits.",
+   "The last hider found wins the round, and the match is five rounds with the doors moved each time."
+  ],
+  "options": [
+   {"name": "Small house", "text": "The first version: six rooms and ten door spots. Proves the doors are fun. Last hider found wins."},
+   {"name": "Build a passage", "text": "Hiders get one minute to place a single door of their own. Same win."},
+   {"name": "Lights out", "text": "Seekers carry torches and the house is dark. Same win."},
+   {"name": "Snow lodge", "text": "A winter lodge with doors in the fireplace and the wardrobe. Won the same way."},
+   {"name": "House of the month", "text": "A new house each month and a board for the longest unfound."}
+  ]
+ }
+]

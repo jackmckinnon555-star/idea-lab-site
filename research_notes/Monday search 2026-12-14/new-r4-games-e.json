@@ -1,0 +1,456 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-derby-day",
+  "title": "Derby Day",
+  "format": "timed fishing derby, heaviest catch wins",
+  "tags": [
+   "Versus",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Fisch and its Fischmas event (the Roblox fishing game)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (fishing is nobody's)",
+   "alternatives": [
+    "A fishing contest on one shared lake: five minutes on the clock, and the heaviest fish on the scales wins"
+   ],
+   "roblox": [
+    16732694052
+   ],
+   "match": "\\bfisch\\b|fischmas",
+   "search": [
+    "fisch fischmas",
+    "fisch roblox"
+   ]
+  },
+  "pitch": "Everyone gets a rod, one lake and five minutes. Cast, reel, weigh in. The heaviest fish on the scales when the horn goes wins, and anyone can cast across your line and steal your bite.",
+  "video_title": "Whoever Catches The BIGGEST Fish Wins",
+  "alt_titles": [
+   "Five Minutes To Catch A MONSTER Fish",
+   "I Stole My Friend's Fish At The Last Second"
+  ],
+  "contest": "Everyone against everyone on one lake: the heaviest single fish weighed in before the horn wins the derby, best of three derbies.",
+  "why_now": "Fishing is the busiest kind of game on All Out: {ao:675095a0e905a4db3fee01af}. And the biggest fishing game on Roblox is climbing hard through its Christmas event: {f:w14-r4e-fisch-now}. ViewStats' sweep has five Fisch videos above their channels' normal in the last week: cocajolaroblox's Fischmas guide has {v:0FApHQLSi9s}, {m:0FApHQLSi9s} its channel's normal on ViewStats, two days after upload; midnytejay's video on the Fischmas wish has {v:RPYwXgI3fvk}, {m:RPYwXgI3fvk} its channel's normal; panicbuttonmemes has {v:0-L2WpY2J-w}, {m:0-L2WpY2J-w}; jaydumb has {v:ujuRA43nXwc}, {m:ujuRA43nXwc}; and carbonmeisterplays' live show before the event has {v:KzIeMDKOGAw}, {m:KzIeMDKOGAw}. Why they did well: they are guides and news for people who already play Fisch, and the event is new. Strike what will not carry: the platform (these are Fisch players watching Fisch) and the one-off event. What is left is fishing itself, which kids keep watching and which All Out's players already come back to every day, and the moment every one of these videos is built on, a rare catch coming up on the line. None of them is a contest between friends, and nothing on All Out is a fishing race with a winner.",
+  "beats": [
+   "Everyone spawns on the same dock around one lake with the same starter rod.",
+   "Five minutes on the clock. Cast, wait for the bite, then win a short reeling tug to land it.",
+   "Cast across a rival's line and the two lines tangle: whoever wins the tug keeps the fish on the end.",
+   "Every minute a frenzy spot bubbles up somewhere on the lake, where the big fish bite, and everyone rows for it.",
+   "At the horn everyone weighs their heaviest fish. Heaviest wins the derby; best of three."
+  ],
+  "thumbnail": "His avatar on a tiny rowing boat, rod bent double, a giant fish leaping out of the water, and a friend's line tangled across his with a shocked face behind him.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "0FApHQLSi9s",
+  "proof": [
+   "RPYwXgI3fvk",
+   "0-L2WpY2J-w",
+   "ujuRA43nXwc"
+  ],
+  "players": {
+   "roblox": 16732694052
+  },
+  "trend_match": "\\bfisch\\b|fischmas",
+  "trend_label": "Fisch videos",
+  "search": [
+   "fisch fischmas",
+   "fisch roblox"
+  ],
+  "own": {
+   "label": "Fishing game videos",
+   "match": "\\bfisch\\b|fischmas|fishermon|\\bfishing\\b"
+  },
+  "hooks": [
+   {
+    "label": "Biggest titles",
+    "match": "\\bbiggest\\b"
+   },
+   {
+    "label": "Whoever wins titles",
+    "match": "\\bwhoever\\b|\\bwins\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One lake with a dock and a few rowing boats, one rod, a short reeling tug, fish that come in weights, a frenzy spot that moves and a scale at the dock. The reeling tug is the part to get right, because every catch and every tangle runs through it."
+  },
+  "all_out_like": [
+   {
+    "id": "675095a0e905a4db3fee01af",
+    "why": "The busiest fishing game there",
+    "differs": "By its name and figures a fish-monster game you play for a long time; ours is a five-minute contest on one lake with one winner."
+   },
+   {
+    "id": "6a975bb079839850c2a82e90",
+    "why": "Fish to take from other players",
+    "differs": "By its name a steal game; ours is won on the scales, and the only stealing is a tangled line."
+   },
+   {
+    "id": "6acd4f590957cb727f69098a",
+    "why": "Fishing with worlds to unlock",
+    "differs": "By its name a fishing game you level up in; ours has no levels, only the next derby."
+   }
+  ],
+  "on_all_out": "Fishing is the biggest thing on All Out ({ao:675095a0e905a4db3fee01af}), and there are smaller fishing games too ({ao:6a975bb079839850c2a82e90}, {ao:6acd4f590957cb727f69098a}). Nothing found by name is a fishing contest with a winner. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Cast, reel a short tug, and land a fish before the horn.",
+   "get": "A fish with a weight every few seconds, and the leader's weight on show.",
+   "again": "A derby is five minutes, the frenzy spot moves each time, and one lucky monster can take it from last place."
+  },
+  "case": "All Out's players already come back every day to fish, and the biggest fishing game on Roblox is climbing through its Christmas event, with the videos on it well above their channels' normal this week. Those videos are guides for one game. A fishing race between friends on one lake, with a scale and a horn, is something none of them is and nothing on All Out offers.",
+  "holds": "A derby is five minutes, the frenzy spot and the fish change every round, and the lightest catch of the last round is never safe because one big bite can win it.",
+  "risk": "The Fisch videos are guides, so the case for the subject is strong and the case for a contest on it is ours. A derby game lives or dies on how the reeling feels. Fishermon is All Out's busiest game, so a fishing game has to look clearly different from it on its thumbnail. And the SSundee tab has a biggest-catch video in Fisch itself this week: make one of the two first.",
+  "too_close": "Nothing from Fisch: not its name, its rods, its fish, its islands or its wish. Nothing from Fishermon either: no monsters to fight, no evolutions.",
+  "outside": [
+   {
+    "label": "Fishing on YouTube",
+    "text": "cocajolaroblox's Fischmas guide ran at {m:0FApHQLSi9s} against its channel's normal, and midnytejay's Fischmas wish at {m:RPYwXgI3fvk}."
+   },
+   {
+    "label": "Against",
+    "text": "jaydumb's update video ran at {m:ujuRA43nXwc}, and every one of these is a guide or news for Fisch players, not friends racing."
+   }
+  ],
+  "detail": [
+   "A new player learns the game with the first cast: the line goes out, a bite comes, and a short tug decides if the fish is landed. Inside a minute they have a fish with a weight and can see the leader's weight above the dock.",
+   "The middle of a derby is the frenzy spot. It bubbles up somewhere new every minute, the whole lobby rows for it, and lines start crossing. A tangle is a tug between two players for whatever is on the hook, which is where the shouting starts.",
+   "At the horn everyone weighs their heaviest fish at once and the board shows who won. Best of three keeps a session under twenty minutes, and the last-second monster catch is what sends the lobby straight into another set."
+  ],
+  "options": [
+   {
+    "name": "One dock, no boats",
+    "text": "The smallest first version: everyone on one dock, one rod, three minutes, no frenzy. Heaviest fish wins."
+   },
+   {
+    "name": "Two boats, one bucket",
+    "text": "Teams share a boat and a bucket, and the team's total weight counts. One rows, the others fish. Heaviest bucket wins."
+   },
+   {
+    "name": "Name the fish",
+    "text": "Each derby names one kind of fish worth double, and only some spots have it. Players gamble between the named fish and the big ones. Heaviest score still wins."
+   },
+   {
+    "name": "Ice fishing",
+    "text": "A winter coat: the lake is frozen, everyone drills their own hole, and the frenzy is a crack in the ice that opens somewhere new. Won the same way."
+   },
+   {
+    "name": "A new lake each month",
+    "text": "A new place every month, a swamp and then a harbour, with one fish nobody has seen before. Same win: the heaviest catch at the horn."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-flop-football",
+  "title": "Flop Football",
+  "format": "ragdoll team football",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Ragdoll Soccer (and the Roblox football games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (floppy football is nobody's)",
+   "alternatives": [
+    "Football where nobody can run with the ball: every touch is a dive, and everyone flops on contact"
+   ],
+   "roblox": [
+    106931373443671
+   ],
+   "match": "ragdoll (soccer|football)",
+   "search": [
+    "ragdoll soccer roblox"
+   ]
+  },
+  "pitch": "Football where nobody can run with the ball. Every touch is a dive: aim, launch yourself, and hope your floppy body hits the ball and not your own keeper. First team to five goals wins.",
+  "video_title": "Floppy Football, But Every Kick Is A DIVE",
+  "alt_titles": [
+   "Ragdoll Football: First To Five Wins",
+   "I Scored An Own Goal With My Face"
+  ],
+  "contest": "Team against team: two sides of up to four dive at one ball, and the first team to five goals wins the match.",
+  "why_now": "Football played by floppy ragdolls is one of the steadiest things on Roblox this month: {f:w14-r4e-soccer-now}, and a second game is climbing beside it: {f:w14-r4e-hypergoal-now}. Our YouTube search finds it on many channels this month: DiozPK's YOUNG RONALDO in Ragdoll Soccer has {v:LYoGNdKGPEE}, PIZÃO's has {v:hqgnrg7GA2w}, and qerkz posted again a day ago ({v:AgYa_FOL2cs}). On ViewStats there is one outlier on it, three weeks old: qerkz's Recreating LEGENDARY Goals has {v:h3zzasDPpFk}, {m:h3zzasDPpFk} its channel's normal on ViewStats. Why they did well: a body that flops at the ball is funny every time, and football is a match with a score that everyone already understands. Strike what will not carry: the platform (these are videos of a Roblox game that already exists) and the big kid channels' own audiences. What is left is the flop and the score, which is the whole of our game, and ragdoll games are already busy on All Out: {ao:6b0e4314186e348032966052}.",
+  "beats": [
+   "Two teams of up to four on a small pitch with one big ball and two small goals.",
+   "Nobody can run with the ball. Aim and dive: you launch yourself, and wherever you hit the ball it goes.",
+   "Everyone flops on contact, friend or rival, so a crowd at the ball turns into a pile.",
+   "A goal resets the pitch with a kick-off from the middle.",
+   "First team to five goals wins the match."
+  ],
+  "thumbnail": "His floppy avatar mid-dive with arms everywhere, the ball flying past a keeper who is face-down on the grass, a scoreboard reading four to four.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "LYoGNdKGPEE",
+  "proof": [
+   "hqgnrg7GA2w",
+   "AgYa_FOL2cs",
+   "h3zzasDPpFk"
+  ],
+  "players": {
+   "roblox": 106931373443671
+  },
+  "trend_match": "ragdoll (soccer|football)",
+  "trend_label": "Ragdoll Soccer videos",
+  "search": [
+   "ragdoll soccer roblox"
+  ],
+  "own": {
+   "label": "Ragdoll football videos",
+   "match": "ragdoll (soccer|football)"
+  },
+  "hooks": [
+   {
+    "label": "\"But\" rule titles",
+    "match": "\\bbut\\b"
+   },
+   {
+    "label": "First to titles",
+    "match": "first (to|team)\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One small pitch, two goals, one big ball, a dive you aim and a ragdoll body that flops on contact. The dive is the part to get right: it has to be easy to aim and still go wrong in a funny way."
+  },
+  "all_out_like": [
+   {
+    "id": "6807f988ad32d2ef247ae0ff",
+    "why": "A football game, by its name",
+    "differs": "By its name plain football; ours has no running with the ball, only dives and flops."
+   },
+   {
+    "id": "6ac9d13274047311b3f4fb9b",
+    "why": "A busy ball game played against others",
+    "differs": "By its name a game of hitting a dangerous ball away; ours is two teams scoring goals."
+   },
+   {
+    "id": "6b0e4314186e348032966052",
+    "why": "A busy ragdoll game, opened on 4 Dec",
+    "differs": "A sandbox with nothing to win by its name; ours is a match with a score."
+   }
+  ],
+  "on_all_out": "Ball games against other players hold there ({ao:6ac9d13274047311b3f4fb9b}), the ragdoll games are new and busy ({ao:6b0e4314186e348032966052}), and there is one plain football game, little played ({ao:6807f988ad32d2ef247ae0ff}). Nothing found by name is ragdoll football. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Aim a dive at the ball and launch yourself.",
+   "get": "A flop, a pile-up or a goal every few seconds.",
+   "again": "A match is a few minutes, the score is always close, and the next dive might be the one that goes in."
+  },
+  "case": "Ragdoll football has held tens of thousands of players on Roblox for two months and is on many kid channels this month. All Out's players already come back to ball games against each other, and its ragdoll games filled up in their first week. A small, fast ragdoll football match with dives only puts both together as our own game.",
+  "holds": "Matches are short, teams reshuffle every game, and every match makes a new funniest goal.",
+  "risk": "ViewStats has only one outlier on it and it is three weeks old, so the video case rests on our searches and the player count. Roblox's own football games come and go fast: {f:w14-r4e-kick-fall}. Ragdoll Soccer itself is level, not climbing. The SSundee tab carried a ragdoll soccer video in earlier weeks, so the subject is known to the team.",
+  "too_close": "Nothing from Ragdoll Soccer, Hyper Goal or Kick for Footballers: not a name, a pitch or a player. No real footballers' names or kits.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one outlier on this game, three weeks old; the case is our YouTube searches and the game's player count.",
+  "outside": [
+   {
+    "label": "Ragdoll football on YouTube",
+    "text": "qerkz's Recreating LEGENDARY Goals ran at {m:h3zzasDPpFk} against its channel's normal, with DiozPK's YOUNG RONALDO at {v:LYoGNdKGPEE}."
+   },
+   {
+    "label": "Against",
+    "text": "The newest videos on it are smaller than the ones from a month ago: qerkz's latest has {v:AgYa_FOL2cs} so far."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in one dive: aim at the ball, launch, flop. The first few dives miss, the next one hits the ball sideways, and by the first goal everyone knows that the angle matters more than speed.",
+   "The middle of a match is the pile at the ball. With four bodies flopping into it, the ball squirts out somewhere nobody expected, and the player who held back gets the clear dive. Own goals happen, and the lobby never forgets them.",
+   "First to five keeps a match to a few minutes. Teams reshuffle after each one, so the player who scored the own goal is on your side next, and that is why the lobby goes again."
+  ],
+  "options": [
+   {
+    "name": "One against one",
+    "text": "The smallest first version: two players, a tiny pitch, first to three. Proves the dive is fun before teams are built."
+   },
+   {
+    "name": "Keepers only use hands",
+    "text": "Each team names a keeper who can stand and grab, while everyone else can only dive. First to five still wins."
+   },
+   {
+    "name": "Two balls at once",
+    "text": "In the deciding game a second ball drops in at the halfway mark, and both count. First to five wins."
+   },
+   {
+    "name": "Snow pitch",
+    "text": "A winter coat: the pitch is ice, so every dive slides twice as far and stopping is the hard part. Won the same way."
+   },
+   {
+    "name": "A cup each month",
+    "text": "A knockout cup every month with a new pitch, a rooftop and then a beach, and the winners' names kept on a board in the lobby. Same win: first to five."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-food-chain",
+  "title": "Food Chain",
+  "format": "eat smaller animals to top the food chain",
+  "tags": [
+   "Versus",
+   "4 to 16 players"
+  ],
+  "topic": {
+   "name": "FERAL Animal Survival (the Roblox animal-hunting game)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (animals hunting animals is nobody's)",
+   "alternatives": [
+    "Everyone starts as a small animal and grows by catching anything smaller; whoever is biggest at sundown wins"
+   ],
+   "roblox": [
+    108901361810209
+   ],
+   "match": "feral animal survival|roblox feral",
+   "search": [
+    "feral animal survival roblox"
+   ]
+  },
+  "pitch": "Everyone starts as a baby animal in one wild valley. Eat berries, catch anything smaller than you, and grow into the next animal up. Get caught and you come back small. Whoever is top of the food chain at sundown wins.",
+  "video_title": "Last One At The Top Of The Food Chain Wins",
+  "alt_titles": [
+   "I Started As A Rabbit And Became A TIGER",
+   "Eat Or Be Eaten With My Friends"
+  ],
+  "contest": "Everyone against everyone: grow by catching smaller animals, drop back down when you are caught, and the biggest animal when the sun sets wins the round.",
+  "why_now": "Kids are watching friends hunt each other as animals on Roblox: Moni's I HUNTED MY FRIENDS AS A BLACK PANTHER has {v:ElMn3RuYamE}, and this month our search finds FERAL Animal Survival on several more channels: Andy Plays ({v:o-hBELjLJAA}), PureDest ({v:6bKQF6dCL8s}) and MrPotatoLuck ({v:YV5pJ8wdLO8}). The game is holding and edging up: {f:w14-r4e-feral-now}. On ViewStats there is one outlier on it, three weeks old: andyblox's STREAMSNIPING As A BLACK PANTHER has {v:UUHHttugl-U}, {m:UUHHttugl-U} its channel's normal on ViewStats. Why they did well: playing as a big cat chasing your friends is a chase where everyone can see who is winning, and every update adds a new animal to try. Strike what will not carry: the platform (it is a Roblox game people already play) and the creators' own audiences. What is left is growing from small to big by catching each other, which nothing on All Out offers, and survival games already hold players there: {ao:6809e05f646354e4db99edd4}.",
+  "beats": [
+   "Everyone spawns as a baby animal in one valley with berries, burrows and a river.",
+   "Eat berries to grow a little; catch a player smaller than you to grow a lot and turn into the next animal up.",
+   "Get caught and you come back as the smallest animal, but small animals are fast and can hide in burrows.",
+   "As the sun sinks, the valley shrinks toward the river, so the big animals and the small ones meet.",
+   "At sundown, whoever is the biggest animal wins the round."
+  ],
+  "thumbnail": "A small rabbit with his name above it sprinting through grass, a huge tiger with a friend's name pouncing behind, and a sunset timer in the corner.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 16
+  },
+  "lead": "ElMn3RuYamE",
+  "proof": [
+   "o-hBELjLJAA",
+   "6bKQF6dCL8s",
+   "UUHHttugl-U"
+  ],
+  "players": {
+   "roblox": 108901361810209
+  },
+  "trend_match": "feral animal survival|roblox feral",
+  "trend_label": "FERAL Animal Survival videos",
+  "search": [
+   "feral animal survival roblox"
+  ],
+  "own": {
+   "label": "Animal survival videos",
+   "match": "feral animal survival|roblox feral|animal survival"
+  },
+  "hooks": [
+   {
+    "label": "Last one titles",
+    "match": "last (one|to|man|person)\\b"
+   },
+   {
+    "label": "Small to big titles",
+    "match": "\\bbecame\\b|\\bstarted as\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One valley, five animals from rabbit to tiger, berries, burrows only small animals fit, a catch that grows you and a sunset that shrinks the map. The animals have to read at a glance on a phone, and the small ones have to be fun to play, not just food."
+  },
+  "all_out_like": [
+   {
+    "id": "6809e05f646354e4db99edd4",
+    "why": "A survival game that has held players for months",
+    "differs": "By its name a survival game; ours is a round with a winner, decided by who has grown biggest."
+   },
+   {
+    "id": "6abf813ede6a4c0c75180ed4",
+    "why": "Eat smaller players to grow, by its name",
+    "differs": "By its name blobs that grow; ours has animals that change as they grow and a round that ends at sundown."
+   },
+   {
+    "id": "6b173236a49c6d09f9ee49ba",
+    "why": "A busy animal game",
+    "differs": "By its name a game of shooting at animals; ours has players as the animals, hunting each other."
+   }
+  ],
+  "on_all_out": "Survival games hold players there ({ao:6809e05f646354e4db99edd4}), and there is a little-played eat-to-grow game ({ao:6abf813ede6a4c0c75180ed4}). Nothing found by name has players as animals hunting each other. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Eat, hide, and catch anyone smaller than you.",
+   "get": "A bigger animal every time you catch someone, and a drop back down when you are caught.",
+   "again": "A round ends at sundown, everyone starts small again, and the player at the top is always one catch from falling."
+  },
+  "case": "Kids are watching friends hunt each other as animals on Roblox, on many channels this month, and the game behind it is holding its players. All Out's players already come back to survival games. Everyone starting small, growing by catching each other and racing the sunset turns that chase into a short round with one winner.",
+  "holds": "Each round is short, the order of the food chain changes every few minutes, and a new animal at the top every month gives a reason to come back.",
+  "risk": "ViewStats has only one outlier on it and it is three weeks old, and the newest videos on FERAL are smaller than the ones from a month ago, so this rests on the search and the players, which are steady, not climbing fast. Catching has to feel like tag, never like hurting an animal: a caught animal just pops back to the start. The SSundee tab carried a FERAL video idea in an earlier week, so the subject is known to the team.",
+  "too_close": "Nothing from FERAL Animal Survival: not its name, its animals' looks or its map. Keep clear of a life sim with families and nests; ours is a round with a winner.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one outlier on this game, three weeks old; the case is our YouTube searches and the game's player count.",
+  "outside": [
+   {
+    "label": "Animal hunting on YouTube",
+    "text": "andyblox's STREAMSNIPING As A BLACK PANTHER ran at {m:UUHHttugl-U} against its channel's normal, and Moni's hunt-my-friends video has {v:ElMn3RuYamE}."
+   },
+   {
+    "label": "Against",
+    "text": "The newest videos are smaller: MrPotatoLuck's from a day ago has {v:YV5pJ8wdLO8} so far."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: they are a rabbit, berries make them a little bigger, and the fox chasing them is a player who was a rabbit a minute ago. The first catch they make turns them into the next animal up, and the whole lobby sees it.",
+   "The middle of a round is the ladder moving. Whoever is at the top is hunted by everyone just below, and small animals slip into burrows the big ones cannot follow. As the sun sinks the valley closes in on the river, so the hiding stops and the chasing starts.",
+   "At sundown the biggest animal wins, the board shows who held the top longest, and everyone starts as a rabbit again. Rounds are short enough that the player who was caught at the last second always asks for one more."
+  ],
+  "options": [
+   {
+    "name": "Three animals, one field",
+    "text": "The smallest first version: rabbit, fox and wolf in one open field, three minutes a round. Biggest at the end wins."
+   },
+   {
+    "name": "Packs",
+    "text": "Teams of three share a growth bar, so a pack grows together and a lone big animal can be hunted by a pack below it. Biggest pack at sundown wins."
+   },
+   {
+    "name": "One king",
+    "text": "Only one player can be the top animal at a time; catching the king makes you king. Whoever is king at sundown wins."
+   },
+   {
+    "name": "Snowy valley",
+    "text": "A winter coat: the river freezes over, the burrows fill with snow one by one, and tracks show where everyone has run. Won the same way."
+   },
+   {
+    "name": "A new top animal each month",
+    "text": "Every month a new animal joins the top of the chain, a bear and then a shark in the river, with one new trick. Same win: biggest at sundown."
+   }
+  ]
+ }
+]

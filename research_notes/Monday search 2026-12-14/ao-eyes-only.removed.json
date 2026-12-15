@@ -1,0 +1,145 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-eyes-only",
+ "title": "Eyes Only",
+ "format": "blind-pick creature bracket",
+ "tags": [
+  "Versus",
+  "2 to 12 players"
+ ],
+ "topic": {
+  "name": "Choose Your Starter Pokemon (the pick-by-one-clue videos)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": "Nintendo and The Pokemon Company (the creatures); picking blind is nobody's",
+  "alternatives": [
+   "Our own creatures, picked from behind a curtain with only their eyes showing, then thrown straight into a bracket"
+  ],
+  "match": "choose your starter|starter pok[eé]mon",
+  "search": [
+   "choose your starter pokemon by only seeing its eyes",
+   "choose your starter pokemon"
+  ]
+ },
+ "pitch": "Every round, three creatures hide behind a curtain with only their eyes showing. Pick one, see what you really got, and take it into a quick fight against a friend's pick.",
+ "video_title": "Pick Your Fighter By ONLY Its Eyes",
+ "alt_titles": [
+  "I Picked The Cutest Eyes And Got A Monster",
+  "Choose Blind, Then Fight"
+ ],
+ "contest": "Everyone against everyone in a bracket: each round you pick a creature by its eyes alone and fight with it, and the last player unbeaten wins.",
+ "why_now": "The lead is Vintendo's Choose Your Starter Pokemon By Only Seeing Its Eyes, {v:zEZDMTyoE8E} at {m:zEZDMTyoE8E} its channel's normal on ViewStats. The same pick-by-one-clue format is working on other channels too: raidawayplus's Choose Your Starter Pokemon From Their Location Theme has {v:exDiErv3Bp0} at {m:exDiErv3Bp0} its channel's normal, and Vintendo's earlier Choose Your Starter Pokemon But There's ACTUALLY 5 had {v:Nl_UqyHFNRA} at {m:Nl_UqyHFNRA} its channel's normal in the 2 Dec sweep. Why they did well: picking with one clue, then the reveal of what you actually got. Strike what will not carry: the Pokemon themselves and the audience that comes with them. What is left is the blind pick and the reveal, and that works with creatures of our own.",
+ "beats": [
+  "Up to twelve players. Each round a curtain shows three pairs of eyes: big and round, tiny and mean, sleepy.",
+  "Everyone picks a pair in ten seconds. Then the curtain drops and you see what you chose.",
+  "Picks are paired off for a thirty-second fight in a small ring. Every creature has one move and one weakness.",
+  "Losers drop to the stands and can throw snacks that boost the fighter they backed.",
+  "The bracket narrows to a final, and the last unbeaten player wins."
+ ],
+ "thumbnail": "Three pairs of glowing eyes behind a red curtain, his avatar pointing at the cutest pair, and beside it the reveal: a huge spiky creature with those same tiny eyes.",
+ "lead": "zEZDMTyoE8E",
+ "proof": [
+  "exDiErv3Bp0",
+  "Nl_UqyHFNRA"
+ ],
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "trend_match": "choose your starter|starter pok[eé]mon",
+ "trend_label": "Choose Your Starter videos",
+ "trend_topic": "choose your starter|starter pok[eé]mon",
+ "search": [
+  "choose your starter pokemon by only seeing its eyes",
+  "choose your starter pokemon"
+ ],
+ "own": {
+  "label": "Choose Your Starter videos",
+  "match": "choose your starter|starter pok[eé]mon"
+ },
+ "hooks": [
+  {
+   "label": "\"Only\" one clue titles",
+   "match": "\\b(only|just) (seeing|its|their|by)\\b"
+  },
+  {
+   "label": "Pick or choose titles",
+   "match": "\\b(choose|pick)\\b"
+  }
+ ],
+ "case": "Creature fights already hold players on All Out: the busiest game there is one ({ao:675095a0e905a4db3fee01af}). Ours takes the collecting out and keeps only the blind pick and a short fight, so a whole match fits in one sitting.",
+ "on_all_out": "Creature battling is All Out's biggest kind ({ao:675095a0e905a4db3fee01af}), and there are smaller pick-and-fight games ({ao:6acd15b9b6f6dcec71995698}, {ao:6ab215f268c5942386136145}). Nothing found by name picks a fighter blind. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "675095a0e905a4db3fee01af",
+   "why": "Catch creatures and battle them",
+   "differs": "There, players catch and raise a team over many sessions. Ours has no collecting: a new blind pick every round and a bracket that ends in ten minutes."
+  },
+  {
+   "id": "6acd15b9b6f6dcec71995698",
+   "why": "Pets that fight, rolled by chance",
+   "differs": "A roll gives you a pet; ours shows the eyes first and lets you choose, so the laugh is in the wrong guess."
+  },
+  {
+   "id": "6ab215f268c5942386136145",
+   "why": "A battle game built on picking units"
+  }
+ ],
+ "holds": "The pick is a gamble every round and the reveal is a laugh every round, so nobody plays the same match twice. New creatures are cheap to add, and each one is a new pair of eyes to learn.",
+ "risk": "Fishermon owns creature fights on All Out, so players may see ours as a smaller version of it. The fights have to stay short and simple, or the game turns into a stats sheet and the blind pick stops mattering.",
+ "too_close": "No Pokemon names, shapes, types or the word starter in the game. Our creatures are our own, and nothing in the look should echo Fishermon's fish.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "The format ran well above normal on two channels: {m:zEZDMTyoE8E} and {m:Nl_UqyHFNRA} for Vintendo, and {m:exDiErv3Bp0} for raidawayplus."
+  },
+  {
+   "label": "Against",
+   "text": "These are small channels on a format built on Pokemon, and the views are lower than the scores suggest: {v:exDiErv3Bp0} on the best of them. The pull of the real creatures is part of it, and we cannot use them."
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "A curtain with eyes, a set of creatures each with one move and one weakness, a small ring and a bracket. About twelve creatures to start; the eyes have to read on a phone."
+ },
+ "loop": {
+  "do": "Pick a pair of eyes, see what you got, and fight with it.",
+  "get": "A reveal and a result every minute.",
+  "again": "Every round is a new blind pick, and a match is over in about ten minutes."
+ },
+ "detail": [
+  "A new player learns the game from the first curtain: three pairs of eyes, ten seconds to choose, and then the reveal. The first pick is a guess; by the third, players are reading eyes for size and mood, and still getting it wrong.",
+  "The middle of a match is the bracket. Fights are thirty seconds in a small ring, one move each, so a good read of the other creature's weakness wins more than speed. Knocked-out players sit in the stands and throw snacks at the fighter they backed, so nobody waits with nothing to do.",
+  "The final is two players and one last curtain. The winner takes a crown into the next match, which everyone can see, and the lobby goes again."
+ ],
+ "options": [
+  {
+   "name": "Pairs only",
+   "text": "The first version: two players, three rounds, best of three. It tests the pick and the reveal before a bracket is built. Most rounds won wins."
+  },
+  {
+   "name": "Other clues",
+   "text": "Some rounds show a shadow, a footprint or a sound instead of the eyes. Same bracket, and the last unbeaten player wins."
+  },
+  {
+   "name": "Teams of three",
+   "text": "Each player picks blind for a team, and the three creatures fight together. The last team with a creature standing wins."
+  },
+  {
+   "name": "Winter eyes",
+   "text": "A snow coat where every creature wears a scarf over half its face. Won the same way."
+  },
+  {
+   "name": "A new creature each week",
+   "text": "One new pair of eyes added every week, with a board for the most finals reached. It gives players a day to come back on."
+  }
+ ]
+}

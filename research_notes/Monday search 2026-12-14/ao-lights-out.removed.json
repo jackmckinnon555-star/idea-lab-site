@@ -1,0 +1,156 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-lights-out",
+ "title": "Lights Out",
+ "format": "musical beds while a creature roams",
+ "tags": [
+  "Last one standing",
+  "4 to 12 players"
+ ],
+ "topic": {
+  "name": "The Hob (the Roblox sleepover horror game)",
+  "kind": "game-trend",
+  "source": "roblox",
+  "owned_by": "luii studio, its Roblox developer",
+  "alternatives": [
+   "A sleepover in a big old house where something walks the halls, and there is always one bed too few when the lights go out"
+  ],
+  "seen": [
+   {
+    "text": "The Hob's Roblox page: explore, hide and survive with friends while a creature stalks you, and even your friends can turn against you",
+    "source": "https://www.roblox.com/games/117715242418080"
+   }
+  ],
+  "match": "\\bthe hobb?\\b",
+  "search": [
+   "the hob roblox"
+  ],
+  "roblox": [
+   117715242418080
+  ]
+ },
+ "pitch": "A sleepover in a creaky house. When the clock strikes, everyone has to be in a bed, and there is always one bed too few. Whoever is left standing in the dark gets carried off by the thing in the hall.",
+ "video_title": "There's ONE Bed Missing When The Lights Go Out",
+ "alt_titles": [
+  "Last One In Bed Gets Taken",
+  "Don't Be Out Of Bed When The Lights Go Out"
+ ],
+ "contest": "Everyone against everyone: each night one bed disappears, whoever has no bed when the lights go out is out, and the last player in a bed wins.",
+ "why_now": "The Hob is a new Roblox horror game that friend-group channels picked up this week. In ViewStats' sweep, Karutaclan's NAH THIS ROBLOX GAME MADE MY SOUL ASCEND | The Hobb sleepover has {v:c_t5LBdpnHM}, {m:c_t5LBdpnHM} its channel's normal on ViewStats, five days after upload, and quimic's The HOB FUNNY MOMENTS has {v:7qloe5S3tkU}, {m:7qloe5S3tkU} its channel's normal on ViewStats. A month ago an explainer, The Hob Is WAY More Disturbing Than You Think, had {v:hIZFLljJHrg}, at {m:hIZFLljJHrg} its channel's normal. The game is small: {f:w14-r3a-hob-now}, about level with a read earlier the same day, so the pull is the videos, not the players. Why they did well: friends in a dark house with something hunting them, screaming and laughing at each other. Strike what will not carry: the platform (it is a Roblox game and these are videos of it) and the betrayal part, which is the hidden-traitor kind All Out already has. What is left is the sleepover and the creature, and neither video has a winner. A bed for everyone but one gives every night a loser and the last night a winner.",
+ "beats": [
+  "Up to twelve friends at a sleepover in a big creaky house, with one bed for each of them.",
+  "Between nights everyone roams the house: grab a torch, find a shortcut, lock a door behind you.",
+  "The clock chimes, one bed is gone, and everyone races for a bed before the lights go out.",
+  "Whoever is left standing in the dark is carried off by the thing in the hall and watches from the window.",
+  "Nights get shorter and the beds get further apart. The last player in a bed wins."
+ ],
+ "thumbnail": "A dark bedroom lit by one torch, five kids diving for four beds, a tall shadow with glowing eyes filling the doorway behind them.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "lead": "7qloe5S3tkU",
+ "proof": [
+  "c_t5LBdpnHM",
+  "hIZFLljJHrg"
+ ],
+ "trend_match": "\\bthe hobb?\\b",
+ "trend_label": "The Hob videos",
+ "trend_topic": "\\bthe hobb?\\b",
+ "players": {
+  "roblox": 117715242418080
+ },
+ "search": [
+  "the hob roblox"
+ ],
+ "own": {
+  "label": "The Hob and sleepover horror videos",
+  "match": "\\bthe hobb?\\b|sleepover"
+ },
+ "hooks": [
+  {
+   "label": "Last one titles",
+   "match": "last (one|to|man|person)\\b"
+  },
+  {
+   "label": "Lights out and night titles",
+   "match": "lights? out|\\bnight\\b"
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "One house with bedrooms on two floors, beds that vanish one a night, a clock everyone can hear, and a creature that walks a set path and takes whoever is out of bed. The scramble has to be readable on a phone in the dark."
+ },
+ "all_out_like": [
+  {
+   "id": "6b02c3d6b85ea97fdadfa2ea",
+   "why": "One player becomes the monster and hunts the hiders",
+   "differs": "Its page says it is not for younger players, and a player hunts the others; ours has no hunter to play and no hiding, just a race for a bed, with a mild scare."
+  },
+  {
+   "id": "66a7eee64183dc70ad924539",
+   "why": "Plain hide and seek",
+   "differs": "Hide and seek has a seeker; ours is musical chairs with beds, won by being the last one in one."
+  },
+  {
+   "id": "6adaee1a776243c2b5a8b458",
+   "why": "A scary hide-or-be-caught game, by its name",
+   "differs": "By its name you hide or are caught; ours is a timed race to a bed, one fewer each night."
+  }
+ ],
+ "on_all_out": "Hiding from a monster is there ({ao:6b02c3d6b85ea97fdadfa2ea}, {ao:6adaee1a776243c2b5a8b458}), and so is plain hide and seek ({ao:66a7eee64183dc70ad924539}). Nothing found by name is a race for beds. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Roam the house, then sprint for a bed when the clock chimes.",
+  "get": "Safe for another night, or carried off, inside a minute.",
+  "again": "Nights are short, one player goes each time, and a round ends in a few minutes."
+ },
+ "case": "The Hob is the friends-in-a-dark-house game kids are watching this week, and its videos are fun because of the screaming, not because anyone wins. Musical beds with a creature in the hall keeps the scare and adds a loser every night and a winner at the end, in a round a new player understands at once.",
+ "holds": "Every night is a scramble with one loser, the house can change, and the players who are out still watch and laugh from the window, so nobody sits out long.",
+ "risk": "The Hob is small, a single developer's first game, with a couple of thousand playing, so its wave may be gone before a game could be built. The two newest videos are from mid-size channels. The draft's SSundee tab already has a Hob video idea (hob-last-hidden): if both go forward, say so on both cards.",
+ "too_close": "Nothing from The Hob: not its name, its creature, its house or its clues. No traitor and no friend turning on another: the hidden-traitor games are already on All Out. Keep the creature a mild scare: it carries players off, never hurts them.",
+ "outside": [
+  {
+   "label": "The Hob on YouTube",
+   "text": "Karutaclan's Hob sleepover video ran at {m:c_t5LBdpnHM} against its channel's normal, and quimic's Hob funny moments at {m:7qloe5S3tkU}."
+  },
+  {
+   "label": "Against",
+   "text": "The game itself is small: {f:w14-r3a-hob-now}. The views are on the videos, not on players."
+  }
+ ],
+ "detail": [
+  "A new player learns the rule on the first chime: run for a bed, and do not be the one left standing. With twelve players and eleven beds the first night is chaos, and the first player carried off usually stopped to look at something.",
+  "The middle of a round is the roaming between nights. Torches show more of the house, a locked door can cut a friend off from the nearest bed, and players learn which bedrooms empty out first. Nights get shorter, so by the last few the walk to a bed matters more than anything.",
+  "A round ends with two players and one bed. The last one in it wins and picks the next house. Players who were carried off watch from the window and can bang on it, which keeps them in the game until the next round starts."
+ ],
+ "options": [
+  {
+   "name": "One floor, no roaming",
+   "text": "The smallest first version: one floor of bedrooms, everyone waits in the hall, and the chime starts the race. Last one in a bed wins."
+  },
+  {
+   "name": "Bunk beds",
+   "text": "Some beds take two. Two friends can share and both stay in, but a bunk falls apart if a third climbs in. Same win."
+  },
+  {
+   "name": "The creature moves a bed",
+   "text": "Each night the creature carries one bed somewhere new, so the safe rooms change. Last one in a bed still wins."
+  },
+  {
+   "name": "Snowed in",
+   "text": "A winter coat: a cabin in the snow, sleeping bags in place of beds, and a fire that goes out with the lights. Won the same way."
+  },
+  {
+   "name": "A new house each month",
+   "text": "A new place to sleep over every month, a castle and then a houseboat, with one new way to block a friend. Same win: the last one in bed."
+  }
+ ]
+}

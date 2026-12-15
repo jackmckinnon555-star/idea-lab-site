@@ -1,0 +1,93 @@
+{
+ "id": "mc-ice-tag",
+ "title": "Minecraft's NEW Ice Caves: Fall Through The Ice And You're OUT",
+ "alt_titles": [
+  "The Floor Is BRITTLE ICE in Minecraft's New Update",
+  "Minecraft Ice Tag in The NEW Deep Freeze Update"
+ ],
+ "game": "Minecraft",
+ "priority": "more",
+ "format": "tag on a floor that breaks",
+ "tags": [
+  "Minecraft",
+  "New update"
+ ],
+ "when": "Play today: the update came out on 8 Dec",
+ "why_now": "Minecraft's winter drop, Deep Freeze, [came out on Tuesday 8 Dec on Java and Bedrock](https://minecraft.wiki/w/Deep_Freeze). It adds [ice caves under the cold biomes, a frozen zombie called the frostbite, icicles that fall, and brittle ice that breaks when it is stood on](https://minecraft.wiki/w/Java_Edition_26.4). The biggest videos we read on it are still news, trailers and guides: {v:_XnV8Ai8LcI} and {v:-S8y8fYfuqo}. We saw no group game on it among them when read on 10 Dec. Brittle ice is the one new thing that is a contest by itself: a floor that gives way under whoever is standing on it. No mod is needed, and his own record on Minecraft is in the backing below.",
+ "beats": [
+  "Same seed, survival, the day the update lands. Everyone races to find an ice cave, and the order they arrive is the order they pick starting spots.",
+  "The arena is a stretch of brittle ice over a crevasse. One tagger, everyone else runs.",
+  "The ice breaks under whoever stays on it, so nobody can camp. Fall through and you are out of the round.",
+  "A tagged player becomes a tagger too. The last runner on the ice takes the round.",
+  "Three rounds, a new patch of ice each time. Frostbites that wander in are left alone: they are part of the arena."
+ ],
+ "detail": [
+  "The first ten minutes are the race to find a cave, which doubles as the first look at the update: the new biome, the falling icicles, the first frostbite. Whoever arrives first chooses where to stand, and whoever arrives last is the first tagger.",
+  "The tag is short and loud. Brittle ice gives way under the players, so every round the arena gets smaller by itself and the runners are forced toward each other. Tagged players join the hunt, so the last runner ends up alone on a few blocks with everyone closing in.",
+  "The third round is played on the largest sheet they can find, with the two leaders starting furthest apart. It ends on the last block of ice."
+ ],
+ "options": [
+  {
+   "name": "No tagger",
+   "title": "Keep MOVING Or Fall Through The Ice in Minecraft",
+   "text": "Nobody chases: everyone just has to keep moving, and the last player who has not fallen wins."
+  },
+  {
+   "name": "Ice balls only",
+   "title": "Ice Ball Fight On BREAKING Ice (Minecraft's New Update)",
+   "text": "The update's ice balls knock players back. No tagging: the only way to put someone out is to knock them off the ice. The last one standing wins."
+  },
+  {
+   "name": "Teams of two",
+   "title": "2v2 On Ice That BREAKS Under Us in Minecraft",
+   "text": "Pairs, and a pair is out when both have fallen. The last pair on the ice wins."
+  },
+  {
+   "name": "The long way down",
+   "title": "First To The BOTTOM of Minecraft's Deepest Ice Cave Wins",
+   "text": "Skip the arena: a race to the bottom of the deepest crevasse and back up with an ice crystal. The first back wins."
+  }
+ ],
+ "thumbnail": "A sheet of cracked blue ice over a black drop, one friend mid-fall through a hole, another sprinting across with the cracks chasing his feet. Text: DON'T STOP.",
+ "caution": "The date and the list of blocks come from the community wiki, not from Mojang's own page: update the launcher and check the ice caves are there before planning the day. Nobody has shown how fast brittle ice breaks in a chase: test a patch first, and if it is too slow or too quick, play the same tag on any ice with a rule that standing still for three seconds is out. The videos on the update we read are guides and trailers, so nothing yet shows a game on it working.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "-S8y8fYfuqo",
+ "proof": [
+  "_XnV8Ai8LcI",
+  "oXml5zrke7I"
+ ],
+ "trend_match": "deep freeze|ice caves?|frostbite",
+ "trend_label": "Deep Freeze update videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "minecraft deep freeze",
+  "minecraft ice caves"
+ ],
+ "own": {
+  "label": "Deep Freeze update videos",
+  "match": "deep freeze|ice caves?|frostbite"
+ },
+ "hooks": [
+  {
+   "label": "Minecraft tag and breaking-floor titles",
+   "match": "\\btag\\b|floor is|spleef"
+  },
+  {
+   "label": "NEW in a Minecraft title",
+   "match": "minecraft.*\\bnew\\b|\\bnew\\b.*minecraft"
+  }
+ ],
+ "contest": "Everyone against everyone on breaking ice: fall through and you are out, and the last runner on the ice wins the round. Best of three rounds wins.",
+ "shelf": "Minecraft",
+ "carried": "2026-12-07"
+}

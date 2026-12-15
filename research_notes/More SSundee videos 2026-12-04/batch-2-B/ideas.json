@@ -1,0 +1,402 @@
+[
+  {
+    "id": "murder-run-back",
+    "title": "We Played MURDER RUN For The First Time in 8 Years",
+    "alt_titles": [
+      "MURDER RUN Returns (Last Place Becomes The Killer)",
+      "We Brought Back Our Oldest Minecraft Game Mode"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "points table of escapes and catches",
+    "tags": [
+      "Minecraft",
+      "Murder Run"
+    ],
+    "when": "Play today",
+    "why_now": "Murder Run is the format in his catalogue that beat his normal most reliably, and he has not made one in about eight years. Nearly every one ran above his normal at the time (see the number): the best at {m:XAl2hxfKNTU}, the first one, on a Five Nights at Freddy's map, at {m:o7NlGCZw62k} and the clown map at {m:9RNbeyEEqMo}. The last ones he made were still above it ({m:zIHLpUnMqf8}), so he did not stop because it faded. The nearest test of whether an old format of his still pulls is September: bringing back lucky blocks ran at {m:Mzf8Y7rc6xs} of his normal at the time, and the follow-up at {m:j0MF8hE1u7M}. The mode can be played now: his own, if his team still has it, or [a public Minecraft plugin of the same name, updated on 4 Dec](https://github.com/PulseBeat02/MurderRun).",
+    "beats": [
+      "Six friends on one map. One is the killer; the rest have to find the parts and get out, as in the old videos.",
+      "Five rounds. A survivor scores a point for getting out; the killer scores a point for every survivor caught.",
+      "Whoever is bottom of the table is the killer next round, so last place always gets the biggest chance to catch up.",
+      "The final round counts double.",
+      "Most points after five rounds wins."
+    ],
+    "thumbnail": "His skin crouched behind a crate while a friend in a clown mask looms over it with a glowing axe, in the flat bright look of the old Murder Run thumbnails. Text: IT'S BACK.",
+    "caution": "Three things to check. The old videos were each sold on a themed map built for them (Five Nights at Freddy's, the clown, SpongeBob), and those themes did part of the work: this one is sold on the return and on the contest. They are also about eight years old, so most of today's viewers never saw them; the lucky block return says that need not matter, but that is one test, and other channels' one-killer videos run at about their own normal, so nothing outside adds to it. And the mode has to load: the public plugin has not been tried and may not play like his original, so run one round before recording. Keep the catches cartoon, with no blood.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "modded-or-custom-rules",
+      "session": "one-sitting",
+      "group_size": 6,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "XAl2hxfKNTU",
+    "big": "estimate",
+    "proof": [
+      "o7NlGCZw62k",
+      "9RNbeyEEqMo",
+      "Mzf8Y7rc6xs"
+    ],
+    "trend_match": "murder run|dead by daylight|forsaken|\\bkiller\\b",
+    "trend_label": "One-killer-against-survivors videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "minecraft murder run",
+      "minecraft killer vs survivors"
+    ],
+    "own": {
+      "label": "His Murder Run videos",
+      "match": "murder run"
+    },
+    "hooks": [
+      {
+        "label": "Brought-back and OG titles",
+        "match": "\\bog\\b|brought back|is back\\b|returns?\\b"
+      },
+      {
+        "label": "Killer and escape titles",
+        "match": "killer|escape the|hide from"
+      }
+    ],
+    "contest": "Everyone against everyone over five rounds: a point for each escape as a survivor and for each catch as the killer, and the most points wins."
+  },
+  {
+    "id": "fps-chess-sudden",
+    "title": "FPS Chess But ONE Lost Fight Ends The Game",
+    "alt_titles": [
+      "Sudden Death FPS Chess: 8 Players, 1 Winner",
+      "Every Capture Is Checkmate in FPS Chess"
+    ],
+    "game": "Chess Shooter",
+    "priority": "more",
+    "format": "sudden-death chess knockout",
+    "tags": [
+      "All Out",
+      "Chess"
+    ],
+    "when": "Play today",
+    "why_now": "His chess videos have worked when the pieces fight or have abilities, and this year they have worked every time he came back: FPS Chess in July ran at {m:6IGENILj6Dc} of his normal at the time, the piece-abilities video in May at {m:8s_lp9xxADE}, and September's video launching his own All Out version at {m:hKsu5WG_x24}. That version is {ao:6a7d5107dbca3ad582251786}. The older ones were bigger still: {m:1lcd5VeB_78} and {m:JGe7fInlJaM}. Most were sold as a climb to the top; the one sold as a tournament between friends ran at {m:jg_hQyNoHIA}. A knockout where one lost fight ends the match gives every capture the weight of a checkmate and keeps eight players inside one episode.",
+    "beats": [
+      "Eight friends, a knockout bracket drawn at random, on Chess Shooter.",
+      "The rule: the first player to lose a single piece fight loses the whole match, whether attacking or defending.",
+      "So nobody wants to take first. Every capture is a duel both players have to decide to risk.",
+      "Quarter-finals, semi-finals, final. Each match is over in minutes, so the whole bracket fits one episode.",
+      "The final is best of three. The last player left wins."
+    ],
+    "thumbnail": "A pawn holding a tiny pistol faces a queen with a rocket launcher across one glowing square, his face behind the pawn, sweating. Text: ONE FIGHT.",
+    "caution": "A chess idea is already in this set (four-player chess with plain pieces): take one of the two. This is the one his record backs: apart from one Among Us mod, every chess video of his that beat his normal had fights or abilities in it. September's was also the launch of the game, so part of its pull was the launch. The sudden-death rule is not in the game: the players keep it, resigning the moment they lose a fight, so say it on screen. Chess Shooter is small, so check that eight friends can get into private matches; the same rule works in FPS Chess on Steam, which is free. Other channels are not posting this, so there is no outside read.",
+    "attrs": {
+      "platform": "All Out",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 8,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "6IGENILj6Dc",
+    "proof": [
+      "1lcd5VeB_78",
+      "hKsu5WG_x24",
+      "jg_hQyNoHIA"
+    ],
+    "trend_match": "fps chess|chess shooter|chess,? but|chess with",
+    "trend_label": "Chess-with-a-twist videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "fps chess",
+      "chess but"
+    ],
+    "own": {
+      "label": "His chess videos with guns or abilities",
+      "match": "fps chess|chess shooter|chess boxing|abilit.{0,30}chess"
+    },
+    "hooks": [
+      {
+        "label": "\"But\" rule titles",
+        "match": "\\bbut\\b"
+      },
+      {
+        "label": "Tournament titles",
+        "match": "tournament"
+      }
+    ],
+    "contest": "Eight friends in a knockout bracket: a match ends the moment a player loses a single piece fight, and the last player left wins."
+  },
+  {
+    "id": "mc-gun-ladder",
+    "title": "Every Kill Gives Me a WORSE Gun in Minecraft",
+    "alt_titles": [
+      "Minecraft Gun Game, But Every Block Is a Gun",
+      "First To Get a Kill With a FLOWER Wins (Minecraft)"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "kill ladder with a worse weapon each rung",
+    "tags": [
+      "Minecraft",
+      "Guns"
+    ],
+    "when": "Play today",
+    "why_now": "In September he turned every item and block in Minecraft into a gun, and it ran at {m:EkeNjAq89r8} of his normal at the time. He has not used the mod since. His guns-in-Minecraft titles of the last two years have mostly run above his normal: buying guns at {m:nstCUTOL2bU}, guns in hide and seek at {m:AMKUEEJ7XwQ}. What the September video did not have was a winner. The ladder rule is his own from years back: his early gun-game videos ran at {m:AO2ZRNoWwuw}, {m:bgMCTYwoWjg} and {m:2ZPNHsIi_d0} of his normal at the time. Here every kill swaps your gun for a worse block, so the leader is always the one holding the silliest weapon. Other channels are on the same toy: one big Minecraft channel's block-to-gun video has {v:L08ty_UG1Xo}, a little under that channel's own normal.",
+    "beats": [
+      "Five friends in a small arena, with the mod from September: anything in your hand fires.",
+      "Everyone starts on the best item on the ladder. Each kill drops you one rung to a worse one.",
+      "Ten rungs, agreed before the match: from a diamond block down to a single flower.",
+      "Get killed by the player on the lowest rung and you climb back up one.",
+      "The first to score a kill with the flower wins."
+    ],
+    "thumbnail": "He aims a single red flower like a pistol at a friend holding a glowing diamond-block cannon. Text: WORST GUN WINS.",
+    "caution": "The backing is one video with this mod, and a second helping usually runs lower than the first: his second lucky block video ran at {m:j0MF8hE1u7M} against {m:Mzf8Y7rc6xs}. The gun-game rule is not a draw by itself: after the first few, most of his gun-game titles ran at or under his normal. Other channels' guns-in-Minecraft videos sit at about their own normal. The ladder is kept by hand, so agree the order of items before recording.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "modded-or-custom-rules",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "EkeNjAq89r8",
+    "proof": [
+      "2ZPNHsIi_d0",
+      "nstCUTOL2bU",
+      "L08ty_UG1Xo"
+    ],
+    "trend_match": "^(?=.*minecraft)(?=.*\\bguns?\\b)",
+    "trend_label": "Guns-in-Minecraft videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "minecraft but everything is a gun",
+      "minecraft gun game"
+    ],
+    "own": {
+      "label": "His guns-in-Minecraft videos",
+      "match": "^(?=.*minecraft)(?=.*\\b(guns?|fps)\\b)"
+    },
+    "hooks": [
+      {
+        "label": "Gun game titles",
+        "match": "gun game"
+      },
+      {
+        "label": "\"Every kill\" and \"every time\" titles",
+        "match": "every (kill|time|second|minute)"
+      }
+    ],
+    "contest": "Everyone against everyone: each kill moves you down a ladder to a worse block-gun, and the first to score with the last item on the ladder wins."
+  },
+  {
+    "id": "fishermon-bingo",
+    "title": "First To Catch a BINGO of Sea Monsters Wins (Fishermon)",
+    "alt_titles": [
+      "Fishermon BINGO: Every Sea Monster on One Card",
+      "Sea Monster Bingo, But My Friends Fish in My Spot"
+    ],
+    "game": "Fishermon",
+    "priority": "more",
+    "format": "bingo card of catches",
+    "tags": [
+      "All Out",
+      "Fishing"
+    ],
+    "when": "Play today",
+    "why_now": "His three Fishermon videos this year all ran well above his normal at the time: {m:cdwBqVUEsKc} in March, {m:TtY4eAarW-o} in June and {m:aR5LzJgLaXw} in August. Nothing on it since. The game is his own and it is busy: {ao:675095a0e905a4db3fee01af}. Each of those videos was sold on one new monster. This one is sold on a race through the monsters already in the game: everyone gets the same bingo card of catches, and a line wins. He has used a bingo card before, in Fortnite, at {m:NDASM62hRxg} of his normal at the time.",
+    "beats": [
+      "Five friends on one Fishermon server, all starting level with each other.",
+      "One bingo card for everyone, five by five: catches from every zone, with the sea monsters in the corners.",
+      "Call each catch out loud. A square only counts if it is shown on screen.",
+      "Anyone may fish in anyone's spot, so a player one square from a line gets company fast.",
+      "The first to complete a line wins."
+    ],
+    "thumbnail": "A bingo card of sea monster faces with four in a row stamped, and his rod bent double over the fifth: a huge shadow under the boat. Text: ONE MORE.",
+    "caution": "Every Fishermon video so far had a new creature or a new zone made for it, and the title was that creature. This one has nothing new in it, so the contest has to carry the title, and nothing in his record says it will. It also sits close to two ideas already in the week: the rarest-animal race on this page and the bingo race on the Fortnite tab. The card has to be written from the game's own catch list, which was not read for this.",
+    "attrs": {
+      "platform": "All Out",
+      "format": "collection-hunt",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "TtY4eAarW-o",
+    "proof": [
+      "cdwBqVUEsKc",
+      "aR5LzJgLaXw",
+      "NDASM62hRxg"
+    ],
+    "trend_match": "fisch|fishing|\\bfish\\b|sea monster|bloop|mosasaur",
+    "trend_label": "Fishing and sea-monster videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "fishermon all out",
+      "fishing bingo"
+    ],
+    "own": {
+      "label": "His sea-monster catch videos",
+      "match": "^i (caught|hunted)|sea (eater|hand)|bloop|mosasaur|verity mutated"
+    },
+    "hooks": [
+      {
+        "label": "Bingo titles",
+        "match": "bingo"
+      },
+      {
+        "label": "Fishing titles",
+        "match": "\\bfish|catching"
+      }
+    ],
+    "contest": "Everyone against everyone on the same bingo card of catches: the first to complete a line wins."
+  },
+  {
+    "id": "dads-vs-babies",
+    "title": "2 Dads vs 2 Babies (The Worst Parents Lose)",
+    "alt_titles": [
+      "Which Team Are The WORST Parents?",
+      "Babies vs Dads: Who Lasts Longer?"
+    ],
+    "game": "Who's Your Daddy?!",
+    "priority": "more",
+    "format": "two against two, swap sides, longest on the clock",
+    "tags": [
+      "PC game",
+      "Versus"
+    ],
+    "when": "Play today",
+    "why_now": "He has posted Who's Your Daddy three times and each ran above his normal at the time, the last at {m:99Swg4-wRb4} and one before it at {m:7lV_oWgZoCE}. That was years ago and he never went back. The game has an audience again, and on family channels: in the last month Lyna's video has {v:mdGxM0mJl6Q}, Karim Juega's {v:YgTosW5jEL8} and Chocoblox's {v:I5AYLy_T-Zg}, and across the channels we hold, videos on it are running above their own channels' normal (see the number). Most of those play it as parents against babies in teams, which is the version to copy: two against two, with a clock, so there is a winner.",
+    "beats": [
+      "Four friends in a private match: two parents, two babies.",
+      "The parents get one minute to baby-proof the house. Then the clock starts.",
+      "The round ends when the parents lose a baby, or at ten minutes.",
+      "Swap sides and play the same house again.",
+      "The pair that lasted longer as parents wins. Best of three houses."
+    ],
+    "thumbnail": "Two frantic dads holding a baby gate shut while two grinning babies in nappies reach for the handle from the other side. Text: WORST DADS EVER.",
+    "caution": "Read this one before saying yes. The baby's aim in this game is to get into danger around the house while the parents stop it. It is a cartoon with no blood, family channels play it and he has posted it before, but whether it suits the main channel today is a judgement, not a number. The estimate on the card is under his normal: the model marks down a PC game he has not posted in years, whatever other channels are doing. The outside read is a handful of channels, most of them Spanish-language, and several are one friend group. Steam shows very few players, because most play elsewhere; a private match needs only four.",
+    "attrs": {
+      "platform": "Other game",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "99Swg4-wRb4",
+    "big": "estimate",
+    "proof": [
+      "YgTosW5jEL8",
+      "I5AYLy_T-Zg",
+      "mdGxM0mJl6Q"
+    ],
+    "trend_match": "who'?s your daddy",
+    "trend_label": "Who's Your Daddy videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "who's your daddy game",
+      "who's your daddy 2v2"
+    ],
+    "own": {
+      "label": "His Who's Your Daddy videos",
+      "match": "your daddy"
+    },
+    "hooks": [
+      {
+        "label": "Team-against-team titles",
+        "match": "\\b[1-4]v[1-4]\\b|\\bvs\\b"
+      },
+      {
+        "label": "Baby titles",
+        "match": "\\bbab(y|ies)\\b"
+      }
+    ],
+    "contest": "Two parents against two babies, then swap: the pair that keeps the babies safe for longer on the clock wins.",
+    "players": {
+      "steam": 427730,
+      "note": "Steam counts PC players only. The store page lists cross-platform play, so most players are elsewhere."
+    }
+  },
+  {
+    "id": "rounds-two-teams",
+    "title": "2v2 Modded ROUNDS But The Losers Keep Getting Stronger",
+    "alt_titles": [
+      "My Teammate Picks My Cards in ROUNDS",
+      "2v2 ROUNDS With The Most Broken Cards"
+    ],
+    "game": "ROUNDS",
+    "priority": "more",
+    "format": "two-team card-stacking duels",
+    "tags": [
+      "PC game",
+      "Versus"
+    ],
+    "when": "Play today",
+    "why_now": "ROUNDS was one of his steadier friend-group games: most of his videos on it ran above his normal at the time, the best at {m:4esnDmU12ag}, and the one time he went back, last year, it ran at {m:avSi3LOrhHA}. The game is built the way his videos like: whoever loses a round picks a new card and comes back stronger, so nobody is out of it. Team titles are something he used to lean on and has dropped: his two-against-two Stick Fight ran at {m:9n6dSGwjFK8} and his two-against-two Monopoly at {m:nGRCyHalSCc} of his normal at the time. The game [still has players on Steam](https://store.steampowered.com/app/1557740/ROUNDS/).",
+    "beats": [
+      "Four friends, two teams of two, with the modded card packs he has used before.",
+      "After every round both players on the losing team get a new card. The winners get nothing.",
+      "The twist: partners choose each other's card, not their own.",
+      "The first team to five round wins takes the match.",
+      "Best of three matches. The team that wins two takes it."
+    ],
+    "thumbnail": "Two tiny stick figures buried under a tower of glowing cards face two who hold one card each. Text: THEY LOST 4 TIMES.",
+    "caution": "Thin. His ROUNDS videos ran a little above his normal, not far above, and the best one was carried by a themed card pack made for it. Nobody else we hold is posting the game. Check that two against two works online on the current version, with or without the mods he used. A duel idea where the loser gets a pick is already in the set on RIVALS: a different game and a different rule, but a similar feel.",
+    "attrs": {
+      "platform": "Other game",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "4esnDmU12ag",
+    "big": "estimate",
+    "proof": [
+      "avSi3LOrhHA",
+      "9n6dSGwjFK8",
+      "nGRCyHalSCc"
+    ],
+    "trend_match": "modded rounds|rounds the game|\\(rounds\\)|\\bin rounds\\b",
+    "trend_label": "ROUNDS videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "rounds game modded",
+      "rounds 2v2"
+    ],
+    "own": {
+      "label": "His ROUNDS videos",
+      "match": "\\bin rounds\\b|modded rounds|to rounds\\b|rounds the game"
+    },
+    "hooks": [
+      {
+        "label": "Team-against-team titles",
+        "match": "\\b[1-4]v[1-4]\\b|\\bteams?\\b"
+      },
+      {
+        "label": "Modded titles",
+        "match": "\\bmod(ded|s)?\\b"
+      }
+    ],
+    "contest": "Two teams of two: the first team to five round wins takes a match, and the team that wins two matches out of three wins.",
+    "players": {
+      "steam": 1557740
+    }
+  }
+]

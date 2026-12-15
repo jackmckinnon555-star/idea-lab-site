@@ -1,0 +1,104 @@
+{
+  "note": "The hand-kept list of research pieces. Daily reports and outlier sweeps are found automatically and need no entry here. Paths start with a source name from config.json. 'big' numbers and findings are copied from the piece itself; 'checked' says where in the piece each was read.",
+  "pieces": [
+    {
+      "id": "ssundee-last-12-months",
+      "kind": "study",
+      "date": "2026-11-30",
+      "title": "SSundee's last 12 months",
+      "finding": "Among Us mods ran 1.47x his normal. Roblox, his most-posted game, ran 0.95x.",
+      "big": { "value": "256", "label": "videos read" },
+      "checked": "FINDINGS.md, 'By platform' table and opening line",
+      "parts": [
+        { "label": "What the watch notes show", "type": "md", "from": "ideaLab:research/ssundee-channel/analysis/FINDINGS.md" }
+      ]
+    },
+    {
+      "id": "allout-shorts-format",
+      "kind": "study",
+      "date": "2026-12-01",
+      "title": "How an All Out Short is built",
+      "finding": "Beat sheet with timings, caption style, title formulas, hits against misses.",
+      "big": { "value": "187", "label": "uploads studied" },
+      "checked": "playallout_format_visual.md opening; corpus has one line per upload",
+      "parts": [
+        { "label": "The format, beat by beat", "type": "md", "from": "researchNotes:All Out sniper ragdoll video ideas/playallout_format_visual.md" },
+        { "label": "Shorts patterns across gaming", "type": "md", "from": "researchNotes:All Out sniper ragdoll video ideas/shorts_patterns.md" },
+        { "label": "The ragdoll wave", "type": "md", "from": "researchNotes:All Out sniper ragdoll video ideas/ragdoll_wave.md" },
+        { "label": "Snipe For Animals", "type": "md", "from": "researchNotes:All Out sniper ragdoll video ideas/snipe_for_animals.md" },
+        { "label": "Every upload, with views", "type": "md", "from": "researchNotes:All Out sniper ragdoll video ideas/playallout_corpus.md" }
+      ]
+    },
+    {
+      "id": "roblox-trends",
+      "kind": "games",
+      "date": "2026-12-01",
+      "title": "Roblox hits now burn out in weeks",
+      "finding": "Which Roblox formats are rising, peaking and fading, and how long a wave lasts.",
+      "big": { "value": "53", "label": "of the top 99 games are new" },
+      "checked": "report opening paragraph (new since 2026-09-28)",
+      "parts": [
+        { "label": "The report", "type": "md", "from": "ideaLab:reports/Roblox trends for SSundee ideation.md" },
+        { "label": "Notes: charts and risers", "type": "md", "from": "ideaLab:research_notes/Roblox trends for SSundee ideation/roblox_charts_and_risers.md" },
+        { "label": "Notes: trend formats", "type": "md", "from": "ideaLab:research_notes/Roblox trends for SSundee ideation/roblox_trend_formats.md" },
+        { "label": "Notes: creator coverage on YouTube", "type": "md", "from": "ideaLab:research_notes/Roblox trends for SSundee ideation/youtube_creator_coverage.md" },
+        { "label": "Notes: games outside Roblox", "type": "md", "from": "ideaLab:research_notes/Roblox trends for SSundee ideation/games_outside_roblox.md" }
+      ]
+    },
+    {
+      "id": "gta6-npcs",
+      "kind": "games",
+      "date": "2026-11-23",
+      "title": "GTA 6: everything NPCs do",
+      "finding": "The full report, the expanded edition, the moves guide and the interactive Leonida map.",
+      "big": { "value": "5", "label": "pieces" },
+      "checked": "count of parts below",
+      "parts": [
+        { "label": "Interactive Leonida NPC map", "type": "html", "from": "reports:GTA 6 NPC interactive map.html" },
+        { "label": "The report", "type": "md", "from": "reports:GTA 6 NPC interactions.md" },
+        { "label": "Expanded edition", "type": "md", "from": "reports:GTA 6 NPC interactions expanded.md" },
+        { "label": "Easy-read edition (PDF)", "type": "pdf", "from": "reports:GTA 6 NPC interactions easy read.pdf" },
+        { "label": "NPC moves guide (PDF)", "type": "pdf", "from": "reports:GTA 6 NPC moves.pdf" }
+      ]
+    },
+    {
+      "id": "allout-idea-board",
+      "kind": "ideas",
+      "date": "2026-12-01",
+      "title": "All Out Idea Board",
+      "finding": "Sniper and ragdoll Shorts ideas for the All Out channel, with storyboards.",
+      "big": { "value": "2", "label": "boards and a PDF" },
+      "checked": "count of parts below",
+      "parts": [
+        { "label": "Idea board", "type": "html", "from": "reports:Video Ideas.html" },
+        { "label": "Sniper and ragdoll board", "type": "html", "from": "reports:All Out sniper ragdoll video ideas.html" },
+        { "label": "Video ideas report (PDF)", "type": "pdf", "from": "reports:All Out video ideas report.pdf" }
+      ]
+    },
+    {
+      "id": "gta6-npc-video-ideas",
+      "kind": "ideas",
+      "date": "2026-11-23",
+      "title": "GTA 6 NPC video ideas",
+      "finding": "The short list and the in-depth version.",
+      "big": { "value": "2", "label": "versions" },
+      "checked": "count of parts below",
+      "parts": [
+        { "label": "Video ideas (PDF)", "type": "pdf", "from": "reports:GTA 6 NPC video ideas.pdf" },
+        { "label": "Video ideas in depth (PDF)", "type": "pdf", "from": "reports:GTA 6 NPC video ideas in depth.pdf" }
+      ]
+    },
+    {
+      "id": "stored-ideas",
+      "kind": "ideas",
+      "date": "2026-12-01",
+      "title": "The stored idea bank",
+      "finding": "Earlier ideas for All Out, Roblox and other games, each with titles, thumbnails and beats.",
+      "big": { "value": "172", "label": "ideas" },
+      "checked": "seed/ideas.seed.json length",
+      "parts": [
+        { "label": "All 172 ideas", "type": "idea-bank", "from": "ideaLab:seed/ideas.seed.json" }
+      ]
+    }
+  ]
+}

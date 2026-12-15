@@ -1,0 +1,94 @@
+{
+ "id": "dandys-world-deepest-floor",
+ "title": "Random Toon Every Run: Whoever Gets DEEPEST Wins (Dandy's World)",
+ "alt_titles": [
+  "Last Toon Standing WINS in Roblox Dandy's World",
+  "I Got The WORST Toon And Still Have To Win (Dandy's World)"
+ ],
+ "game": "Dandy's World",
+ "priority": "more",
+ "format": "random toon each run, deepest floor wins",
+ "tags": [
+  "Roblox",
+  "Rising game"
+ ],
+ "when": "Play today: the Christmas update is live",
+ "why_now": "Dandy's World is a cartoon mascot horror game on Roblox: a team of toons repairs machines floor by floor while the twisted versions of the cast chase them. Its Christmas update landed on Friday and the players came in fast: [about 62,900 were playing on Monday 7 Dec, about 110,500 on Friday 11 Dec, and about 159,200 on Monday 14 Dec, and its visits per day roughly quadrupled from the week before](https://games.roblox.com/v1/games?universeIds=5569032992). That is the steepest climb among the big Roblox games we log this week, and it was still going up on Monday. ViewStats has only one outlier on it, and an older one: microguardian's video in its new lab mode three weeks ago has {v:Z7zNBeE0lMk}, {m:Z7zNBeE0lMk} its channel's normal on ViewStats. Each run is already a contest: toons fall one by one, and whoever is still standing deepest gets the most. His Roblox survival videos with a creature after them hold near his normal, for example Trying To Survive Roblox Skinwalkers at {m:_v43S6XDdhE} against his normal at the time.",
+ "beats": [
+  "Four friends in one private run. Before each run, everyone gets a random toon from those they own, picked by a spin.",
+  "Play the run as the game intends: repair the machines together, reach the elevator, go down.",
+  "When a friend is caught, the floor he reached is his score for that run.",
+  "Three runs, a new random toon each time. Scores are added up.",
+  "Most floors in total wins. A tie goes to whoever repaired more machines on the last run."
+ ],
+ "detail": [
+  "The opening is the spin: one friend gets a fast toon, one gets a slow one that can barely outrun anything, and the complaining starts before the first floor. The first floors are easy and everyone is cocky.",
+  "It turns when the twisted toons start showing up two at a time and the team has to choose between staying together to repair and splitting up to survive. Helping a friend costs you floors, so every rescue is a choice.",
+  "The last run decides it, with the scores read out before the elevator goes down. It ends when the last friend is caught, on the floor that settles the total."
+ ],
+ "options": [
+  {
+   "name": "Same toon",
+   "title": "We All Played The SAME Toon in Dandy's World",
+   "text": "Everyone uses the same toon for all three runs, so the only difference is how they play. Most floors in total wins."
+  },
+  {
+   "name": "No helping",
+   "title": "Every Toon For Himself in Dandy's World",
+   "text": "No reviving or carrying anyone. The last friend standing in each run gets a point, and most points after three runs wins."
+  },
+  {
+   "name": "Christmas only",
+   "title": "Only CHRISTMAS Toons Allowed (Dandy's World)",
+   "text": "Everyone must play a toon or skin from the Christmas update. Most floors in total wins."
+  },
+  {
+   "name": "Machine count",
+   "title": "Whoever Fixes The MOST Machines Wins (Dandy's World)",
+   "text": "Floors do not count: the friend who repairs the most machines across three runs wins."
+  }
+ ],
+ "thumbnail": "His toon running down a bright pastel corridor toward a glowing elevator, a twisted cartoon flower mascot reaching out behind him, three friends' toons already caught in the background. Text: DEEPEST WINS.",
+ "caution": "Not aligned with evidence from ViewStats: it shows one outlier on this game, three weeks old; the case is the game's player count and our daily player log. Nothing on YouTube we have read yet shows this update being played, so read the game again on the day and check new videos on it are landing. It is a horror game, though a cartoon one made for younger players: keep the thumbnail bright, and keep the twisted toons cute rather than scary. Check that a private run can hold four friends and how toons are unlocked on a fresh account, as everyone needs at least three to spin from. The Blox Fruits idea on this page also hands each friend a random pick and plays for last one standing: make one of the two.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "Z7zNBeE0lMk",
+ "proof": [
+  "_v43S6XDdhE"
+ ],
+ "trend_match": "dandy'?s world",
+ "trend_label": "Dandy's World videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "dandy's world christmas update",
+  "dandy's world"
+ ],
+ "own": {
+  "label": "Dandy's World videos",
+  "match": "dandy'?s world"
+ },
+ "hooks": [
+  {
+   "label": "Survive and last one titles",
+   "match": "surviv|last (one|toon)|deepest"
+  },
+  {
+   "label": "Random pick titles",
+   "match": "random|every run|worst"
+  }
+ ],
+ "players": {
+  "roblox": 16116270224
+ },
+ "contest": "Everyone against everyone across three runs on a random toon each: the floor each friend is caught on is his score, and the most floors in total wins.",
+ "shelf": "Roblox: survive and escape"
+}

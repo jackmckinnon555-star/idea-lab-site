@@ -1,0 +1,593 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "proof": [
+   "Q8oVmZ-GU_M",
+   "V84S9rEwlCI",
+   "SOrGaw1A7jI"
+  ],
+  "id": "ao-pool-walls",
+  "title": "Wall Walkers",
+  "format": "shove-off on narrow walls",
+  "tags": [
+   "Versus",
+   "4 to 12 players"
+  ],
+  "topic": {
+   "name": "DONT SLIP (and the Roblox \"DONT\" games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "Wakeap Studio (DONT SLIP); walking a narrow wall over water is nobody's",
+   "alternatives": [
+    "A maze of thin tiled walls over a pool where players shove each other in, and whoever falls pulls from below"
+   ],
+   "roblox": [
+    128907779901494
+   ],
+   "match": "don[’']?t slip",
+   "search": [
+    "roblox dont slip"
+   ],
+   "seen": [
+    {
+     "text": "Trendoday's daily read of Roblox's trending list, 13 December",
+     "source": "https://trendoday.com/roblox/trending/2026/12/13"
+    }
+   ]
+  },
+  "pitch": "A maze of thin tiled walls over a big pool. Shove the others in and stay up yourself. Anyone who falls swims below and can tug at the walls, so the last one standing has the whole pool against them.",
+  "video_title": "Last One On The Walls WINS",
+  "alt_titles": [
+   "If You Fall In The Pool, You Hunt Your Friends",
+   "Don't Fall Off The Thinnest Wall"
+  ],
+  "contest": "Everyone against everyone on the walls: the last player still standing wins the round, and first to three rounds takes the game.",
+  "why_now": "The lead is xKarutaClanx's DONT SLIP video, {v:K2uS5fqdK_w}, one of many in the last week: {f:w14-slip-now}, and {f:w14-slip-trend}. Big kid channels played it and it is a Roblox game in its own right, so neither part carries to ours. What carries is the rule: one wrong step and you are in, and that rule keeps getting remade, as {v:SOrGaw1A7jI} shows. The wave is quick, though: {f:w14-splash-now}.",
+  "beats": [
+   "Up to twelve players spawn on a grid of thin walls one tile wide over a pool.",
+   "Bump and shove to knock the others in. Wet tiles turn slippery where someone has just splashed.",
+   "Anyone who falls swims below and can tug a wall tile loose, or grab an ankle hanging over the edge.",
+   "The walls shrink every thirty seconds until only a few lines are left.",
+   "Last one up wins the round. First to three rounds takes the game."
+  ],
+  "thumbnail": "His avatar balancing on a one-tile wall with arms out, two friends mid-fall into bright blue water, hands reaching up from the pool for his feet.",
+  "lead": "K2uS5fqdK_w",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "don[’']?t slip",
+  "trend_label": "DONT SLIP videos",
+  "trend_topic": "don[’']?t slip",
+  "players": {
+   "roblox": 128907779901494
+  },
+  "search": [
+   "roblox dont slip"
+  ],
+  "own": {
+   "label": "DONT SLIP videos",
+   "match": "don[’']?t slip"
+  },
+  "hooks": [
+   {
+    "label": "Last one standing",
+    "match": "last (one|to|man|person)\\b"
+   },
+   {
+    "label": "\"Don't\" rule titles",
+    "match": "\\bdon[’']?t\\b"
+   }
+  ],
+  "case": "Simple rule games over water already hold players on All Out: {ao:6adff41e1f62092bfd1bda54}. Ours swaps that game's sneaking past a monster for players knocking each other off, which is closer to what holds on {ao:6af28b69c13642f62fd60857}.",
+  "on_all_out": "A pool game with one rule is already there and busy ({ao:6adff41e1f62092bfd1bda54}), and so is a shoving game ({ao:6af28b69c13642f62fd60857}). Nothing found by name puts players on narrow walls to push each other in. These were read from their names and figures, not played, so the walls game needs a play-check against the pool one.",
+  "all_out_like": [
+   {
+    "id": "6adff41e1f62092bfd1bda54",
+    "why": "Cross a pool without making a splash",
+    "differs": "There, players sneak past a monster that hears splashes. Ours has no monster: players shove each other off thin walls, and the ones who fall become the danger."
+   },
+   {
+    "id": "6af28b69c13642f62fd60857",
+    "why": "Knock other players away"
+   },
+   {
+    "id": "6aef34f048c1e645f9bd9730",
+    "why": "Stay off the floor or you are out"
+   }
+  ],
+  "holds": "A round is a minute or two and nobody is ever idle: falling in just changes your job from staying up to pulling others down. The layout of walls can change every round, so a new maze is a cheap weekly update.",
+  "risk": "The \"DONT\" games rise and fall within weeks, and DONT SPLASH has already dropped well back, so a build that takes a month may land after the wave. The shove has to feel fair on walls one tile wide, or rounds end in a few seconds.",
+  "too_close": "Must stay clear of DONT SLIP's name, its Poolrooms look and its monster, and of All Out's own Don't Splash: no \"Don't\" in our name, no monster in the water, and bright outdoor pools, not tiled liminal rooms.",
+  "outside": [
+   {
+    "label": "Roblox",
+    "text": "The source game is busy and trending: {f:w14-slip-now}; {f:w14-slip-trend}."
+   },
+   {
+    "label": "YouTube",
+    "text": "It carries videos for channels of many sizes: {v:K2uS5fqdK_w}; {v:Q8oVmZ-GU_M}; {v:V84S9rEwlCI}."
+   },
+   {
+    "label": "Against",
+    "text": "The wave fades fast. The game that started it has far fewer players than it did: {f:w14-splash-now}."
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One pool, a grid of wall tiles that can fall away, a shove and a swim. The shove's feel on a one-tile wall is the part to get right, and it can be tried unlisted first."
+  },
+  "loop": {
+   "do": "Edge along a one-tile wall, shove whoever is next to you, and jump the gaps.",
+   "get": "Someone splashing in every few seconds, and a chance to pull them down yourself once you fall.",
+   "again": "Rounds take a minute or two, the maze changes each round, and falling in keeps you playing."
+  },
+  "detail": [
+   "A first session starts on a grid of thin walls with the pool below, and the first shove teaches the game: one bump and someone is in the water. A new player learns inside a minute that standing still on a crossing is the worst place to be.",
+   "The middle of a round is the pool filling with players. Those who fell can swim under a wall and tug one tile loose, or grab an ankle over the edge, so the last few up are watching both their friends and the water. The walls shrink every thirty seconds, which pushes everyone onto the same few lines.",
+   "A round ends with one player up, usually after a scramble on the last strip of wall. A game is first to three rounds, about ten minutes, and the layout changes each round, so most groups go again."
+  ],
+  "options": [
+   {
+    "name": "Walls only, no pull",
+    "text": "The first version: walls, a shove and a pool, with fallen players simply out. The last one standing wins. It shows whether the shove is fun before anything else is built."
+   },
+   {
+    "name": "Teams of three",
+    "text": "Two colours on the walls, and a fallen player can only pull at the other team. The team with the last player standing wins."
+   },
+   {
+    "name": "Ice walls",
+    "text": "A winter coat where every tile is slippery and steps slide. Won the same way, by the last player up."
+   },
+   {
+    "name": "Crossing race",
+    "text": "No shrinking: everyone races across the maze to a flag while shoving is still allowed. The first across wins, and the last three to fall in get a head start next round."
+   },
+   {
+    "name": "A new maze each week",
+    "text": "One featured layout a week with its own board for the most round wins. It gives players a day to come back on."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "proof": [
+   "On7GsgUAl5I",
+   "YpYOZTtP4BY",
+   "Ou13eVEQ4xs"
+  ],
+  "id": "ao-spooky-stair-race",
+  "title": "Haunted Steps",
+  "format": "stair race where last place sets the scares",
+  "tags": [
+   "Race",
+   "4 to 10 players"
+  ],
+  "topic": {
+   "name": "Climb Scary Stairs (the Roblox scary-stairs games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "several Roblox developers (climbing stairs with a scare is nobody's)",
+   "alternatives": [
+    "A race up one tall staircase where the players at the back get to spring mild scares on the leaders"
+   ],
+   "match": "(scary|scariest|terrifying|terror) stairs",
+   "search": [
+    "roblox scary stairs"
+   ]
+  },
+  "pitch": "A race up one very tall staircase. Every so often the steps play a trick: they flatten into a slide, a ghost hand grabs, the lights go out. The player in last place chooses which trick and who it hits.",
+  "video_title": "First To The Top Of The SCARY Stairs Wins",
+  "alt_titles": [
+   "Last Place Controls The Scares",
+   "We Raced Up The Haunted Stairs"
+  ],
+  "contest": "Everyone races up the same staircase: the first to the top wins, and whoever is in last place gets to throw the scares at the leaders.",
+  "why_now": "The lead is OmarG's climb on one of the Roblox scary-stairs games, {v:0xEVDbmQt0s}, and kid channels keep posting them: {v:On7GsgUAl5I}; {v:YpYOZTtP4BY}. Much of that comes from those channels' own viewers and from games already on Roblox, so neither carries to ours. What carries is a climb with a mild scare on the next step. The scare games are walks; ours turns the climb into a race and hands the scares to the players behind.",
+  "beats": [
+   "Everyone starts at the bottom of one tall staircase in a creaky old tower.",
+   "Run and jump up. Every flight has one trick waiting: a step that drops, stairs that turn into a slide, a ghost hand on your ankle.",
+   "Every twenty seconds the player in last place picks a trick from three and picks who it hits.",
+   "Halfway up the lights go out and only the steps right around each player glow.",
+   "The first to ring the bell at the top wins. Best of three towers."
+  ],
+  "thumbnail": "His avatar mid-jump near the top of a spiral staircase, the steps behind him flattening into a slide, three friends tumbling down it past a ghostly hand.",
+  "lead": "0xEVDbmQt0s",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 10
+  },
+  "trend_match": "(scary|scariest|terrifying|terror) stairs",
+  "trend_label": "Scary stairs videos",
+  "trend_topic": "(scary|scariest|terrifying|terror) stairs",
+  "search": [
+   "roblox scary stairs"
+  ],
+  "own": {
+   "label": "Scary stairs videos",
+   "match": "(scary|scariest|terrifying|terror) stairs"
+  },
+  "hooks": [
+   {
+    "label": "First to the top",
+    "match": "first to (the )?(top|finish|end)"
+   },
+   {
+    "label": "Scary titles",
+    "match": "scary|scariest|terrifying|haunted"
+   }
+  ],
+  "case": "Races already draw plays on All Out ({ao:6b131eedbcf7a47c8742ddff}), and so do games sold on a scare ({ao:6b02c3d6b85ea97fdadfa2ea}). This puts the two together, with the scares in players' hands instead of a script.",
+  "on_all_out": "A race is busy there ({ao:6b131eedbcf7a47c8742ddff}), a scary game is busy too ({ao:6b02c3d6b85ea97fdadfa2ea}), and the climbing games found by name are small ({ao:6acc57a773afe96a9ce26d64}). Nothing found by name is a stair race with scares. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "6b131eedbcf7a47c8742ddff",
+    "why": "A race between players"
+   },
+   {
+    "id": "6b02c3d6b85ea97fdadfa2ea",
+    "why": "A game sold on a scare"
+   },
+   {
+    "id": "6acc57a773afe96a9ce26d64",
+    "why": "Climb and jump upward"
+   }
+  ],
+  "holds": "The player in last place always has something to do, so a bad start is still fun, and leads change often. Tricks are small scripts, so a new one each week is cheap, and a new tower is a reason to come back.",
+  "risk": "Scares lose their bite once players know them, so the race has to be fun with the scares known. The videos on the source games are smaller than the other trends this week, so the topic's pull is the weakest of the four.",
+  "too_close": "Stay clear of any one scary-stairs game's name, monsters and tower look. Keep the scares mild and silly (no gore), and keep anomaly-spotting out of it: spot-the-difference games are already on All Out several times.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "Kid channels climb these games every week: {v:0xEVDbmQt0s}; {v:On7GsgUAl5I}; {v:YpYOZTtP4BY}."
+   },
+   {
+    "label": "Against",
+    "text": "No single game holds the trend, and none of the scary-stairs games showed on Roblox's trending list on 13 December: [Trendoday, 13 Dec](https://trendoday.com/roblox/trending/2026/12/13)."
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One tall staircase, a handful of tricks the steps can play, and a picker for the player in last place. Each trick is small, and the tower can be built from repeated flights."
+  },
+  "loop": {
+   "do": "Sprint and jump up the steps, dodge the trick on each flight, and fire a scare at the leader when you are last.",
+   "get": "A friend sliding past you back down the stairs, or a scare you sent hitting the leader.",
+   "again": "A tower takes a few minutes, leads change on every flight, and a new trick each week."
+  },
+  "detail": [
+   "A first session starts at the bottom of the tower with everyone sprinting at once, and the first flight teaches the game: one step drops away and half the group tumbles back. Inside a minute a new player has also been last, picked a trick from three and sent it at the leader.",
+   "The middle of a race is the lights going out halfway up, when only the steps near each player glow. Leads change on nearly every flight, because the leader is always the one being targeted, so nobody is ever safely ahead.",
+   "A race ends at the bell on the top floor. Best of three towers takes about ten minutes, and the player who was last most often usually wants another go."
+  ],
+  "options": [
+   {
+    "name": "Twenty flights first",
+    "text": "A short tower with five tricks and no lights-out. First to the top still wins. Enough to see whether last place setting the scares is fun."
+   },
+   {
+    "name": "Pairs on one rope",
+    "text": "Players are tied in pairs, so one slip drags both down a flight. The first pair to ring the bell wins."
+   },
+   {
+    "name": "Down is faster",
+    "text": "The race runs both ways: up to grab a bell, then back down the slide stairs. The first back at the bottom with the bell wins."
+   },
+   {
+    "name": "A snowy tower",
+    "text": "A winter coat with icy steps and snowballs from the windows. Won the same way, first to the top."
+   },
+   {
+    "name": "Tower of the week",
+    "text": "One featured tower each week with a board for the fastest climb, so players have a day to come back on."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "proof": [],
+  "id": "ao-monkey-pose",
+  "title": "Monkey See",
+  "format": "match the thrown pose",
+  "tags": [
+   "Party",
+   "3 to 10 players"
+  ],
+  "topic": {
+   "name": "Copy the Monkey",
+   "kind": "meme",
+   "source": "memes-shorts",
+   "owned_by": null,
+   "match": "copy the monkey",
+   "search": [
+    "copy the monkey trend"
+   ],
+   "seen": [
+    {
+     "text": "First on NewEngen's list of this week's TikTok trends, last updated 11 December",
+     "source": "https://newengen.com/insights/tiktok-trends/"
+    }
+   ]
+  },
+  "pitch": "A giant floppy toy monkey is flung into the middle of the room and lands in a random pose. Everyone has a few seconds to strike the same pose. The worst match is out, and the last player in wins.",
+  "video_title": "Copy The Monkey Or You're OUT",
+  "alt_titles": [
+   "Whoever Copies The Monkey Worst Loses",
+   "We Played The Monkey Pose Game"
+  ],
+  "contest": "Everyone against everyone: each throw, the worst match to the monkey's pose is out, and the last player in wins.",
+  "why_now": "This one comes from a meme, not a video: {f:w14-monkey-list}, and {f:w14-monkey-elf}. There are no videos on it yet, so it is a bet on an early trend. It did well as a party game with no star creator and a funny random result, and that is the part a game can keep.",
+  "beats": [
+   "Players stand in a ring around a big stage. A giant floppy monkey is flung into the middle.",
+   "It lands in a random pose: one arm up, upside down, doing the splits.",
+   "Five seconds to match it with your own avatar's limbs. The game scores how close each player is.",
+   "The worst match is out and gets to throw the monkey next time, aiming for the hardest landing.",
+   "The last player in wins. The final round is two monkeys at once."
+  ],
+  "thumbnail": "A giant floppy monkey frozen upside down mid-landing, his avatar copying it badly with one leg in the air, friends behind him twisted into wrong poses.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 10
+  },
+  "trend_match": "copy the monkey",
+  "trend_label": "Copy the Monkey videos",
+  "trend_topic": "copy the monkey",
+  "search": [
+   "copy the monkey trend"
+  ],
+  "own": {
+   "label": "Copy the Monkey videos",
+   "match": "copy the monkey"
+  },
+  "hooks": [
+   {
+    "label": "\"Or you're out\" titles",
+    "match": "or (you|you'?re|you are) out"
+   },
+   {
+    "label": "Copy and mimic titles",
+    "match": "\\bcopy\\b|mimic|simon says"
+   }
+  ],
+  "case": "Floppy ragdoll games are drawing plays on All Out ({ao:6b0c7b8c2745d86e702bf363}; {ao:6b0e4314186e348032966052}), but they are sandboxes. This gives the ragdoll a contest and a winner, built on the trend topping this week's TikTok list.",
+  "on_all_out": "Ragdoll games are there and busy ({ao:6b0c7b8c2745d86e702bf363}; {ao:6b0e4314186e348032966052}), and a freeze game found by name is tiny ({ao:6a98913e84f45a794a6c9bcc}). Nothing found by name is pose matching. The monkey chasing game in the section's \"already\" list is a different game. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "6b0c7b8c2745d86e702bf363",
+    "why": "Floppy ragdoll play"
+   },
+   {
+    "id": "6b0e4314186e348032966052",
+    "why": "A ragdoll sandbox"
+   },
+   {
+    "id": "6a98913e84f45a794a6c9bcc",
+    "why": "Freeze in place"
+   }
+  ],
+  "holds": "Each throw lands differently, so no two rounds play the same, and the player who is out throws next, so nobody waits. The thrown toy can change with the season (an elf now, something else later) at little cost.",
+  "risk": "It rests on posing controls that are quick to learn and on a fair score for how close a pose is. If either feels random, the game is a coin toss. The trend itself is one list with no counts so far.",
+  "too_close": "The meme is nobody's, but its song is: use our own music, not \"Mambo No. 5\". Keep clear of the Elf on the Shelf name and look in a holiday coat (a generic elf toy is fine).",
+  "outside": [
+   {
+    "label": "TikTok",
+    "text": "{f:w14-monkey-list}, played by families, classrooms and offices."
+   },
+   {
+    "label": "Against",
+    "text": "The YouTube search found no videos on it in the last month: [the search, 14 Dec](https://www.youtube.com/results?search_query=copy%20the%20monkey%20trend)."
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "A floppy toy thrown with physics, a set of limb controls for players, and a score for how close two poses are. The scoring is the part to get right."
+  },
+  "loop": {
+   "do": "Twist your arms, legs and body to copy the monkey's landing pose before the timer runs out.",
+   "get": "A score for every throw, and one player out every few seconds.",
+   "again": "Every throw lands a new way, and the player who is out throws the monkey next."
+  },
+  "detail": [
+   "A first session starts with the monkey flung into the ring and the whole group scrambling to copy it. The first score shows on screen at once, so a new player learns the whole game inside a minute: copy it closely, or be the one who goes.",
+   "The middle of the game is the players who are out throwing the monkey. They aim for the hardest landing they can get, so poses get stranger as the group shrinks, and the laughs come from the gap between the monkey and everyone's attempts.",
+   "The game ends on the final round, two monkeys at once, with the last two players copying both. A whole game takes about five minutes, short enough that most groups go again straight away."
+  ],
+  "options": [
+   {
+    "name": "Five poses first",
+    "text": "The smallest version: the monkey lands in one of five set poses and players pick the matching one. The worst match each round is out, the last player in wins. It tests the fun before the physics."
+   },
+   {
+    "name": "Points, no knockouts",
+    "text": "Everyone plays every throw and scores for closeness. The highest total after ten throws wins."
+   },
+   {
+    "name": "Copy in pairs",
+    "text": "Two players share one body, one on the arms and one on the legs. The worst pair each throw is out, and the last pair in wins."
+   },
+   {
+    "name": "Elf coat for December",
+    "text": "The monkey swaps for a floppy elf toy over the holidays. Same game, won the same way."
+   },
+   {
+    "name": "Pose of the day",
+    "text": "One fixed landing a day with a board for the closest copy, so players come back to beat it."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "proof": [
+   "EgZ29rzXS3E",
+   "zzV40sGybFI"
+  ],
+  "id": "ao-present-dash",
+  "title": "Present Dash",
+  "format": "present race of loot and traps",
+  "tags": [
+   "Race",
+   "4 to 12 players"
+  ],
+  "topic": {
+   "name": "Fortnite Winterfest 2026",
+   "kind": "game-trend",
+   "source": "films-shows-toys",
+   "owned_by": "Epic Games (Winterfest); opening presents is nobody's",
+   "alternatives": [
+    "A snowy town full of wrapped presents where some hold loot and some hold traps, and the most points at the bell wins"
+   ],
+   "match": "winterfest",
+   "search": [
+    "fortnite winterfest 2026"
+   ],
+   "date": {
+    "on": "2026-12-17",
+    "what": "Winterfest opens (to 8 January)",
+    "source": "https://beebom.com/fortnite-winterfest-2026-start-date/"
+   }
+  },
+  "pitch": "A snowy town covered in wrapped presents and three minutes on the clock. Rip one open: it might be loot worth points, a speed boost, or a trap that sends you flying. The most points at the bell wins.",
+  "video_title": "Some Presents Are TRAPS",
+  "alt_titles": [
+   "Open The Right Present To Win",
+   "Every Present Is Loot Or A Trap"
+  ],
+  "contest": "Everyone against everyone for three minutes: open presents, keep what you find, and the most points at the bell wins.",
+  "why_now": "The lead is iRushAlways's video on this year's free presents, {v:tQIzBe-5Cqk}, and the present round-ups do well: {v:EgZ29rzXS3E}. {f:w14-winterfest-dates}. Most of those views belong to Fortnite and to a one-off event, and neither carries. What carries is the moment of tearing a present open without knowing what is inside, which is not Fortnite's and does not end in January.",
+  "beats": [
+   "Everyone drops into a small snowy town with presents on every roof, porch and chimney.",
+   "Open a present by mashing it. Inside is loot worth points, a boost, or a trap: a snowball blast, a spring, a jack-in-the-box.",
+   "Gold presents are worth the most and are most often traps. Players can bump a rival off a present they are opening.",
+   "In the last thirty seconds a sleigh drops one giant present in the square.",
+   "The most points at the bell wins the round. Best of three."
+  ],
+  "thumbnail": "His avatar tearing open a glowing gold present as a spring launches a friend into the air beside him, the snowy town full of wrapped boxes behind them.",
+  "lead": "tQIzBe-5Cqk",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "winterfest",
+  "trend_label": "Winterfest videos",
+  "trend_topic": "winterfest",
+  "search": [
+   "fortnite winterfest 2026"
+  ],
+  "own": {
+   "label": "Winterfest videos",
+   "match": "winterfest"
+  },
+  "hooks": [
+   {
+    "label": "Trap titles",
+    "match": "\\btraps?\\b"
+   },
+   {
+    "label": "Mystery and loot titles",
+    "match": "mystery|loot|present|gift"
+   }
+  ],
+  "case": "Christmas updates are drawing plays on All Out this month ({ao:6b0a35848b666e99faa8260e}), and loot games there are small ({ao:6a741cec8a4843f08cd2f129}). A short present race fits the season, and the loot-or-trap gamble keeps working after it as plain mystery boxes.",
+  "on_all_out": "Christmas updates are everywhere (the busiest found by name: {ao:6b0a35848b666e99faa8260e}), and loot games found by name are small ({ao:6a741cec8a4843f08cd2f129}). Nothing found by name is a race to open presents. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "6b0a35848b666e99faa8260e",
+    "why": "A busy game with a Christmas update"
+   },
+   {
+    "id": "6a741cec8a4843f08cd2f129",
+    "why": "Collect loot"
+   },
+   {
+    "id": "6b1210975288e07e64e08a4c",
+    "why": "A Christmas game"
+   }
+  ],
+  "holds": "Every present is a small gamble, and rounds are three minutes, so one more is cheap. The same game can swap its wrapping after the holidays, crates or birthday boxes, so it does not end with the season.",
+  "risk": "Timing. A Christmas game started now opens close to Christmas, the same reason a Christmas idea was left out last week, so it has to be small enough to ship within days or be built as a mystery-box race with a holiday coat. Winterfest's own pull belongs to Fortnite.",
+  "too_close": "Nothing from Fortnite: no Winterfest name, no Crackshot's Cabin, no Fortnite skins or look. Generic presents, snow and a sleigh only.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "Present videos are being watched before the event even opens: {v:tQIzBe-5Cqk}; {v:EgZ29rzXS3E}."
+   },
+   {
+    "label": "Fortnite",
+    "text": "The event and its daily presents are confirmed: {f:w14-winterfest-dates}."
+   },
+   {
+    "label": "Against",
+    "text": "The biggest videos in the search are trailers from big companies, such as {v:EMy3_dPvKus}, which is the event's draw and not a game's."
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One small snowy town, a present that opens into one of a dozen results, a points board and a clock. The traps are the content, and each one is small."
+  },
+  "loop": {
+   "do": "Run to a present, mash it open, and bump rivals off the ones they are opening.",
+   "get": "Points or a trap launching you across town every few seconds.",
+   "again": "Rounds take three minutes, every present is a gamble, and the giant present can flip the lead at the end."
+  },
+  "detail": [
+   "A first session starts in the town square with presents everywhere, and the first box teaches the game: it is points, a boost, or a spring that throws you over a roof. A new player learns inside a minute that gold boxes are worth the risk only when you are behind.",
+   "The middle of a round is the bumping. Opening takes a few seconds of mashing, so a rival can knock you off a present just before it opens and take it. Traps launch players across town, which keeps everyone moving and spreads the group out.",
+   "A round ends with the sleigh's giant present in the square and everyone running for it in the last thirty seconds. Best of three takes about ten minutes, and the giant present means the player in last place always has a chance."
+  ],
+  "options": [
+   {
+    "name": "One street first",
+    "text": "A single street, plain presents, three results and no sleigh. The most points at the bell wins. It shows whether the gamble is fun on its own."
+   },
+   {
+    "name": "Teams with a sack",
+    "text": "Teams of three fill one shared sack, and opened loot only counts once it is in the sack. The team with the fullest sack at the bell wins."
+   },
+   {
+    "name": "Wrap a trap",
+    "text": "Players can rewrap an opened present with a trap of their own inside for someone else. The most points at the bell still wins."
+   },
+   {
+    "name": "Mystery crates in January",
+    "text": "After the holidays the presents become crates and the town becomes a dock. The same race, won the same way."
+   },
+   {
+    "name": "Daily gold box",
+    "text": "One gold present a day for each player, opened from the lobby, that gives a small head start in the next round. A reason to come back each day."
+   }
+  ]
+ }
+]

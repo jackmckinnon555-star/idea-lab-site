@@ -1,0 +1,411 @@
+[
+ {
+  "id": "wowf-gold-hour",
+  "title": "Most GOLD In 1 Hour Wins: WoW Forever With My Friends",
+  "alt_titles": [
+   "4 Brand New Characters, 1 Hour: Richest Wins",
+   "We Raced To Get RICH In World of Warcraft"
+  ],
+  "game": "World of Warcraft: Forever",
+  "priority": "more",
+  "format": "fresh-character gold race",
+  "tags": [
+   "MMO",
+   "Blizzard"
+  ],
+  "when": "Play today",
+  "why_now": "WoW Forever is the old-world version of World of Warcraft that Blizzard opened this autumn: {f:w14-r4pe-wow-forever}. It has filled the ViewStats sweep all month and still adds outliers every week. Xaryu's Xaryu Reacts to the DUMBEST WoW Forever Loot Drama Yet has {v:p-1dg03EpY4}, {m:p-1dg03EpY4} its channel's normal on ViewStats, six days old, and RageGamingVideos' WoW Forever - WARNING: New BIG Class Changes has {v:9yYUAWuVBeQ}, {m:9yYUAWuVBeQ} its channel's normal, about a week old. Money is where its biggest outliers sit: Venruki's Loot From 8 Hours Of Fishing In WoW: Forever has {v:r04VIQpIbSM}, {m:r04VIQpIbSM} its channel's normal, three weeks old, and Frostadamus' This Is BY FAR My Best Gold Farm Yet! has {v:yEzJNfQ5-8Q}, {m:yEzJNfQ5-8Q} its channel's normal, two weeks old. The direction is steady, past its launch peak: the biggest multiples are three and four weeks old, but the newest videos draw as many views as the early ones, and new outliers keep coming each week. The game has no public player counter. Every one of these is a single player chasing gold or loot; four friends racing for the most gold from nothing is the contest.",
+  "beats": [
+   "Four friends make brand-new characters on the same realm, live.",
+   "One hour on the clock. Any way of making gold counts: quests, fishing, selling what drops.",
+   "No help between players, no mail, no trading with each other.",
+   "Every fifteen minutes everyone shows his bags and his gold on screen.",
+   "The most gold when the hour ends wins."
+  ],
+  "detail": [
+   "It opens with four level-one characters in the same starting zone and four plans: one going straight for quests, one heading to the water with a fishing pole, one killing everything in sight for drops. The first bag check is the first laugh, someone with a pile of junk and almost no coin.",
+   "It turns halfway, when the one who found the auction house starts pulling ahead and the others try to copy him. The last ten minutes are a scramble to sell everything before the clock runs out, with the totals read out one by one."
+  ],
+  "options": [
+   {
+    "name": "Fishing only",
+    "title": "Biggest Fishing Haul Wins (WoW Forever)",
+    "text": "Everyone may only fish for the hour. The highest value of the catch when it is sold wins."
+   },
+   {
+    "name": "First to ten",
+    "title": "First To Level 10 In WoW Forever Wins",
+    "text": "No gold count: the first friend to reach level ten wins, however he gets there."
+   },
+   {
+    "name": "Random class",
+    "title": "Random Class, Random Race: Richest In 1 Hour Wins",
+    "text": "A wheel picks each friend's race and class before the hour starts. The most gold at the end wins."
+   },
+   {
+    "name": "Spend it",
+    "title": "We Made Gold For An Hour, Then Bought The Best Gear",
+    "text": "After the hour, ten minutes to spend it all, then a duel bracket in what each bought. The winner of the final takes it."
+   }
+  ],
+  "thumbnail": "Four low-level characters side by side, three holding a few copper coins and one sitting on a heap of gold with a fishing rod. Text: RICHEST WINS.",
+  "caution": "Every friend needs a World of Warcraft subscription or game time; check before the day that all four can log in to the same realm. Buying gold for real money is against the game's rules and is never part of it: only gold made in the hour counts. Agree before recording whether the auction house is allowed.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "p-1dg03EpY4",
+  "proof": [
+   "9yYUAWuVBeQ",
+   "r04VIQpIbSM",
+   "yEzJNfQ5-8Q"
+  ],
+  "trend_match": "wow:? ?forever|warcraft:? ?forever",
+  "trend_label": "WoW Forever videos",
+  "ready_to_play": true,
+  "search": [
+   "wow forever",
+   "wow forever gold farm"
+  ],
+  "own": {
+   "label": "His World of Warcraft videos",
+   "match": "\\bwow\\b|world of warcraft"
+  },
+  "hooks": [
+   {
+    "label": "Gold titles",
+    "match": "\\bgold\\b"
+   }
+  ],
+  "contest": "Four friends start brand-new characters in WoW Forever and have one hour to make money any way they can: the most gold when the hour ends wins."
+ },
+ {
+  "id": "gd-fewest-attempts",
+  "title": "Fewest ATTEMPTS Wins: Geometry Dash Against My Friends",
+  "alt_titles": [
+   "Who Can Beat This Geometry Dash Level First?",
+   "We Each Got 100 Attempts In Geometry Dash"
+  ],
+  "game": "Geometry Dash",
+  "priority": "more",
+  "format": "same level, fewest attempts",
+  "tags": [
+   "Steam",
+   "Rhythm"
+  ],
+  "when": "Play today",
+  "why_now": "Geometry Dash videos built around attempt counts are running well above normal and the newest is five days old. Xtinct's I Attempted The LAYOUT List... has {v:s_43hsoQaXg}, {m:s_43hsoQaXg} its channel's normal on ViewStats, about a week old; SdSlayer's I Playtested XTREMESTEP for Vortrox! has {v:j04BS80PtF0}, {m:j04BS80PtF0} its channel's normal, about a week old; Ant's Geometry Dash but Every Orb is GREEN has {v:q73qWuz7Jys}, {m:q73qWuz7Jys} its channel's normal, five days old; and Vortrox's SUPERBUFFING xStep! has {v:r1bS5epbWzM}, {m:r1bS5epbWzM} its channel's normal, three weeks old. In today's saved YouTube search, Nexus's GRIEF by RobTop has {v:Y14DBklt-Tg} at three days old. It reads steady: outliers in every week of the month, the week-old ones about as strong as the older ones. [About 47,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=322170), one read only, so the direction on Steam is not known. These are skilled players alone; friends of mixed skill on one level, counting attempts, is the contest.",
+  "beats": [
+   "Four friends, one level none of them has played, picked live.",
+   "Everyone plays it at the same time on his own screen, attempt counter showing.",
+   "First to finish it stops his counter; the others keep going.",
+   "Three levels, each a step harder than the last.",
+   "The fewest attempts across the three levels wins."
+  ],
+  "detail": [
+   "It opens on an easy level where everyone is confident, and one friend still dies on the first jump a dozen times. The attempt counters side by side on screen do the work: you can see who is panicking.",
+   "It turns on the hardest level, when the leader gets stuck at the same spot over and over and the others catch up. The last ten minutes are two players near the end of the final level, both on their last good run."
+  ],
+  "options": [
+   {
+    "name": "Pick for each other",
+    "title": "I Picked My Friends The HARDEST Geometry Dash Levels",
+    "text": "Each friend picks the level for the player on his left. The fewest attempts overall wins."
+   },
+   {
+    "name": "One life",
+    "title": "Geometry Dash But Every Death Costs You",
+    "text": "Each player starts with a set number of attempts for the whole video. The one who gets furthest before running out wins."
+   },
+   {
+    "name": "Build and beat",
+    "title": "We Built Levels For Each Other In Geometry Dash",
+    "text": "Twenty minutes to build a short level in the editor, then everyone plays everyone else's. The builder whose level took the most attempts wins."
+   },
+   {
+    "name": "Daily levels",
+    "title": "Geometry Dash Daily Level Race",
+    "text": "Each round is that day's daily level. The first to finish each one scores a point, and the most points wins."
+   }
+  ],
+  "thumbnail": "Four attempt counters over a spiky Geometry Dash level, three in the hundreds and one at single digits, him with his hands on his head. Text: FEWEST ATTEMPTS.",
+  "caution": "The All Out games tab has a Geometry Dash style game to build (Beat Dash); this one is friends playing Geometry Dash itself, so the two do not compete. Pick levels nobody has played, and say on screen that nobody practised them.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "s_43hsoQaXg",
+  "proof": [
+   "j04BS80PtF0",
+   "q73qWuz7Jys",
+   "r1bS5epbWzM"
+  ],
+  "trend_match": "geometry ?dash|\\bgd\\b|xtremestep|layout list",
+  "trend_label": "Geometry Dash videos",
+  "ready_to_play": true,
+  "search": [
+   "geometry dash",
+   "geometry dash 1v1"
+  ],
+  "own": {
+   "label": "His Geometry Dash videos",
+   "match": "geometry ?dash"
+  },
+  "hooks": [
+   {
+    "label": "Attempts titles",
+    "match": "\\battempts?\\b"
+   }
+  ],
+  "players": {
+   "steam": 322170
+  },
+  "contest": "Four friends play the same Geometry Dash levels at the same time, none seen before: the fewest attempts across three levels wins."
+ },
+ {
+  "id": "ow-new-hero-ffa",
+  "title": "First To 20 Wins: We All Played Overwatch's NEW Hero",
+  "alt_titles": [
+   "4 Friends, 1 New Hero, Free For All",
+   "Overwatch Free For All But The Hero Is RANDOM"
+  ],
+  "game": "Overwatch",
+  "priority": "more",
+  "format": "free-for-all elimination race",
+  "tags": [
+   "Shooter",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Overwatch has a new season and a new hero this week: {f:w14-r4pe-ow-season6}. The season's videos are the biggest Overwatch outliers of the month. Karq's Overwatch - EVERY NEW CHANGE for Season 6 has {v:igglo_cj1HM}, {m:igglo_cj1HM} its channel's normal on ViewStats, six days old; ZBRA's ZBRA Plays Hudson for the First Time has {v:1ohsk_-bMUk}, {m:1ohsk_-bMUk} its channel's normal, five days old; Masteriangamer's Hudson Cinematic + Abilities Teased! has {v:cwV0km9iyjM}, {m:cwV0km9iyjM} its channel's normal, two weeks old; and Flats' I SPECTATED THE #1 DOOMFIST IN OVERWATCH has {v:2FJ7dyxV-vI}, {m:2FJ7dyxV-vI} its channel's normal, three weeks old. It is rising with the season: the two newest are from its first week and one of them has the biggest multiple of the four. [About 46,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2357570), one read only, and Steam holds only part of Overwatch's players. These are one player learning the new hero; four friends on him at once, racing to a number, is the contest.",
+  "beats": [
+   "Four friends in a private free-for-all custom game.",
+   "Round one: everyone on the new hero, Hudson. First to twenty eliminations wins the round.",
+   "Round two: a random hero each, rolled live.",
+   "Round three: last place picks everyone's hero.",
+   "Most rounds won takes it."
+  ],
+  "detail": [
+   "It opens with four people who have never played the new hero reading his abilities out loud and then using them wrong. Four of the same hero in one small arena is chaos from the first second.",
+   "It turns on the random round, when someone gets a support hero with almost no damage and has to win anyway. The last ten minutes are the round where last place has picked everyone's hero, all chosen to give himself a chance."
+  ],
+  "options": [
+   {
+    "name": "Every hero",
+    "title": "We Played EVERY Overwatch Hero Until Someone Won",
+    "text": "Each elimination moves you to the next hero on a list. The first to get one with every hero on the list wins."
+   },
+   {
+    "name": "Support only",
+    "title": "Overwatch Free For All But Only HEALERS",
+    "text": "Only support heroes allowed. First to twenty eliminations wins."
+   },
+   {
+    "name": "Mirror duels",
+    "title": "1v1 Every Friend With The New Overwatch Hero",
+    "text": "Everyone duels everyone on the new hero, first to five. The most duels won takes it."
+   },
+   {
+    "name": "Six friends",
+    "title": "6 Friends, 1 Arena, 1 New Hero",
+    "text": "The same race with six players and a lower target. The first to the target wins."
+   }
+  ],
+  "thumbnail": "Four copies of the new hero facing each other in a small arena, a scoreboard above showing one at nineteen, him in front mid-shot. Text: FIRST TO 20.",
+  "caution": "Use a private custom game so no strangers join, and test the hero picks in it before recording. The season also brings a prop hunt event: leave it out, because the section already has a prop hunt idea.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "igglo_cj1HM",
+  "proof": [
+   "1ohsk_-bMUk",
+   "cwV0km9iyjM",
+   "2FJ7dyxV-vI"
+  ],
+  "trend_match": "overwatch|\\bhudson\\b",
+  "trend_label": "Overwatch videos",
+  "ready_to_play": true,
+  "search": [
+   "overwatch hudson",
+   "overwatch free for all with friends"
+  ],
+  "own": {
+   "label": "His Overwatch videos",
+   "match": "overwatch"
+  },
+  "hooks": [
+   {
+    "label": "New hero titles",
+    "match": "new hero"
+   }
+  ],
+  "players": {
+   "steam": 2357570
+  },
+  "contest": "Four friends in an Overwatch free-for-all, all on the new hero first and then on random ones: the first to twenty eliminations wins each round, and most rounds won takes it."
+ },
+ {
+  "id": "silksong-boss-trial",
+  "title": "Fastest Boss Kill Wins: Silksong's NEW Bosses vs My Friends",
+  "alt_titles": [
+   "Who Can Beat Silksong's New Boss Fastest?",
+   "We Raced Every New Silksong Boss"
+  ],
+  "game": "Hollow Knight: Silksong (Sea of Sorrow)",
+  "priority": "more",
+  "format": "boss time trial",
+  "tags": [
+   "Steam",
+   "Platformer"
+  ],
+  "when": "Play today",
+  "why_now": "Silksong's free expansion came out this week: {f:w14-r4pe-silksong-sea}. Its first days are already above normal on ViewStats. Sirloin's Hollow Knight Silksong: Sea of Sorrow - All Boss Fights + Secret Boss has {v:y_038NYC5uM}, {m:y_038NYC5uM} its channel's normal on ViewStats, three days old, and his guide to unlocking its secret boss has {v:QST6sfS7rA4}, {m:QST6sfS7rA4} its channel's normal, also three days old; Therm's video on completing all of Hollow Knight: Silksong has {v:cL3Z8iuLGJM}, {m:cL3Z8iuLGJM} its channel's normal, four days old. [About 66,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=1030300), one read only. It is rising: the expansion is three days old and every outlier on it is from those days. Two of the three come from one channel, so the spread across creators is thin. The bosses are the draw in all three; friends racing the clock on the same boss is the contest.",
+  "beats": [
+   "Four friends, each on his own save at the expansion's first boss, timers ready.",
+   "Everyone starts the fight on the count, screens side by side.",
+   "Die and you restart the fight; the clock keeps running.",
+   "The first clean kill wins the round; three bosses in all.",
+   "Most rounds won takes it."
+  ],
+  "detail": [
+   "It opens with four players who have never seen the new boss all walking into it at once, and four very different first deaths. The side-by-side screens make it a race you can follow at a glance.",
+   "It turns when someone finds a pattern and starts calling it out, then realises he has helped the others catch up. The last ten minutes are the final boss of the three, two players on their last bit of health at the same moment."
+  ],
+  "options": [
+   {
+    "name": "New saves",
+    "title": "New Silksong Save: First To Beat The First Boss Wins",
+    "text": "Everyone starts a brand-new save and races to beat the first boss. The first kill wins."
+   },
+   {
+    "name": "No healing",
+    "title": "Silksong Boss Race But NO HEALING",
+    "text": "The same trial with healing banned. The fastest clean kill wins each round."
+   },
+   {
+    "name": "Fewest hits",
+    "title": "Fewest Hits Taken Wins (Silksong Boss Race)",
+    "text": "No clock: each friend gets three tries at the boss and the kill with the fewest hits taken wins."
+   },
+   {
+    "name": "Secret boss",
+    "title": "First To Find And Beat Silksong's SECRET Boss",
+    "text": "A race through the expansion to its hidden boss. The first to beat it wins."
+   }
+  ],
+  "thumbnail": "Four split screens of the same giant sea boss, three showing a death screen and one with the boss going down, him in front holding a stopwatch. Text: FASTEST KILL.",
+  "caution": "The expansion's bosses need a save that has reached them, so each friend should bring one, or play the new-save option on the base game's first boss. The expansion is three days old: keep the thumbnail and title clear of the secret boss's look for the first days. The game has no blood.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "y_038NYC5uM",
+  "proof": [
+   "QST6sfS7rA4",
+   "cL3Z8iuLGJM"
+  ],
+  "trend_match": "silksong|hollow knight",
+  "trend_label": "Silksong videos",
+  "ready_to_play": true,
+  "search": [
+   "silksong sea of sorrow"
+  ],
+  "own": {
+   "label": "His Hollow Knight videos",
+   "match": "silksong|hollow knight"
+  },
+  "hooks": [
+   {
+    "label": "Boss titles",
+    "match": "\\bboss(es)?\\b"
+   }
+  ],
+  "players": {
+   "steam": 1030300
+  },
+  "contest": "Four friends fight the same new Silksong boss at the same time, each on his own save: the fastest kill wins the round, and most rounds won takes it."
+ },
+ {
+  "id": "sts2-furthest-run",
+  "title": "Furthest Up The Spire Wins: Slay the Spire 2 Against My Friends",
+  "alt_titles": [
+   "Same Character, One Run Each: Who Climbs Highest?",
+   "We Each Got ONE Run In Slay the Spire 2"
+  ],
+  "game": "Slay the Spire 2",
+  "priority": "more",
+  "format": "solo runs side by side, highest floor",
+  "tags": [
+   "Steam",
+   "Card games"
+  ],
+  "when": "Play today",
+  "why_now": "Slay the Spire 2 is still in early access and still changing every few weeks, and its videos keep landing above normal on ViewStats. Northernlion's It's like ten thousand bows (Slay the Spire 2) has {v:gJksCxSp4g4}, {m:gJksCxSp4g4} its channel's normal on ViewStats, four days old; JapaneseExport's Another MASSIVE overhaul for the Fool | Spire 2 Patch Rundown has {v:qPAFGyNTvB8}, {m:qPAFGyNTvB8} its channel's normal, three days old; Northernlion's And it's one energy, you say? has {v:ZEd2LOD7DMM}, {m:ZEd2LOD7DMM} its channel's normal, two weeks old; and JapaneseExport's previous patch rundown has {v:LzZIQ04uhzM}, {m:LzZIQ04uhzM} its channel's normal, three weeks old. [About 54,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2868840), one read only. This is a thin read: steady in views, but the two newest run less far above their channels' normal than the ones a few weeks older, and two channels make all four. Its co-op mode has no winner; four solo runs side by side do.",
+  "beats": [
+   "Four friends, the same character, one run each at the same time.",
+   "Screens side by side; floor numbers on screen.",
+   "Each player gets one veto: once, he can make a rival skip a card reward.",
+   "A run ends when the player dies or beats the last boss.",
+   "Highest floor wins; if two tie, the higher score wins."
+  ],
+  "detail": [
+   "It opens with four starting decks and four different ideas of what to build. The early fights go quickly, and the first friend out on an early elite is the first laugh.",
+   "It turns when the vetoes come out and someone loses the card his whole deck was waiting for. The last ten minutes are the two players left, one boss apart, the others watching their screens."
+  ],
+  "options": [
+   {
+    "name": "Best of three",
+    "title": "Best Of 3 Runs: Slay the Spire 2 Showdown",
+    "text": "Three runs each, a different character every run. The most floors added up wins."
+   },
+   {
+    "name": "Pick their card",
+    "title": "Slay the Spire 2 But My Friends Pick My Cards",
+    "text": "Each player's card rewards are chosen by the player on his left. The highest floor wins."
+   },
+   {
+    "name": "Same seed",
+    "title": "Same Map, Same Cards: Who Plays It Best?",
+    "text": "If the build lets players enter a seed, all four play the identical run. The highest floor wins."
+   },
+   {
+    "name": "Fastest win",
+    "title": "First To Beat Act 1 In Slay the Spire 2 Wins",
+    "text": "A short race: the first player to beat the first act's boss wins; dying sends you back to the start."
+   }
+  ],
+  "thumbnail": "Four tall towers side by side, three cut off part way up with a broken card at the top and one reaching the sky with him on it. Text: HIGHEST WINS.",
+  "caution": "This is the thinnest read of the five: the outliers come from two channels and the newest run only a little above their normal. The game is early access and changes with each patch, so record on one version and check the character picks work on it the day before.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "gJksCxSp4g4",
+  "proof": [
+   "qPAFGyNTvB8",
+   "ZEd2LOD7DMM",
+   "LzZIQ04uhzM"
+  ],
+  "trend_match": "slay the spire|spire 2",
+  "trend_label": "Slay the Spire 2 videos",
+  "ready_to_play": true,
+  "search": [
+   "slay the spire 2"
+  ],
+  "own": {
+   "label": "His Slay the Spire videos",
+   "match": "slay the spire"
+  },
+  "hooks": [
+   {
+    "label": "One run titles",
+    "match": "\\b(one|1) run\\b"
+   }
+  ],
+  "players": {
+   "steam": 2868840
+  },
+  "contest": "Four friends each play one solo run of Slay the Spire 2 at the same time with the same character: the highest floor reached wins."
+ }
+]

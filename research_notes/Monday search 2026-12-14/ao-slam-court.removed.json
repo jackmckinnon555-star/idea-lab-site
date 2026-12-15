@@ -1,0 +1,154 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-slam-court",
+ "title": "Slam Court",
+ "format": "trampoline basketball, dunks only",
+ "tags": [
+  "Versus",
+  "2 to 8 players"
+ ],
+ "topic": {
+  "name": "Slamball and basketball (the NBA challenge videos and the Roblox basketball games)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": "SlamBall is a real league's name; basketball is nobody's",
+  "alternatives": [
+   "Basketball on a court of trampolines where the only way to score is a dunk"
+  ],
+  "seen": [
+   {
+    "text": "Basketball Duels, a Roblox basketball game made on 27 Oct, gained about 23 million visits between our read on 7 Dec and 14 Dec",
+    "source": "https://games.roblox.com/v1/games?universeIds=10773229738"
+   }
+  ],
+  "match": "slamball|basketball|\\bnba\\b",
+  "search": [
+   "slamball",
+   "roblox basketball duels"
+  ]
+ },
+ "pitch": "Basketball on a court made of trampolines. Bounce high, grab the ball in the air and slam it through the hoop. Dunks are the only way to score, and the other team can bounce up and swat you out of the sky.",
+ "video_title": "Basketball, But The Court Is ALL Trampolines",
+ "alt_titles": [
+  "Only Dunks Count",
+  "We Played Basketball On Trampolines"
+ ],
+ "contest": "Team against team on a trampoline court: only dunks score, and the first team to the target score wins the game.",
+ "why_now": "Basketball is running above normal on ViewStats right now, on more than one channel. Jeffrey Bui's NBA draft-board video has {v:woSV4y-YbtY}, {m:woSV4y-YbtY} its channel's normal on ViewStats, three days after upload, and his Slamball All-Star Weekend before it had {v:oIS6-yTrT9M}, {m:oIS6-yTrT9M} its channel's normal on ViewStats. On Roblox, wtfcetti's Practical Basketball video from two days ago has {v:72OJPKg3ZWc}, {m:72OJPKg3ZWc} its channel's normal on ViewStats. The Roblox basketball games are busy: {f:w14-r4i-duels}, and {f:w14-r4i-practical}. Why they did well: the dunk is the best moment in basketball, and Slamball puts one in every play. Strike what will not carry: Jeffrey Bui's own audience and the NBA's players, and the Roblox games' own audiences. What is left is the dunk off a bounce, which a game of ours can be built around. All Out has no basketball game.",
+ "beats": [
+  "Two teams on a court of trampolines with a hoop at each end.",
+  "Bounce to get height, catch the ball in the air and dunk it. A shot from the floor does not count.",
+  "Defenders bounce up to block, and a block in mid-air knocks the dunker back down.",
+  "Every few minutes a trampoline goes super-bouncy for a short while, and everyone fights over it.",
+  "The first team to the target score wins. Best of three."
+ ],
+ "thumbnail": "His avatar upside down in mid-air above a trampoline, slamming the ball through a hoop, a rival leaping up a moment too late with one hand out.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 8
+ },
+ "lead": "woSV4y-YbtY",
+ "proof": [
+  "oIS6-yTrT9M",
+  "72OJPKg3ZWc"
+ ],
+ "trend_match": "slamball|basketball",
+ "trend_label": "Basketball and Slamball videos",
+ "search": [
+  "slamball",
+  "roblox basketball duels"
+ ],
+ "own": {
+  "label": "Basketball and Slamball videos",
+  "match": "slamball|basketball|\\bdunk"
+ },
+ "hooks": [
+  {
+   "label": "\"But\" rule titles",
+   "match": "\\bbut\\b"
+  },
+  {
+   "label": "\"Only\" titles",
+   "match": "\\bonly\\b"
+  }
+ ],
+ "players": {
+  "roblox": 134954408729617
+ },
+ "build": {
+  "size": "medium",
+  "text": "One small court of trampolines, a ball that can be caught in the air, a dunk that snaps to the rim when you are close and a block that knocks a player down. The bounce and the dunk are the game: prove them first with two against two on a half court."
+ },
+ "all_out_like": [
+  {
+   "id": "6b1b1a99f94faea3519057a5",
+   "why": "A trampoline game",
+   "differs": "By its name a trampoline playground, public only today; ours is a team ball game with a score and a winner."
+  },
+  {
+   "id": "6aee48bc5b3a2d0437940d80",
+   "why": "A team ball game",
+   "differs": "Dodgeball is thrown at players; ours is scored through a hoop, and only by dunking."
+  },
+  {
+   "id": "6807f988ad32d2ef247ae0ff",
+   "why": "A team sports game",
+   "differs": "Soccer on the ground; ours is played in the air."
+  }
+ ],
+ "on_all_out": "Ball games are played there ({ao:6aee48bc5b3a2d0437940d80}, {ao:6807f988ad32d2ef247ae0ff}), and a trampoline playground went public today ({ao:6b1b1a99f94faea3519057a5}). Nothing found by name is basketball. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Bounce for height, catch the ball in the air and dunk it.",
+  "get": "A dunk, or a block that sends the dunker crashing back down, every few seconds.",
+  "again": "Games are short, the score is always close, and losing a block makes you want the next one."
+ },
+ "case": "Basketball has outliers on two channels inside the last week, and the Roblox basketball games are gaining visits every day. All Out has no basketball game, and Slamball's one idea, a court that throws you into the air, makes every play a dunk, which is what kids clip and watch again.",
+ "holds": "Every play ends in a dunk or a block in mid-air, the games are short, and teams can be shuffled between games.",
+ "risk": "Basketball is big in the United States and smaller elsewhere, and the NBA's audience is older than his. Practical Basketball has fewer playing than at the start of the month, so the Roblox side is not all rising. Catching a ball in mid-air has to feel easy on a phone or the game becomes missed grabs.",
+ "too_close": "Nothing from SlamBall, the NBA or the Roblox games: not a name, a logo, a team or a court design. Our court and our players are our own.",
+ "outside": [
+  {
+   "label": "Basketball on YouTube",
+   "text": "Jeffrey Bui's NBA draft board ran at {m:woSV4y-YbtY} against its channel's normal, and wtfcetti's Practical Basketball video at {m:72OJPKg3ZWc}, both this week."
+  },
+  {
+   "label": "Against",
+   "text": "[The Slamball video itself is a month old](https://www.youtube.com/watch?v=oIS6-yTrT9M), and the NBA channels lean older than his audience."
+  }
+ ],
+ "detail": [
+  "A new player learns the game in the first minute: bounce twice to get high, the ball floats up off the tip-off, and the first player to grab it dunks. A shot from the floor bounces off, so everyone sees straight away that the dunk is the only way in.",
+  "The middle of a game is the fight in the air. Defenders learn to wait for the dunker's jump and swat at the top of it, and the super-bouncy trampoline lights up now and then, so both teams scramble for it.",
+  "A game ends when one team reaches the target score, and it is best of three. The games are short, so the losing side asks to swap players and go again at once."
+ ],
+ "options": [
+  {
+   "name": "One against one",
+   "text": "The smallest first version: half a court, one hoop, two players. The first to the target score wins, and it proves the bounce and the dunk."
+  },
+  {
+   "name": "King of the court",
+   "text": "Winners stay on and a new pair comes in. The team that holds the court for the longest run wins the session."
+  },
+  {
+   "name": "Moving hoop",
+   "text": "The hoop rises a little after every dunk, so the score gets harder to add to. The first team to the target still wins."
+  },
+  {
+   "name": "Snow court",
+   "text": "A winter coat for January: an outdoor court with icy trampolines that bounce less and a snowy floor. Won the same way."
+  },
+  {
+   "name": "Dunk of the week",
+   "text": "A weekly board for the highest dunk and the most blocks in one game, shown in the lobby. Games are still won on the score."
+  }
+ ]
+}

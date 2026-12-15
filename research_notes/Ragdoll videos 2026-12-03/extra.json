@@ -1,0 +1,14 @@
+[
+ { "kind": "gallery", "query": "all out ragdoll lab", "filter": "month", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "allout ragdoll lab gameplay", "filter": "month", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "roblox ragdoll game", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "ragdoll experiment machine", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "ragdoll simulator funny moments", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "1000 ragdolls", "filter": "all", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "crash test dummy experiment", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "1 vs 100 vs 1000", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "$1 vs $1,000,000", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "1 vs 1000 layers", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "1% vs 1000%", "filter": "year", "id": "ragdoll-videos" },
+ { "kind": "gallery", "query": "world's largest vs world's smallest", "filter": "year", "id": "ragdoll-videos" }
+]

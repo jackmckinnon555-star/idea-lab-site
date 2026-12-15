@@ -1,0 +1,308 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-pileup",
+  "title": "Pileup",
+  "format": "one-shot crash for the biggest damage bill",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Car Crash Simulator (the Roblox crash-physics games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (crashing cars is nobody's)",
+   "alternatives": [
+    "One launch down a ramp into a busy crossroads, scored by the damage you cause"
+   ],
+   "seen": [
+    {
+     "text": "Realistic Bike Crashes, a Roblox crash game launched on 4 Dec, was 9th on Roblox's trending list on 13 Dec",
+     "source": "https://trendoday.com/roblox/trending/2026/12/13"
+    }
+   ],
+   "match": "car crash simulator|car crash|crashing the fastest cars",
+   "search": [
+    "roblox car crash simulator"
+   ]
+  },
+  "pitch": "One car, one ramp, one go. Launch down the hill into a crossroads full of traffic, and everything you wreck adds to your bill. Biggest bill wins.",
+  "video_title": "Whoever Causes The BIGGEST Crash Wins",
+  "alt_titles": [
+    "One Shot To Cause The Worst Pileup",
+    "I Crashed Into EVERYTHING For Points"
+  ],
+  "contest": "Everyone against everyone: each player gets one launch a round into the same crossroads, and the biggest damage total after five rounds wins.",
+  "why_now": "Crash-physics games are having a fortnight on Roblox, and the newest videos are the strongest. In ViewStats' sweep, omzblox's ROBLOX CAR CRASH SIMULATOR has {v:4SUEWeZjMVc}, {m:4SUEWeZjMVc} its channel's normal on ViewStats, two days after upload; heresjohnnyyt's video on the same game has {v:q-WTG8heGKg}, {m:q-WTG8heGKg} its channel's normal on ViewStats; and captaincapi's CRASHING the FASTEST CARS in ROBLOX, a week older, has {v:D2RA1-ilQmI}, {m:D2RA1-ilQmI} its channel's normal on ViewStats. A month ago ft_playz's video on a BeamNG-style Roblox game had {v:f4nQwJdfuRA}, at {m:f4nQwJdfuRA} its channel's normal. The players are moving too: {f:w14-r3a-bike-now}. Why they did well: a car folding up in slow motion is fun to watch, and these games let anyone cause one. Strike what will not carry: the platform (the videos are of games people already play on Roblox) and the big kid channels' own audiences. What is left is the crash itself, and none of these videos has a winner. A score turns the crash into a contest, and one launch a round keeps it short. No player counter was read for Car Crash Simulator: several Roblox games use the name, so this rests on the videos.",
+  "beats": [
+   "Every round, all players line up at the top of the same hill above a crossroads full of traffic.",
+   "One at a time, each player launches: pick a car, pick a lane, aim off the ramp.",
+   "Everything you hit adds to your bill: cars, a bus, a fuel tanker, the fruit stand. Chain reactions count for whoever started them.",
+   "The crossroads resets for the next player, so everyone gets the same chance.",
+   "After five rounds the biggest total wins, and the replay of the round's worst crash plays for the lobby."
+  ],
+  "thumbnail": "A small red car mid-air above a crossroads, a bus and a tanker already tipping below it, a giant cash counter spinning up in the corner.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "4SUEWeZjMVc",
+  "proof": [
+   "q-WTG8heGKg",
+   "D2RA1-ilQmI",
+   "f4nQwJdfuRA"
+  ],
+  "trend_match": "car crash simulator|car crash|crashing the fastest cars",
+  "trend_label": "Roblox car crash videos",
+  "search": [
+   "roblox car crash simulator"
+  ],
+  "own": {
+   "label": "Car crash videos",
+   "match": "car crash|crash simulator|crash test"
+  },
+  "hooks": [
+   {
+    "label": "Biggest and worst titles",
+    "match": "\\bbiggest\\b|\\bworst\\b"
+   },
+   {
+    "label": "Crash titles",
+    "match": "\\bcrash(ed|ing)?\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One crossroads with traffic that resets each turn, a ramp, a handful of cars, and parts that come off on a hit. The crash has to look big on a phone, and the bill has to count up where everyone can see it."
+  },
+  "all_out_like": [
+   {
+    "id": "6acc11cb3f887d600181eb1c",
+    "why": "Robots that crash, by its name",
+    "differs": "By its name an arena of robots fighting each other; ours has no fighting, just one launch each and a score."
+   },
+   {
+    "id": "6b08d6f9b1848a255a53cbf4",
+    "why": "Cars to build",
+    "differs": "By its name a car builder; ours hands you a car and is won by the crash."
+   },
+   {
+    "id": "6b0e4314186e348032966052",
+    "why": "A physics sandbox, opened on 4 Dec",
+    "differs": "A sandbox with nothing to win by its name; ours is a scored round with a winner."
+   }
+  ],
+  "on_all_out": "Nothing found by name is a crash game you score. The nearest are a robot arena ({ao:6acc11cb3f887d600181eb1c}), a car builder ({ao:6b08d6f9b1848a255a53cbf4}) and the ragdoll sandboxes ({ao:6b0e4314186e348032966052}). These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Aim one car off a ramp into traffic.",
+   "get": "A crash and a bill inside ten seconds, with everyone watching.",
+   "again": "A turn is seconds long, the crossroads resets, and one good chain reaction can take the lead."
+  },
+  "case": "Kids are watching crash-physics games on Roblox this fortnight, and the newest videos beat their channels' normal by the most. None of those games has a winner: you crash for the sake of it. One launch a round, the same crossroads for everyone and a damage bill gives the same crash a score to beat.",
+  "holds": "Each turn is seconds long, a new crossroads can come every month, and a crash that beats your friend's is the reason to go again.",
+  "risk": "Crash videos come and go with whatever physics game is new, and the big ones ride big kid channels. The physics have to look good on a phone, which is the hard part of the build. And this sits near Crumple Derby, an idea of ours taken out of the set on 14 Dec: that was cars fighting until one could still drive, this is one shot each for a score.",
+  "too_close": "Nothing from any Car Crash Simulator game, BeamNG or Crash Engine: not a name, a car or a map. Keep clear of a derby (cars ramming each other until one is left), which was the idea taken out of the set.",
+  "outside": [
+   {
+    "label": "Crash games on YouTube",
+    "text": "omzblox's Car Crash Simulator video ran at {m:4SUEWeZjMVc} against its channel's normal, and captaincapi's CRASHING the FASTEST CARS at {m:D2RA1-ilQmI}."
+   },
+   {
+    "label": "Against",
+    "text": "The second Car Crash Simulator video in the sweep, heresjohnnyyt's, ran at {m:q-WTG8heGKg}, so not every crash video is a hit, and none of them is a contest yet."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in one turn: pick a car, aim off the ramp, watch the crash, see the bill. The first launch is usually short of the busy lane, and the second goes straight for the tanker.",
+   "The middle of a session is the chain reaction. Players learn that hitting the bus first sends it into the fruit stand, and that a small fast car can start more than a big slow one. Every turn plays out in front of the whole lobby, so a great crash gets a cheer and a poor one gets laughed at.",
+   "After five rounds the totals are read out, and the biggest crash of the session plays again in slow motion. Rounds are short enough that the lobby asks for one more set straight away."
+  ],
+  "options": [
+   {
+    "name": "One crossroads, one car",
+    "text": "The smallest first version: one crossroads, one car for everyone, three launches each. Biggest single crash wins."
+   },
+   {
+    "name": "Two teams, one bill",
+    "text": "Teams take turns and their bills add up. The second player on a team can aim at the mess the first one left. Biggest team bill wins."
+   },
+   {
+    "name": "Hit the target",
+    "text": "Each round names one thing worth triple: the ice cream van, the crane, the gold car. Players go for it or go for the pileup. Biggest bill still wins."
+   },
+   {
+    "name": "Snowy roads",
+    "text": "A winter coat: the crossroads iced over, so cars slide further and nothing stops where you expect. Won the same way."
+   },
+   {
+    "name": "A new junction each month",
+    "text": "A new place to crash every month, a motorway bridge and then a harbour, with one new thing in it to hit. Same win: the biggest bill."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-lights-out",
+  "title": "Lights Out",
+  "format": "musical beds while a creature roams",
+  "tags": [
+   "Last one standing",
+   "4 to 12 players"
+  ],
+  "topic": {
+   "name": "The Hob (the Roblox sleepover horror game)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "luii studio, its Roblox developer",
+   "alternatives": [
+    "A sleepover in a big old house where something walks the halls, and there is always one bed too few when the lights go out"
+   ],
+   "seen": [
+    {
+     "text": "The Hob's Roblox page: explore, hide and survive with friends while a creature stalks you, and even your friends can turn against you",
+     "source": "https://www.roblox.com/games/117715242418080"
+    }
+   ],
+   "match": "\\bthe hobb?\\b",
+   "search": [
+    "the hob roblox"
+   ],
+   "roblox": [
+    117715242418080
+   ]
+  },
+  "pitch": "A sleepover in a creaky house. When the clock strikes, everyone has to be in a bed, and there is always one bed too few. Whoever is left standing in the dark gets carried off by the thing in the hall.",
+  "video_title": "There's ONE Bed Missing When The Lights Go Out",
+  "alt_titles": [
+    "Last One In Bed Gets Taken",
+    "Don't Be Out Of Bed When The Lights Go Out"
+  ],
+  "contest": "Everyone against everyone: each night one bed disappears, whoever has no bed when the lights go out is out, and the last player in a bed wins.",
+  "why_now": "The Hob is a new Roblox horror game that friend-group channels picked up this week. In ViewStats' sweep, Karutaclan's NAH THIS ROBLOX GAME MADE MY SOUL ASCEND | The Hobb sleepover has {v:c_t5LBdpnHM}, {m:c_t5LBdpnHM} its channel's normal on ViewStats, five days after upload, and quimic's The HOB FUNNY MOMENTS has {v:7qloe5S3tkU}, {m:7qloe5S3tkU} its channel's normal on ViewStats. A month ago an explainer, The Hob Is WAY More Disturbing Than You Think, had {v:hIZFLljJHrg}, at {m:hIZFLljJHrg} its channel's normal. The game is small: {f:w14-r3a-hob-now}, about level with a read earlier the same day, so the pull is the videos, not the players. Why they did well: friends in a dark house with something hunting them, screaming and laughing at each other. Strike what will not carry: the platform (it is a Roblox game and these are videos of it) and the betrayal part, which is the hidden-traitor kind All Out already has. What is left is the sleepover and the creature, and neither video has a winner. A bed for everyone but one gives every night a loser and the last night a winner.",
+  "beats": [
+   "Up to twelve friends at a sleepover in a big creaky house, with one bed for each of them.",
+   "Between nights everyone roams the house: grab a torch, find a shortcut, lock a door behind you.",
+   "The clock chimes, one bed is gone, and everyone races for a bed before the lights go out.",
+   "Whoever is left standing in the dark is carried off by the thing in the hall and watches from the window.",
+   "Nights get shorter and the beds get further apart. The last player in a bed wins."
+  ],
+  "thumbnail": "A dark bedroom lit by one torch, five kids diving for four beds, a tall shadow with glowing eyes filling the doorway behind them.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "c_t5LBdpnHM",
+  "proof": [
+   "7qloe5S3tkU",
+   "hIZFLljJHrg"
+  ],
+  "trend_match": "\\bthe hobb?\\b",
+  "trend_label": "The Hob videos",
+  "trend_topic": "\\bthe hobb?\\b",
+  "players": {
+   "roblox": 117715242418080
+  },
+  "search": [
+   "the hob roblox"
+  ],
+  "own": {
+   "label": "The Hob and sleepover horror videos",
+   "match": "\\bthe hobb?\\b|sleepover"
+  },
+  "hooks": [
+   {
+    "label": "Last one titles",
+    "match": "last (one|to|man|person)\\b"
+   },
+   {
+    "label": "Lights out and night titles",
+    "match": "lights? out|\\bnight\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One house with bedrooms on two floors, beds that vanish one a night, a clock everyone can hear, and a creature that walks a set path and takes whoever is out of bed. The scramble has to be readable on a phone in the dark."
+  },
+  "all_out_like": [
+   {
+    "id": "6b02c3d6b85ea97fdadfa2ea",
+    "why": "One player becomes the monster and hunts the hiders",
+    "differs": "Its page says it is not for younger players, and a player hunts the others; ours has no hunter to play and no hiding, just a race for a bed, with a mild scare."
+   },
+   {
+    "id": "66a7eee64183dc70ad924539",
+    "why": "Plain hide and seek",
+    "differs": "Hide and seek has a seeker; ours is musical chairs with beds, won by being the last one in one."
+   },
+   {
+    "id": "6adaee1a776243c2b5a8b458",
+    "why": "A scary hide-or-be-caught game, by its name",
+    "differs": "By its name you hide or are caught; ours is a timed race to a bed, one fewer each night."
+   }
+  ],
+  "on_all_out": "Hiding from a monster is there ({ao:6b02c3d6b85ea97fdadfa2ea}, {ao:6adaee1a776243c2b5a8b458}), and so is plain hide and seek ({ao:66a7eee64183dc70ad924539}). Nothing found by name is a race for beds. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Roam the house, then sprint for a bed when the clock chimes.",
+   "get": "Safe for another night, or carried off, inside a minute.",
+   "again": "Nights are short, one player goes each time, and a round ends in a few minutes."
+  },
+  "case": "The Hob is the friends-in-a-dark-house game kids are watching this week, and its videos are fun because of the screaming, not because anyone wins. Musical beds with a creature in the hall keeps the scare and adds a loser every night and a winner at the end, in a round a new player understands at once.",
+  "holds": "Every night is a scramble with one loser, the house can change, and the players who are out still watch and laugh from the window, so nobody sits out long.",
+  "risk": "The Hob is small, a single developer's first game, with a couple of thousand playing, so its wave may be gone before a game could be built. The two newest videos are from mid-size channels. The draft's SSundee tab already has a Hob video idea (hob-last-hidden): if both go forward, say so on both cards.",
+  "too_close": "Nothing from The Hob: not its name, its creature, its house or its clues. No traitor and no friend turning on another: the hidden-traitor games are already on All Out. Keep the creature a mild scare: it carries players off, never hurts them.",
+  "outside": [
+   {
+    "label": "The Hob on YouTube",
+    "text": "Karutaclan's Hob sleepover video ran at {m:c_t5LBdpnHM} against its channel's normal, and quimic's Hob funny moments at {m:7qloe5S3tkU}."
+   },
+   {
+    "label": "Against",
+    "text": "The game itself is small: {f:w14-r3a-hob-now}. The views are on the videos, not on players."
+   }
+  ],
+  "detail": [
+   "A new player learns the rule on the first chime: run for a bed, and do not be the one left standing. With twelve players and eleven beds the first night is chaos, and the first player carried off usually stopped to look at something.",
+   "The middle of a round is the roaming between nights. Torches show more of the house, a locked door can cut a friend off from the nearest bed, and players learn which bedrooms empty out first. Nights get shorter, so by the last few the walk to a bed matters more than anything.",
+   "A round ends with two players and one bed. The last one in it wins and picks the next house. Players who were carried off watch from the window and can bang on it, which keeps them in the game until the next round starts."
+  ],
+  "options": [
+   {
+    "name": "One floor, no roaming",
+    "text": "The smallest first version: one floor of bedrooms, everyone waits in the hall, and the chime starts the race. Last one in a bed wins."
+   },
+   {
+    "name": "Bunk beds",
+    "text": "Some beds take two. Two friends can share and both stay in, but a bunk falls apart if a third climbs in. Same win."
+   },
+   {
+    "name": "The creature moves a bed",
+    "text": "Each night the creature carries one bed somewhere new, so the safe rooms change. Last one in a bed still wins."
+   },
+   {
+    "name": "Snowed in",
+    "text": "A winter coat: a cabin in the snow, sleeping bags in place of beds, and a fire that goes out with the lights. Won the same way."
+   },
+   {
+    "name": "A new house each month",
+    "text": "A new place to sleep over every month, a castle and then a houseboat, with one new way to block a friend. Same win: the last one in bed."
+   }
+  ]
+ }
+]

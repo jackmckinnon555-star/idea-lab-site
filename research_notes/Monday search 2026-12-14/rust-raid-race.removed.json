@@ -1,0 +1,82 @@
+{
+ "id": "rust-raid-race",
+ "title": "2 Bases, 1 Rust Server: First To RAID The Other Wins",
+ "alt_titles": [
+  "We Built Bases And RAIDED Each Other in Rust",
+  "Duo vs Duo: Who Raids FIRST in Rust?"
+ ],
+ "game": "Rust",
+ "priority": "more",
+ "format": "base against base raid race",
+ "tags": [
+  "Survival",
+  "Steam"
+ ],
+ "when": "Play today: on sale until 17 Dec",
+ "why_now": "Base fights and raids are what is running in the ViewStats sweeps' survival group. Et8ne's Rust video about making a clan quit has {v:FKrqpBeTdlo}, {m:FKrqpBeTdlo} his channel's normal on ViewStats; in the 2 Dec sweep enardo's door camp with the new nailguns has {v:_5dE5CWtmwg}, {m:_5dE5CWtmwg} his channel's normal on ViewStats, and panduhrust's quad raiding a whole server has {v:micaZsHC9MQ}, {m:micaZsHC9MQ} his channel's normal on ViewStats. All three are Rust server fights by players, and none is a guide or news. They are one player or one clan against strangers; a race between two halves of one friend group, on a server they share, is the part nobody in the sweep has made. Rust was [half price on Steam until 17 Dec, read on 14 Dec](https://store.steampowered.com/app/252490/Rust/), so the whole group can get it this week.",
+ "beats": [
+  "Two duos spawn on the same freshly wiped server, at opposite ends of the map.",
+  "Build, gather and craft: each duo has to protect its own loot box.",
+  "Raiding opens after the first hour; before that, no attacking the other base.",
+  "The first duo to break into the other's base and take the box wins.",
+  "If nobody is in when time runs out, the duo with more loot in its own box wins."
+ ],
+ "detail": [
+  "The first hour is a building race shown side by side: one duo makes a tiny stone box and hides it, the other builds big and proud. Each half knows the other will be coming, so every choice of door and wall is made with the raid in mind, and the cuts between the two make the plan on each side funny before it is tested.",
+  "It turns when raiding opens. Both duos have to choose between attacking and staying home, and a duo that leaves to raid leaves its own base empty. The last stretch is the two raids happening at once, and the winner is decided by minutes."
+ ],
+ "options": [
+  {
+   "name": "Solos",
+   "title": "4 Bases, 4 Friends: Last Base Standing in Rust",
+   "text": "Everyone builds alone. A base that is broken into is out; the last base standing wins."
+  },
+  {
+   "name": "Hide the box",
+   "title": "We Hid Our Loot Somewhere in Rust: First To FIND It Wins",
+   "text": "No big bases: each duo hides one small box anywhere on the map. The first duo to find and empty the other's box wins."
+  },
+  {
+   "name": "Swap halfway",
+   "title": "We SWAPPED Bases Halfway Through Rust",
+   "text": "After the first hour the duos trade bases and must raid the base they built. The first to get in wins."
+  },
+  {
+   "name": "Stone only",
+   "title": "Rust Raid Race But We Can Only Use STONE Tools",
+   "text": "No guns and no explosives on either side. The first duo to break into the other's base wins."
+  }
+ ],
+ "thumbnail": "Two stone bases facing each other across a field, his duo blowing a door on one while the other duo climbs the back wall of his. Text: WHO GETS IN FIRST?",
+ "caution": "Not aligned with evidence from ViewStats: this week's sweep has one Rust outlier; the other two are from the 2 Dec sweep. Rust's players have fallen for months, and this week's count is lifted by the sale. Rust's store page says [blood and nudity can be turned off in the options](https://store.steampowered.com/app/252490/Rust/): turn both off on every machine before recording. Play on a rented or private server with a fresh wipe, so strangers do not decide the result. Rust is new to this channel, so there is no record of his on it either way.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "FKrqpBeTdlo",
+ "proof": [
+  "_5dE5CWtmwg",
+  "micaZsHC9MQ"
+ ],
+ "trend_match": "\\brust\\b",
+ "trend_label": "Rust videos",
+ "ready_to_play": true,
+ "search": [
+  "rust gameplay",
+  "rust raid"
+ ],
+ "own": {
+  "label": "His Rust videos",
+  "match": "\\brust\\b"
+ },
+ "hooks": [
+  {
+   "label": "Raid titles",
+   "match": "\\braid(s|ed|ing)?\\b"
+  }
+ ],
+ "players": {
+  "steam": 252490
+ },
+ "contest": "Duo against duo on one server: the first duo to break into the other's base and take its loot wins."
+}

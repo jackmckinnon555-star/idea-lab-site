@@ -1,0 +1,333 @@
+[
+  {
+    "id": "fresh-start-race",
+    "title": "We All Started Over With NO ROBUX in Steal An Egg",
+    "alt_titles": [
+      "Starting Over in Steal An Egg: Richest After ONE Hour Wins",
+      "New Accounts, No Robux, One Hour (Steal An Egg)"
+    ],
+    "game": "Steal An Egg",
+    "priority": "more",
+    "format": "fresh-account race",
+    "tags": [
+      "Roblox",
+      "Fresh start"
+    ],
+    "when": "Play today",
+    "why_now": "Starting over is the title that travels in Roblox's biggest games this month: bradinx starting again with no Robux has {v:gzk-dV13OfA}, far above his normal, Vindooly's has {v:tnHI6c7wenw}, SkellyBlox's in Throw Food For Animals has {v:WU-MEvrcRvE} on a much smaller channel and LcLc Playz's has {v:PT7_XeaBh78}. Most of them start over with a gift from the game's owner, which does not carry over. bradinx's needed nothing but a new account, and it is the biggest of them. [Steal An Egg had more than 500,000 playing on 4 Dec](https://www.roblox.com/games/107778070777162), and his own first video on the game ran at {m:CkfoXn-81SY} of his normal at the time.",
+    "beats": [
+      "Five friends, five brand-new accounts, one server. No Robux, no gifts, nothing passed over from an old account.",
+      "Sixty minutes on the clock. Train, steal, hatch: any way of earning is allowed.",
+      "Stealing from each other is legal, so no lead is safe.",
+      "Every fifteen minutes the player in last place names one rival, who has to stand still for thirty seconds.",
+      "When the clock stops, the player with the most money wins."
+    ],
+    "thumbnail": "Five bare starter bases in a row with one small egg each, a sixty-minute clock above them, his avatar sprinting away with a rival's egg. Text: FROM ZERO.",
+    "caution": "A stealing contest on Steal An Egg is already in this set. This is the stronger hook by other channels' results, but one video on the game is enough. Most starting-over videos lean on an owner's gift and this has none, so the hour has to carry it. His own starting-over title ran a little under his normal ({m:ar_lr61wvm0}).",
+    "attrs": {
+      "platform": "Roblox",
+      "format": "noob-to-pro",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "gzk-dV13OfA",
+    "proof": [
+      "tnHI6c7wenw",
+      "WU-MEvrcRvE",
+      "PT7_XeaBh78"
+    ],
+    "trend_match": "start(ed|ing)? over|from scratch|no robux|0 robux",
+    "trend_label": "Starting-over videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "started over with no robux",
+      "starting over steal an egg"
+    ],
+    "own": {
+      "label": "His starting-over and noob-to-pro videos",
+      "match": "start(ed|ing)? over|noob to"
+    },
+    "hooks": [
+      {
+        "label": "Steal An Egg titles",
+        "match": "steal an egg"
+      },
+      {
+        "label": "No-Robux titles",
+        "match": "no robux|0 robux|free to play|f2p"
+      }
+    ],
+    "players": {
+      "roblox": 107778070777162
+    },
+    "contest": "Friend against friend from brand-new accounts: no Robux, sixty minutes, and the player with the most money wins."
+  },
+  {
+    "id": "glitch-hunt-hour",
+    "title": "How Many Roblox Glitches Can We Find in 1 Hour?",
+    "alt_titles": [
+      "Whoever BREAKS The Most Roblox Games Wins",
+      "We Had ONE Hour To Break Roblox's Biggest Games"
+    ],
+    "game": "Roblox",
+    "priority": "more",
+    "format": "timed glitch hunt",
+    "tags": [
+      "Roblox",
+      "Timed hunt"
+    ],
+    "when": "Play today",
+    "why_now": "A count against a clock is beating normal on unrelated channels: WILDCAT's crew hunting GTA glitches for two hours has {v:dSN8dh1I_hg}, far above his normal, and in Fortnite TogoZB's timed sprite hunts have {v:6vjkAdKfmLQ} and {v:ERvCGRF4lWY}, with Slayyzie's at {v:4MRD5dSGeto}, all above theirs. WILDCAT's lift is partly a brand-new game and a crew his viewers know, and the sprite hunts belong to Fortnite collectors, so neither carries whole. What carries is the frame: a number in the title, a clock, and friends arguing over what counts. His own video with a count and a clock, {v:IppEEuJKjco}, ran at {m:IppEEuJKjco} of his normal at the time.",
+    "beats": [
+      "Four friends, sixty minutes, any game on Roblox's front page.",
+      "A glitch counts when you end up somewhere the game did not mean you to be: through a wall, under the map, on a roof with no way up. It has to be shown on screen.",
+      "A rival may challenge any claim. The other two vote, and a failed claim costs a point.",
+      "No scripts and no exploits: only what the game lets a normal player do.",
+      "Most glitches when the hour ends wins, and the best one is replayed at the end."
+    ],
+    "thumbnail": "His avatar standing underneath a Roblox map, looking up at the floor from below, a one-hour clock in the corner and a counter reading GLITCHES: 0. Text: BROKEN.",
+    "caution": "Thin: the proof is one crew's video on a brand-new game and a Fortnite series led by one creator. His own glitch titles have mostly run at or under his normal. A glitch hunt cannot be planned, so a dry hour is a dull video: scout two or three games first. Keep to harmless glitches, nothing that needs an exploit or spoils a game for other players.",
+    "attrs": {
+      "platform": "Roblox",
+      "format": "race-or-challenge",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "dSN8dh1I_hg",
+    "proof": [
+      "6vjkAdKfmLQ",
+      "ERvCGRF4lWY",
+      "4MRD5dSGeto"
+    ],
+    "trend_match": "how many .{0,40}(find|get) in \\d+ (hours?|minutes?)|find(ing)? every .{0,40}in \\d+ (hours?|minutes?)|glitches can",
+    "trend_label": "Timed hunts with a count",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "how many glitches can we find in 1 hour",
+      "roblox glitches challenge"
+    ],
+    "own": {
+      "label": "His videos with a count and a clock",
+      "match": "in (\\d+|one|an?) (hours?|minutes?)|24 hours|how many"
+    },
+    "hooks": [
+      {
+        "label": "Glitch titles",
+        "match": "glitch"
+      },
+      {
+        "label": "Broke-the-game titles",
+        "match": "\\bbroke\\b|break(s|ing)? the game|\\bbroken\\b"
+      }
+    ],
+    "contest": "Friend against friend: every confirmed glitch found in sixty minutes is a point, a failed claim loses one, and the most points wins."
+  },
+  {
+    "id": "beast-turns",
+    "title": "I Became The BEAST And Hunted My Friends (Roblox)",
+    "alt_titles": [
+      "Everyone Gets ONE Turn As The Beast",
+      "Flee the Facility But We Take Turns Hunting Each Other"
+    ],
+    "game": "Flee the Facility",
+    "priority": "more",
+    "format": "take turns as the hunter",
+    "tags": [
+      "Roblox",
+      "One hunts four"
+    ],
+    "when": "Play today",
+    "why_now": "Playing the villain is a title working on several channels at once: dakblake's Suzy Says with the roles reversed has {v:LHcpURPHjvw} at {m:LHcpURPHjvw} his normal, TimTim playing Hello Neighbor as the Neighbor has {v:Eoj_-S2E7q8}, Neighbor Plays has {v:-H6jSB2uy_w}, and CaylusBlox as the Mimic has {v:TzQSKilJgHI} at {m:TzQSKilJgHI}. Be clear about what carries: those villains are famous, most of those videos are one player against a game, and the last is a prank on another creator. What a crew can do today is the same switch in a game built for it. [Flee the Facility had about 20,000 playing on 4 Dec, five to a server](https://www.roblox.com/games/893973440): one Beast, four runners. His own video playing the villain ran at {m:wpo7yGjeC5k} of his normal at the time.",
+    "beats": [
+      "Five friends fill one private server: one Beast, four runners.",
+      "Keep playing rounds until every friend has been the Beast once.",
+      "As the Beast, a point for every runner frozen before the exits open.",
+      "As a runner, a point for getting out. Rescuing a frozen friend scores nothing, which is the whole dilemma.",
+      "Most points once everyone has had a turn wins."
+    ],
+    "thumbnail": "The Beast's view down a dark computer room: a hammer raised in the foreground, four friends' avatars scattering, one already frozen in a pod. Text: MY TURN.",
+    "caution": "Thin. The lift is on famous villains and the Beast is not one: videos on Flee the Facility and games like it are running under their channels' normal. The game picks the Beast, so check on a private server how to give everyone a turn. Roblox rates it Mild: the Beast knocks runners down with a hammer and freezes them, with no blood.",
+    "attrs": {
+      "platform": "Roblox",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "LHcpURPHjvw",
+    "proof": [
+      "Eoj_-S2E7q8",
+      "-H6jSB2uy_w",
+      "TzQSKilJgHI"
+    ],
+    "trend_match": "i am the|i'?m the|i became the|play(ing|ed)? as the|roles? (are |is )?reversed|as the (neighbor|monster|killer|beast|mimic|seeker)",
+    "trend_label": "Play-as-the-villain videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "hello neighbor but i am the neighbor",
+      "flee the facility beast"
+    ],
+    "own": {
+      "label": "His play-as-the-villain videos",
+      "match": "playing as|play as the|i am the|as the (killer|monster|beast|impostor|imposter|front man)"
+    },
+    "hooks": [
+      {
+        "label": "Beast and monster titles",
+        "match": "\\bbeast\\b|monster"
+      },
+      {
+        "label": "Hunted and hunter titles",
+        "match": "hunt(ed|er|ers|ing)?\\b"
+      }
+    ],
+    "players": {
+      "roblox": 893973440
+    },
+    "contest": "One Beast against four runners, with everyone taking a turn as the Beast: a point for each runner frozen and a point for each escape, and the most points wins."
+  },
+  {
+    "id": "ai-picks-bed-wars",
+    "title": "ChatGPT Picks Everything We Buy in Bed Wars",
+    "alt_titles": [
+      "AI Chose My Bed Wars Strategy And It Was TERRIBLE",
+      "We Let AI Run Our Bed Wars Teams"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "AI-picked loadouts",
+    "tags": [
+      "Minecraft",
+      "AI picks"
+    ],
+    "when": "Play today",
+    "why_now": "Letting an AI choose the loadout is a title a few channels have tried in different games: WinterKloudz in Blox Fruits has {v:686DSdaL2Xc}, well above his normal, and alexfn in Fortnite has {v:o8Em25sjaWQ}, a little above his. Be clear about the size of that: it is two channels, and smaller tries sat at their normal. WinterKloudz's viewers come for builds, which is his audience and not the hook. What carries is small and costs nothing: anyone can ask a chatbot, on screen, what to buy. Bed Wars is where his record is: the Sun Man one ran at {m:113DH64XNeg} of his normal at the time and the Boiled One at {m:u8i41LbAMCU}, and those needed a new mob each time. This needs a browser tab.",
+    "beats": [
+      "Four friends, two teams of two, on his usual Bed Wars map.",
+      "Before each round every team asks the same chatbot, on screen, for a full plan: what to buy first, who rushes and who defends. No asking twice.",
+      "Whatever it says, they play. A player who buys off the plan gives the other team a free item.",
+      "After each round the losing team may ask the chatbot one question about beating the winners, and has to follow the answer.",
+      "Best of five rounds: the first team to win three takes it."
+    ],
+    "thumbnail": "A chat bubble reading BUY 64 WOOL AND NOTHING ELSE, his avatar holding a block of wool while a rival in diamond armour breaks his bed. Text: THANKS, AI.",
+    "caution": "Thin: two channels, one of them a build specialist, and the smaller tries were at normal. Read the chatbot's answers on screen as they arrive: an answer written afterwards would be a staged gag. It would be one more Minecraft video in a set that already has several.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "modded-or-custom-rules",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "686DSdaL2Xc",
+    "proof": [
+      "o8Em25sjaWQ"
+    ],
+    "trend_match": "\\bai (chooses|chose|picks|picked|controls|decides)|chatgpt (picks|chooses|decides)|let ai",
+    "trend_label": "AI-picks-the-loadout videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "ai chooses our loadout",
+      "chatgpt picks minecraft bed wars"
+    ],
+    "own": {
+      "label": "His AI and ChatGPT videos",
+      "match": "\\bai\\b|chatgpt"
+    },
+    "hooks": [
+      {
+        "label": "Bed Wars titles",
+        "match": "bed ?wars"
+      },
+      {
+        "label": "Team-against-team titles",
+        "match": "\\b\\dv\\d\\b|\\bteams?\\b"
+      }
+    ],
+    "contest": "Two against two: everything each team buys and does is chosen by a chatbot, and the first team to win three rounds wins."
+  },
+  {
+    "id": "jailbreak-clean-getaway",
+    "title": "Can We Rob EVERYTHING Without Getting Caught? (Roblox Jailbreak)",
+    "alt_titles": [
+      "Cops vs Robbers But The Cops Are My Friends",
+      "The PERFECT Getaway in Roblox Jailbreak"
+    ],
+    "game": "Jailbreak",
+    "priority": "more",
+    "format": "cops against robbers",
+    "tags": [
+      "Roblox",
+      "Cops and robbers"
+    ],
+    "when": "Play today",
+    "why_now": "Clean getaways are the biggest title of the month: Jelly's bank job with perfect stealth has {v:1yO0lpJ0e5o}, far above his normal, Nemsk's has {v:RKHyVcR0aZc} and WillfromWork's has {v:LpfNnxNMFBM}. Be clear about why: those are GTA, the game is weeks old, and most of the lift is the new game, which does not carry over and is not a game for this channel. What carries is the frame, in and out without being caught, and his own record: his cops and robbers videos ran at {m:4acJl68sAOs} and {m:N0edfYewR1A} of his normal at the time, though that was years ago. [Roblox Jailbreak had about 6,000 playing on 4 Dec, with a new robbery due this month](https://www.roblox.com/games/606849621), and its cops are players, so his friends can be the alarm.",
+    "beats": [
+      "Five friends on one server: two cops, three robbers.",
+      "Fifteen minutes a round. A robber scores a point for every robbery finished and cashed in.",
+      "A cop scores a point for every arrest.",
+      "A robber crew that gets through a round with nobody arrested doubles its points for that round.",
+      "Roles swap each round. Most points after three rounds wins."
+    ],
+    "thumbnail": "His avatar in a striped robber outfit tiptoeing out of a bank with a money bag, two friends in police uniforms looking the wrong way. Text: DON'T LOOK.",
+    "caution": "Thin. The lift is on a new game made for an older audience, and Roblox heist videos have run under their channels' normal this month. The case is the frame and his old cops and robbers record. On a public server strangers arrest and rob too, so a private server keeps it a fair contest. Roblox rates the game Mild.",
+    "attrs": {
+      "platform": "Roblox",
+      "format": "versus",
+      "session": "one-sitting",
+      "group_size": 5,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "1yO0lpJ0e5o",
+    "proof": [
+      "RKHyVcR0aZc",
+      "LpfNnxNMFBM"
+    ],
+    "trend_match": "^(?!.*gta).*(heist|robb(ing|ed|ery)|cops? (vs|and|&) robbers?|jailbreak)",
+    "trend_label": "Heist and cops-and-robbers videos outside GTA",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "roblox jailbreak with friends",
+      "cops vs robbers roblox"
+    ],
+    "own": {
+      "label": "His cops and robbers and heist videos",
+      "match": "cops|robber|heist|robb"
+    },
+    "hooks": [
+      {
+        "label": "Without-getting-caught titles",
+        "match": "get(ting)? caught|without (getting|being)|sneak|stealth"
+      },
+      {
+        "label": "Jailbreak titles",
+        "match": "jailbreak"
+      }
+    ],
+    "players": {
+      "roblox": 606849621
+    },
+    "contest": "Cops against robbers, with the roles swapped each round: a point for each robbery cashed in, a point for each arrest, and the most points after three rounds wins."
+  }
+]

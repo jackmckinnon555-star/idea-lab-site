@@ -1,0 +1,10 @@
+{
+ "w14-gd-players": {
+  "text": "45,401 people were playing Geometry Dash on Steam when read on 14 Dec (one reading, so no direction)",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=322170"
+ },
+ "w14-spell-brigade": {
+  "text": "The Spell Brigade is a one to four player online co-op survivors-like, left Early Access and out in full since 29 April 2026 (read from a search summary)",
+  "source": "https://store.steampowered.com/app/2904000/The_Spell_Brigade"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "rl-mutator-ladder",
+ "title": "Rocket League 1v1s But The Rules CHANGE Every Game",
+ "alt_titles": [
+  "Loser Picks The Next Rocket League Mutator",
+  "I Have To Beat My Friends On The WEIRDEST Settings"
+ ],
+ "game": "Rocket League",
+ "priority": "more",
+ "format": "mutator 1v1 ladder",
+ "tags": [
+  "Party",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "Changing the field or the rules of a Rocket League match is running above normal this week. Lethamyr's Rocket League pro 1v1, but I changed the field to a PERFECT BOX has {v:KXw2iSe1_Eg}, {m:KXw2iSe1_Eg} its channel's normal on ViewStats at six days old, and Feer's This is the HIGHEST Level of Rocket League Ever, also six days old, has {v:AMjWawY-kYU}, {m:AMjWawY-kYU} its channel's normal. A month back, Brycexd's Can The LOWEST Ranked Rocket League Player Beat A PRO? has {v:HQUbhVyGqeM}, {m:HQUbhVyGqeM} its channel's normal. All three are skilled players, not a friend group, and none is far above normal, so this is a steady game and a thin read, not a wave. The rule changes need no mod: private matches have mutators built in (ball size, gravity, boost and more). [About 20,800 were on Rocket League's Steam counter on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=252950), one read, and that counter misses everyone on Epic.",
+ "beats": [
+  "A ladder of 1v1s between the friends, short games.",
+  "Before every game the loser of the last one picks a mutator.",
+  "Big ball, low gravity, no boost, cube ball: the rules keep moving.",
+  "A win moves you up the ladder; two losses in a row and you drop.",
+  "Top of the ladder at the end of the session wins."
+ ],
+ "detail": [
+  "It opens on normal settings so everyone sees who is actually good, then the first loser gets to pick, and he picks the rule that hurts the winner most. The laughs come from the picks as much as the play: a friend who cannot drive on a normal field suddenly scoring on a beach ball in low gravity.",
+  "It turns when the best player falls down the ladder on a rule he hates and has to climb back. The last ten minutes are the final rung, two friends on the worst mutator anyone has picked all day."
+ ],
+ "options": [
+  {
+   "name": "Two on two",
+   "title": "2v2 Rocket League But The Losers Pick The Rules",
+   "text": "Teams of two; the losing team picks the next mutator. The first team to five game wins takes it."
+  },
+  {
+   "name": "Secret pick",
+   "title": "We Secretly Picked Each Other's Rocket League Settings",
+   "text": "Each player writes down a mutator for his next opponent without saying it. Most wins after a round of everyone against everyone wins."
+  },
+  {
+   "name": "Everyone against the best",
+   "title": "The Best Player Has To Win On EVERY Setting",
+   "text": "The best player must beat each friend once on a mutator that friend chose. If he loses once, the friend who beat him wins."
+  },
+  {
+   "name": "Free for all",
+   "title": "Rocket League Free For All On The Weirdest Rules",
+   "text": "Everyone in one private match, one goal each; the first to a set number of goals wins."
+  }
+ ],
+ "thumbnail": "A huge beach ball of a Rocket League ball crushing a tiny car against the goal, his car flying the wrong way. Text: LOSER PICKS.",
+ "caution": "The evidence is thin: three skilled-player videos, none a friend group and none far above normal. Check in one private match that every mutator you plan to use is in the current build.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "KXw2iSe1_Eg",
+ "proof": [
+  "AMjWawY-kYU",
+  "HQUbhVyGqeM"
+ ],
+ "trend_match": "rocket league",
+ "trend_label": "Rocket League videos",
+ "ready_to_play": true,
+ "search": [
+  "rocket league 1v1 friends",
+  "rocket league mutators"
+ ],
+ "own": {
+  "label": "His Rocket League videos",
+  "match": "rocket league"
+ },
+ "hooks": [
+  {
+   "label": "Rule-change titles",
+   "match": "\\bbut\\b|changed|rules"
+  }
+ ],
+ "players": {
+  "steam": 252950,
+  "note": "Rocket League is no longer sold on Steam; most players are on Epic and are not counted."
+ },
+ "contest": "A 1v1 ladder between the friends where the loser of each game picks the next mutator: whoever is top of the ladder at the end wins."
+}

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "half-punch-crowd",
+  "title": "Whoever Beats The MOST Friends At Once Wins (Roblox Half Punch)",
+  "alt_titles": [
+   "1 vs 1, Then 1 vs 2, Then 1 vs 3 in Roblox HALF PUNCH",
+   "My Friends All Jumped Me in Roblox Physics Boxing"
+  ],
+  "game": "Half Punch",
+  "priority": "more",
+  "format": "one against a growing crowd",
+  "tags": [
+   "Roblox",
+   "Physics boxing"
+  ],
+  "when": "Play today",
+  "why_now": "Half Punch is a physics boxing game on Roblox where every swing and stumble is simulated, and it is climbing fast: [about 37,000 playing on 2 Dec and about 52,000 on 4 Dec, seventh on Top Trending](https://www.roblox.com/charts#/sortName/top-trending). It [opened on 26 Oct and holds seven to a server](https://www.roblox.com/games/73547227876007). YouTube has not caught up. The biggest video on it in the saved data is bunhat's first look at {v:OhfUk0osj2M}, under that channel's normal, and the rest are guides and cheat showcases on small channels, the largest at {v:gLWiMnlntyQ}. So this is a bet on the game being big on Roblox before the videos arrive, not on anybody's results. The nearest thing in his own record is his Roblox boxing videos: the one-against-one of them has {v:BW2Ezm32h_o} and ran at {m:BW2Ezm32h_o} of his normal at the time. A fight where nobody can land a clean punch is funnier between friends than against strangers, and the ladder gives it a score: each friend faces one opponent, then two, then three.",
+  "beats": [
+   "Everyone into one server, and a few warm-up bouts so the group learns that balance beats button mashing.",
+   "Each friend takes a turn in the middle. First rung: one opponent. Win it and face two at once, then three.",
+   "A rung is won by being the last one on your feet. Lose, and your turn ends on that rung.",
+   "Friends level on the same rung box each other for the place.",
+   "The highest rung wins, and last place fights the winner using one arm."
+  ],
+  "detail": [
+   "The warm-up is part of the video, not a preamble: the first few bouts are everyone finding out that a wild swing spins you round and that falling over loses more fights than being hit. By the time the ladder starts, each friend has a style and the others have noticed it.",
+   "The ladder is where it turns. One against one is a fair fight, one against two is a problem, and one against three is a pile-on, where the fun is in how the three get in each other's way. A crowd that trips over itself hands the rung to the friend in the middle, so the attackers start arguing about who goes in first.",
+   "The end is the last friend's climb with a target to beat, since everybody knows the rung he needs. If two finish level, they box for it. The forfeit bout between first and last closes the video."
+  ],
+  "options": [
+   {
+    "name": "Tag team",
+    "text": "Two against two, with one of each pair fighting at a time and a touch on your partner to swap in. Best of five bouts wins."
+   },
+   {
+    "name": "Everyone in",
+    "text": "All of them in the ring at once, every friend for himself. The last one on his feet takes a point, and the first to three points wins."
+   },
+   {
+    "name": "Pick your order",
+    "text": "Before each climb the friend in the middle chooses the order his opponents join in, so he can leave the best fighter until last. The same ladder with more planning."
+   },
+   {
+    "name": "Bots first",
+    "text": "If the group can get a private server, each friend climbs the same ladder against the game's bots first, and those results set who has to climb first in the real one."
+   }
+  ],
+  "thumbnail": "One boxer wobbling in the middle of the ring with three friends' characters closing in from every side, and 1 VS 3 across the top.",
+  "caution": "Thin: no channel of any size has done well on this game yet, so nothing outside backs it, and his own boxing videos were a different kind of game from a while back. Check in play before recording that all of you can get into one server, that you can choose who fights whom, and whether a private server can be had (the game's page mentions one for playing against bots). Roblox labels it [Minimal](https://www.roblox.com/games/73547227876007); keep it slapstick.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "BW2Ezm32h_o",
+  "big": "estimate",
+  "proof": [
+   "OhfUk0osj2M",
+   "gLWiMnlntyQ"
+  ],
+  "trend_match": "half punch",
+  "trend_label": "Half Punch videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "half punch roblox"
+  ],
+  "own": {
+   "label": "His boxing videos",
+   "match": "\\bboxing\\b"
+  },
+  "hooks": [
+   {
+    "label": "\"1 vs\" titles",
+    "match": "\\b1 ?vs?\\.? ?\\d"
+   },
+   {
+    "label": "\"At once\" titles",
+    "match": "\\bat once\\b|at the same time"
+   }
+  ],
+  "players": {
+   "roblox": 73547227876007
+  },
+  "contest": "Friend against friends: each takes a turn alone against one, then two, then three of the others, and whoever wins on the highest rung wins.",
+  "added": "2026-12-04"
+ }
+]

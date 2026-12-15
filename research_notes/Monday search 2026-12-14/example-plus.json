@@ -1,0 +1,79 @@
+{
+ "id": "sf-first-nether",
+ "title": "First To The NETHER Wins: Sky Factory 7 Race",
+ "alt_titles": [
+  "Sky Factory 7 Speedrun Against My Friends",
+  "One Tree To The Nether: Who Gets There First?"
+ ],
+ "game": "Minecraft (SkyFactory 7 modpack)",
+ "priority": "more",
+ "format": "modpack milestone race",
+ "tags": [
+  "Minecraft",
+  "Modpack"
+ ],
+ "when": "Play today",
+ "why_now": "Sky Factory is this channel's best-running series: Season 7 is up to episode 13, and episodes 12 and 11 have {v:I-xnosDPZmw} and {v:qeYXkEc2BpA}. The series is a slow co-op build. This is a side video in the same pack with a race and a winner, so it draws on the same audience without stepping on the episodes.",
+ "beats": [
+  "Four players, four fresh SkyFactory 7 islands: one tree each.",
+  "The goal: be the first to step into the Nether.",
+  "No helping each other, but everyone can see the others' islands.",
+  "A chat line on screen every time someone reaches a step on the way.",
+  "The first player through the portal wins."
+ ],
+ "thumbnail": "Four sky islands, one with a lit Nether portal and him diving through it, the others still chopping their first tree. Text: FIRST TO THE NETHER.",
+ "caution": "Play it on a fresh world, apart from the Season 7 save, and say so in the first minute so it reads as a side video.",
+ "history": {
+  "kind": "plus",
+  "key": "Sky Factory"
+ },
+ "lead": "I-xnosDPZmw",
+ "proof": [
+  "qeYXkEc2BpA",
+  "hPixcczz3bc"
+ ],
+ "trend_match": "sky ?factory",
+ "trend_label": "Sky Factory videos",
+ "ready_to_play": true,
+ "search": [
+  "skyfactory 7"
+ ],
+ "own": {
+  "label": "His Sky Factory videos",
+  "match": "sky ?factory"
+ },
+ "hooks": [
+  {
+   "label": "Race titles",
+   "match": "\\brace\\b|first to"
+  }
+ ],
+ "contest": "Everyone on their own island from one tree: the first to step into the Nether wins.",
+ "detail": [
+  "It is the same start as every Sky Factory season, one tree and nothing else, but four of them side by side and a finish line. Every step on the way to the Nether is a small race of its own, so there is always someone just ahead.",
+  "Being able to see the rivals' islands is what makes it watchable: a player who takes a risky shortcut is shown doing it."
+ ],
+ "options": [
+  {
+   "name": "Teams",
+   "title": "2v2 Sky Factory Race To The Nether",
+   "text": "Two islands, two players each. The first team through the portal wins."
+  },
+  {
+   "name": "To the End",
+   "title": "First To The END Wins (Sky Factory 7)",
+   "text": "A longer race, over two sessions, with the End as the finish."
+  },
+  {
+   "name": "One sabotage",
+   "title": "Sky Factory Race But We Can SABOTAGE Once",
+   "text": "Each player may wreck one thing on a rival's island once. The first through the portal wins."
+  },
+  {
+   "name": "Fewest blocks",
+   "title": "Who Reaches The Nether With The FEWEST Blocks?",
+   "text": "Everyone must reach the Nether; the one who used the fewest blocks wins."
+  }
+ ],
+ "carried": "2026-12-07"
+}

@@ -1,0 +1,404 @@
+[
+ {
+  "id": "gta6-car-hunt-race",
+  "title": "10 Minutes To Find The FASTEST Car, Then We Race Across GTA 6",
+  "alt_titles": [
+   "Whoever Finds The Best Car Wins (GTA 6)",
+   "We Raced Across The ENTIRE GTA 6 Map"
+  ],
+  "game": "GTA 6",
+  "priority": "more",
+  "format": "car hunt, then a cross-map race",
+  "tags": [
+   "GTA 6",
+   "Racing"
+  ],
+  "when": "Play today",
+  "why_now": "Car videos are the GTA 6 format still climbing, a month after launch. mrroflwaffles' 42 MORE Secret Vehicle Mechanics has {v:eIwEkz-vkj4}, {m:eIwEkz-vkj4} its channel's normal on ViewStats, four days old, and it beat his own first part from the week before, 37 ADVANCED Secret Vehicle Mechanics, at {v:TQ1b4aw-HoM}, {m:TQ1b4aw-HoM} its channel's normal. mogimc's GTA 6 Cross Map Speedrun World Record has {v:FZICRg_8eYg}, {m:FZICRg_8eYg} its channel's normal, five days old, and Broughy's The Fastest Cars In GTA 6 has {v:1MH6Mv911AM}, {m:1MH6Mv911AM} its channel's normal, three days old. The follow-up doing better than the first is the sign of a rising format, not a fading one. All of them are one player; a race between friends is ours to add. His own GTA 6 videos on this channel are the record to check (see the number).",
+  "beats": [
+   "Everyone starts at the same spot on their own save, on one call, with a shared clock.",
+   "Ten minutes to find, buy or take the best car each can get hold of.",
+   "Everyone shows their car, then the race starts on the count.",
+   "The route runs from one corner of the map to the far one, the finish called out at the start.",
+   "First to stop at the finish and say so on the call wins."
+  ],
+  "detail": [
+  "It opens on the hunt, four people talking over each other about where the fast cars are, one going for a supercar and one taking whatever is parked outside. The reveal of the four cars is the first laugh.",
+  "It turns when the police and the traffic start costing people the lead, and the slow car with the smart route catches up. The last ten minutes are the run across the bridges into the far corner, with everyone shouting their position on the call."
+  ],
+  "options": [
+   {
+    "name": "Cheapest car",
+    "title": "Cheapest Car In GTA 6 vs The Fastest",
+    "text": "One friend is stuck with the first car he finds and gets a head start. If he reaches the finish first, he wins."
+   },
+   {
+    "name": "Off road",
+    "title": "Fastest Car Across GTA 6, But NO Roads",
+    "text": "Same hunt, but the route goes through swamp and beach. The first to the finish wins."
+   },
+   {
+    "name": "Any vehicle",
+    "title": "Car vs Boat vs Plane: Race Across GTA 6",
+    "text": "Ten minutes to find anything that moves, boats and planes included. The first to the finish wins."
+   },
+   {
+    "name": "Three legs",
+    "title": "We Raced Across GTA 6 Three Times",
+    "text": "Three races to three corners, a new car hunt before each. Most wins takes it."
+   }
+  ],
+  "thumbnail": "Four very different cars side by side on a Vice City street, a supercar, a pickup, a taxi and a golf cart, with the map behind and a finish flag on its far corner. Text: FIND IT, RACE IT.",
+  "caution": "Each friend plays on his own save, so set the clock and the finish point before recording and keep everyone on one call. Stay away from the six-star chase and the money glitch, which are already on the channel: this one is won on the road.",
+  "history": {
+   "kind": "plus",
+   "key": "GTA 6"
+  },
+  "lead": "eIwEkz-vkj4",
+  "proof": [
+   "TQ1b4aw-HoM",
+   "FZICRg_8eYg",
+   "1MH6Mv911AM"
+  ],
+  "trend_match": "gta ?(6|vi)\\b.*\\b(cars?|vehicles?|speedrun|race)\\b|\\b(cars?|vehicles?|speedrun|race)\\b.*gta ?(6|vi)\\b",
+  "trend_label": "GTA 6 car videos",
+  "ready_to_play": true,
+  "search": [
+   "gta 6 gameplay"
+  ],
+  "own": {
+   "label": "His GTA 6 car videos",
+   "match": "gta ?(6|vi)\\b.*\\b(cars?|race)\\b|\\b(cars?|race)\\b.*gta ?(6|vi)\\b"
+  },
+  "hooks": [
+   {
+    "label": "Fastest titles",
+    "match": "\\bfastest\\b"
+   }
+  ],
+  "contest": "Every friend gets ten minutes to find the fastest car he can, then all race from one corner of the GTA 6 map to the other: first to the finish wins."
+ },
+ {
+  "id": "chess-new-account-race",
+  "title": "We Each Made a NEW Chess Account: Highest Rating In 1 Hour Wins",
+  "alt_titles": [
+   "Who Can Climb The Chess Ladder Fastest?",
+   "4 Friends Speedrun Chess"
+  ],
+  "game": "Chess (chess.com)",
+  "priority": "more",
+  "format": "fresh-account rating race",
+  "tags": [
+   "Strategy",
+   "Chess"
+  ],
+  "when": "Play today",
+  "why_now": "Chess has a new world champion this week: {f:w14-r4pd-chess-champ}. Around it, the videos on friends and streamers playing chess are running well above normal in the ViewStats sweep. The Jynxzi reaction to GothamChess's Jynxzi Is Speedrunning Chess has {v:N8gNUFNCHSU}, {m:N8gNUFNCHSU} its channel's normal on ViewStats, four days old; Witty's charity stream and match with Gotham has {v:4PmMffQAXbM}, {m:4PmMffQAXbM} its channel's normal, a day old; and Chess.com's Sindarov And Gukesh PLAY CHESS TRIVIA has {v:W67uiSb2FTc}, {m:W67uiSb2FTc} its channel's normal, a week old. The speedrun is the format: a fresh account and a climb. With four friends on four new accounts it becomes a race. This is plain chess on separate accounts, not the four-player board idea of earlier weeks.",
+  "beats": [
+   "Four friends make brand-new accounts on the same site, live.",
+   "One hour of rated games against strangers, at the same time control.",
+   "Ratings go up on screen after every game.",
+   "Halfway, the lowest rating picks the opening everyone must play next game.",
+   "Highest rating when the hour ends wins."
+  ],
+  "detail": [
+   "It opens with four new accounts at the same starting rating and four very different ideas of how good they are. The first games are fast and loud, one friend losing to the oldest trap there is and the others watching the replay.",
+   "It turns at the halfway pick, when last place forces everyone into an opening none of them know. The last ten minutes are each player's final game, played one at a time with the group watching and the ratings close."
+  ],
+  "options": [
+   {
+    "name": "First to a number",
+    "title": "First To 1000 Rating Wins",
+    "text": "No time limit: the first to reach a set rating wins, however long it takes."
+   },
+   {
+    "name": "Bullet only",
+    "title": "1 Minute Chess Speedrun Against My Friends",
+    "text": "Only one-minute games for the hour. Highest rating at the end wins."
+   },
+   {
+    "name": "Friends final",
+    "title": "We Climbed Chess For An Hour, Then Played EACH OTHER",
+    "text": "The hour sets the seeds, then a bracket between the four. The winner of the final takes it."
+   },
+   {
+    "name": "Bad openings",
+    "title": "Chess Speedrun But We Must Play The WORST Opening",
+    "text": "Every game must start with a move the group picks as the worst. Highest rating after the hour wins."
+   }
+  ],
+  "thumbnail": "Four chess rating counters side by side, three low and one shooting up, him in front with a pawn in his hand. Text: NEW ACCOUNT.",
+  "caution": "The games are against strangers on a public site: blur usernames and keep the chat hidden. Chess has a short history on the main channel's page in other formats; this one is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "N8gNUFNCHSU",
+  "proof": [
+   "4PmMffQAXbM",
+   "W67uiSb2FTc",
+   "KDINtVCi8l4"
+  ],
+  "trend_match": "\\bchess\\b",
+  "trend_label": "Chess videos",
+  "ready_to_play": true,
+  "search": [
+   "chess with friends",
+   "chess but"
+  ],
+  "own": {
+   "label": "His chess videos",
+   "match": "\\bchess\\b"
+  },
+  "hooks": [
+   {
+    "label": "Speedrun titles",
+    "match": "speedrun"
+   }
+  ],
+  "contest": "Four friends start new chess accounts at the same time and play rated games for an hour: the highest rating at the end wins."
+ },
+ {
+  "id": "mc-hardcore-last-alive",
+  "title": "Last One ALIVE Wins: Minecraft Hardcore With My Friends",
+  "alt_titles": [
+   "One Life Each: Who Survives Minecraft Hardcore Longest?",
+   "Minecraft Hardcore But The Danger Goes UP Every Day"
+  ],
+  "game": "Minecraft (Hardcore mode)",
+  "priority": "more",
+  "format": "shared hardcore, last one alive",
+  "tags": [
+   "Minecraft",
+   "Hardcore"
+  ],
+  "when": "Play today",
+  "why_now": "Hardcore is the Minecraft format older viewers keep coming back to, and it has outliers in every week of the last month. CheapPickle's Ruin My Hardcore Run For Charity has {v:8Qisb8JN-0Y}, {m:8Qisb8JN-0Y} its channel's normal on ViewStats, a week old; Witty's NOT ENDING UNTIL I BEAT MINECRAFT HARDCORE has {v:xdgdoG9-tIU}, {m:xdgdoG9-tIU} its channel's normal, a week old; fWhip's Connecting my 5 Year Hardcore World with Roads has {v:fVvPSPFHGRo}, {m:fVvPSPFHGRo} its channel's normal, two weeks old; and fru.'s Starting My FOREVER WORLD in Minecraft Hardcore has {v:59qo2HUTA-M}, {m:59qo2HUTA-M} its channel's normal, three weeks old. It reads as steady rather than a spike: a long-running format with a new outlier each week. All of these are one player alone. Four friends with one life each, and a winner, is the contest.",
+  "beats": [
+   "Four friends, one fresh hardcore world, one life each.",
+   "Every in-game day a new dare is drawn that everyone must do: a night outside, a trip to the Nether, a fight with a raid.",
+   "Refuse a dare and you are out.",
+   "Anyone who dies watches from spectator and calls out the others' mistakes.",
+   "The last one alive wins."
+  ],
+  "detail": [
+   "It opens slowly and safely, everyone building a hut and nobody wanting to be first to die. The first dare breaks that: a night with no shelter, and the first friend gone before the sun comes up.",
+   "It turns when the dead players start commentating from spectator and the dares get worse. The last ten minutes are two players left in the Nether on the final dare, one careful and one in a hurry."
+  ],
+  "options": [
+   {
+    "name": "To the dragon",
+    "title": "Minecraft Hardcore Race To The Ender Dragon",
+    "text": "No dares: the first to kill the Ender Dragon wins, and dying anywhere on the way puts you out."
+   },
+   {
+    "name": "Shared hearts",
+    "title": "Minecraft Hardcore But We SHARE Hearts",
+    "text": "Two teams of two who share damage. The last team with a player alive wins."
+   },
+   {
+    "name": "Revenge",
+    "title": "Die In Minecraft Hardcore And You Pick The Next Dare",
+    "text": "Each player who dies writes the next dare for the ones still alive. The last one alive wins."
+   },
+   {
+    "name": "Hundred days",
+    "title": "100 Days Of Minecraft Hardcore: Last One Standing",
+    "text": "A longer run over several sessions, one in-game day per dare. The last one alive at day one hundred, or the last alive before it, wins."
+   }
+  ],
+  "thumbnail": "Four players in a dark Minecraft forest at night, three of them with ghostly spectator outlines and one still holding a torch, hearts bar empty but one. Text: ONE LIFE.",
+  "caution": "Play it on a fresh world, apart from the Sky Factory save, and write the dare list before recording so no one can say it was made up to fit.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "8Qisb8JN-0Y",
+  "proof": [
+   "xdgdoG9-tIU",
+   "fVvPSPFHGRo",
+   "59qo2HUTA-M"
+  ],
+  "trend_match": "minecraft hardcore|hardcore minecraft|hardcore (run|world)",
+  "trend_label": "Minecraft Hardcore videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft hardcore with friends"
+  ],
+  "own": {
+   "label": "His Minecraft Hardcore videos",
+   "match": "hardcore"
+  },
+  "hooks": [
+   {
+    "label": "Last one alive titles",
+    "match": "last (one|man|player) (alive|standing)"
+   }
+  ],
+  "contest": "Four friends in one Minecraft Hardcore world with one life each and a new dare every day: the last one alive wins."
+ },
+ {
+  "id": "beamng-last-car-moving",
+  "title": "Last Car Still MOVING Wins: BeamNG Demolition Derby With Friends",
+  "alt_titles": [
+   "We Destroyed Each Other's Cars in BeamNG",
+   "4 Friends, 4 Cars, 1 Arena: BeamNG Derby"
+  ],
+  "game": "BeamNG.drive",
+  "priority": "more",
+  "format": "demolition derby, last car moving",
+  "tags": [
+   "Racing",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "BeamNG videos are running above their channels' normal across the month, and the newest is a week old. Skyfall's I Spent 2 Years Building This BeamNG Map has {v:7JqxTbwwhqQ}, {m:7JqxTbwwhqQ} its channel's normal on ViewStats, a week old; CrashBoomPunk's Massive Spike Strip Pileup Car Crashes has {v:7Zb6lflzh1Q}, {m:7Zb6lflzh1Q} its channel's normal, four weeks old; camodo's BeamNG Drive's 1:1 SCALE EARTH Just Got a HUGE UPDATE! has {v:pbiGYhM5pOY}, {m:pbiGYhM5pOY} its channel's normal; and CarsVsChannel's GHOST MINING TRUCK has {v:H_xTo_YEfSU}, {m:H_xTo_YEfSU} its channel's normal, a month old. Crash physics is also the big wave on Roblox this fortnight, where ft_playz's This Roblox Game Is Basically BeamNG.Drive has {v:f4nQwJdfuRA}, {m:f4nQwJdfuRA} its channel's normal. {f:w14-r4pd-beamng-040}. [About 23,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=284160), one read only, so the direction on Steam is not known; on YouTube it reads steady. These videos are one driver and a camera; a derby between friends is the contest.",
+  "beats": [
+   "Four friends on one BeamMP server in a derby arena.",
+   "Each picks a car from the same short list.",
+   "Ram anyone; a car that cannot move under its own power for ten seconds is out.",
+   "Best of three rounds, a different car class each round.",
+   "Most rounds won takes it."
+  ],
+  "detail": [
+   "It opens with the car picks, someone taking the heaviest truck and someone the fastest small car. The first round is chaos, everyone hitting everyone, and the first car out with its wheels pointing the wrong way.",
+   "It turns when two players quietly team up on the leader and then turn on each other. The last ten minutes are the deciding round, two wrecks barely moving, each trying to land one last hit."
+  ],
+  "options": [
+   {
+    "name": "Bus vs cars",
+    "title": "1 BUS vs 3 Cars: BeamNG Derby",
+    "text": "One friend in a bus against three small cars. The bus wins if it is the last moving; otherwise the last car does."
+   },
+   {
+    "name": "Shrinking ring",
+    "title": "BeamNG Derby On A Platform That Gets SMALLER",
+    "text": "The derby on a raised platform; falling off counts as out. The last car on top wins."
+   },
+   {
+    "name": "Cheapest car",
+    "title": "Cheapest Car Wins The Derby?",
+    "text": "Everyone buys a car from the in-game list with the same small budget. The last car moving wins."
+   },
+   {
+    "name": "Pileup",
+    "title": "Who Can Cause The Biggest Pileup in BeamNG?",
+    "text": "One run each into the same busy highway. The friends vote on the worst pileup and its driver wins."
+   }
+  ],
+  "thumbnail": "Four crumpled cars in a dirt arena, three smoking and stopped, one still rolling with him leaning out the window. Text: LAST CAR MOVING.",
+  "caution": "Online play needs the free BeamMP mod and a server: install and test it with all four before recording, as an update can break it. Keep the crashes to cars: BeamNG can show drivers, so leave them out.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "7JqxTbwwhqQ",
+  "proof": [
+   "7Zb6lflzh1Q",
+   "pbiGYhM5pOY",
+   "H_xTo_YEfSU"
+  ],
+  "trend_match": "beamng",
+  "trend_label": "BeamNG videos",
+  "ready_to_play": true,
+  "search": [
+   "beamng multiplayer derby"
+  ],
+  "own": {
+   "label": "His BeamNG videos",
+   "match": "beamng"
+  },
+  "hooks": [
+   {
+    "label": "Derby titles",
+    "match": "\\bderby\\b"
+   }
+  ],
+  "players": {
+   "steam": 284160
+  },
+  "contest": "Four friends ram each other in a BeamNG derby arena: a car that cannot move is out, the last one moving wins the round, and most rounds won takes it."
+ },
+ {
+  "id": "ark-tame-then-arena",
+  "title": "1 Hour To Tame An Army, Then We FIGHT (ARK)",
+  "alt_titles": [
+   "Whoever Tames The Strongest Dino Wins",
+   "ARK But We Only Have 1 Hour, Then It's War"
+  ],
+  "game": "ARK: Survival Ascended",
+  "priority": "more",
+  "format": "timed tame-up, then arena battle",
+  "tags": [
+   "Survival",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "ARK has a new expansion this week: {f:w14-r4pd-ark-skyworld}. The videos on it are above normal and recent. syntac's Every New Creature in the ARK: Dragontopia DLC has {v:DdFVe2o0quk}, {m:DdFVe2o0quk} its channel's normal on ViewStats, three days old; Vitality's Surviving SOLO In My Secret Underwater Base a Day 1 ARK Movie! has {v:s5GRDMAs1EI}, {m:s5GRDMAs1EI} its channel's normal, a week old; and juztify's Kaiju Ark, But it's 1000x Rates has {v:nyOzKj4SRyw}, {m:nyOzKj4SRyw} its channel's normal, about two and a half weeks old. The last is the format: a sped-up server where taming takes minutes, so one session can hold a whole build-up and a fight. [About 30,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2399830), one read only, so the direction on Steam is not known; the expansion's date and the three-day-old video say it is rising this week.",
+  "beats": [
+   "Four friends on a private server with taming and gathering turned way up.",
+   "One hour to tame and level whatever creatures each can.",
+   "Everyone brings their best three to a walled arena.",
+   "Free-for-all, one creature each at a time, until three of the four are out.",
+   "The last player with a creature standing wins."
+  ],
+  "detail": [
+   "It opens in a rush, everyone sprinting for the biggest thing they can see and getting eaten by it. The middle is the trading of tips nobody should trust and someone taming a flyer while the others are on the ground.",
+   "It turns at the reveal, when the four armies line up in the arena for the first time. The last ten minutes are the fights, small creatures beating big ones and the friend who tamed only one huge animal hoping it is enough."
+  ],
+  "options": [
+   {
+    "name": "Dragons only",
+    "title": "We Each Got A DRAGON, Then We Fought (ARK Dragontopia)",
+    "text": "On the new expansion: one hour to bond with a dragon and level it, then dragon against dragon. The last dragon in the air wins."
+   },
+   {
+    "name": "Random tames",
+    "title": "ARK But We Must Tame The First Thing We See",
+    "text": "Each player must tame the first creature he finds, then the next, until the hour ends. The last creature standing in the arena wins."
+   },
+   {
+    "name": "Smallest army",
+    "title": "Smallest Dinos Only: ARK Arena Battle",
+    "text": "Only creatures smaller than a person may be tamed. The last player with one standing wins."
+   },
+   {
+    "name": "Base raid",
+    "title": "1 Hour To Build, Then We RAID Each Other (ARK)",
+    "text": "An hour to build a base and tame defenders, then everyone raids. The last base with its core standing wins."
+   }
+  ],
+  "thumbnail": "Four tamed creatures facing each other in a stone arena, a small raptor at the front staring up at a giant one, him riding the smallest. Text: 1 HOUR ARMY.",
+  "caution": "Set the server's rates before recording and test that taming really takes minutes, or the hour is spent watching a bar fill. The dragon option needs the paid expansion on every account. ARK fights can show blood: turn it down where the settings allow and keep the thumbnail on the creatures, not the fight.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "DdFVe2o0quk",
+  "proof": [
+   "s5GRDMAs1EI",
+   "nyOzKj4SRyw"
+  ],
+  "trend_match": "\\bark\\b.*(survival|ascended|dragontopia|rates|tame|dino)|(survival|ascended|dragontopia).*\\bark\\b",
+  "trend_label": "ARK videos",
+  "ready_to_play": true,
+  "search": [
+   "ark dragontopia",
+   "ark survival ascended with friends"
+  ],
+  "own": {
+   "label": "His ARK videos",
+   "match": "\\bark\\b"
+  },
+  "hooks": [
+   {
+    "label": "One hour titles",
+    "match": "\\b(1|one) hour\\b"
+   }
+  ],
+  "players": {
+   "steam": 2399830
+  },
+  "contest": "Four friends get one hour on a fast ARK server to tame an army, then fight in an arena: the last player with a creature standing wins."
+ }
+]

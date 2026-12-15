@@ -1,0 +1,96 @@
+{
+ "id": "logo-memory-bracket",
+ "title": "Who Can Draw a Logo From MEMORY? (Roblox Make The Logo)",
+ "alt_titles": [
+  "We Rebuilt Famous Logos From Memory And It Went WRONG",
+  "Worst Logo Artist Is OUT in Roblox Make The Logo"
+ ],
+ "game": "Make The Logo!",
+ "priority": "more",
+ "format": "logo-from-memory 1v1 bracket",
+ "tags": [
+  "Roblox",
+  "Drawing"
+ ],
+ "when": "Play today",
+ "why_now": "Roblox drawing games had their big run on YouTube in the second half of November, and the views on drawing-game uploads this fortnight are well below the fortnight before. The newest videos still beat their channels' normal: Nicoblox played Make The Logo two days ago, {v:xfSdNDobeYU}, {m:xfSdNDobeYU} its channel's normal on ViewStats, a week after his Draw The Other Half, {v:C98m74ewSwQ}, {m:C98m74ewSwQ} its channel's normal on ViewStats. The same draw-the-other-half game a month ago on angelazz had {v:A_w3Mnb7ZDY}, {m:A_w3Mnb7ZDY} its channel's normal on ViewStats, and Shadroblox's Draw or Get Eaten two weeks ago had {v:9PA5iR2iX_Q}, {m:9PA5iR2iX_Q} its channel's normal on ViewStats. The game is a small one: [Make The Logo! is a two-player duel where each rebuilds a logo from memory and the closest wins; 932 playing, 40.1M visits, made on 1 Oct, read on 14 Dec](https://games.roblox.com/v1/games?universeIds=10768891670). No earlier count is logged, so its own direction is not read. His drawing videos have been some of his best: Drawings You Will Not Believe ran at {m:HCY7o53HK6k} and the Gartic Phone one at {m:4fLYU1hxzTg} against his normal at the time, though his Skribbl.io one ran at {m:47uEoGU9TyE}.",
+ "beats": [
+  "Six friends in a private server, drawn into a bracket of one-on-one duels.",
+  "Each duel is the game's own round: one logo, rebuilt from memory before the timer runs out, and the closest match wins.",
+  "Losers drop to a second bracket, so nobody is out after one bad logo.",
+  "Semi-finals are best of three logos.",
+  "The final is best of five, and the champion of the losers' bracket gets one shot at the winner."
+ ],
+ "detail": [
+  "The opening duels are where the laughs are: famous logos everyone has seen a thousand times, rebuilt with the colours in the wrong place and the shapes upside down. Every reveal puts the real logo next to the attempt, and the loser has to defend what he made.",
+  "It turns in the second bracket, where the friends knocked out early start to get good, and one of them works out a trick for remembering the shapes. The favourites from the first round start to look nervous.",
+  "The last ten minutes are the final, best of five, on the hardest logos the game hands out. It ends on the last reveal, with the winner's rebuild next to the real one."
+ ],
+ "options": [
+  {
+   "name": "Ten seconds",
+   "title": "We Had TEN SECONDS To Build Each Logo (Roblox)",
+   "text": "Each player stops building after ten seconds of the round, whatever is on the board. The game still scores the closest, and the bracket runs the same."
+  },
+  {
+   "name": "Draw the other half",
+   "title": "I Drew Half, My Friend Drew The OTHER Half (Roblox)",
+   "text": "Move to a draw-the-other-half game and play in pairs: one draws half, the partner finishes it without talking. The pair whose drawing wins the most rounds takes it. Make one of the two ideas, as they ride the same drawing wave."
+  },
+  {
+   "name": "Public lobby",
+   "title": "Can I Beat STRANGERS At Drawing Logos From Memory?",
+   "text": "Each friend duels strangers in public servers for twenty minutes. Most duels won wins."
+  },
+  {
+   "name": "Worst logo forfeit",
+   "title": "Whoever Draws The WORST Logo Gets It As Their Avatar",
+   "text": "Same bracket, and the player whose rebuild scores lowest across the night has to wear a shirt of it for the next video."
+  }
+ ],
+ "thumbnail": "A famous red and yellow fast-food style logo on the left, his scrambled rebuild of it on the right with a big red X, his avatar laughing between them. Text: FROM MEMORY.",
+ "caution": "Make The Logo! is a small game, so the bet is on drawing videos still beating their channels' normal and on his own drawing record, not on the game's size. The drawing-game wave on YouTube is past its best. Two of the ViewStats videos are on one channel (Nicoblox). Check the game's private servers allow a bracket of chosen pairs before recording; if pairs are random, keep a tally of duel wins instead.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0
+ },
+ "lead": "xfSdNDobeYU",
+ "proof": [
+  "C98m74ewSwQ",
+  "A_w3Mnb7ZDY",
+  "9PA5iR2iX_Q"
+ ],
+ "trend_match": "make the logo|draw the other half|draw or get eaten|draw (a|the) logo",
+ "trend_label": "Roblox drawing game videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "roblox make the logo",
+  "roblox draw the other half"
+ ],
+ "own": {
+  "label": "Make The Logo videos",
+  "match": "make the logo"
+ },
+ "hooks": [
+  {
+   "label": "From memory titles",
+   "match": "from memory"
+  },
+  {
+   "label": "Logo titles",
+   "match": "\\blogos?\\b"
+  }
+ ],
+ "players": {
+  "roblox": 112232726743887
+ },
+ "contest": "A knockout bracket of one-on-one logo duels: the game scores whose rebuild from memory is closest, and the last one unbeaten wins.",
+ "shelf": "Roblox: head to head"
+}

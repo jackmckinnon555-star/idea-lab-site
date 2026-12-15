@@ -1,0 +1,84 @@
+{
+ "id": "ow-new-hero-ffa",
+ "title": "First To 20 Wins: We All Played Overwatch's NEW Hero",
+ "alt_titles": [
+  "4 Friends, 1 New Hero, Free For All",
+  "Overwatch Free For All But The Hero Is RANDOM"
+ ],
+ "game": "Overwatch",
+ "priority": "more",
+ "format": "free-for-all elimination race",
+ "tags": [
+  "Shooter",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "Overwatch has a new season and a new hero this week: {f:w14-r4pe-ow-season6}. The season's videos are the biggest Overwatch outliers of the month. Karq's Overwatch - EVERY NEW CHANGE for Season 6 has {v:igglo_cj1HM}, {m:igglo_cj1HM} its channel's normal on ViewStats, six days old; ZBRA's ZBRA Plays Hudson for the First Time has {v:1ohsk_-bMUk}, {m:1ohsk_-bMUk} its channel's normal, five days old; Masteriangamer's Hudson Cinematic + Abilities Teased! has {v:cwV0km9iyjM}, {m:cwV0km9iyjM} its channel's normal, two weeks old; and Flats' I SPECTATED THE #1 DOOMFIST IN OVERWATCH has {v:2FJ7dyxV-vI}, {m:2FJ7dyxV-vI} its channel's normal, three weeks old. It is rising with the season: the two newest are from its first week and one of them has the biggest multiple of the four. [About 46,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2357570), one read only, and Steam holds only part of Overwatch's players. These are one player learning the new hero; four friends on him at once, racing to a number, is the contest.",
+ "beats": [
+  "Four friends in a private free-for-all custom game.",
+  "Round one: everyone on the new hero, Hudson. First to twenty eliminations wins the round.",
+  "Round two: a random hero each, rolled live.",
+  "Round three: last place picks everyone's hero.",
+  "Most rounds won takes it."
+ ],
+ "detail": [
+  "It opens with four people who have never played the new hero reading his abilities out loud and then using them wrong. Four of the same hero in one small arena is chaos from the first second.",
+  "It turns on the random round, when someone gets a support hero with almost no damage and has to win anyway. The last ten minutes are the round where last place has picked everyone's hero, all chosen to give himself a chance."
+ ],
+ "options": [
+  {
+   "name": "Every hero",
+   "title": "We Played EVERY Overwatch Hero Until Someone Won",
+   "text": "Each elimination moves you to the next hero on a list. The first to get one with every hero on the list wins."
+  },
+  {
+   "name": "Support only",
+   "title": "Overwatch Free For All But Only HEALERS",
+   "text": "Only support heroes allowed. First to twenty eliminations wins."
+  },
+  {
+   "name": "Mirror duels",
+   "title": "1v1 Every Friend With The New Overwatch Hero",
+   "text": "Everyone duels everyone on the new hero, first to five. The most duels won takes it."
+  },
+  {
+   "name": "Six friends",
+   "title": "6 Friends, 1 Arena, 1 New Hero",
+   "text": "The same race with six players and a lower target. The first to the target wins."
+  }
+ ],
+ "thumbnail": "Four copies of the new hero facing each other in a small arena, a scoreboard above showing one at nineteen, him in front mid-shot. Text: FIRST TO 20.",
+ "caution": "Use a private custom game so no strangers join, and test the hero picks in it before recording. The season also brings a prop hunt event: leave it out, because the section already has a prop hunt idea.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "igglo_cj1HM",
+ "proof": [
+  "1ohsk_-bMUk",
+  "cwV0km9iyjM",
+  "2FJ7dyxV-vI"
+ ],
+ "trend_match": "overwatch|\\bhudson\\b",
+ "trend_label": "Overwatch videos",
+ "ready_to_play": true,
+ "search": [
+  "overwatch hudson",
+  "overwatch free for all with friends"
+ ],
+ "own": {
+  "label": "His Overwatch videos",
+  "match": "overwatch"
+ },
+ "hooks": [
+  {
+   "label": "New hero titles",
+   "match": "new hero"
+  }
+ ],
+ "players": {
+  "steam": 2357570
+ },
+ "contest": "Four friends in an Overwatch free-for-all, all on the new hero first and then on random ones: the first to twenty eliminations wins each round, and most rounds won takes it.",
+ "shelf": "PC and console games"
+}

@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>All Out Idea Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400..700&display=swap">
+<style>
+/* Layout: one left-aligned column that opens straight on the ideas.
+   Each idea is a quiet slate row that opens into a two-frame storyboard; every figure carries a numbered source link. */
+:root{
+  --bg:#EEF1F4; --panel:#FFFFFF; --ink:#16212C; --ink-2:#4A5967; --ink-3:#6F7D8A;
+  --line:#D5DCE3; --line-2:#E3E8ED;
+  --red:#C92F24; --red-bg:#FBE6E3;
+  --sniper:#0B7566; --sniper-bg:#DDF1EC;
+  --ragdoll:#955800; --ragdoll-bg:#FAEED3;
+  --both:#4549BD; --both-bg:#E5E6F9;
+  --frame:#18232E; --frame-2:#2A3B4B; --frame-ink:#F4F7FA; --frame-dim:#A9B8C6;
+  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"DM Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F151B; --panel:#161F28; --ink:#E9EEF3; --ink-2:#B1BDC9; --ink-3:#8A98A6;
+    --line:#2B3745; --line-2:#202B37;
+    --red:#FF6B60; --red-bg:#3D1916;
+    --sniper:#4AD0B8; --sniper-bg:#11302B;
+    --ragdoll:#F1B24A; --ragdoll-bg:#382A0F;
+    --both:#A6A9FF; --both-bg:#22244A;
+    --frame:#0A1016; --frame-2:#1C2A38; --frame-ink:#F4F7FA; --frame-dim:#93A4B4;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F151B; --panel:#161F28; --ink:#E9EEF3; --ink-2:#B1BDC9; --ink-3:#8A98A6;
+  --line:#2B3745; --line-2:#202B37;
+  --red:#FF6B60; --red-bg:#3D1916;
+  --sniper:#4AD0B8; --sniper-bg:#11302B;
+  --ragdoll:#F1B24A; --ragdoll-bg:#382A0F;
+  --both:#A6A9FF; --both-bg:#22244A;
+  --frame:#0A1016; --frame-2:#1C2A38; --frame-ink:#F4F7FA; --frame-dim:#93A4B4;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--body);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1040px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 64px;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:1.9rem;line-height:1.08;font-weight:800}
+h2{font-size:1.5rem;line-height:1.15;font-weight:700}
+h3{font-size:1.05rem;line-height:1.2;font-weight:700}
+p{margin:0}
+button{font:inherit}
+:where(button,summary,a,input):focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+.sec-head{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
+.sub{color:var(--ink-2);max-width:65ch}
+.fam-s{--fam:var(--sniper);--fam-bg:var(--sniper-bg)}
+.fam-r{--fam:var(--ragdoll);--fam-bg:var(--ragdoll-bg)}
+.fam-x{--fam:var(--both);--fam-bg:var(--both-bg)}
+
+/* source links */
+.cite{display:inline-block;font:500 .66rem/1 var(--mono);padding:3px 5px;margin-left:3px;border:1px solid var(--line);border-radius:4px;color:var(--ink-2);background:var(--panel);text-decoration:none;vertical-align:1px;white-space:nowrap}
+.cite:hover{border-color:var(--ink);color:var(--ink)}
+
+/* board */
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-block:10px;border-bottom:1px solid var(--line)}
+.segctl{display:flex;flex-wrap:wrap;gap:4px}
+.segctl button,.ghost{font:500 .88rem/1 var(--body);padding:9px 12px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.segctl button span{font:400 .75rem/1 var(--mono);color:var(--ink-3);margin-left:4px}
+.segctl button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.segctl button[aria-pressed="true"] span{color:inherit;opacity:.7}
+.tog{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;cursor:pointer}
+.tog input{width:18px;height:18px;margin:0;accent-color:var(--red)}
+.count{margin-left:auto;font:400 .78rem/1 var(--mono);color:var(--ink-3)}
+.famblock{margin-top:22px}
+.famblock > summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding:4px 0 8px}
+.famblock > summary svg{color:var(--fam);flex:none}
+.famblock > summary h2{font-size:1.05rem}
+.famblock > summary small{font:400 .75rem/1 var(--mono);color:var(--ink-3)}
+.famblock > summary > .chev{margin-top:-4px;margin-left:4px}
+.famblock[open] > summary > .chev{margin-top:4px}
+.gnote{color:var(--ink-2);font-size:.9rem;margin:0 0 10px}
+.group{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.idea{scroll-margin-top:calc(70px + env(safe-area-inset-top,0px))}
+.idea + .idea{border-top:1px solid var(--line-2)}
+.idea > summary{display:grid;grid-template-columns:auto minmax(0,1fr) 14px;gap:6px 14px;align-items:start;padding:14px 16px;cursor:pointer}
+.no{font:500 .8rem/1.7rem var(--mono);min-width:2.3rem;text-align:center;border-radius:4px;background:var(--fam-bg);color:var(--fam)}
+.main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.ttl{font:700 1.1rem/1.22 var(--display);letter-spacing:-.005em}
+.hook{color:var(--ink-2);font-size:.95rem;line-height:1.4}
+.chev{width:9px;height:9px;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:rotate(45deg);margin-top:6px;transition:transform .15s;flex:none}
+details[open] > summary > .chev{transform:rotate(225deg);margin-top:10px}
+.open{padding:6px 16px 22px calc(16px + 2.3rem + 14px);display:flex;flex-direction:column;gap:18px}
+.strip{display:grid;grid-template-columns:128px minmax(0,1fr) 128px;gap:20px;align-items:center}
+.fr{position:relative;aspect-ratio:9/16;max-width:100%;background:var(--frame);color:var(--frame-ink);border-radius:10px;padding:12px;display:flex;flex-direction:column;overflow:hidden}
+.fr svg{position:absolute;left:50%;top:27%;transform:translate(-50%,-50%);width:56px;height:56px;color:var(--frame-2)}
+.fl{position:relative;font:500 .64rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--frame-dim)}
+.fr p{position:relative;margin-top:auto;padding-bottom:12%;font:600 .86rem/1.3 var(--body)}
+.mid{min-width:0;display:flex;flex-direction:column;gap:18px}
+.story{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;counter-reset:b}
+.story li{counter-increment:b;display:grid;grid-template-columns:1.4rem minmax(0,1fr);gap:8px;line-height:1.4}
+.story li::before{content:counter(b);font:500 .75rem/1.4rem var(--mono);color:var(--ink-3)}
+.meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin:0}
+.meta dt{font:500 .66rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:8px}
+.meta dd{margin:0;font-size:.9rem;color:var(--ink-2);line-height:1.6}
+.stage{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.stage li{padding:4px 9px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;line-height:1.45;color:var(--ink)}
+.script{border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.script > summary{cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 14px;font:600 .92rem/1.2 var(--body)}
+.script > summary small{font:400 .75rem/1 var(--mono);color:var(--ink-3)}
+.script > summary > .chev{margin-left:auto;margin-top:-3px}
+.script[open] > summary > .chev{margin-top:5px}
+.rows{display:flex;flex-direction:column;padding:0 14px 4px}
+.row{display:grid;grid-template-columns:6.4rem minmax(0,1.1fr) minmax(0,1fr);gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+.row .tc{font:400 .76rem/1.5 var(--mono);color:var(--ink-3)}
+.row .v{font:600 1rem/1.4 var(--body)}
+.row .pic{font-size:.88rem;color:var(--ink-2);line-height:1.45}
+.copy{margin:4px 14px 14px}
+
+/* order, cast, background, sources */
+.order{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 6px;align-items:center}
+.order li{display:flex;align-items:center;gap:6px}
+.order li:not(:last-child)::after{content:"→";color:var(--ink-3);font-family:var(--mono)}
+.order button{display:inline-flex;align-items:baseline;gap:8px;padding:8px 11px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);font:500 .9rem/1.2 var(--body);cursor:pointer;text-align:left}
+.order button b{font:500 .78rem/1 var(--mono);color:var(--ink-3)}
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 28px;border-top:1px solid var(--line);padding-top:16px}
+.cast b{display:block;font:800 1.5rem/1.1 var(--display)}
+.cast span{display:block;font:500 .72rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin:6px 0}
+.cast p{color:var(--ink-2);font-size:.95rem}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px;align-items:start}
+.two + .two{margin-top:28px}
+.fold{border-top:1px solid var(--line)}
+.fold > summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 2px;font:700 1.05rem/1.2 var(--display)}
+.fold > summary > .chev{margin-top:-3px}
+.fold[open] > summary > .chev{margin-top:5px}
+.plain{margin:0 0 16px;padding-left:1.1rem;color:var(--ink-2);display:flex;flex-direction:column;gap:8px;font-size:.95rem;line-height:1.6}
+.col h3{margin-bottom:12px}
+.note{color:var(--ink-2);font-size:.86rem;margin-top:12px}
+.checks{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.checks label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-size:.95rem;cursor:pointer;color:var(--ink-2)}
+.checks input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--sniper)}
+.srcs{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.srcs li{break-inside:avoid;display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.9rem;line-height:1.4;scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
+.sn{font:500 .72rem/1.7 var(--mono);color:var(--ink-3)}
+.sb{min-width:0;overflow-wrap:anywhere}
+.sb a{color:var(--ink);text-underline-offset:3px}
+.what{display:block;color:var(--ink-2);font-size:.84rem}
+.chs{margin-top:6px}
+.chs > summary{cursor:pointer;font:500 .78rem/1.4 var(--mono);color:var(--ink-2);text-decoration:underline;text-underline-offset:3px}
+.chs p{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px;font:400 .76rem/1.4 var(--mono)}
+footer{border-top:1px solid var(--line);padding-top:20px;color:var(--ink-2);font-size:.9rem;max-width:70ch}
+footer a{color:var(--ink);text-underline-offset:3px}
+
+@media (max-width:820px){
+  .two,.cast{grid-template-columns:minmax(0,1fr)}
+  .srcs{columns:1}
+}
+@media (max-width:700px){
+  .wrap{gap:44px;padding-block:24px 48px}
+  .count{margin-left:0}
+  .idea{scroll-margin-top:calc(116px + env(safe-area-inset-top,0px))}
+  .open{padding:4px 16px 20px}
+  .strip{grid-template-columns:minmax(0,1fr);gap:14px}
+  .fr{aspect-ratio:auto;padding:12px 14px;gap:8px}
+  .fr svg{display:none}
+  .fr p{margin-top:0;padding-bottom:0}
+  .meta{grid-template-columns:minmax(0,1fr)}
+  .row{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div class="wrap">
+
+<section aria-labelledby="h-ideas">
+  <div class="sec-head">
+    <h1 id="h-ideas">The ideas</h1>
+    <p class="sub">Open one for its first frame, three beats, last frame and what to stage. Each small number links to where that figure was read.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter ideas">
+    <div class="segctl" id="famctl">
+      <button type="button" data-fam="all" aria-pressed="true">All<span>30</span></button>
+      <button type="button" data-fam="s" aria-pressed="false">Sniper<span>12</span></button>
+      <button type="button" data-fam="r" aria-pressed="false">Ragdoll<span>12</span></button>
+      <button type="button" data-fam="x" aria-pressed="false">Both<span>6</span></button>
+    </div>
+    <label class="tog" for="f-new"><input type="checkbox" id="f-new">New ideas only</label>
+    <button type="button" class="ghost" id="x-all">Open all</button>
+    <span class="count" id="count" aria-live="polite">30 of 30</span>
+  </div>
+  <div id="list"></div>
+</section>
+
+<section aria-labelledby="h-cast">
+  <div class="sec-head">
+    <h2 id="h-cast">Three new stars to try</h2>
+    <p class="sub">A proposal. New games start cold on the channel, and these names sit in the same family as Verity, Falsity and Lovity.</p>
+  </div>
+  <div class="cast">
+    <div><b>Gravity</b><span>The Ragdoll Lab test dummy</span><p>Always falls, always gets up, and keeps notes on you.</p></div>
+    <div><b>Clarity</b><span>The deer with a scope</span><p>Already looking at you when you zoom in.</p></div>
+    <div><b>Agility</b><span>The chicken nobody can hit</span><p>Dodges everything, then loses to an accident.</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="h-src">
+  <div class="sec-head">
+    <h2 id="h-src">Sources</h2>
+    <p class="sub">Every figure was read on 1 Dec 2026. View counts come from each video's own page. Where a line says "our own count", the figure was worked out from the pages listed.</p>
+  </div>
+  <ol class="srcs" id="srcs"></ol>
+</section>
+
+<footer>
+  The longer written report is the PDF "All Out video ideas report". It holds the same 30 ideas, with the format study and method. Game, gun and zone names in the scripts are placeholders.
+</footer>
+
+</div>
+
+<script>
+(function(){
+"use strict";
+var FAM={s:"Snipe For Animals",r:"Ragdoll Lab",x:"Both at once"};
+var GNOTE={
+ x:"Not a priority. Left as they were."
+};
+var FRESH=[19];
+var GLYPH={
+ s:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6" fill="none"/></svg>',
+ r:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12V3a9 9 0 0 1 9 9z" fill="currentColor"/><path d="M12 12v9a9 9 0 0 1-9-9z" fill="currentColor"/></svg>',
+ x:'<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12V5a7 7 0 0 1 7 7z" fill="currentColor"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+};
+
+/* Sources. k = key used in the text, l = label, w = what was read there, u = where it was retrieved.
+   Only sources that are cited somewhere on the page are listed and numbered. */
+var YT="https://www.youtube.com/watch?v=", YS="https://www.youtube.com/shorts/";
+var ALLSRC=[
+{k:"ch",l:`All Out on YouTube, Shorts tab`,w:`View counts of the 90 story Shorts posted 3 Sep to 30 Nov 2026. Medians are our own count.`,u:"https://www.youtube.com/@playallout/shorts"},
+{k:"tabs",l:`Shorts tabs of 63 gaming channels on YouTube`,w:`8,685 titles, each compared with its own channel's median. Break-out rates are our own count.`},
+{k:"fmt",l:`All Out on YouTube, 21 Shorts read frame by frame`,w:`Timings, word counts and shot counts are our own measurements.`,u:"https://www.youtube.com/@playallout/shorts"},
+{k:"v-falsity",l:`All Out: "I found FALSITY in Fishermon"`,w:`View count`,u:YT+"POqBru8Dj2c"},
+{k:"v-night",l:`All Out: "What happens during the Night in Steal an Egg"`,w:`View count`,u:YT+"vtgEbhqXw7s"},
+{k:"v-morning",l:`All Out: "What happens if Morning never comes in Steal an Egg"`,w:`View count`,u:YT+"YxQMyvBRoAk"},
+{k:"v-egg",l:`All Out: "I became the EGG in Steal an Egg"`,w:`View count`,u:YT+"Az80s9ZQ2Q4"},
+{k:"v-rarest",l:`All Out: "I found a player with the Rarest Fish"`,w:`View count`,u:YT+"_Ei8N-VUvPY"},
+{k:"v-whokilled",l:`All Out: "Who Killed Verity???"`,w:`View count`,u:YT+"7HIkRDPo85s"},
+{k:"v-everyfish",l:`All Out: "VERITY vs Every Fish in Fishermon"`,w:`View count`,u:YT+"TDisFqI3vJg"},
+{k:"v-hospital",l:`All Out: "Why is the Animal Hospital in Steal an Egg"`,w:`View count`,u:YT+"FOm-6_jvt2Q"},
+{k:"v-harlow",l:`All Out: "I caught Dr. Harlow in Fishermon"`,w:`View count`,u:YT+"2Wjx5PjSDJI"},
+{k:"v-bigegg",l:`All Out: "I found the Biggest Egg in Steal an Egg"`,w:`View count`,u:YT+"X7H_36dIgeY"},
+{k:"v-divine",l:`All Out: "Nobody knows about this Divine in Fishermon"`,w:`View count`,u:YT+"DKZ6wwUebPo"},
+{k:"v-secretlevel",l:`All Out: "I found a SECRET LEVEL in Steal an Egg"`,w:`View count`,u:YT+"XBaCiyQ2MoQ"},
+{k:"v-secretboss",l:`All Out: "There are 2 SECRET Boss Fights in Fishermon"`,w:`View count`,u:YT+"7MMr0FrKj7Y"},
+{k:"v-boat",l:`All Out: "Using a Boat in Don't Splash"`,w:`View count`,u:YT+"glQose8v9v0"},
+{k:"v-sponge",l:`All Out: "Why is Spongebob in Don't Splash"`,w:`View count`,u:YT+"GtsVI_RjRIc"},
+{k:"v-invisible",l:`All Out: "I accidentally became INVISIBLE in Steal an Egg"`,w:`View count`,u:YT+"Zn9BgF81pG4"},
+{k:"v-blue",l:`All Out: "Why is this Verity Blue?"`,w:`View count`,u:YT+"cm5tmLDLg2M"},
+{k:"v-fat",l:`All Out: "Why is this VERITY so Fat ?"`,w:`View count`,u:YT+"5qokiy1vfpA"},
+{k:"v-throw",l:`All Out: "I can throw players in Don't Splash"`,w:`View count; posted 24 Nov 2026`,u:YT+"jWFxF9kFO8s"},
+{k:"v-hill",l:`All Out: "I found Super Speed in +1 Hill Climb"`,w:`View count; posted 24 Nov 2026`,u:YT+"hAqHBQjfQno"},
+{k:"x-deerteam",l:`Googly: "POV: You join the Deer's Team"`,w:`View count`,u:YS+"FfoKSXmFe4g"},
+{k:"x-deerjoined",l:`Googly: "I joined the DEER'S TEAM"`,w:`View count`,u:YS+"ZxtrdE-8Qak"},
+{k:"x-becomedeer",l:`Cheesymembey: "If you could become the deer"`,w:`View count`,u:YS+"MdvrnGWcQqs"},
+{k:"x-babycow",l:`DailyRoblox: "Never laugh at the baby cow"`,w:`View count`,u:YS+"FTHcbyRF5rA"},
+{k:"x-bambi",l:`ProdBySu: "bambi not scared at all"`,w:`View count`,u:YS+"ydNKejv4Yd4"},
+{k:"x-regret",l:`Sooba: "I REGRETTED Fighting This RAGDOLL NPC in Roblox"`,w:`View count`,u:YS+"DiKlgAETOIM"},
+{k:"x-sooba",l:`Sooba on YouTube, Shorts tab`,w:`Channel median behind the "62 times" figure. Our own count.`,u:"https://www.youtube.com/@TheSooba/shorts"},
+{k:"x-mico",l:`MicoSoup: Snipe For Animals playthrough`,w:`The game's odder "animals" and the gun seller's smile, on camera`,u:YT+"kicP2V-zU-A"},
+{k:"x-gravy",l:`GravyKoalaMan: Snipe For Animals playthrough`,w:`A Legendary paying less than an Epic, on camera`,u:YT+"hqyMAoZi7c0"},
+{k:"x-syringe",l:`Roblox games API, Bloody Ragdoll Physics`,w:`The game's own description`,u:"https://games.roblox.com/v1/games?universeIds=10773926254"},
+{k:"b-rre",l:`Roblox badges API, Realistic Ragdoll Engine`,w:`Times the fan-launch badge has been awarded`,u:"https://badges.roblox.com/v1/universes/10770593871/badges?limit=100&sortOrder=Asc"},
+{k:"b-brp",l:`Roblox badges API, Bloody Ragdoll Physics`,w:`Times the cannon and trampoline badges have been awarded`,u:"https://badges.roblox.com/v1/universes/10773926254/badges?limit=100&sortOrder=Asc"},
+{k:"s-tc",l:`TechCrunch: how YouTube counts Shorts views`,w:`Each start or replay of a Short counts as a view, from 31 Mar 2025`,u:"https://techcrunch.com/2025/03/26/youtube-is-changing-how-youtube-shorts-views-are-counted"},
+{k:"x-skeleton",l:`DailyRoblox: "His skeleton did a better backflip"`,w:`View count, six days after upload`,u:YS+"iAttYMzj2m0"},
+{k:"b-rr",l:`Roblox badges API, Ragdoll Research`,w:`Times the secret-door badge has been awarded`,u:"https://badges.roblox.com/v1/universes/10773425091/badges?limit=100&sortOrder=Asc"},
+{k:"r-traps",l:`Roblox games API, Realistic Ragdoll Traps`,w:`The game's own list of machines and lab controls`,u:"https://games.roblox.com/v1/games?universeIds=10776162764"},
+{k:"r-pgg",l:`Pro Game Guides: Hyper Realistic Ragdoll beginner's guide`,w:`The revive key and the list of events, including a giant dummy`,u:"https://progameguides.com/roblox/complete-hyper-realistic-ragdoll-beginners-guide-roblox/"},
+{k:"r-sfa",l:`Roblox games API, Snipe For Animals`,w:`Players, visits and creation date`,u:"https://games.roblox.com/v1/games?universeIds=10776692342"},
+{k:"r-charts",l:`Roblox charts API (US, computer)`,w:`Chart positions`,u:"https://apis.roblox.com/explore-api/v1/get-sorts?sessionId=3f1c2a10-7b6e-4c55-9d8e-2a1b0c9d8e7f&device=computer&country=us"},
+{k:"r-guide",l:`allthings.how: Snipe For Animals starter guide`,w:`How one catch plays`,u:"https://allthings.how/snipe-for-animals-starter-guide-savanna-to-desert"},
+{k:"r-events",l:`Roblox virtual events API, Snipe For Animals`,w:`Date and time of the next update event`,u:"https://apis.roblox.com/virtual-events/v1/universes/10776692342/virtual-events?limit=25"},
+{k:"r-search",l:`Roblox search API, "ragdoll" queries`,w:`Game list behind the 225 games and their players. Our own count.`,u:"https://apis.roblox.com/search-api/omni-search?searchQuery=ragdoll&sessionId=7b0f1f8e-2c1a-4b7e-9a51-1f2e3d4c5b6a&pageType=all"},
+{k:"r-hrr",l:`Roblox games API, Hyper Realistic Ragdoll`,w:`Players and the game's feature list`,u:"https://games.roblox.com/v1/games?universeIds=10773618503"},
+{k:"r-rotrends",l:`Rotrends: Hyper Realistic Ragdoll`,w:`All-time peak players`,u:"https://www.rotrends.com/game/10773618503"},
+{k:"r-wiki",l:`Hyper Realistic Ragdoll fan wiki`,w:`Report that the game was removed around 15 Nov 2026`,u:"https://hyper-realistic-ragdoll.wiki/updates-and-availability/hyper-realistic-ragdoll-roblox-banned"},
+{k:"r-aprasi",l:`Aprasi: Ragdoll Soccer takedown explained`,w:`Report that the game went offline around 29 Nov 2026`,u:"https://www.aprasi.com/blogs/trending-topics/ragdoll-soccer-roblox-takedown-explained"},
+{k:"r-kym",l:`Know Your Meme: what is Verity`,w:`Where the character comes from`,u:"https://trending.knowyourmeme.com/editorials/guides/what-is-verity-the-viral-minecraft-horror-arg-web-series-and-its-me-its-verity-memes-explained"},
+{k:"a-games",l:`All Out public games list`,w:`Dates the two ragdoll games went public`,u:"https://api.allout.game/games"}
+];
+var CHANNELS="NazaretoYT DailyRobloxGG StinsBlox realrebana RobloxForce.official StumbleCrafts lionandoman RiceBricks SpideyMill69 TheSooba THE_BRAD_GAMING MemeRoblox_real Rooster_Gaming LIONGambit2312 NeverFoldGG TheBanana2005 JacksonPlays7 KirbyVentz Escond3 Eagly_plays TrippiTroppaOki ItsPinky0 Googly FerosKun Zyxer02 mcbossyt Deadeyedavid LadyLegendXO SpidyMini05 im.thegodric AnjalBre JustSoAverage MaePlayz Not_Rolf BloxChaos-r5b pirozhokrbxx YourRobloxNoob EyseYouu ToonzBlox EazyEthan nnarow cashblox TamiaTomato GammaBlox AnhPower lilyxnoob JerToonix KityKarol imaleeRBX Fidget-r4t Almazini_ru pearlie-fish Zenxtmiui frezanim CorlBlox Cheesymembey iscozyblox tomaRoblox Beam-p8x bangerdope JennyRoblox69 kazeblox2 Bluxer_Blox".split(" ");
+
+var IDEAS=[
+{n:1,f:"s",e:2,
+ t:`Why do the Animals have Guns in Snipe For Animals`,
+ h:`The deer is already aiming back. Then the game's reveal happens to you.`,
+ f0:`A deer in my scope, rifle up, looking down the lens`,
+ b:[`Normally: one shot, and the animal lives in your pen.`,`This deer aims first. The game warns TOO CLOSE.`,`I hide behind my cow, then my fence. He buys a bigger gun.`],
+ l:`I hatch in the deer's pen. Rarity: Common.`,
+ s:[`Deer with a rifle and aim pose`,`TOO CLOSE banner`,`Reveal card with the player on it`],
+ w:`"Why" is the channel's best title shape (394K median){ch}. Deer role-reversals hit 18.9M{x-deerteam} and 8.8M{x-deerjoined} elsewhere.`,
+ sc:{len:`22 s`,words:72,rows:[
+  [`0.0 to 2.5 s`,`Why do the animals have guns in Snipe For Animals?`,`The round scope view. A deer holds a rifle and looks straight down the lens. Punch-in. Game card at 2 s.`],
+  [`2.5 to 7 s`,`See, normally you pick an animal, take one shot, and it lives in your pen making money.`,`One shot per noun: crosshair on a chick, topple, dice, egg, reveal card, the pen with +$6/s.`],
+  [`7 to 11.5 s`,`But this deer was already aiming at me. And my screen said too close.`,`The deer lifts its own scope. A red crosshair sits on the player's plot. Banner: TOO CLOSE. Red arrow on the rifle.`],
+  [`11.5 to 17.5 s`,`So I hid behind my cow. He hit the cow. I hid behind my fence. He bought a bigger gun.`,`The cow topples into an egg. The player ducks behind the fence. The deer at the gun shop, NEW GUN UNLOCKED over its head.`],
+  [`17.5 to 21.5 s`,`One shot later, I actually hatched in his pen. Rarity: Common.`,`The player topples. Dice roll. The egg grows one size and stops. Card: COMMON PLAYER, +$1/s. The red blob in the deer's pen.`]
+ ]}},
+{n:2,f:"s",e:2,
+ t:`I became the Animal in Snipe For Animals`,
+ h:`I walk the parade as a Common deer while every plot aims at me.`,
+ f0:`Me as a deer, a red crosshair on my back`,
+ b:[`Scopes glint from every plot.`,`I hide behind a cow, then behind something rarer.`,`A beginner with the starter pistol lines me up.`],
+ l:`I'm in his pen, outranked by a Gold Chick.`,
+ s:[`Playable animal on the lane`,`Scope glints`,`Second account`],
+ w:`I became the EGG got 670K here{v-egg}. "If you could become the deer" got 52.5M elsewhere{x-becomedeer}.`},
+{n:3,f:"s",e:3,
+ t:`I found Snipe For Humans in Snipe For Animals`,
+ h:`Past the last zone, the animals run the same game on us.`,
+ f0:`A chicken at a firing line, scoped rifle on a stand`,
+ b:[`A player's pen is empty. He says: follow me.`,`Past the last zone, through the fog, is a mirror lane.`,`Players walk the parade with rarity labels.`],
+ l:`My own name walks past, marked Common. A chicken takes aim.`,
+ s:[`Mirrored map section`,`Animals in shooter pose`,`Labelled player figures`],
+ w:`The follow-me-to-a-secret journey drove the 3.3M hit{v-falsity} and a 623K repeat{v-rarest}.`},
+{n:4,f:"s",e:2,
+ t:`Who is selling Guns to the Animals in Snipe For Animals`,
+ h:`The gun seller smiles too much. After closing, I find out why.`,
+ f0:`The gun shop's back door, a queue of animals outside`,
+ b:[`The seller is always far too happy.`,`After closing, I follow him round the back.`,`A chicken walks out with a bigger gun than mine.`],
+ l:`He spots me and waves. NEW CUSTOMER UNLOCKED appears over the chick in my pen.`,
+ s:[`Back door and queue`,`Animals carrying guns`,`Popup over a pen animal`],
+ w:`A "Who" mystery has worked here: Who Killed Verity??? got 287K{v-whokilled}. Players already joke about the seller's smile{x-mico}. It follows on from idea 1.`},
+{n:5,f:"s",e:3,
+ t:`Never Snipe the Baby Chick in Snipe For Animals`,
+ h:`Everyone's first catch is the tiny chick. Nobody mentions its mum.`,
+ f0:`One enormous blinking eye filling the scope`,
+ b:[`I take the easy chick. One in thirty.`,`The ground shakes. The hills stand up.`,`My scope goes dark. Something is looking back through it.`],
+ l:`A colossal hen carries my whole plot to her nest. +$6/s.`,
+ s:[`Giant hen`,`Camera shake`,`Eye-in-the-scope shot`],
+ w:`"Never laugh at the baby cow" got 10.5M{x-babycow}. "Never" titles break out 12.7% against 8.6% for all Shorts{tabs}.`,
+ sc:{len:`19 s`,words:62,rows:[
+  [`0.0 to 2.5 s`,`Never snipe the baby chick in Snipe For Animals.`,`The scope view is one enormous blinking eye. Cut to the tiny chick in the crosshair. Game card.`],
+  [`2.5 to 7 s`,`See, everyone's first catch is the same little chick. One in thirty. Easy money.`,`The chick with its label. Topple, egg, the Gold Chick card, the pen.`],
+  [`7 to 10 s`,`But nobody told me it had a mum.`,`The chick in the pen cheeps. Camera shake. Coins rattle.`],
+  [`10 to 16 s`,`First the ground shook. Then the hills stood up. Then my scope went dark, because something was looking back through it.`,`The shaking plot. The hill line rising into a hen's back. The scope going black, then the eye from frame 0.`],
+  [`16 to 19 s`,`So now my whole plot actually lives in her nest.`,`A colossal hen lifts the plot. It sits in a nest among giant eggs, +$6/s floating over it.`]
+ ]}},
+{n:6,f:"s",e:2,
+ t:`What happens if you Miss 100 times in Snipe For Animals`,
+ h:`The more I miss, the less the animals respect me.`,
+ f0:`Animals in deck chairs holding up score cards`,
+ b:[`Miss 10: they look over.`,`Miss 50: deck chairs and score cards.`,`Miss 99: a chicken walks up my lane and takes the rifle.`],
+ l:`The chicken hits a Divine first try and keeps it.`,
+ s:[`Miss counter`,`Deck chairs and score cards`,`Chicken holding the gun`],
+ w:`Rule-break stories are a house hit (1.6M){v-night}. "What happens if" breaks out 22% in a small sample{tabs}.`},
+{n:7,f:"s",e:2,
+ t:`Every Gun vs the Chicken nobody can Hit`,
+ h:`Three guns, one chicken, zero hits.`,
+ f0:`A chicken mid-limbo under a slow-motion round`,
+ b:[`Pistol: it sidesteps.`,`Shotgun: it limbos under.`,`Top rifle: it catches the round and bows.`],
+ l:`A cow bumps into it by accident. The cow gets the credit.`,
+ s:[`Three slow-motion dodges`,`Rival avatar`],
+ w:`VERITY vs Every Fish got 616K{v-everyfish}. Elsewhere, 17.1% of "X vs Y" titles break out, the best of any large group{tabs}.`},
+{n:8,f:"s",e:3,
+ t:`Why is the Animal Hospital in Snipe For Animals`,
+ h:`Dr. Harlow keeps patching up everything I hit, with upgrades.`,
+ f0:`A hospital tent beside my lane, a goose on a stretcher`,
+ b:[`Every animal I topple is stretchered in and sent back.`,`The same goose returns with a helmet.`,`Then armour. Then a tank.`],
+ l:`Dr. Harlow hands me the bill. My cash drains to zero.`,
+ s:[`Hospital tent`,`Stretcher carry`,`Goose in three armour tiers`],
+ w:`Why is the Animal Hospital in Steal an Egg got 400K{v-hospital}. I caught Dr. Harlow got 580K{v-harlow}.`},
+{n:9,f:"s",e:2,
+ t:`Why do the Animals WANT to get Sniped in Snipe For Animals`,
+ h:`Every animal I aim at starts posing. They're competing to be picked.`,
+ f0:`Animals in my scope holding PICK ME signs`,
+ b:[`A caught animal lives in a pen and gets paid.`,`So the whole parade poses when I aim.`,`A gorilla flexes. A goose shoves to the front.`],
+ l:`My pen is a spa with a waiting list.`,
+ s:[`PICK ME signs and poses`,`Pen dressed as a spa`,`Queue outside the pen`],
+ w:`"Why" is the channel's best title shape (394K median){ch}. A real deer walking up to a hunter got 17.1M{x-bambi}.`},
+{n:10,f:"s",e:2,
+ t:`This Cow is lying about its Rarity in Snipe For Animals`,
+ h:`Its label says Common. There's a dragon tail sticking out.`,
+ f0:`A cow with a zip down its back and a dragon tail showing`,
+ b:[`Every animal wears a rarity label.`,`This cow's label says "Common (honest)".`,`I shoot it anyway. The reveal card says 1 in 10,000,000.`],
+ l:`Beside it, the "Divine" dragon unzips. It's a cow.`,
+ s:[`Cow costume on a dragon`,`Dragon costume on a cow`,`Custom labels`],
+ w:`Rarity claims are a steady title shape here (299K median){ch}. In the real game the label already misleads: a Legendary can pay less than an Epic{x-gravy}.`},
+{n:11,f:"s",e:2,
+ t:`I Zoomed too Far in Snipe For Animals`,
+ h:`I bought the biggest scope in the shop and kept zooming.`,
+ f0:`Through the scope: the back of a sniper's head, far away`,
+ b:[`Past the savanna. Past the ocean. Past the last zone.`,`There's a sniper out there, aiming the other way.`,`It's me. I take the shot anyway.`],
+ l:`The egg hatches. It's me, and I'm worth $1 a second.`,
+ s:[`Zoom-through of every zone`,`Back-of-the-player shot`,`Reveal card with the player on it`],
+ w:`"I went too far" has worked here: I accidentally became INVISIBLE in Steal an Egg got 848K{v-invisible}. It reuses the reveal card built for idea 1.`},
+{n:12,f:"s",e:2,
+ t:`What is inside the Biggest Egg in Snipe For Animals`,
+ h:`My egg won't stop growing. The whole server comes to watch.`,
+ f0:`An egg taller than every plot, casting a shadow`,
+ b:[`Big. Large. Huge. Past Colossal.`,`It pushes me off my plot, then covers the neighbours.`,`The server gathers to watch it crack.`],
+ l:`A normal-size chick. 1 in 30.`,
+ s:[`Egg scaled to the map`,`Crowd of players`,`Tiny chick card`],
+ w:`I found the Biggest Egg in Steal an Egg got 304K{v-bigegg}. The egg reveal is the game's best moment.`},
+
+{n:13,f:"r",e:2,
+ t:`Why did this Dummy put ME in the Cannon in Ragdoll Lab`,
+ h:`After 100 launches, the dummy runs the test on me.`,
+ f0:`Me stuffed in the cannon, the dummy on the lever`,
+ b:[`Normally I launch him: cannon, fan, drop tower.`,`On launch 101 he gets up before I press anything.`,`He loads me in and checks the wind.`],
+ l:`He reads my X-ray, hits revive, and writes "Test 2".`,
+ s:[`Dummy carry and lever animations`,`X-ray of the player`,`Clipboard`],
+ w:`"I REGRETTED Fighting This RAGDOLL NPC" got 218K{x-regret}, 62 times that channel's median{x-sooba}.`,
+ sc:{len:`21 s`,words:69,rows:[
+  [`0.0 to 2.5 s`,`Why did this dummy put me in the cannon in Ragdoll Lab?`,`The red blob is stuffed in a cannon. A dummy holds the lever and a clipboard. Red arrow on the dummy. Game card.`],
+  [`2.5 to 7.5 s`,`See, normally I launch him. Cannon, fan, drop tower. Then I check the X-ray and press revive.`,`One shot each: out of the cannon, off the fan, down the tower, the X-ray flash, the revive button.`],
+  [`7.5 to 11.5 s`,`But after one hundred launches, he got up before I pressed anything.`,`The knockout counter at 100. The dummy sits up alone, dusts himself off, and looks at the camera.`],
+  [`11.5 to 16.5 s`,`So he picked me up, loaded me in, checked the wind, and pulled the lever.`,`Carry. Load. A raised finger testing the wind, as the one longer take. Lever. The blob flies across the lab.`],
+  [`16.5 to 21 s`,`Then he actually read my X-ray, pressed revive, and wrote down test two.`,`The player's X-ray: a blob with one small bone. Revive. Clipboard close-up: TEST 2 OF 100.`]
+ ]}},
+{n:14,f:"r",e:1,
+ t:`The Dummies move when I look away in Ragdoll Lab`,
+ h:`Every time I check the X-ray screen, they're a little closer.`,
+ f0:`A row of dummies frozen mid-step, far too close to the camera`,
+ b:[`I check the X-ray screen. They're on the rack.`,`I check again. They're off the rack.`,`I check again. They're right behind my chair.`],
+ l:`I spin round. One of them is holding the cannon lever.`,
+ s:[`Three dummy positions`,`Frozen mid-step poses`,`X-ray screen`],
+ w:`Things that act differently when you are not watching drove the channel's 1.6M night video{v-night}.`},
+{n:15,f:"r",e:2,
+ t:`Why does this Dummy look like ME in Ragdoll Lab`,
+ h:`A new dummy turned up on the rack wearing my hat.`,
+ f0:`A dummy on the rack with my hat on, a red arrow on it`,
+ b:[`Day one: he has my hat.`,`Day two: my jacket and my walk.`,`Day three: he's at the controls, and I'm on the rack.`],
+ l:`A player walks in and picks me.`,
+ s:[`Dummy in the player's outfit`,`Player on the rack`,`Second account`],
+ w:`"Why" titles have the channel's best median (394K){ch}. Swapping places with the target has worked here: I became the EGG got 670K{v-egg}.`},
+{n:16,f:"r",e:1,
+ t:`I found the Dummy's Diary in Ragdoll Lab`,
+ h:`It was behind the cannon. He's been rating everything I do to him.`,
+ f0:`A small notebook on the lab floor, a red arrow on it`,
+ b:[`Page one: "Cannon. 2 out of 10."`,`Page two: "Fan. Would go again."`,`Page three is a drawing of me, circled.`],
+ l:`I look up. He's behind me, holding the pen.`,
+ s:[`Notebook with three pages`,`Dummy standing pose`],
+ w:`"I found" is the shape of the channel's biggest hit (3.3M){v-falsity}. The payoff is one look over the shoulder.`},
+{n:17,f:"r",e:1,
+ t:`Never press Revive Twice in Ragdoll Lab`,
+ h:`One press brings him back. Two presses bring back two of him.`,
+ f0:`Two identical dummies looking at each other, then at me`,
+ b:[`One press: he's back.`,`I press again by mistake. Now there are two.`,`I panic and keep pressing.`],
+ l:`A lab full of the same dummy. They all turn to look at me.`,
+ s:[`Duplicate on revive`,`Crowd turning to camera`],
+ w:`"Never" titles break out 12.7% against 8.6% for all Shorts{tabs}. Revive is a single button in the Roblox hits{r-pgg}.`},
+{n:18,f:"r",e:1,
+ t:`Nobody knows what the Pink Syringe does in Ragdoll Lab`,
+ h:`Every syringe has a label. The pink one says "???".`,
+ f0:`A syringe rack, a red arrow on the pink one`,
+ b:[`Dummy one: nothing.`,`Dummy two: nothing.`,`Dummy three: a hiccup.`],
+ l:`The fourth dummy is fine. I'm pink, floppy and very polite.`,
+ s:[`Syringe rack`,`Pink player variant`],
+ w:`Nobody knows about this Divine got 403K{v-divine}. A Roblox hit lists 14 syringes, one of them "a pink one nobody understands"{x-syringe}.`},
+{n:19,f:"r",e:2,
+ t:`Why is there a Ragdoll Lab Dummy in Fishermon`,
+ h:`I hooked a crash-test dummy in Fishermon and followed him home. An ad for Ragdoll Lab.`,
+ f0:`A Fishermon catch card showing a crash-test dummy`,
+ b:[`He climbs out and walks through a door in the cliff.`,`Inside is Ragdoll Lab: the fan, the trampoline, the cannon.`,`I launch him, check the X-ray and press revive.`],
+ l:`The cannon is aimed at the lake. I fire him back into Fishermon, where the video began.`,
+ s:[`Dummy as a Fishermon catch`,`Door from Fishermon into the lab`,`Fan, trampoline, cannon, X-ray and revive`,`Ragdoll Lab game card`],
+ w:`Built as an ad: the lab is on screen by second 7, its name is said twice, and the ending runs back into the opening. It shows the three toys players use most in the Roblox hits: the fan (7.5M uses){b-rre}, the trampoline (5.6M){b-brp} and the cannon (5.3M){b-brp}. It starts in Fishermon, the channel's best game by median (276K){ch}.`,
+ sc:{len:`22 s`,words:72,rows:[
+  [`0.0 to 2.5 s`,`Why is there a Ragdoll Lab dummy in Fishermon?`,`A Fishermon catch card showing a crash-test dummy. Red arrow on him. Fishermon game card at 2 s.`],
+  [`2.5 to 6.5 s`,`See, I hooked something heavy, and it climbed out and walked off.`,`The rod bends. The dummy climbs onto the dock, dusts himself off and walks inland.`],
+  [`6.5 to 10 s`,`So I followed him through a door in the cliff, into Ragdoll Lab.`,`A door in the cliff. Inside, the lab. The Ragdoll Lab game card, held a little longer than usual.`],
+  [`10 to 17 s`,`Turns out this is where they test them. The fan. The trampoline. The cannon. Then you check the X-ray and press revive.`,`One shot per toy with the same dummy: blown off the fan, bounced on the trampoline, fired from the cannon. X-ray flash. Revive, and he pops up with a thumbs up.`],
+  [`17 to 21.5 s`,`And the cannon is actually aimed at the lake. So that is how he got into Fishermon.`,`The cannon pointing out of the window. I pull the lever, he flies, splash. Cut to the opening catch card, so the Short loops.`]
+ ]}},
+{n:20,f:"r",e:1,
+ t:`Why is this Dummy Smiling in Ragdoll Lab`,
+ h:`Every dummy has a blank face. One has a smile, and it's getting wider.`,
+ f0:`A row of blank-faced dummies, one with a drawn-on smile`,
+ b:[`After the fan, his smile is a bit wider.`,`After the cannon, wider still.`,`Then I notice he's holding a marker pen.`],
+ l:`I catch my reflection in the X-ray screen. The smile is on me.`,
+ s:[`Three smile sizes`,`Marker pen`,`Reflection shot with the drawn smile`],
+ w:`One odd character among identical ones is a house shape: Why is this Verity Blue? got 303K{v-blue} and Why is this VERITY so Fat? got 322K{v-fat}.`},
+{n:21,f:"r",e:2,
+ t:`What happens if you Feed a Dummy in Ragdoll Lab`,
+ h:`The sign says DO NOT FEED THE DUMMIES. I had one biscuit.`,
+ f0:`A warning sign, and a dummy staring at a biscuit`,
+ b:[`One biscuit: he's a head taller.`,`Two: he doesn't fit under the press.`,`Three: his head goes through the roof.`],
+ l:`He picks up the whole lab and shakes it like a snow globe, with me inside.`,
+ s:[`Warning sign`,`Three dummy sizes`,`Lab-in-hand shot`],
+ w:`"What happens if" titles break out 22% in a small sample{tabs}. A giant dummy is a standard event in the Roblox hits{r-pgg}.`},
+{n:22,f:"r",e:1,
+ t:`I launched a Dummy too high in Ragdoll Lab`,
+ h:`Full power on the cannon. He goes through the roof and doesn't come down.`,
+ f0:`A dummy-shaped hole in the lab roof, a tiny dot in the sky`,
+ b:[`I turn the cannon up to full power.`,`He goes through the roof and keeps going.`,`A minute later, a UFO lowers him gently back in.`],
+ l:`He points at me. The beam takes me instead.`,
+ s:[`Hole in the roof`,`UFO and beam`,`Player lifted by the beam`],
+ w:`In one Roblox ragdoll hit, a dummy has been fired from the cannon 5.3M times{b-brp}. The biggest game in the genre already has a UFO{r-hrr}.`},
+{n:23,f:"r",e:2,
+ t:`What happens during the Night in Ragdoll Lab`,
+ h:`The lab closes every few minutes. One night my door doesn't lock.`,
+ f0:`The lab in blue night light, a dummy tiptoeing with a mug`,
+ b:[`The lab closes and every machine switches off.`,`One dummy is icing his knee.`,`Two are swapping X-rays like trading cards.`],
+ l:`The last one fires a toy version of me out of the cannon.`,
+ s:[`Night tint`,`Closing countdown`,`Three dummy idles`,`Toy player`],
+ w:`What happens during the Night in Steal an Egg got 1.6M{v-night} with the same four beats.`,
+ sc:{len:`20 s`,words:65,rows:[
+  [`0.0 to 2.5 s`,`What happens during the night in Ragdoll Lab?`,`The lab in a blue night tint. A dummy tiptoes past holding a mug. Game card.`],
+  [`2.5 to 7.5 s`,`See, every few minutes the lab closes, the lights go out, and every machine switches off.`,`The in-game countdown with a red arrow. Shutters drop. The cannon powers down.`],
+  [`7.5 to 11 s`,`But one night my door never locked, so I walked back in.`,`The open door. The red blob creeping in.`],
+  [`11 to 20 s`,`One dummy was icing his knee. Two were swapping X-rays like trading cards. And the last one was actually firing a toy version of me out of the cannon.`,`One gag per shot: the ice pack; two dummies holding X-ray sheets; a tiny red blob toy flying out of the cannon.`]
+ ]}},
+{n:24,f:"r",e:1,
+ t:`The Dummies went on Strike in Ragdoll Lab`,
+ h:`I walk in and every machine is taped off.`,
+ f0:`Dummies with picket signs in front of the cannon`,
+ b:[`Sign one: NO MORE CANNON.`,`Sign two: FAN IS FINE.`,`Sign three: WE WANT A BALL PIT.`],
+ l:`We settle. The cannon now fires them into a ball pit.`,
+ s:[`Three picket signs`,`Tape on the machines`,`Ball pit`],
+ w:`"The dummy wins" is the genre's proven twist: 218K{x-regret}, 62 times that channel's median{x-sooba}. Three signs, three cuts.`},
+
+{n:25,f:"x",e:1,
+ t:`Snipe For Animals but the Animals Ragdoll`,
+ h:`One switch, and every hit goes floppy.`,
+ f0:`A giraffe mid-flop, neck like rope`,
+ b:[`The chick folds over the fence.`,`The giraffe's neck goes like rope.`,`The elephant falls into the parade. Dominoes.`],
+ l:`The last domino is my own pen.`,
+ s:[`Ragdoll on topple`,`Domino line-up`],
+ w:`Both trends in one shot. "X but Y" titles break out 16.8%{tabs}. The cheapest crossover to film.`},
+{n:26,f:"x",e:3,
+ t:`Sniper vs Cannon: can I hit a flying Dummy`,
+ h:`My friend runs the cannon and shouts pull.`,
+ f0:`A dummy flying across my scope, hat coming off`,
+ b:[`First dummy: I miss.`,`Second: I clip his hat.`,`Third: a perfect hit, with scorecards.`],
+ l:`The fourth catches the dart mid-air and throws it back.`,
+ s:[`Both sets in one map`,`Scorecards`,`Catch animation`],
+ w:`A versus title plus a trick shot, using each game's best-known toy.`},
+{n:27,f:"x",e:1,
+ t:`I found a Dummy hiding in Snipe For Animals`,
+ h:`One deer walks stiffly. Its label says "Definitely a Deer".`,
+ f0:`A stiff deer labelled Definitely a Deer, a red arrow on it`,
+ b:[`One deer in the parade walks wrong.`,`I shoot. The antlers fall off.`,`An X-ray flash shows a dummy inside.`],
+ l:`He lives in my pen now, falling over the fence.`,
+ s:[`Deer costume on a dummy`,`X-ray flash`],
+ w:`Finding a character from another game is a house staple: 580K for Dr. Harlow{v-harlow}.`},
+{n:28,f:"x",e:2,
+ t:`Why did my Training Dummy quit Snipe For Animals`,
+ h:`After 10,000 shots, my training dummy walks off the plot.`,
+ f0:`An empty dummy stand with a note: I QUIT`,
+ b:[`You shoot your dummy thousands of times for range.`,`At 10,000 mine climbs down and leaves.`,`I follow him through a secret door.`],
+ l:`He works at Ragdoll Lab now. The cannon hurts less than I do.`,
+ s:[`Dummy walk-off`,`Secret door`,`Second game card`],
+ w:`The best title shape (394K median){ch} on the journey of the 3.3M hit{v-falsity}. Promotes two games.`,
+ sc:{len:`22 s`,words:69,rows:[
+  [`0.0 to 2.5 s`,`Why did my training dummy quit Snipe For Animals?`,`An empty dummy stand with a note pinned to it: I QUIT. Red arrow. Game card.`],
+  [`2.5 to 7.5 s`,`See, normally you shoot your dummy thousands of times to raise your range. He never complains.`,`Spam-click montage: +1 Range pops, the x2 bonus, the dummy changing from wood to stone.`],
+  [`7.5 to 11.5 s`,`But at ten thousand shots, mine climbed down and walked off my plot.`,`The counter at 10,000. The dummy steps off the stand with a tiny suitcase.`],
+  [`11.5 to 17 s`,`So I followed him. Past the gun shop, through a secret door, and straight into Ragdoll Lab.`,`One place per cut: the gun shop, a door behind it, a tunnel as the longer take, the lab. A second game card.`],
+  [`17 to 22 s`,`He actually works there now. He says the cannon hurts less than I do.`,`The dummy with a name badge, waving from inside the cannon. Launch. A thumbs up in mid-air.`]
+ ]}},
+{n:29,f:"x",e:3,
+ t:`There is a Secret Lab under Snipe For Animals`,
+ h:`There's a hatch behind my pen. The animals have a lab.`,
+ f0:`A goose in a lab coat beside a cannon`,
+ b:[`Downstairs: animals in lab coats.`,`Their test dummy has my hair.`,`They launch it, X-ray it and take notes.`],
+ l:`A goose checks its clipboard and points me to the cannon.`,
+ s:[`Underground lab set`,`Lab-coat animals`,`Look-alike dummy`],
+ w:`There are 2 SECRET Boss Fights got 306K{v-secretboss}. Closes the arc from ideas 1 and 3.`},
+{n:30,f:"x",e:2,
+ t:`I gave a Dummy a Sniper in Ragdoll Lab`,
+ h:`His arms are floppy, so the barrel goes everywhere.`,
+ f0:`A dummy holding a rifle, barrel drooping sideways`,
+ b:[`He hits the lights.`,`He hits the fan switch.`,`He hits the cannon lever.`],
+ l:`The cannon fires, the fan catches him, and he lands in the bin.`,
+ s:[`Floppy-arm aiming`,`Chain-reaction rig`],
+ w:`Physical payoffs beat numbers here: 131K{v-throw} against 19K{v-hill} on the same day.`}
+];
+
+/* keep only the sources that are actually cited, in a stable order */
+var used={};
+IDEAS.forEach(function(d){(d.w.match(/\{([a-z0-9-]+)\}/g)||[]).forEach(function(m){used[m.slice(1,-1)]=1;});});
+Array.prototype.forEach.call(document.querySelectorAll("[data-cite]"),function(el){used[el.getAttribute("data-cite")]=1;});
+var SRC=ALLSRC.filter(function(s){return used[s.k];});
+var SIDX={};
+SRC.forEach(function(s,i){SIDX[s.k]=i;});
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function pad(n){return n<10?"0"+n:String(n);}
+function cite(key){
+  var i=SIDX[key]; if(i===undefined)return "";
+  var s=SRC[i], label="Source "+(i+1)+": "+s.l;
+  if(s.u)return '<a class="cite" href="'+esc(s.u)+'" target="_blank" rel="noopener" title="'+esc(label)+'" aria-label="'+esc(label)+'">'+(i+1)+'</a>';
+  return '<a class="cite" href="#src-'+key+'" data-jump="src-'+key+'" title="'+esc(label)+'" aria-label="'+esc(label)+'">'+(i+1)+'</a>';
+}
+function withCites(text){return esc(text).replace(/\{([a-z0-9-]+)\}/g,function(m,k){return cite(k);});}
+
+function scriptHTML(d){
+  var rows=d.sc.rows.map(function(r){
+    return '<div class="row"><span class="tc">'+esc(r[0])+'</span><span class="v">'+esc(r[1])+'</span><span class="pic">'+esc(r[2])+'</span></div>';
+  }).join("");
+  return '<details class="script"><summary>Full script<small>'+esc(d.sc.len)+' · '+d.sc.words+' words</small><span class="chev" aria-hidden="true"></span></summary>'+
+    '<div class="rows">'+rows+'</div><button type="button" class="ghost copy" data-copy="'+d.n+'">Copy narration</button></details>';
+}
+function ideaHTML(d){
+  var fresh=FRESH.indexOf(d.n)>-1;
+  return '<details class="idea fam-'+d.f+'" id="idea-'+d.n+'" data-fam="'+d.f+'" data-new="'+(fresh?1:0)+'">'+
+    '<summary><span class="no">'+pad(d.n)+'</span><span class="main"><span class="ttl">'+esc(d.t)+'</span><span class="hook">'+esc(d.h)+'</span></span>'+
+    '<span class="chev" aria-hidden="true"></span></summary>'+
+    '<div class="open"><div class="strip">'+
+    '<div class="fr">'+GLYPH[d.f]+'<span class="fl">Frame 0</span><p>'+esc(d.f0)+'</p></div>'+
+    '<div class="mid"><ol class="story">'+d.b.map(function(x){return '<li><span>'+esc(x)+'</span></li>';}).join("")+'</ol>'+
+    '<dl class="meta"><div><dt>To stage</dt><dd><ul class="stage">'+d.s.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></dd></div>'+
+    '<div><dt>Why it should work</dt><dd>'+withCites(d.w)+'</dd></div></dl></div>'+
+    '<div class="fr">'+GLYPH[d.f]+'<span class="fl">Last frame</span><p>'+esc(d.l)+'</p></div>'+
+    '</div>'+(d.sc?scriptHTML(d):'')+'</div></details>';
+}
+
+var list=document.getElementById("list");
+var html="";
+["s","r","x"].forEach(function(f){
+  var items=IDEAS.filter(function(d){return d.f===f;});
+  var tally=items.length+' ideas';
+  html+='<details class="famblock fam-'+f+'" data-fam="'+f+'"'+(f==="x"?'':' open')+'>'+
+    '<summary>'+GLYPH[f]+'<h2>'+FAM[f]+'</h2><small>'+tally+'</small><span class="chev" aria-hidden="true"></span></summary>'+
+    (GNOTE[f]?'<p class="gnote">'+esc(GNOTE[f])+'</p>':'')+'<div class="group">'+items.map(ideaHTML).join("")+'</div></details>';
+});
+list.innerHTML=html;
+
+/* sources list and the static source markers */
+var chHTML='<details class="chs"><summary>Show the 63 channels</summary><p>'+CHANNELS.map(function(h){
+  return '<a href="https://www.youtube.com/@'+esc(h)+'/shorts" target="_blank" rel="noopener">@'+esc(h)+'</a>';
+}).join("")+'</p></details>';
+document.getElementById("srcs").innerHTML=SRC.map(function(s,i){
+  var head=s.u?'<a href="'+esc(s.u)+'" target="_blank" rel="noopener">'+esc(s.l)+'</a>':'<b>'+esc(s.l)+'</b>';
+  return '<li id="src-'+s.k+'"><span class="sn">'+(i+1)+'</span><span class="sb">'+head+'<span class="what">'+esc(s.w)+'</span>'+(s.k==="tabs"?chHTML:'')+'</span></li>';
+}).join("");
+Array.prototype.forEach.call(document.querySelectorAll("[data-cite]"),function(el){el.outerHTML=cite(el.getAttribute("data-cite"));});
+
+var state={fam:"all",fresh:false};
+var countEl=document.getElementById("count");
+var allBtn=document.getElementById("x-all");
+function block(el){return el.closest(".famblock");}
+function visibleIdeas(){return Array.prototype.filter.call(list.querySelectorAll(".idea"),function(el){return !el.hidden&&block(el).open;});}
+function syncAllBtn(){
+  var anyClosed=visibleIdeas().some(function(el){return !el.open;});
+  allBtn.textContent=anyClosed?"Open all":"Close all";
+}
+function apply(){
+  var shown=0;
+  Array.prototype.forEach.call(list.querySelectorAll(".idea"),function(el){
+    var ok=(state.fam==="all"||el.dataset.fam===state.fam)&&(!state.fresh||el.dataset.new==="1");
+    el.hidden=!ok; if(ok)shown++;
+  });
+  Array.prototype.forEach.call(list.querySelectorAll(".famblock"),function(b){
+    b.hidden=!b.querySelector(".idea:not([hidden])");
+    if(state.fam===b.dataset.fam)b.open=true;
+  });
+  countEl.textContent=shown+" of "+IDEAS.length;
+  Array.prototype.forEach.call(document.querySelectorAll("#famctl button"),function(b){
+    b.setAttribute("aria-pressed",b.dataset.fam===state.fam?"true":"false");
+  });
+  syncAllBtn();
+}
+document.getElementById("famctl").addEventListener("click",function(e){
+  var b=e.target.closest("button"); if(!b)return;
+  state.fam=b.dataset.fam; apply();
+});
+var freshBox=document.getElementById("f-new");
+freshBox.addEventListener("change",function(){state.fresh=freshBox.checked;apply();});
+allBtn.addEventListener("click",function(){
+  var v=visibleIdeas();
+  var open=v.some(function(el){return !el.open;});
+  v.forEach(function(el){el.open=open;});
+  syncAllBtn();
+});
+list.addEventListener("toggle",function(e){
+  var c=e.target.classList;
+  if(c&&(c.contains("idea")||c.contains("famblock")))syncAllBtn();
+},true);
+
+function calm(){return window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;}
+function go(n){
+  var el=document.getElementById("idea-"+n); if(!el)return;
+  if(el.hidden){state.fam="all";state.fresh=false;freshBox.checked=false;apply();}
+  block(el).open=true;
+  el.open=true;
+  el.scrollIntoView({behavior:calm()?"auto":"smooth",block:"start"});
+  var s=el.querySelector("summary"); if(s)s.focus({preventScroll:true});
+}
+document.addEventListener("click",function(e){
+  var j=e.target.closest("[data-jump]");
+  if(j){
+    e.preventDefault();
+    var t=document.getElementById(j.getAttribute("data-jump"));
+    if(t){var d=t.querySelector("details"); if(d)d.open=true; t.scrollIntoView({behavior:calm()?"auto":"smooth",block:"start"});}
+    return;
+  }
+  var g=e.target.closest("[data-go]");
+  if(g){go(g.dataset.go);return;}
+  var c=e.target.closest("[data-copy]");
+  if(c){
+    var idea=IDEAS.filter(function(x){return String(x.n)===c.dataset.copy;})[0]; if(!idea)return;
+    var text=idea.sc.rows.map(function(r){return r[1];}).join(" ");
+    var done=function(msg){c.textContent=msg;setTimeout(function(){c.textContent="Copy narration";},1800);};
+    var fallback=function(){
+      try{
+        var box=c.parentNode.querySelector(".rows");
+        var r=document.createRange(); r.selectNodeContents(box);
+        var sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+        done("Selected. Copy it now");
+      }catch(err){done("Could not copy");}
+    };
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){done("Copied");},fallback);
+    }else{fallback();}
+  }
+});
+
+function fromHash(){
+  var m=/^#idea-(\d+)$/.exec(location.hash||"");
+  if(m)go(m[1]);
+}
+window.addEventListener("hashchange",fromHash);
+apply();
+fromHash();
+})();
+</script>
+</html>

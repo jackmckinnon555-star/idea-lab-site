@@ -1,0 +1,77 @@
+{
+ "id": "fc27-squad-showdown",
+ "title": "FC 27 Squad Builder Showdown Against My Friends",
+ "alt_titles": [
+  "We Built FC 27 Teams With One Weird Rule, Then Played",
+  "Best Team Under The Same Rule Wins (FC 27)"
+ ],
+ "game": "EA Sports FC 27",
+ "priority": "more",
+ "format": "squad builder showdown",
+ "tags": [
+  "Sports",
+  "Console"
+ ],
+ "when": "Play today",
+ "why_now": "Squad builder showdowns are running as an advent series this month. Jamie O'Doherty's day ten has {v:SB8zepUEA7g}, {m:SB8zepUEA7g} his channel's normal on ViewStats at four days old, and AJ3's day seven has {v:RYkPkT56hQA}, {m:RYkPkT56hQA} his channel's normal on ViewStats. Both are two friends building teams under one rule and then playing each other, which is the whole format. The second runs only a little above its channel's normal, so this is a thinner read than the others here. Football games are new to this channel, so how his audience takes one is the part this cannot settle in advance.",
+ "beats": [
+  "Four friends, one rule for every team (one nation, one colour of kit, players under a set age).",
+  "Each builds his team in Ultimate Team's squad builder, in secret.",
+  "The teams are shown side by side before kick-off.",
+  "Semi-finals and a final, one match each.",
+  "The last team unbeaten wins."
+ ],
+ "detail": [
+  "The reveal is the first laugh: four teams built to the same rule, and one friend who read the rule in a way nobody else did. The semi-finals show whether a team that looks strong on paper plays well, and usually it does not.",
+  "It turns in the final, where the two left know each other's squads and change tactics for it. The others commentate, and the last minutes of the final decide the whole video."
+ ],
+ "options": [
+  {
+   "name": "Wheel rule",
+   "title": "A Wheel Picks Our Rule: FC 27 Squad Builder Showdown",
+   "text": "A new rule spun on a wheel before each round. The last team unbeaten wins."
+  },
+  {
+   "name": "Cheapest",
+   "title": "Cheapest Team Wins? FC 27 Budget Showdown",
+   "text": "Everyone builds to the same small budget. The winner of the final takes it."
+  },
+  {
+   "name": "Swap",
+   "title": "We Built Teams For Each Other in FC 27",
+   "text": "Each friend builds the team the friend on his left must play with. The last team unbeaten wins."
+  },
+  {
+   "name": "League",
+   "title": "FC 27 Squad Builder League: Everyone Plays Everyone",
+   "text": "Each team plays each of the others once. Most points takes it."
+  }
+ ],
+ "thumbnail": "Four team sheets side by side, his with one huge star player card glowing in the middle, the others full of unknowns. Text: SAME RULE, BEST TEAM?",
+ "caution": "This is a thin read: the second video runs only a little above its normal, and he has no football record at all. Check that Ultimate Team's squad builder lets everyone build the teams without paying before recording.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "SB8zepUEA7g",
+ "proof": [
+  "RYkPkT56hQA"
+ ],
+ "trend_match": "squad builder",
+ "trend_label": "Squad builder videos",
+ "ready_to_play": true,
+ "search": [
+  "fc 27 squad builder showdown"
+ ],
+ "own": {
+  "label": "His squad builder videos",
+  "match": "squad builder"
+ },
+ "hooks": [
+  {
+   "label": "Showdown titles",
+   "match": "\\bshowdown\\b"
+  }
+ ],
+ "contest": "Four friends build teams under the same rule, then play a knockout: the last team unbeaten wins."
+}

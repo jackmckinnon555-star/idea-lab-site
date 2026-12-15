@@ -1,0 +1,80 @@
+{
+ "id": "citystate-biggest-city",
+ "title": "Biggest City In 1 HOUR Wins (Citystate Metropolis)",
+ "alt_titles": [
+  "We All Built A City From Nothing, Biggest Wins",
+  "1 Map, 4 Mayors: Who Builds The Biggest City?"
+ ],
+ "game": "Citystate Metropolis",
+ "priority": "more",
+ "format": "timed city build-off, biggest population",
+ "tags": [
+  "Strategy",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "{f:w14-r4ps-citystate-launch}. Nivarias's first two videos on it both beat his channel's normal on ViewStats: Developing a DOWNTOWN Area in Citystate Metropolis #02 has {v:lWQqHzBlkt8}, {m:lWQqHzBlkt8} his channel's normal, a day old, and Starting my FIRST City in Citystate Metropolis has {v:sZrBEbIlSZo}, {m:sZrBEbIlSZo} his channel's normal, three days old. Both are one builder's channel, and the second came in about as strong as the first. It is small on Steam: [1,916 were playing when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2828020), against [a peak of 2,448 since launch on SteamCharts](https://steamcharts.com/app/2828020), so it is holding near its launch level. These are one player building alone; four friends on the same map with a clock and a population count is the contest.",
+ "beats": [
+  "Four friends, the same starting map, a fresh city each.",
+  "One hour on the clock, everyone starts at the same moment.",
+  "A check-in every fifteen minutes: each reads out his population.",
+  "Running out of money means starting the last stretch from what is left.",
+  "The biggest population when the hour ends wins."
+ ],
+ "detail": [
+  "It opens with four empty maps and four very different plans: one builds roads everywhere, one zones houses as fast as he can, one spends all his money in the first minute. The check-ins give the video its shape, with the order changing each time.",
+  "It turns when the fastest grower hits traffic or runs out of money and the slow builder starts to pass him. The last ten minutes are a scramble to squeeze in more people before the clock stops, then the final numbers side by side."
+ ],
+ "options": [
+  {
+   "name": "Copy the leader",
+   "title": "Biggest City Wins But We Can Copy The Leader",
+   "text": "At each check-in the last-place player may copy one idea from the leader's city. The biggest population at the end wins."
+  },
+  {
+   "name": "Ugliest city",
+   "title": "We Each Built A City, Then Voted On The WORST",
+   "text": "Biggest population wins the main prize; then everyone votes on the ugliest city, and the most votes loses a forfeit."
+  },
+  {
+   "name": "No highways",
+   "title": "Biggest City Wins But NO Highways Allowed",
+   "text": "Normal streets only. The biggest population after the hour wins."
+  },
+  {
+   "name": "Two sessions",
+   "title": "Biggest City After 2 Hours Wins",
+   "text": "A longer race over two sessions, with a check-in at the end of the first. The biggest population at the end of the second wins."
+  }
+ ],
+ "thumbnail": "Four cities side by side from above, one a sprawling skyline and three still small towns, him standing over the big one. Text: BIGGEST CITY WINS.",
+ "caution": "The game is single-player in Early Access: everyone plays the same map at the same moment on his own PC, with the check-ins said out loud. It is a small game on Steam, so this is a test of a new builder, not a sure thing. The All Out games tab cites the second video above for a city-building game; this is friends playing Citystate itself, so the two do not compete.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "lWQqHzBlkt8",
+ "proof": [
+  "sZrBEbIlSZo"
+ ],
+ "trend_match": "citystate",
+ "trend_label": "Citystate Metropolis videos",
+ "ready_to_play": true,
+ "search": [
+  "citystate metropolis"
+ ],
+ "own": {
+  "label": "His Citystate videos",
+  "match": "citystate"
+ },
+ "hooks": [
+  {
+   "label": "Biggest titles",
+   "match": "\\bbiggest\\b"
+  }
+ ],
+ "players": {
+  "steam": 2828020
+ },
+ "contest": "Four friends each build a city on the same map for one hour in Citystate Metropolis: the biggest population when the clock stops wins."
+}

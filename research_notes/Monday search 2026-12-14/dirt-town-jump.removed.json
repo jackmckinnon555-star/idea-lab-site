@@ -1,0 +1,94 @@
+{
+ "id": "dirt-town-jump",
+ "title": "Whoever Builds The BIGGEST Jump Wins (Dirt Town)",
+ "alt_titles": [
+  "We Built a GIANT Dirt Bike Ramp With Real Diggers",
+  "One Hour To Build a Ramp: Longest Jump Wins (Dirt Town)"
+ ],
+ "game": "Dirt Town",
+ "priority": "more",
+ "format": "dig a ramp, longest bike jump wins",
+ "tags": [
+  "PC",
+  "Build"
+ ],
+ "when": "Play today: in Early Access since 4 Dec",
+ "why_now": "Dirt Town [came out in Early Access on Steam on 4 Dec, online co-op for up to four players, 95% of 2,290 English reviews positive](https://store.steampowered.com/app/5275590), and it is the before-and-after game of the month: flat ground turned into roads, mines and mountains with real-feeling diggers. Two ViewStats outliers on it inside the last week: {v:aSkDC-frAzY}, {m:aSkDC-frAzY} its channel's normal on ViewStats, and {v:yFKEE-u3wIo}, {m:yFKEE-u3wIo} its channel's normal on ViewStats. Both are solo build videos, not friends competing. The game ships with [dirt bikes beside the four machines, and building a track to race friends on is one of the things guides suggest](https://allthings.how/dirt-town-multiplayer/). [15,946 were playing when read on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5275590); no earlier count is logged, so its direction is not read beyond both outliers being under ten days old. Before-and-after is where his record is strongest, and his Dirty To Clean video in Minecraft ran at {m:Z3XMlfzgn4M} against his normal at the time.",
+ "beats": [
+  "Two pairs, one map. Each pair gets a patch of flat ground, an excavator, a dozer and a hauler.",
+  "One hour to build a jump: dig the run-up, pile and pack the ramp, clear a landing.",
+  "Halfway through, each pair may send one machine to wreck one thing on the other pair's build.",
+  "When the hour is up, each pair's rider takes a dirt bike off their own ramp, three tries each.",
+  "The longest jump, measured landing to lip, wins for that pair."
+ ],
+ "detail": [
+  "The opening is the first time any of them drives the machines, so it starts with diggers stuck in their own holes and a hauler tipping its load onto a teammate. Within ten minutes each pair has a plan and the two builds start to look very different: one tall and steep, one long and low.",
+  "It turns at the halfway sabotage, when one pair drives a dozer straight through the other's run-up, and the last half hour is a rush to fix it while the clock runs.",
+  "The last ten minutes are the jumps, three each, alternating, with the before-and-after of each build shown from above first. It ends on the last jump and whether it clears the other pair's best."
+ ],
+ "options": [
+  {
+   "name": "No sabotage",
+   "title": "Who Can Build The TALLEST Ramp In One Hour? (Dirt Town)",
+   "text": "No wrecking: a clean build-off, judged only by the longest jump. Best of three jumps per pair."
+  },
+  {
+   "name": "Free for all",
+   "title": "Four Players, Four Ramps: Longest Jump WINS (Dirt Town)",
+   "text": "Everyone builds their own ramp with one machine each, swapping machines every fifteen minutes. Longest single jump wins."
+  },
+  {
+   "name": "Race track",
+   "title": "We Built a Dirt Bike Track And RACED It (Dirt Town)",
+   "text": "Each pair builds half a lap; then everyone races the full track. Fastest lap wins for the pair."
+  },
+  {
+   "name": "Biggest hill",
+   "title": "Whoever Builds The BIGGEST Mountain Wins (Dirt Town)",
+   "text": "No bikes: one hour, and the pair with the highest pile of dirt, measured with a marker pole, wins."
+  }
+ ],
+ "thumbnail": "Before and after split: a flat field with two tiny diggers on the left, a towering dirt ramp with a dirt bike flying off it on the right. Text: ONE HOUR.",
+ "caution": "The game caps online play at four, so this is a two-on-two, smaller than his usual group. It is in Early Access with one map; check the dirt bikes are in the build and can be spawned in co-op, and that ramps hold a bike, before planning the day. Its store page says some of its models are AI-made, which some reviews complain about. Both ViewStats videos are solo builds, so nothing yet shows a contest on it working. The other channel's page has a Dirt Town idea too: make one of the two. The All Out games tab also builds a game on these Dirt Town videos (Dig Duel): make one of the two first.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0
+ },
+ "lead": "aSkDC-frAzY",
+ "proof": [
+  "yFKEE-u3wIo"
+ ],
+ "trend_match": "dirt town",
+ "trend_label": "Dirt Town videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "dirt town",
+  "dirt town multiplayer"
+ ],
+ "own": {
+  "label": "Dirt Town videos",
+  "match": "dirt town"
+ },
+ "hooks": [
+  {
+   "label": "Biggest and tallest titles",
+   "match": "\\b(biggest|tallest|longest)\\b"
+  },
+  {
+   "label": "Jump and ramp titles",
+   "match": "\\b(jump|ramp)s?\\b"
+  }
+ ],
+ "players": {
+  "steam": 5275590
+ },
+ "contest": "Two pairs each get an hour and the diggers to build a dirt bike ramp; each pair's rider jumps it three times, and the longest jump wins.",
+ "shelf": "PC, browser and card games"
+}

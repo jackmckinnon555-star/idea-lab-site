@@ -1,0 +1,136 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-myth-run",
+ "title": "Myth Run",
+ "format": "race through true-or-false shortcuts",
+ "tags": [
+  "Race",
+  "4 to 12 players"
+ ],
+ "topic": {
+  "name": "Testing game myths (Fortnite Infinite and Rivals myth and clickbait tests)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": null,
+  "match": "\\bmyths?\\b|clickbait",
+  "search": [
+   "busted every myth fortnite infinite",
+   "testing clickbait myths"
+  ]
+ },
+ "pitch": "A race course covered in signs: jump here for a secret launch, this wall is fake, the lava is safe. Some are true and some are traps, and they change every round. Trust the right ones and you win.",
+ "video_title": "Testing Myths To WIN The Race",
+ "alt_titles": [
+  "Only ONE Of These Shortcuts Is Real",
+  "Is This Myth True? Jump And Find Out"
+ ],
+ "contest": "Everyone races everyone: the first player across the finish wins the round, and the most round wins takes the game.",
+ "why_now": "The lead is Tomato's I Busted EVERY MYTH in Fortnite Infinite, {v:Y-gNmGnEAZY} at {m:Y-gNmGnEAZY} its channel's normal on ViewStats. Testing myths is working across games this week: Macmacs's I Tested Clickbait Fortnite Infinite Shorts has {v:hSkCdTCmx24} at {m:hSkCdTCmx24} its channel's normal, and jetski2saucy's Testing Clickbait Myths To See If They're Real on Rivals has {v:GOipyeskKK8} at {m:GOipyeskKK8}. Why they did well: a new game is full of claims, and kids want to know which are true. Strike what will not carry: Fortnite Infinite's launch and the creators' own audiences. What is left is the test itself, will this work or not, and a race makes every test a gamble.",
+ "beats": [
+  "Up to twelve players on a race course with signs everywhere: secret launch pads, fake walls, safe lava.",
+  "Every sign is a shortcut if it is true and a trap if it is not. The course shuffles which ones are true each round.",
+  "Players who test a sign first show everyone else the answer, so being brave helps the others too.",
+  "Halfway, a big sign promises the best shortcut of all, and someone always tries it.",
+  "The first player across the line wins the round. Most round wins takes the game."
+ ],
+ "thumbnail": "His avatar mid-jump toward a sign reading SECRET LAUNCH PAD, one friend flying high off a pad behind him and another falling through a fake floor.",
+ "lead": "Y-gNmGnEAZY",
+ "proof": [
+  "hSkCdTCmx24",
+  "GOipyeskKK8"
+ ],
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "trend_match": "\\bmyths?\\b|clickbait",
+ "trend_label": "Myth-testing videos",
+ "search": [
+  "busted every myth fortnite infinite",
+  "testing clickbait myths"
+ ],
+ "own": {
+  "label": "Myth-testing videos",
+  "match": "\\bmyths?\\b|clickbait"
+ },
+ "hooks": [
+  {
+   "label": "Testing titles",
+   "match": "\\b(test|testing|tested|busted)\\b"
+  },
+  {
+   "label": "Real or fake titles",
+   "match": "\\b(real|fake|true)\\b"
+  }
+ ],
+ "case": "Courses where the wrong step drops you are played on All Out ({ao:6aeeaa50d1cc6be5c5582c3a}, {ao:6aef34f048c1e645f9bd9730}). Ours turns every step into a claim to test, and the reward for a true one is a shortcut, not just staying alive.",
+ "on_all_out": "A guess-the-safe-step game is there ({ao:6aeeaa50d1cc6be5c5582c3a}), and so is a stay-off-the-floor game ({ao:6aef34f048c1e645f9bd9730}). Nothing found by name is a race built on testing claims. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "6aeeaa50d1cc6be5c5582c3a",
+   "why": "Pick the safe glass or fall",
+   "differs": "There, each step is a coin toss on one bridge. Ours is a race with signs that make claims, shortcuts that pay off, and a course that shuffles each round."
+  },
+  {
+   "id": "6aef34f048c1e645f9bd9730",
+   "why": "Stay off the floor or you are out"
+  }
+ ],
+ "holds": "A round is a couple of minutes and the true signs move every round, so no one can learn the course by heart. New kinds of sign are cheap to add.",
+ "risk": "The myth videos ride new launches (Fortnite Infinite this week), and they ran about twice their channels' normal, not more. If the signs feel random, the race turns into a coin toss and stops being fun.",
+ "too_close": "Nothing from Fortnite or Rivals: no maps, items or skins from either. Stay clear of the glass-bridge game: no tiles to guess between.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "Three channels on two games, each above normal: {m:Y-gNmGnEAZY}, {m:hSkCdTCmx24} and {m:GOipyeskKK8}."
+  },
+  {
+   "label": "Against",
+   "text": "The topic follows whatever game is new, and none of the three ran far above normal: the biggest of them has {v:Y-gNmGnEAZY}."
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One course, a set of signs that can be true or a trap, and a shuffle each round. The traps have to be funny, not punishing: a fall back to the last checkpoint, not out of the game."
+ },
+ "loop": {
+  "do": "Sprint the course and jump through the shortcut you trust, or dodge it if it looks like a trap.",
+  "get": "A shortcut or a fall every few seconds.",
+  "again": "The true signs move each round, and a round takes a couple of minutes."
+ },
+ "detail": [
+  "A new player learns the course from the first sign: a launch pad that says secret. Someone tries it and either flies ahead or drops back, and everyone behind now knows. Inside a minute the race is about who dares go first.",
+  "The middle of a round is the gamble. Testing a sign first is the only way to get a big lead, but it shows the answer to everyone behind you. Halfway there is one big sign that promises the best shortcut, and it is a trap about half the time.",
+  "A round ends at the finish line. The signs shuffle, the leader board shows round wins, and the group goes again until someone has the most."
+ ],
+ "options": [
+  {
+   "name": "Five signs",
+   "text": "The first version: a short course with five signs, shuffled each round. It tests whether the gamble is fun before more are made. The first across wins."
+  },
+  {
+   "name": "Fake your own sign",
+   "text": "Each player can post one sign of their own, true or a trap, before the round starts. The first across still wins."
+  },
+  {
+   "name": "Teams",
+   "text": "Two teams, and a sign tested by one team stays hidden from the other. The team with the most players finished wins."
+  },
+  {
+   "name": "Winter course",
+   "text": "A snow coat where some signs promise a safe frozen lake. Won the same way."
+  },
+  {
+   "name": "Myth of the week",
+   "text": "One new kind of sign each week, with a board for the fastest round. It gives players a reason to come back."
+  }
+ ]
+}

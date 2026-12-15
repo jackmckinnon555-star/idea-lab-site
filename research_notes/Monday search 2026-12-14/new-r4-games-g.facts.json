@@ -1,0 +1,30 @@
+{
+ "w14-r4g-dirt-open": {
+  "text": "it opened in Steam Early Access on 4 Dec for up to four players at once",
+  "source": "https://store.steampowered.com/app/5275590/"
+ },
+ "w14-r4g-dirt-now": {
+  "text": "about 17,400 people were playing it on Steam when read on 14 Dec",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5275590"
+ },
+ "w14-r4g-decube": {
+  "text": "came out on Steam on 11 Dec and had about 980 people playing when read on 14 Dec",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5478190"
+ },
+ "w14-r4g-untangle-demo": {
+  "text": "about 1,530 people were playing the demo when read on 14 Dec",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5586490"
+ },
+ "w14-r4g-untangle-full": {
+  "text": "is set to come out on 13 Jan 2027, for up to six players together",
+  "source": "https://store.steampowered.com/app/5577160/"
+ },
+ "w14-r4g-scrap-open": {
+  "text": "came out on Steam on 1 Dec for up to three players",
+  "source": "https://store.steampowered.com/app/5279840/"
+ },
+ "w14-r4g-scrap-now": {
+  "text": "about 3,570 people were playing it when read on 14 Dec",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5279840"
+ }
+}

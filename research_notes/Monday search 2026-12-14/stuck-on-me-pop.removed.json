@@ -1,0 +1,78 @@
+{
+ "id": "stuck-on-me-pop",
+ "title": "Guess The Card On Your Head Or You POP",
+ "alt_titles": [
+  "Last Puppet Standing Wins",
+  "I Had No Idea What Was On My Head"
+ ],
+ "game": "Stuck On Me",
+ "priority": "more",
+ "format": "hidden-card guessing knockout",
+ "tags": [
+  "Party",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "This one is early. [Stuck On Me came out on Steam on 10 Dec, for 2 to 8 players online with room codes](https://store.steampowered.com/app/5589670/), and today's YouTube search for it found no video of the game yet, so the case rests on the Steam page and not on anyone's numbers. It is a forehead card game: each player has a card they cannot see, asks yes or no questions over voice chat and makes a secret guess, and a wrong guess bursts their felt puppet. The nearest video we hold is the Kevin Langue channel's Guess Who Game: Celebrity Edition ({v:D-UMttRZCog}), the same guess-who idea played in person with friends, not this game. He has made many Guess Who videos on the main channel; this would be the first on Plus, and being early means his could be one of the first big videos on it.",
+ "beats": [
+  "Eight players, eight felt puppets, a card on every forehead.",
+  "Each turn a player asks one yes or no question about their own card.",
+  "Anyone may lock in a secret guess at any time; a wrong guess pops their puppet.",
+  "Popped players stay in voice and can only answer, never ask.",
+  "The last puppet standing wins the round; most round wins takes the video."
+ ],
+ "thumbnail": "Eight felt puppets in a circle, one bursting into stuffing, his puppet in front with a card on its head he cannot see. Text: DON'T POP.",
+ "caution": "The Steam page says its trailers use AI voices for the narrator; the game itself runs on the players' own voice chat. Read the live player counter before buying copies: one early read looked high next to its handful of reviews.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "D-UMttRZCog",
+ "proof": [],
+ "trend_match": "stuck on me",
+ "trend_label": "Stuck On Me videos",
+ "ready_to_play": true,
+ "search": [
+  "stuck on me game"
+ ],
+ "own": {
+  "label": "His Stuck On Me videos",
+  "match": "stuck on me"
+ },
+ "hooks": [
+  {
+   "label": "Guess who titles",
+   "match": "guess (who|the card)"
+  }
+ ],
+ "players": {
+  "steam": 5589670
+ },
+ "contest": "Eight friends, a card on every head: guess yours right before anyone else, a wrong guess pops you, and the last puppet standing wins.",
+ "detail": [
+  "It opens fast: everyone gets a card they cannot see and can read everyone else's. The first laughs come from the questions, because the friends answering know exactly how close the asker is and try not to give it away.",
+  "It turns when someone guesses too early and pops. Each burst puppet stays in the call and keeps answering, so the table gets louder as it gets smaller. The last ten minutes are a final round where two or three players are one question from the answer and nobody wants to be the one who guesses first and wrong."
+ ],
+ "options": [
+  {
+   "name": "Fewest questions",
+   "title": "Who Can Guess Their Card In The FEWEST Questions?",
+   "text": "No knockouts: every player keeps a count of the questions they needed. The lowest total after five rounds wins."
+  },
+  {
+   "name": "Pairs",
+   "title": "2v2 Guess The Card On Your Head",
+   "text": "Teams of two share one guess between them. The last team with a puppet standing wins."
+  },
+  {
+   "name": "First to five",
+   "title": "First To FIVE Right Guesses WINS",
+   "text": "A series of short rounds. The first player to five correct guesses wins."
+  },
+  {
+   "name": "Popped picks the pack",
+   "title": "Pop First And You Pick The Next Deck",
+   "text": "The first player out each round chooses the card pack for the next one. The last puppet standing in the final round wins."
+  }
+ ]
+}

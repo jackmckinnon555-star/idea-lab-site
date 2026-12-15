@@ -1,0 +1,752 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-basement-key",
+  "title": "Basement Key",
+  "format": "sneak past a player-run neighbor to his basement",
+  "tags": [
+   "Versus",
+   "4 to 10 players"
+  ],
+  "topic": {
+   "name": "Hello Neighbor (the \"play as the Neighbor\" and mod videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "tinyBuild and its developers",
+   "alternatives": [
+    "A grumpy neighbor in a crooked house full of junk, one friend playing him, the rest sneaking in for what he keeps in the basement"
+   ],
+   "seen": [
+    {
+     "text": "only about 410 people were playing the original Hello Neighbor on Steam when read on 14 Dec, so the views come from the videos and the mods, not the game's own players",
+     "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=521890"
+    }
+   ],
+   "match": "hello neighbou?r",
+   "search": [
+    "hello neighbor play as the neighbor",
+    "hello neighbor but i am the neighbor"
+   ]
+  },
+  "pitch": "One friend is the Neighbor and guards his house. Everyone else sneaks in, stacks boxes to reach windows, throws things to pull him away, and races to be the first one through the basement door.",
+  "video_title": "One Of Us Is The NEIGHBOR, First Into The Basement Wins",
+  "alt_titles": [
+   "My Friend Played The Neighbor And Caught Everyone",
+   "Don't Let The Neighbor See You"
+  ],
+  "contest": "Every sneaker against the Neighbor and against each other: the first one through the basement door wins the round, and the Neighbor wins if he catches everyone before the clock runs out.",
+  "why_now": "Hello Neighbor is one of the steadiest things on kids' gaming channels, and the videos where someone plays as the Neighbor or adds a mod keep beating their channels' normal. In ViewStats' month sweep Gaming with ACK's video on it, six days old, has {v:p7t7wyagNbc}, {m:p7t7wyagNbc} its channel's normal on ViewStats, Forging Dynamite's has {v:C24GgJ_LpxA}, {m:C24GgJ_LpxA} its channel's normal on ViewStats, and Kindly Keyin playing as the Neighbor has {v:QnP8ly4Dtg0}, {m:QnP8ly4Dtg0} its channel's normal on ViewStats. In our search today Jazzghost's \"I'm the neighbor\" video, two weeks old, has {v:9KKI6c7Cpn8}, and newer mod videos from Kayzer ({v:CdqcH04z8xg}) and ILHAN ({v:eaRQ4uUq2Fg}) are under ten days old. The direction is steady: big videos on it have come out all year and still come every week. Why they did well: the chase in a house, being seen through a window, and the swap where a kid gets to be the scary one. Strike what will not carry: the channels' own audiences and the mods themselves; {f:w14-r4h-hn-steam}. What is left is the sneak and the chase with a friend as the Neighbor, and the original has no winner among the sneakers.",
+  "beats": [
+   "One player is the Neighbor, with a house, a few traps to set and a grab.",
+   "Everyone else starts in the street. Doors are locked, so they stack boxes, climb in windows and throw things to make noise somewhere else.",
+   "A caught sneaker is put back out in the street and has to start again.",
+   "The basement door needs the key, and the key moves to a new room every round.",
+   "The first sneaker through the basement door wins the round. Everyone takes a turn as the Neighbor."
+  ],
+  "thumbnail": "His avatar halfway through a window on a wobbly stack of boxes, a huge cartoon neighbor in a vest grabbing at his leg from inside, a glowing basement door in the background.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "p7t7wyagNbc",
+  "proof": [
+   "C24GgJ_LpxA",
+   "QnP8ly4Dtg0",
+   "9KKI6c7Cpn8"
+  ],
+  "trend_match": "hello neighbou?r",
+  "trend_label": "Hello Neighbor videos",
+  "search": [
+   "hello neighbor play as the neighbor",
+   "hello neighbor but i am the neighbor"
+  ],
+  "own": {
+   "label": "Hello Neighbor videos",
+   "match": "hello neighbou?r"
+  },
+  "hooks": [
+   {
+    "label": "\"One of us is\" titles",
+    "match": "one of us is"
+   },
+   {
+    "label": "Playing the villain",
+    "match": "\\b(i'?m|i am|play(ed|ing)? as) the (neighbou?r|monster|killer|beast)"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One house with locked doors, open windows and loose boxes that stack, a Neighbor with a grab and three traps, and a key that hides in a new room each round. Boxes that stack without wobbling apart are the part to prove first, in one small house."
+  },
+  "all_out_like": [
+   {
+    "id": "6ab5004ca16ac0f9ace876cc",
+    "why": "Get away from one chaser",
+    "differs": "By its name an escape from a cat; ours is a break-in where the chaser is a friend and the sneakers race each other for one door."
+   },
+   {
+    "id": "66a7eee64183dc70ad924539",
+    "why": "Hide from a seeker",
+    "differs": "Hide and seek has you stay still; ours has you get in, climb and reach a goal while being hunted."
+   },
+   {
+    "id": "660dbd382928ad7252a47ec9",
+    "why": "One player against everyone",
+    "differs": "In a murder mystery nobody knows who the chaser is; ours has the Neighbor in the open and the sneakers racing for a door."
+   }
+  ],
+  "on_all_out": "Nothing found by name is a neighbor or a break-in into a guarded house. The nearest are chase and hide games ({ao:6ab5004ca16ac0f9ace876cc}, {ao:66a7eee64183dc70ad924539}) and a one-against-all murder mystery ({ao:660dbd382928ad7252a47ec9}). These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Sneak in, stack boxes, throw things to pull the Neighbor away, and run for the basement.",
+   "get": "Either the door, or a grab and a trip back to the street, inside the first minute.",
+   "again": "Rounds are short, the key moves every time, and everyone wants their turn as the Neighbor."
+  },
+  "case": "Hello Neighbor videos beat their channels' normal on several kids' channels in the last month, one of them six days old, and big ones have come out all year. The draw is the chase in a house and getting to be the Neighbor. A friend in that role and a race among the sneakers turn it into a contest that plays in a few minutes.",
+  "holds": "Every round has a close call at a window, the key moves each time, and taking turns as the Neighbor means the group always plays one more round.",
+  "risk": "It shares a kind with Undetected, the sneak-in game taken out today for riding a GTA 6 wave that is falling; this one rides a different wave, but the team should know. Boxes and windows that work well on a phone are the hard part, and a Neighbor who is too strong or too weak spoils it, so the traps need tuning with real players.",
+  "too_close": "Nothing from Hello Neighbor: not the name, the Neighbor's look, the house or the levels. Our neighbor, house and traps are our own, and there is no mystery to solve, only a door to reach.",
+  "outside": [
+   {
+    "label": "Hello Neighbor on YouTube",
+    "text": "Gaming with ACK's video ran at {m:p7t7wyagNbc} against its channel's normal six days after upload, and Forging Dynamite's at {m:C24GgJ_LpxA}."
+   },
+   {
+    "label": "Against",
+    "text": "The original game has few players now; the views come from mods and big channels, so the pull is the format, not a game people are playing."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the doors are locked, a window is open on the first floor, and the Neighbor is inside looking out. The first time someone stacks two boxes and climbs in, everyone sees how it works, and the first grab shows what the Neighbor can do.",
+   "The middle of a round is the house filling up. One sneaker throws a can into the kitchen so the Neighbor goes to look while another runs for the stairs, and the Neighbor starts setting traps on the paths everyone takes. The key sits in a different room each round, so nobody can run the same path twice.",
+   "A round ends when someone gets through the basement door, or when the clock runs out and the Neighbor wins. Everyone takes one turn as the Neighbor, the points are added up, and the group goes again because the last Neighbor wants another try."
+  ],
+  "options": [
+   {
+    "name": "One house, one Neighbor, three sneakers",
+    "text": "The smallest first version: a small house, no traps, a key that never moves. The first sneaker into the basement wins, or the Neighbor if he catches all three."
+   },
+   {
+    "name": "Two Neighbors",
+    "text": "A bigger house for ten players with two Neighbors who share the catches. The first sneaker through the door still wins."
+   },
+   {
+    "name": "Carry it out",
+    "text": "The basement holds a prize the sneaker has to carry back to the street, slower while holding it. The first one home with it wins."
+   },
+   {
+    "name": "Snowed in",
+    "text": "A winter coat: snow piled at the doors, slippery floors and snowballs to throw for noise. Won the same way."
+   },
+   {
+    "name": "A new house each month",
+    "text": "A new house every month with its own windows and hiding spots, and the most catches as the Neighbor on a board in the lobby. The win is still the first one through the door."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-troll-run",
+  "title": "Troll Run",
+  "format": "one friend runs, everyone else trolls live",
+  "tags": [
+   "Versus",
+   "3 to 10 players"
+  ],
+  "topic": {
+   "name": "Trolling videos (pranking a speedrunner, trolling as the monster)",
+   "kind": "meme",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "seen": [
+    {
+     "text": "TROLL Hug Glass Bridge, a Roblox game where you grab other players and throw them onto the breaking tiles, went from about 8,800 playing on 3 Dec to about 13,600 on 14 Dec",
+     "source": "https://www.roblox.com/games/121972252276523"
+    }
+   ],
+   "match": "\\btroll(ing|ed)?\\b|\\bprank(ing|ed)? (a|my|the) ",
+   "search": [
+    "roblox troll glass bridge"
+   ]
+  },
+  "pitch": "One friend runs a long course against the clock. Everyone else gets a bar of harmless pranks: a banana peel, a fake floor, a fan, a slow snail that follows the runner. Then the next friend runs.",
+  "video_title": "My Friends Had To TROLL Me While I Ran The Course",
+  "alt_titles": [
+   "I Ran, They Trolled, Fastest Time Wins",
+   "Every Fall Was My Friend's Fault"
+  ],
+  "contest": "Everyone takes one turn as the runner while the rest troll: the fastest run wins, and the troll whose pranks caused the most falls wins the trolls' crown.",
+  "why_now": "Trolling a friend is one of the most repeated formats on kids' gaming channels this month, across many games. In ViewStats' month sweep Lewis's video pranking a speedrunner with the immortal snail, two days old, has {v:2OLv0SV8LQc}, {m:2OLv0SV8LQc} its channel's normal on ViewStats, GhoulzGaming trolling his little brother as a monster has {v:J5PiAxqbAfY}, {m:J5PiAxqbAfY} its channel's normal on ViewStats, and NeoTastic pranking a train driver has {v:VJlfhQnfGYk}, {m:VJlfhQnfGYk} its channel's normal on ViewStats. On Roblox the trolling games are climbing: {f:w14-r4h-glass}. The direction is up. Why they did well: watching one person try to do something while friends make it impossible. Strike what will not carry: the channels' audiences and the games they troll in. What is left is the trolling itself, and none of those videos has a fair winner; ours takes turns so everyone gets to run and everyone gets to troll.",
+  "beats": [
+   "The runner gets a long, bright course and a clock. Everyone else is a troll floating above it.",
+   "Each troll has a bar of pranks on a cooldown: a banana peel, a fake floor tile, a fan, a slow snail that follows the runner.",
+   "A fall puts the runner back at the last flag, and the troll who caused it gets the point.",
+   "Every player runs once. The course changes a little between runs.",
+   "The fastest runner wins, and the troll with the most falls gets the trolls' crown."
+  ],
+  "thumbnail": "His avatar mid-slip on a giant banana peel over a gap, a small smiling snail right behind him, three friends floating above with pranks in their hands and laughing.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "2OLv0SV8LQc",
+  "proof": [
+   "J5PiAxqbAfY",
+   "VJlfhQnfGYk"
+  ],
+  "trend_match": "\\btroll(ing|ed)?\\b",
+  "trend_label": "Trolling videos",
+  "search": [
+   "roblox troll glass bridge"
+  ],
+  "own": {
+   "label": "Trolling and prank videos",
+   "match": "\\btroll(ing|ed)?\\b|\\bprank(ing|ed)? (a|my|the) "
+  },
+  "hooks": [
+   {
+    "label": "Against friends",
+    "match": "\\bfriends?\\b"
+   },
+   {
+    "label": "Trolling titles",
+    "match": "\\btroll"
+   }
+  ],
+  "players": {
+   "roblox": 121972252276523,
+   "note": "The trolling game on Roblox that is climbing now; it is a glass bridge, not our design."
+  },
+  "build": {
+   "size": "medium",
+   "text": "One long course with flags, a runner with a clock, and trolls who float above with five pranks on cooldowns. The pranks have to be funny and fair: prove it first with one course, two pranks and three players."
+  },
+  "all_out_like": [
+   {
+    "id": "6ab2f6838d5c1ffb552147dd",
+    "why": "One player sets off traps on runners",
+    "differs": "In a death run one trapper kills many runners; ours is many trolls against one runner with harmless pranks, and everyone takes a turn running."
+   },
+   {
+    "id": "6aeeaa50d1cc6be5c5582c3a",
+    "why": "A glass bridge, the trolling game climbing on Roblox",
+    "differs": "A bridge you cross; ours is a timed run with live pranks from your friends."
+   },
+   {
+    "id": "6aa9b57426dcc38d3d68ebd9",
+    "why": "Obby courses",
+    "differs": "Players build courses there; ours is a fixed course and the challenge comes from friends."
+   }
+  ],
+  "on_all_out": "Nothing found by name is a trolling game. The nearest are a death run ({ao:6ab2f6838d5c1ffb552147dd}), a glass bridge ({ao:6aeeaa50d1cc6be5c5582c3a}) and an obby maker ({ao:6aa9b57426dcc38d3d68ebd9}). These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Run the course while your friends troll you, then troll them back.",
+   "get": "A fall that a friend gets the point for, or a clean run, within seconds.",
+   "again": "Everyone wants their turn to get back at whoever trolled them hardest."
+  },
+  "case": "Trolling videos beat their channels' normal on several kids' channels in the last month, the newest two days old, and the trolling games on Roblox are climbing. Taking turns makes it fair: everyone runs once and everyone trolls, so there is a winner on both sides.",
+  "holds": "Every run gets a laugh, every troll wants revenge, and turns mean nobody waits long.",
+  "risk": "It sits near Trap Party, where traps are placed before a race; here the pranks are live and aimed at one person, but the team should pick one of the two if they feel alike. Trolling can feel unfair to the runner, so the cooldowns and the flags have to be tuned so a good runner can still finish.",
+  "too_close": "Nothing from any game: the immortal snail is a meme, and our snail is our own small, slow and friendly one.",
+  "outside": [
+   {
+    "label": "Trolling on YouTube",
+    "text": "Lewis's speedrunner prank ran at {m:2OLv0SV8LQc} against its channel's normal two days after upload, and GhoulzGaming's at {m:J5PiAxqbAfY}."
+   },
+   {
+    "label": "Against",
+    "text": "Trolling is a format, not a game, so there is no one game whose players we can count; the Roblox glass bridge is the nearest reading."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the first runner starts, the trolls see their prank bar, and the first banana peel lands right in front of the runner. Everyone understands the game the moment someone falls and a friend gets the point.",
+   "The middle of the session is the grudges. Whoever trolled hardest on the last run is the next runner, and the others save their best pranks for him. Runners learn to wait out a cooldown before a jump, and trolls learn to work together.",
+   "The session ends when everyone has run once. The fastest time wins, the troll crown goes to whoever caused the most falls, and the group goes again on a new course because the losers want another try."
+  ],
+  "options": [
+   {
+    "name": "One runner, two trolls, two pranks",
+    "text": "The smallest first version: a short course, a banana peel and a fan. The fastest of three runs wins."
+   },
+   {
+    "name": "Teams take turns",
+    "text": "Two teams: one runs as a relay while the other trolls, then they swap. The faster team wins."
+   },
+   {
+    "name": "Pick your prank",
+    "text": "Before each run the runner bans one prank and the trolls pick the rest. Fastest time still wins."
+   },
+   {
+    "name": "Icy course",
+    "text": "A winter coat: an ice course where every slip goes further, and snowballs as a prank. Won the same way."
+   },
+   {
+    "name": "A new prank every week",
+    "text": "One new prank each week, with the best run and the best troll on a board in the lobby. The win is still the fastest run."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-word-spawn",
+  "title": "Word Spawn",
+  "format": "type a word, it appears, use it to win the round",
+  "tags": [
+   "Versus",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Whatever I write comes to life (Survive Your Ideas, Battle With Ideas)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (typing things into being is nobody's)",
+   "alternatives": [
+    "A race through short challenges where each player types one word, that thing appears, and nobody may use a word anyone has used before"
+   ],
+   "seen": [
+    {
+     "text": "Battle With Ideas, a Roblox game made on 8 Nov where whatever you type comes to life, had about 2,400 playing when read on 14 Dec, against about 3,200 on 11 Dec",
+     "source": "https://www.roblox.com/games/90504535298738"
+    }
+   ],
+   "match": "(whatever|everything|anything) (i|you) (write|type|draw|take a picture of)|survive your ideas|battle with ideas",
+   "search": [
+    "survive your ideas roblox"
+   ]
+  },
+  "pitch": "Each round is a challenge: cross the gap, stop the rolling boulder, reach the top. Type one word and that thing appears. Nobody may use a word anyone has used before, so the easy answers go fast.",
+  "video_title": "Whatever We TYPE Comes To Life, First Across Wins",
+  "alt_titles": [
+   "I Typed DRAGON And Won",
+   "You Can't Use The Same Word Twice"
+  ],
+  "contest": "Every player for himself: each round the first to finish the challenge with the thing he typed wins it, and the most rounds won takes the game.",
+  "why_now": "Videos where whatever you write, draw or photograph comes to life are a steady kids' format on several channels. In ViewStats' month sweep doodlemc's video where anything he photographs spawns in his friend's world, two days old, has {v:yReaRcw6hog}, {m:yReaRcw6hog} its channel's normal on ViewStats, and ShadRoblox's \"draw or get eaten\" has {v:9PA5iR2iX_Q}, {m:9PA5iR2iX_Q} its channel's normal on ViewStats, with his \"you become what you draw\" at {m:jD6ktk7msug} its channel's normal on ViewStats. On Roblox the Survive Your Ideas videos ran across kids' channels from mid November: CaylusBlox's drawing version has {v:KbB2tqX5Zqc} and STUD's has {v:iBKbB5ts2fk}. Typing games are climbing too: {f:w14-r4h-wordduel}. The direction is level, not rising: the newest outlier is days old, but the Roblox game behind the trend is slipping ({f:w14-r4h-bwi}). Why they did well: kids love to see what they can make appear. Strike what will not carry: the Roblox game itself and the big channels' audiences. What is left is the typing, and Battle With Ideas plays it as teams bombarding each other; ours is a race through puzzles where the words run out.",
+  "beats": [
+   "Each round shows a challenge: a gap, a boulder, a wall, a high ledge.",
+   "Every player types one word. That thing appears in front of them and they use it.",
+   "A word anyone has used is burned for the rest of the game, so the obvious answers go first.",
+   "The first player past the challenge wins the round. Some words backfire.",
+   "The most rounds won takes the game."
+  ],
+  "thumbnail": "His avatar riding a giant typed word turned into a cartoon dragon over a lava gap, a friend behind him falling off a tiny typed ladder, a big keyboard key in the corner.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "yReaRcw6hog",
+  "proof": [
+   "9PA5iR2iX_Q",
+   "jD6ktk7msug",
+   "KbB2tqX5Zqc"
+  ],
+  "trend_match": "(whatever|everything|anything) (i|you) (write|type|draw)|survive your ideas|battle with ideas",
+  "trend_label": "Comes-to-life videos",
+  "search": [
+   "survive your ideas roblox"
+  ],
+  "own": {
+   "label": "Whatever I write comes to life videos",
+   "match": "(whatever|everything|anything) (i|you) (write|type|draw|take a picture of)|comes? to life|survive your ideas|battle with ideas"
+  },
+  "hooks": [
+   {
+    "label": "\"Whatever I\" titles",
+    "match": "\\bwhatever (i|we|you)\\b"
+   },
+   {
+    "label": "First to wins",
+    "match": "first (to|across|one)"
+   }
+  ],
+  "players": {
+   "roblox": 90504535298738
+  },
+  "build": {
+   "size": "large",
+   "text": "A library of a few hundred things that can be typed, each with a simple use (ride it, climb it, block with it, throw it), a word list that turns typing into one of them, and short challenge rooms. The library is the work; prove it first with fifty words and three rooms."
+  },
+  "all_out_like": [
+   {
+    "id": "6ac166a680791170d31c4e11",
+    "why": "Make something, then it is judged",
+    "differs": "A drawing is voted on; ours is typed, appears and has to get you past a challenge first."
+   },
+   {
+    "id": "6b08d6f9b1848a255a53cbf4",
+    "why": "Create a thing and use it",
+    "differs": "By its name you build a car; ours is one word a round and a race through puzzles."
+   }
+  ],
+  "on_all_out": "Nothing found by name lets you type a word to make a thing appear. Drawing games are here ({ao:6ac166a680791170d31c4e11}) and a build-a-car game ({ao:6b08d6f9b1848a255a53cbf4}). These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Read the challenge, type a word, use what appears.",
+   "get": "Something big appearing in front of you within seconds, and a win or a funny fail.",
+   "again": "Rounds are short, the words run out, and everyone wants to try a better one."
+  },
+  "case": "Comes-to-life videos beat their channels' normal on several kids' channels, the newest two days old, and Roblox has games built on it. The draw is seeing your idea appear. Burned words and short challenges make it a race that rewards being clever, not only being fast.",
+  "holds": "Every round has a surprise, burned words force new ideas every game, and the library can grow every week.",
+  "risk": "The wave is level, not rising, and the Roblox game behind it is losing players, so this is not a build-first pick. The build is large, a word the library does not know feels bad, and typing on a phone is slow, so a short list of suggested words per round may be needed.",
+  "too_close": "Nothing from Battle With Ideas or Survive Your Ideas: no teams bombarding an island, no shared names or art. Ours is a race through puzzles with burned words.",
+  "outside": [
+   {
+    "label": "Comes to life on YouTube",
+    "text": "doodlemc's video ran at {m:yReaRcw6hog} against its channel's normal two days after upload, and ShadRoblox's at {m:9PA5iR2iX_Q}."
+   },
+   {
+    "label": "Against",
+    "text": "The Roblox game on it is small and slipping, and the biggest Survive Your Ideas videos are a month old."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the first challenge is a gap, someone types BRIDGE and walks across, and everyone sees how it works. The second player types BRIDGE too and finds it burned.",
+   "The middle of the game is the words running out. Easy answers are gone, so players type stranger things: a trampoline, a giant frog, a rocket. Some backfire, which is half the fun, and the challenges get harder each round.",
+   "The game ends after a set number of rounds. The most rounds won takes it, the funniest word of the game is shown on the board, and the group goes again because the word list resets."
+  ],
+  "options": [
+   {
+    "name": "Three rooms, fifty words",
+    "text": "The smallest first version: three challenge rooms and fifty words, two players. Most rounds won takes it."
+   },
+   {
+    "name": "Pick from four",
+    "text": "No typing: each round offers four words to pick from, faster on a phone. First across still wins."
+   },
+   {
+    "name": "Words against each other",
+    "text": "Each round one player types something to block the course and the rest type to get past it. The first across wins."
+   },
+   {
+    "name": "Winter words",
+    "text": "A winter coat: snowy rooms and snow words such as sled and snowman. Won the same way."
+   },
+   {
+    "name": "New words every week",
+    "text": "Twenty new words each week and a new room, with the most wins on a board in the lobby. The win is still the most rounds."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-bumper-goal",
+  "title": "Bumper Goal",
+  "format": "car soccer on a field that changes shape",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Rocket League (and its custom-field videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "Psyonix and Epic Games",
+   "alternatives": [
+    "Small toy cars with a giant beach ball, on a field that turns into a bowl, a hill or a box every goal"
+   ],
+   "seen": [
+    {
+     "text": "about 27,800 people were playing Rocket League on Steam when read on 14 Dec, a counter that misses everyone who plays it through Epic or on a console",
+     "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=252950"
+    }
+   ],
+   "match": "rocket league",
+   "search": [
+    "rocket league 1v1 friends",
+    "rocket league mutators"
+   ]
+  },
+  "pitch": "Little cars, a huge ball, two goals. Every goal changes the field: a box, a hill, a bowl, a field with a hole in the middle. First to five goals wins.",
+  "video_title": "Every Goal Changes The Field",
+  "alt_titles": [
+   "Car Soccer But The Field Is A BOX",
+   "I Scored From The Top Of A Hill"
+  ],
+  "contest": "Team against team in little cars: score in the other goal, and the first team to five goals wins the match.",
+  "why_now": "Rocket League is back on the outlier lists this week, and custom fields are one of its best formats. In ViewStats' month sweep Lethamyr's pro one-on-one on a field turned into a perfect box, six days old, has {v:KXw2iSe1_Eg}, {m:KXw2iSe1_Eg} its channel's normal on ViewStats, feer's video has {v:AMjWawY-kYU}, {m:AMjWawY-kYU} its channel's normal on ViewStats, and alphakep's look at a new version of the game has {v:Hmvd0QxrGts}, {m:Hmvd0QxrGts} its channel's normal on ViewStats. In our search today Lethamyr's earlier field video, the perfect hill, has {v:WrkRPDMw0xQ}, and Evample's one-on-ones from last month have {v:ZokIg8pZOHw}. The direction is up this week: three outliers in six days. {f:w14-r4h-rl-steam}. Why they did well: a ball game anyone understands, played with cars, and a field that breaks the rules. Strike what will not carry: the pro and esports channels' audiences and the game's own players. What is left is car soccer with a twist on the field, which kids already know from the big streamers.",
+  "beats": [
+   "Two teams of little cars, a giant ball and two goals.",
+   "Drive, boost and jump into the ball. Bumping a rival car spins it out for a second.",
+   "Every goal changes the field: a box, a hill, a bowl, a hole in the middle.",
+   "The team that was scored on picks the next field from two.",
+   "The first team to five goals wins the match."
+  ],
+  "thumbnail": "His little car flying off the top of a grassy hill field into a giant ball, a rival car spinning underneath, the goal glowing far below.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "KXw2iSe1_Eg",
+  "proof": [
+   "AMjWawY-kYU",
+   "Hmvd0QxrGts",
+   "WrkRPDMw0xQ"
+  ],
+  "trend_match": "rocket league",
+  "trend_label": "Rocket League videos",
+  "search": [
+   "rocket league 1v1 friends",
+   "rocket league mutators"
+  ],
+  "own": {
+   "label": "Rocket League and car soccer videos",
+   "match": "rocket league|car soccer|car football"
+  },
+  "hooks": [
+   {
+    "label": "\"But\" rule titles",
+    "match": "\\bbut\\b"
+   },
+   {
+    "label": "Every-time titles",
+    "match": "\\bevery (goal|time)\\b"
+   }
+  ],
+  "players": {
+   "steam": 252950,
+   "note": "Most Rocket League players are on Epic and consoles, which this counter does not see."
+  },
+  "build": {
+   "size": "medium",
+   "text": "Cars that drive, boost and jump, a big ball with good bounce, and four or five fields that swap between goals. The feel of hitting the ball is the whole game: prove it first with one car, one ball and the flat field."
+  },
+  "all_out_like": [
+   {
+    "id": "6807f988ad32d2ef247ae0ff",
+    "why": "A soccer game",
+    "differs": "By its name played on foot; ours is played in cars and the field changes every goal."
+   },
+   {
+    "id": "6a97f642205f448eb8325069",
+    "why": "A ball game",
+    "differs": "By its name a ball battle; ours is two goals, cars and a first to five."
+   },
+   {
+    "id": "6acc11cb3f887d600181eb1c",
+    "why": "Small vehicles bumping in arenas",
+    "differs": "By its name a crash arena; ours is scored with goals, not knock-outs."
+   }
+  ],
+  "on_all_out": "Nothing found by name is car soccer. The nearest are a soccer game on foot ({ao:6807f988ad32d2ef247ae0ff}), a ball game ({ao:6a97f642205f448eb8325069}) and a car arena ({ao:6acc11cb3f887d600181eb1c}). These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Drive, boost and jump your car into a giant ball.",
+   "get": "A goal, or a flip into the air, within the first minute.",
+   "again": "A match lasts minutes, every goal brings a new field, and the losing team picks the next one."
+  },
+  "case": "Rocket League has three ViewStats outliers in six days, and custom-field videos are among its biggest. Car soccer is known to every kid who watches the big streamers, and changing the field every goal turns each match into something new.",
+  "holds": "Matches are short, the fields keep it new, and being scored on gives you the pick of the next field.",
+  "risk": "The channels behind the outliers are Rocket League and esports channels, older than his audience, so the pull with kids rests on the big streamers' past videos. Car handling has to feel good on a phone, and if it does not, it is just bumping.",
+  "too_close": "Nothing from Rocket League: not its cars, arenas, boost pads or names. Our cars are small toys and the ball is a beach ball.",
+  "outside": [
+   {
+    "label": "Rocket League on YouTube",
+    "text": "Lethamyr's box-field video ran at {m:KXw2iSe1_Eg} against its channel's normal six days after upload, and feer's at {m:AMjWawY-kYU}."
+   },
+   {
+    "label": "Against",
+    "text": "The outliers are on Rocket League channels, not kids' channels, and the game's own players cannot all be counted."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the cars drive, boost and jump, the ball is huge, and the first touch sends it flying. The first goal comes quickly and the field changes under everyone's wheels.",
+   "The middle of a match is the fields. A hill means shots from the top, a bowl sends the ball rolling back to the middle, a hole means a careless drive drops you out for a few seconds. The team that was scored on picks the next field, so the losing side always has a plan.",
+   "A match ends at five goals. It takes a few minutes, teams are shuffled, and the group goes again to try the fields they have not seen."
+  ],
+  "options": [
+   {
+    "name": "One on one, flat field",
+    "text": "The smallest first version: two cars, one ball and one flat field. The first to three goals wins."
+   },
+   {
+    "name": "Two balls",
+    "text": "Two balls on the field at once in the last minute. The first team to five still wins."
+   },
+   {
+    "name": "Golden goal on the hill",
+    "text": "At four goals each the field turns into the hill and the next goal wins."
+   },
+   {
+    "name": "Snow field",
+    "text": "A winter coat: a snowy field where cars slide and the ball gathers snow and grows. Won the same way."
+   },
+   {
+    "name": "A new field every week",
+    "text": "One new field shape each week, with the most goals of the week on a board in the lobby. The win is still first to five."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-big-board",
+  "title": "Big Board",
+  "format": "life-size chess where the players are the pieces",
+  "tags": [
+   "Versus",
+   "4 to 16 players"
+  ],
+  "topic": {
+   "name": "Chess (Jynxzi learning chess, and the World Championship)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "seen": [
+    {
+     "text": "GothamChess posted a new video with Jynxzi eight days before our search on 14 Dec",
+     "source": "https://www.youtube.com/watch?v=7G2XWD1zRdc"
+    }
+   ],
+   "match": "\\bchess\\b",
+   "search": [
+    "chess but",
+    "chess with friends"
+   ]
+  },
+  "pitch": "Two teams on a giant chessboard, and every player is a piece. You move the way your piece moves, but there are no turns: everyone moves at once, with a short wait after each move. Take the other team's king to win.",
+  "video_title": "We Played Chess But WE Were The Pieces",
+  "alt_titles": [
+   "Chess With No Turns",
+   "I Was The King And Everyone Came For Me"
+  ],
+  "contest": "Team against team on a giant board: take the other team's king, who is a player, and your team wins the game.",
+  "why_now": "Chess is having a month on gaming channels, led by Jynxzi, whose audience is young. In ViewStats' 7-day sweep Vyper's video of Jynxzi reacting to his chess speedrun, four days old, has {v:N8gNUFNCHSU}, {m:N8gNUFNCHSU} its channel's normal on ViewStats, and a clip of a streamer's match with GothamChess, one day old, has {v:4PmMffQAXbM}, {m:4PmMffQAXbM} its channel's normal on ViewStats. The World Championship added to it: Botez's interview with the new champion has {v:KDINtVCi8l4}, {m:KDINtVCi8l4} its channel's normal on ViewStats. In our search today GothamChess's latest video with Jynxzi has {v:7G2XWD1zRdc}, and a video of a champion against beginners where every capture makes the beginners stronger has {v:Ioxw5jfOyM8}. The direction is up: these are all from the last week. Why they did well: a famous gamer who is bad at chess getting better, and a new world champion. Strike what will not carry: Jynxzi's and the chess channels' audiences and the championship itself. What is left is chess that a gamer can play without knowing it well, and a giant board where you are the piece is that.",
+  "beats": [
+   "Two teams pick their pieces on a giant board. One player on each team is the king.",
+   "Each piece moves the way it does in chess. The squares you can reach light up.",
+   "There are no turns. After a move you wait a moment, longer for a queen than a pawn.",
+   "Move onto a rival's square to take him. A taken piece watches from the side.",
+   "Take the other team's king and your team wins. Best of three."
+  ],
+  "thumbnail": "His avatar wearing a giant king's crown in the middle of a huge checkered floor, a rival in a knight costume leaping at him in an L shape, glowing squares around them.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 16
+  },
+  "lead": "N8gNUFNCHSU",
+  "proof": [
+   "4PmMffQAXbM",
+   "KDINtVCi8l4",
+   "7G2XWD1zRdc"
+  ],
+  "trend_match": "\\bchess\\b",
+  "trend_label": "Chess videos",
+  "search": [
+   "chess but",
+   "chess with friends"
+  ],
+  "own": {
+   "label": "His chess videos and other channels' chess videos",
+   "match": "\\bchess\\b"
+  },
+  "hooks": [
+   {
+    "label": "\"But\" rule titles",
+    "match": "\\bbut\\b"
+   },
+   {
+    "label": "Playing as the thing",
+    "match": "\\b(we|i) (were|was|am|are) the\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "A giant board, sixteen piece roles with their moves shown as lit squares, a short wait after each move, and a king who is a player. The timing of the waits is the game: prove it first with kings, rooks and pawns only."
+  },
+  "all_out_like": [
+   {
+    "id": "6a7d5107dbca3ad582251786",
+    "why": "A chess game",
+    "differs": "In Chess Shooter a capture is a gunfight; ours has no fights, the players are the pieces and everyone moves at once."
+   },
+   {
+    "id": "6a3e120b5bc0815a6597a50d",
+    "why": "Board games",
+    "differs": "By its name played at a table; ours is a board you stand on."
+   }
+  ],
+  "on_all_out": "Chess is here already as Chess Shooter ({ao:6a7d5107dbca3ad582251786}), where a capture is settled with guns, and there is a board games game ({ao:6a3e120b5bc0815a6597a50d}). Nothing found by name is chess where the players are the pieces. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Move your piece across a giant board the way it moves in chess, all at once with everyone else.",
+   "get": "A take or a narrow escape within the first minute.",
+   "again": "A game is short, everyone wants to try a new piece, and the king is the role everyone fights over."
+  },
+  "case": "Chess outliers on gaming channels this week are all days old, led by Jynxzi, whose fans are young. A board where you are the piece and nobody waits for turns lets kids play it without knowing chess well.",
+  "holds": "Every game ends with a chase for the king, and the roles change every game.",
+  "risk": "All Out already has a chess game, and an FPS chess idea was taken out of the SSundee page today because that game lost its players; this one rides a different wave, but the team should weigh it. Much of the chess audience is older than his. Real-time chess can turn into a crowd in the middle, so the waits need tuning.",
+  "too_close": "Nothing from any chess game: the rules of chess are nobody's, and the board, pieces and look are ours.",
+  "outside": [
+   {
+    "label": "Chess on YouTube",
+    "text": "Vyper's Jynxzi chess video ran at {m:N8gNUFNCHSU} against its channel's normal four days after upload, and the GothamChess match clip at {m:4PmMffQAXbM}."
+   },
+   {
+    "label": "Against",
+    "text": "Chess Shooter is already on All Out and its wave has faded, and the championship part of this wave belongs to an older audience."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: he picks a piece, the squares he can reach light up, and the first time he lands on a rival and takes him, the rules make sense without a lesson.",
+   "The middle of a game is the rush for the king. Fast pieces go hunting, pawns form a wall, and the waits after each move decide who gets there first. Taken players watch and cheer from the side.",
+   "A game ends when a king is taken. Games take a few minutes, best of three, and everyone swaps pieces for the next one, with the king the role everyone wants."
+  ],
+  "options": [
+   {
+    "name": "Kings, rooks and pawns",
+    "text": "The smallest first version: a small board with only three kinds of piece. Take the king to win."
+   },
+   {
+    "name": "Losers get a queen",
+    "text": "The team that lost the last game gets an extra queen in the next one. The win is the same."
+   },
+   {
+    "name": "Free for all",
+    "text": "Everyone is a piece of their own colour and the last piece left standing wins."
+   },
+   {
+    "name": "Ice board",
+    "text": "A winter coat: an icy board where pieces slide one square further than they meant to. Won the same way."
+   },
+   {
+    "name": "A new piece every week",
+    "text": "One new made-up piece each week with its own move, and the most kings taken on a board in the lobby. The win is still taking the king."
+   }
+  ]
+ }
+]

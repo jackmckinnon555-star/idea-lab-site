@@ -1,0 +1,193 @@
+[
+ {
+  "id": "heat-knife-ladder",
+  "title": "Whoever Heats The HOTTEST Knife Wins (Roblox)",
+  "alt_titles": [
+   "1 Hour To Make The HOTTEST Knife, Then It Cuts EVERYTHING",
+   "My Knife vs My Friends' Knives in Roblox +1 Heat a Knife"
+  ],
+  "game": "+1 Heat a Knife",
+  "priority": "more",
+  "format": "heat for an hour, then a cutting ladder",
+  "tags": [
+   "Roblox",
+   "Rising game"
+  ],
+  "when": "Play today",
+  "why_now": "FoltynPlays' ROBLOX +1 HEAT A KNIFE! is in ViewStats' sweep this week with {v:al4D3opz3C0}, at {m:al4D3opz3C0} against its channel's normal. Two more channels played the same game that week: gara's 1000 DEGREE KNIFE vs EVERYTHING ({v:qQxL2fYVoAk}, at {m:qQxL2fYVoAk}) and baxtrix's Heating Up The STRONGEST KNIFE ({v:pN7u7M9CGHg}, at {m:pN7u7M9CGHg}), both nearer their normal, so most of the pull is on Foltyn's one video. The game is simple to read on camera: heat a knife hotter and hotter, then slice through things with it. It was [made on 8 Nov and had about 14,000 playing on 14 Dec, after about 8,000 on 2 Dec and about 16,000 on 11 Dec](https://games.roblox.com/v1/games?universeIds=10775296835), so it is holding rather than climbing. All three videos are one player pushing a number up; none is friends racing for the hottest knife. He has never played it: nothing in his catalogue is titled heat a knife. The nearest he has made are his Roblox 1 CLICK = 1 HEAT video, at {m:aOfKo4T57ds} against his normal at the time, and Finding The RAREST KNIFE in Roblox Knife Farm, at {m:zcDm84v769s}.",
+  "beats": [
+   "Four friends, fresh starts on the same server, one hour on the clock.",
+   "Everyone heats their own knife: clicking, upgrades, rebirths, whatever the game allows.",
+   "When the hour ends, nobody touches an upgrade again. The knives are frozen as they are.",
+   "Then the ladder: a row of objects from soft to hardest, and each friend takes a turn cutting up it.",
+   "Whoever's knife cuts furthest up the ladder wins. A tie goes to the higher heat."
+  ],
+  "detail": [
+   "The opening is everyone learning the game at once: the first heats, the first cut through something small, and the first argument about whether to rebirth early or keep heating. Early on the leader changes every few minutes because one good upgrade jumps a knife ahead.",
+   "It turns around the middle of the hour, when someone gambles on a rebirth and drops to the bottom while the others pull away. The rest of the hour is watching whether that gamble pays off, with everyone calling out their heat and acting as if nobody else's matters.",
+   "The last ten minutes are the ladder. The knives are frozen, the objects are lined up from easiest to hardest, and each friend walks up the row one cut at a time. A knife that stalls on an object is done, so the final cuts are one knife against the next object with everyone watching."
+  ],
+  "options": [
+   {
+    "name": "Last place picks the next object",
+    "title": "My Friends Pick What My Knife Has To CUT",
+    "text": "No fixed ladder: whoever is losing picks the next object for the leader to cut. The first knife that fails is out, and the last knife still cutting wins."
+   },
+   {
+    "name": "No rebirths",
+    "title": "Hottest Knife Wins, But Nobody Can REBIRTH",
+    "text": "Rebirths are banned for the whole hour, so it is pure heating and upgrades. The hottest knife at the end wins."
+   },
+   {
+    "name": "Three short rounds",
+    "title": "3 Rounds, 3 Knives: Who Cuts The MOST in Roblox",
+    "text": "Three rounds of fifteen minutes, each starting from a fresh knife on a new account or save if the game allows it. Whoever cuts the furthest in each round scores a point, and the most points wins."
+   },
+   {
+    "name": "2v2 knives",
+    "title": "2v2: Whose Team Has The HOTTEST Knives",
+    "text": "Pairs, and a pair's score is the furthest object both their knives can cut. The pair that gets further up the ladder wins."
+   }
+  ],
+  "thumbnail": "A glowing white-hot knife slicing through a stack of metal blocks, his avatar holding it up while three friends behind hold dull red knives. Text: HOTTEST WINS.",
+  "caution": "+1 games burn out fast: the title has changed through several world updates since it was made, its player count has not grown since early December, and his own +1 SWORD Evolution ran at {m:uKMd6orLNBk} against his normal at the time. Record soon or not at all. Open the game first and check how fast a fresh knife heats, which objects can be cut, and whether friends can share one server, then set the hour and the ladder from what is there. The Sword Forge idea on this page is also a build-a-weapon-then-test contest, on Minecraft: make one of the two.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "al4D3opz3C0",
+  "proof": [
+   "qQxL2fYVoAk",
+   "pN7u7M9CGHg",
+   "aOfKo4T57ds"
+  ],
+  "trend_match": "heat a knife|degree knife|heating up the strongest knife",
+  "trend_label": "Heat a Knife videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "heat a knife roblox",
+   "+1 heat a knife"
+  ],
+  "own": {
+   "label": "Heat a Knife videos",
+   "match": "heat a knife"
+  },
+  "hooks": [
+   {
+    "label": "Hottest titles",
+    "match": "hottest"
+   },
+   {
+    "label": "Whoever wins titles",
+    "match": "whoever|\\bwins\\b"
+   }
+  ],
+  "players": {
+   "roblox": 91619100760084
+  },
+  "contest": "Everyone against everyone: an hour to heat a knife, then the knives are frozen and each one cuts up a ladder of objects, and the knife that cuts furthest wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ },
+ {
+  "id": "build-ai-race",
+  "title": "Whoever Builds The SMARTEST AI Wins (Roblox)",
+  "alt_titles": [
+   "1 Hour To Build The BEST AI in Roblox",
+   "My AI vs My Friends' AI in Roblox Build an AI"
+  ],
+  "game": "Build an AI",
+  "priority": "more",
+  "format": "one-hour build, graded test decides",
+  "tags": [
+   "Roblox",
+   "Rising game"
+  ],
+  "when": "Play today",
+  "why_now": "Build an AI is the fastest climber among the Roblox games we follow this week: it was [made on 14 Nov, had about 21,700 playing on 7 Dec and about 65,700 on 14 Dec](https://games.roblox.com/v1/games?universeIds=10776505075). In it you build a computer by hand in a garage, train an AI on it generation by generation, and run tests that grade the AI and put it on a board of top models. ViewStats' sweep this week has three videos on it, and they are small guides with high multiples: orangeisshort's Spending 100 Days Building the BEST AI has {v:_0BbXc_gmE8} at {m:_0BbXc_gmE8} against its channel's normal, itzvexo's tips and tricks video has {v:Esorsf83YOk} at {m:Esorsf83YOk}, and radextips' beginners guide has {v:QLef7MOAOA0} at {m:QLef7MOAOA0}. Small views at high multiples say people are searching for the game faster than videos are being made; no big channel has played it yet, and none of the three is a contest between friends. He has never played it: nothing in his catalogue is titled Build an AI. The nearest are Building The STRONGEST Robot in Roblox, at {m:ZkgpZ3-PsJs} against his normal at the time, and Using ChatGPT in Among Us, at {m:N8Wz7LF2QS0}.",
+  "beats": [
+   "Four friends, everyone starting from an empty garage, one hour on the clock.",
+   "Build the computer, wire it without tripping the breaker, start training.",
+   "Every friend may run the AI test as often as they like during the hour; only the last test counts.",
+   "When the hour ends, everyone runs one final test on camera, one after another.",
+   "The best grade wins. A tie goes to whoever has more cash."
+  ],
+  "detail": [
+   "The opening is four garages and four people who have never built a computer in the game. Cables go in wrong, someone trips the breaker, someone overheats the room, and the first AI to pass a test at all gets a cheer from everyone.",
+   "It turns when one friend works out which part matters most and starts pulling ahead on the grades. The others start asking what he bought and get half-true answers, and the middle of the hour is a spending race: one big part or several small ones, and whether to keep training or test now.",
+   "The last ten minutes are the final tests. Each friend runs his AI's test while the others watch the grade come up, worst to best, and the last test of the video decides the winner."
+  ],
+  "options": [
+   {
+    "name": "Top models board",
+    "title": "First To Get Our AI On The TOP Board Wins",
+    "text": "No clock: the first friend whose AI makes the game's board of top models wins, if that is in reach in one session. If not, the highest place on it after an hour wins."
+   },
+   {
+    "name": "Cheapest parts only",
+    "title": "Building An AI With The CHEAPEST Parts in Roblox",
+    "text": "Everyone may buy only the cheapest version of each part. The best test grade after an hour wins, so it is all wiring and training."
+   },
+   {
+    "name": "Last place picks a part",
+    "title": "My Friends Picked The WORST Parts For My AI",
+    "text": "Every fifteen minutes, the friend in last place chooses one part the leader has to remove. The best grade at the end of the hour wins."
+   },
+   {
+    "name": "Richest AI",
+    "title": "Whose AI Makes The MOST Money in 1 Hour (Roblox)",
+    "text": "The grade is ignored: the friend with the most cash when the hour ends wins."
+   }
+  ],
+  "thumbnail": "His garage with a glowing over-built computer and a giant letter grade S floating above it, three friends' garages beside it with smoking, sparking computers. Text: SMARTEST WINS.",
+  "caution": "The videos on it are guides, so nothing yet shows a contest in it working, and the game is mostly played alone: check that four friends can play on one server and see each other's garages. Read the test grades in the game before the day, and set the hour from how long a fresh start takes to reach its first graded test. His titles about building a business in a Roblox tycoon have run under his normal, for example his Roblox Podcaster Tycoon video at {m:DxFlbg5WYmc} against his normal at the time, so the title has to sell the friends racing, not the tycoon. The SkyFactory island idea on this page is also a one-hour build race: make one of the two.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "_0BbXc_gmE8",
+  "proof": [
+   "Esorsf83YOk",
+   "QLef7MOAOA0",
+   "ZkgpZ3-PsJs"
+  ],
+  "trend_match": "build an ai",
+  "trend_label": "Build an AI videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "build an ai roblox"
+  ],
+  "own": {
+   "label": "Build an AI videos",
+   "match": "build an ai"
+  },
+  "hooks": [
+   {
+    "label": "Smartest and best titles",
+    "match": "smartest|\\bbest\\b"
+   },
+   {
+    "label": "Whoever wins titles",
+    "match": "whoever|\\bwins\\b"
+   }
+  ],
+  "players": {
+   "roblox": 125668991074299
+  },
+  "contest": "Everyone against everyone: an hour to build and train an AI from an empty garage, then one final test each, and the best grade wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ }
+]

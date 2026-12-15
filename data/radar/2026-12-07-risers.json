@@ -1,0 +1,3014 @@
+{
+ "what": "Roblox chart games nobody has looked at for the main channel's page, each with why it is worth a look now. A working list for whoever writes the set: nothing here is checked for fit, and none of it is shown on the site.",
+ "read_at": "2026-12-07",
+ "against": "2026-12-04",
+ "saved_reads": 4,
+ "week": "2026-11-30",
+ "panel": "2026-12-07",
+ "tide": {
+  "change": -0.04211712595826833,
+  "games": 160
+ },
+ "counts": {
+  "on_chart": 195,
+  "open": 144,
+  "posted": 11,
+  "in_the_set": 12,
+  "passed": 9,
+  "label": 13,
+  "small_server": 5,
+  "theme": 1,
+  "flagged": 78
+ },
+ "notes": [
+  "Left out because a server holds fewer than 4 (playing, server size): DON'T TRUST YOUR FRIENDS [SKINWALKER] (10,242, 1); [Data Fix] Jujutsu Ragdoll Sandbox (6,726, 1); Sell Fish to Survive Winter ❄️🐟 (5,879, 3); [UPD] Deep Clean ASMR 🧽 (3,107, 1); [UPD] Superhero Ragdoll Engine (2,814, 1). A game here can still be a video if each friend plays alone and the scores are compared: overrule by hand."
+ ],
+ "small_server": [
+  {
+   "name": "DON'T TRUST YOUR FRIENDS [SKINWALKER]",
+   "playing": 10242,
+   "max_players": 1
+  },
+  {
+   "name": "[Data Fix] Jujutsu Ragdoll Sandbox",
+   "playing": 6726,
+   "max_players": 1
+  },
+  {
+   "name": "Sell Fish to Survive Winter ❄️🐟",
+   "playing": 5879,
+   "max_players": 3
+  },
+  {
+   "name": "[UPD] Deep Clean ASMR 🧽",
+   "playing": 3107,
+   "max_players": 1
+  },
+  {
+   "name": "[UPD] Superhero Ragdoll Engine",
+   "playing": 2814,
+   "max_players": 1
+  }
+ ],
+ "rows": [
+  {
+   "name": "[❄️LABS] Criminal Simulator 💰",
+   "key": "criminal simulator",
+   "place": 83048653078891,
+   "universe": 10769851460,
+   "page": "https://www.roblox.com/games/83048653078891",
+   "playing": 31199,
+   "change": 0.24086226782802367,
+   "against_tide": 0.282979393786292,
+   "age_days": 60,
+   "ranks": {
+    "top-playing-now": 45
+   },
+   "maturity": "mild",
+   "max_players": 16,
+   "creator": {
+    "name": "Pigged Out Studios",
+    "type": "Group",
+    "id": 206554150
+   },
+   "tag": "labs",
+   "line": 25000,
+   "rules": [
+    "rising",
+    "crossed",
+    "young",
+    "tag"
+   ],
+   "why": [
+    "up 24% in a day, 28 points more than the chart",
+    "crossed 25,000 and held it on the next read",
+    "60 days old with 31,199 playing",
+    "its name gained the tag \"labs\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 3,
+    "channels": 3,
+    "lift": 0.86,
+    "best": {
+     "id": "UeypLKzEw4Q",
+     "title": "Playing CRIMINAL SIMULATOR for the first time",
+     "channel": "LazySly",
+     "views": 352539
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "คนใต้เนทีฟ - Native Southerner ",
+   "key": "native southerner",
+   "place": 129481103505596,
+   "universe": 10775400864,
+   "page": "https://www.roblox.com/games/129481103505596",
+   "playing": 44092,
+   "change": 2.743271924611597,
+   "against_tide": 2.7853890505698655,
+   "age_days": 29,
+   "ranks": {
+    "top-playing-now": 30,
+    "top-trending": 44,
+    "up-and-coming": 26
+   },
+   "maturity": "mild",
+   "max_players": 20,
+   "creator": {
+    "name": "Native Southerner",
+    "type": "Group",
+    "id": 33170107
+   },
+   "tag": null,
+   "line": 10000,
+   "rules": [
+    "rising",
+    "crossed",
+    "young"
+   ],
+   "why": [
+    "up 274% in a day, 279 points more than the chart",
+    "crossed 10,000 and held it on the next read",
+    "29 days old with 44,092 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🐶PETS] Flood a House",
+   "key": "flood a house",
+   "place": 137903283126131,
+   "universe": 10774945867,
+   "page": "https://www.roblox.com/games/137903283126131",
+   "playing": 15288,
+   "change": 1.3142597638510445,
+   "against_tide": 1.356376889809313,
+   "age_days": 31,
+   "ranks": {
+    "top-trending": 28,
+    "up-and-coming": 8
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "Broken Wand Studios",
+    "type": "Group",
+    "id": 4430841
+   },
+   "tag": "pets",
+   "line": null,
+   "rules": [
+    "rising",
+    "young",
+    "tag"
+   ],
+   "why": [
+    "up 131% in a day, 136 points more than the chart",
+    "31 days old with 15,288 playing",
+    "its name gained the tag \"pets\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[👑UPDATE] Operation Z-Day",
+   "key": "operation z day",
+   "place": 137591092988284,
+   "universe": 10774046818,
+   "page": "https://www.roblox.com/games/137591092988284",
+   "playing": 17315,
+   "change": 0.3943469157674344,
+   "against_tide": 0.43646404172570274,
+   "age_days": 37,
+   "ranks": {
+    "top-playing-now": 85,
+    "top-trending": 80
+   },
+   "maturity": "mild",
+   "max_players": 20,
+   "creator": {
+    "name": "jCaffie",
+    "type": "User"
+   },
+   "tag": "update",
+   "line": null,
+   "rules": [
+    "rising",
+    "young",
+    "tag"
+   ],
+   "why": [
+    "up 39% in a day, 44 points more than the chart",
+    "37 days old with 17,315 playing",
+    "its name gained the tag \"update\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 2,
+    "channels": 2,
+    "lift": 2.69,
+    "best": {
+     "id": "eP395OMdAGA",
+     "title": "[🧟RELEASE] Operation Z-Day BEST Script Aimbot, Auto Farm, Kill Aura (Roblox 2026)",
+     "channel": "XyriaRBX",
+     "views": 2608
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Ragdoll MMA Club 🥊",
+   "key": "ragdoll mma club",
+   "place": 130651619661025,
+   "universe": 10777522599,
+   "page": "https://www.roblox.com/games/130651619661025",
+   "playing": 15633,
+   "change": 0.360219263899765,
+   "against_tide": 0.4023363898580333,
+   "age_days": 19,
+   "ranks": {
+    "top-playing-now": 96,
+    "top-trending": 35,
+    "up-and-coming": 22
+   },
+   "maturity": "mild",
+   "max_players": 16,
+   "creator": {
+    "name": "HurricaneRR_307",
+    "type": "User"
+   },
+   "tag": null,
+   "line": 10000,
+   "rules": [
+    "rising",
+    "crossed",
+    "young"
+   ],
+   "why": [
+    "up 36% in a day, 40 points more than the chart",
+    "crossed 10,000 and held it on the next read",
+    "19 days old with 15,633 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🛡️CLANS] Voxel Wars",
+   "key": "voxel wars",
+   "place": 78884249003161,
+   "universe": 10773416193,
+   "page": "https://www.roblox.com/games/78884249003161",
+   "playing": 29069,
+   "change": 0.05925008198812076,
+   "against_tide": 0.10136720794638909,
+   "age_days": 40,
+   "ranks": {
+    "top-playing-now": 48
+   },
+   "maturity": "mild",
+   "max_players": 30,
+   "creator": {
+    "name": "Voxel Front",
+    "type": "Group",
+    "id": 755214094
+   },
+   "tag": "clans",
+   "line": 25000,
+   "rules": [
+    "crossed",
+    "young",
+    "tag"
+   ],
+   "why": [
+    "crossed 25,000 and held it on the next read",
+    "40 days old with 29,069 playing",
+    "its name gained the tag \"clans\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 3,
+    "channels": 3,
+    "lift": 1.11,
+    "best": {
+     "id": "iqcTMrsAiR0",
+     "title": "VOXEL WARS Roblox TANK Gameplay",
+     "channel": "UMUSTPLAY",
+     "views": 2028
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🏞️ UPDATE] River Hunter",
+   "key": "river hunter",
+   "place": 92700843475315,
+   "universe": 10774769300,
+   "page": "https://www.roblox.com/games/92700843475315",
+   "playing": 26862,
+   "change": 10.735255570117955,
+   "against_tide": 10.777372696076224,
+   "age_days": 32,
+   "ranks": {
+    "top-playing-now": 51,
+    "up-and-coming": 69
+   },
+   "maturity": "minimal",
+   "max_players": 8,
+   "creator": {
+    "name": "Mitangsuangchin",
+    "type": "User"
+   },
+   "tag": "update",
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 1074% in a day, 1078 points more than the chart",
+    "32 days old with 26,862 playing"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 1.59,
+    "best": {
+     "id": "3NUpTZNYm_U",
+     "title": "แม็พตกปลาคนไทยที่สมจริงระดับโลก River Hunter Roblox",
+     "channel": "Thanks For Watching",
+     "views": 183714
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPD3] Anime Pixel Legends",
+   "key": "anime pixel legends",
+   "place": 127888232241302,
+   "universe": 10774764208,
+   "page": "https://www.roblox.com/games/127888232241302",
+   "playing": 109656,
+   "change": 4.478690981763677,
+   "against_tide": 4.520808107721945,
+   "age_days": 32,
+   "ranks": {
+    "top-playing-now": 10,
+    "up-and-coming": 84
+   },
+   "maturity": "minimal",
+   "max_players": 24,
+   "creator": {
+    "name": "FairsGames",
+    "type": "Group",
+    "id": 52278791
+   },
+   "tag": "upd3",
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 448% in a day, 452 points more than the chart",
+    "32 days old with 109,656 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🚂] Hideout",
+   "key": "hideout",
+   "place": 126585979330205,
+   "universe": 10774617307,
+   "page": "https://www.roblox.com/games/126585979330205",
+   "playing": 15955,
+   "change": 1.9766791044776117,
+   "against_tide": 2.01879623043588,
+   "age_days": 33,
+   "ranks": {
+    "top-trending": 23,
+    "up-and-coming": 5
+   },
+   "maturity": "mild",
+   "max_players": 25,
+   "creator": {
+    "name": "SleepyGiant Games",
+    "type": "Group",
+    "id": 532274647
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 198% in a day, 202 points more than the chart",
+    "33 days old with 15,955 playing"
+   ],
+   "videos": {
+    "videos": 0,
+    "channels": 0,
+    "lift": null,
+    "best": null,
+    "loose": 5,
+    "maybe": {
+     "id": "i5or6cLa40Y",
+     "title": "POOR vs RICH Mini Hideout Underground Battle in Minecraft",
+     "channel": "AdiSpot",
+     "views": 2288688
+    }
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Road to Area 51",
+   "key": "road to area 51",
+   "place": 115862955981341,
+   "universe": 10776816185,
+   "page": "https://www.roblox.com/games/115862955981341",
+   "playing": 23278,
+   "change": 1.7010907403109772,
+   "against_tide": 1.7432078662692456,
+   "age_days": 22,
+   "ranks": {
+    "top-playing-now": 61,
+    "top-trending": 32,
+    "up-and-coming": 9
+   },
+   "maturity": "mild",
+   "max_players": 50,
+   "creator": {
+    "name": "Road to Area 51",
+    "type": "Group",
+    "id": 51718762
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 170% in a day, 174 points more than the chart",
+    "22 days old with 23,278 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[💥RIVALS] Ability Craft",
+   "key": "ability craft",
+   "place": 100528969248837,
+   "universe": 10769419495,
+   "page": "https://www.roblox.com/games/100528969248837",
+   "playing": 26740,
+   "change": 1.5704123810439294,
+   "against_tide": 1.6125295070021979,
+   "age_days": 64,
+   "ranks": {
+    "top-playing-now": 52,
+    "top-trending": 31,
+    "up-and-coming": 10
+   },
+   "maturity": "mild",
+   "max_players": 25,
+   "creator": {
+    "name": "hella aura",
+    "type": "Group",
+    "id": 503715389
+   },
+   "tag": "rivals",
+   "line": null,
+   "rules": [
+    "rising",
+    "tag"
+   ],
+   "why": [
+    "up 157% in a day, 161 points more than the chart",
+    "its name gained the tag \"rivals\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": " [🔨] Block Building Sandbox [PLOTS]",
+   "key": "block building sandbox",
+   "place": 80185241599008,
+   "universe": 10776404377,
+   "page": "https://www.roblox.com/games/80185241599008",
+   "playing": 22778,
+   "change": 0.8054850982878885,
+   "against_tide": 0.8476022242461568,
+   "age_days": 24,
+   "ranks": {
+    "top-playing-now": 62,
+    "top-trending": 22,
+    "up-and-coming": 19
+   },
+   "maturity": "minimal",
+   "max_players": 12,
+   "creator": {
+    "name": "1 CCU Building Games",
+    "type": "Group",
+    "id": 1046311243
+   },
+   "tag": "plots",
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 81% in a day, 85 points more than the chart",
+    "24 days old with 22,778 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Grow Wings!",
+   "key": "grow wings",
+   "place": 135213262003668,
+   "universe": 10775233577,
+   "page": "https://www.roblox.com/games/135213262003668",
+   "playing": 37025,
+   "change": 0.716822776592785,
+   "against_tide": 0.7589399025510534,
+   "age_days": 30,
+   "ranks": {
+    "top-playing-now": 35,
+    "top-trending": 15,
+    "up-and-coming": 2
+   },
+   "maturity": "minimal",
+   "max_players": 8,
+   "creator": {
+    "name": "Scute Studios",
+    "type": "Group",
+    "id": 887447000
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 72% in a day, 76 points more than the chart",
+    "30 days old with 37,025 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Realistic Bike Crashes",
+   "key": "realistic bike crashes",
+   "place": 86643068378208,
+   "universe": 10778887318,
+   "page": "https://www.roblox.com/games/86643068378208",
+   "playing": 18904,
+   "change": 0.7070615856962255,
+   "against_tide": 0.7491787116544938,
+   "age_days": 13,
+   "ranks": {
+    "top-playing-now": 77,
+    "top-trending": 21,
+    "up-and-coming": 7
+   },
+   "maturity": "minimal",
+   "max_players": 20,
+   "creator": {
+    "name": "Realistic Bike Studios",
+    "type": "Group",
+    "id": 110039414
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 71% in a day, 75 points more than the chart",
+    "13 days old with 18,904 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Shadow Legends [Beta]",
+   "key": "shadow legends",
+   "place": 129347988554907,
+   "universe": 10771524063,
+   "page": "https://www.roblox.com/games/129347988554907",
+   "playing": 11482,
+   "change": 0.5036668412781562,
+   "against_tide": 0.5457839672364245,
+   "age_days": 51,
+   "ranks": {
+    "top-trending": 58,
+    "up-and-coming": 45
+   },
+   "maturity": "mild",
+   "max_players": 10,
+   "creator": {
+    "name": "Polstra x Shadow Legends",
+    "type": "Group",
+    "id": 681439279
+   },
+   "tag": "beta",
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 50% in a day, 55 points more than the chart",
+    "51 days old with 11,482 playing"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 0.87,
+    "best": {
+     "id": "EzMDt1WdY-s",
+     "title": "ЛЕГЕНДЫ ТЕНЕЙ КОДЫ [РОБЛОКС] SHADOW LEGENDS КОДЫ",
+     "channel": "GAME-ZOOM",
+     "views": 84
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🌍W5] +1 Jutsu Evolution",
+   "key": "1 jutsu evolution",
+   "place": 74346700213676,
+   "universe": 10772942575,
+   "page": "https://www.roblox.com/games/74346700213676",
+   "playing": 8895,
+   "change": 0.3833592534992223,
+   "against_tide": 0.4254763794574906,
+   "age_days": 43,
+   "ranks": {
+    "up-and-coming": 77
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "Jutsu Master",
+    "type": "Group",
+    "id": 508138692
+   },
+   "tag": "w5",
+   "line": null,
+   "rules": [
+    "rising",
+    "tag"
+   ],
+   "why": [
+    "up 38% in a day, 43 points more than the chart",
+    "its name gained the tag \"w5\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 3,
+    "channels": 3,
+    "lift": 0.55,
+    "best": {
+     "id": "ntWicg3N76g",
+     "title": "Noob to Master in +1 Jutsu Evolution Noob to Pro!",
+     "channel": "JONA G.",
+     "views": 30670
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Slay or Nay 💅 AI Fashion Judges",
+   "key": "slay or nay ai fashion judges",
+   "place": 91422368408587,
+   "universe": 10772471673,
+   "page": "https://www.roblox.com/games/91422368408587",
+   "playing": 18755,
+   "change": 0.3255353735246307,
+   "against_tide": 0.367652499482899,
+   "age_days": 46,
+   "ranks": {
+    "top-playing-now": 78,
+    "top-trending": 33
+   },
+   "maturity": "minimal",
+   "max_players": 6,
+   "creator": {
+    "name": "Pop Studio Games",
+    "type": "Group",
+    "id": 242764771
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising",
+    "young"
+   ],
+   "why": [
+    "up 33% in a day, 37 points more than the chart",
+    "46 days old with 18,755 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPD] Realistic Climbing Game: Testing",
+   "key": "realistic climbing game testing",
+   "place": 87056435925124,
+   "universe": 10774087375,
+   "page": "https://www.roblox.com/games/87056435925124",
+   "playing": 12778,
+   "change": 0.042336242760420806,
+   "against_tide": 0.08445336871868914,
+   "age_days": 37,
+   "ranks": {
+    "top-trending": 16
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "Climber Games",
+    "type": "Group",
+    "id": 112212173
+   },
+   "tag": "upd",
+   "line": null,
+   "rules": [
+    "young",
+    "tag"
+   ],
+   "why": [
+    "37 days old with 12,778 playing",
+    "its name gained the tag \"upd\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 0.65,
+    "best": {
+     "id": "c0PBsUhPTlk",
+     "title": "Roblox Experience Realistic Climbing Game: Testing Climber Games Basic Overview [0 Robux] 👾Discord🔗",
+     "channel": "MBT",
+     "views": 302
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Anime Champions X [UPDATE]",
+   "key": "anime champions x",
+   "place": 78266264678775,
+   "universe": 10778033190,
+   "page": "https://www.roblox.com/games/78266264678775",
+   "playing": 20033,
+   "change": 0.014585971131932052,
+   "against_tide": 0.05670309709020038,
+   "age_days": 17,
+   "ranks": {
+    "top-playing-now": 70
+   },
+   "maturity": "mild",
+   "max_players": 16,
+   "creator": {
+    "name": "Anime Champions X",
+    "type": "Group",
+    "id": 368198250
+   },
+   "tag": "update",
+   "line": null,
+   "rules": [
+    "young",
+    "tag"
+   ],
+   "why": [
+    "17 days old with 20,033 playing",
+    "its name gained the tag \"update\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 4,
+    "channels": 4,
+    "lift": 0.84,
+    "best": {
+     "id": "N7vMjdfuj-0",
+     "title": "I Went NOOB To PRO In 1 Video On Anime Champions X Simulator! (Roblox)",
+     "channel": "imCosmi",
+     "views": 14559
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Driving Empire [🔎STAMP HUNT DAY3🔎]",
+   "key": "driving empire",
+   "place": 3351674303,
+   "universe": 1202096104,
+   "page": "https://www.roblox.com/games/3351674303",
+   "playing": 28159,
+   "change": -0.16036019918299194,
+   "against_tide": -0.1182430732247236,
+   "age_days": 2724,
+   "ranks": {
+    "top-playing-now": 49
+   },
+   "maturity": "minimal",
+   "max_players": 35,
+   "creator": {
+    "name": "Driving Empire by Voldex",
+    "type": "Group",
+    "id": 4999963
+   },
+   "tag": "stamp hunt day3",
+   "line": 25000,
+   "rules": [
+    "crossed",
+    "tag"
+   ],
+   "why": [
+    "crossed 25,000 and held it on the next read",
+    "its name gained the tag \"stamp hunt day3\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 16,
+    "channels": 5,
+    "lift": 0.98,
+    "best": {
+     "id": "ZRvT-iLDuo8",
+     "title": "I Spent $935,765 on the NEW HYDROGEN CAR In Driving Empire!",
+     "channel": "Techy Plays",
+     "views": 635275
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[W5🌍] +1 Heat a Knife",
+   "key": "1 heat a knife",
+   "place": 91619100760084,
+   "universe": 10775296835,
+   "page": "https://www.roblox.com/games/91619100760084",
+   "playing": 10118,
+   "change": -0.25123954710278995,
+   "against_tide": -0.20912242114452162,
+   "age_days": 29,
+   "ranks": {
+    "top-trending": 40,
+    "up-and-coming": 24
+   },
+   "maturity": "minimal",
+   "max_players": 8,
+   "creator": {
+    "name": "FLAMING KNIFE",
+    "type": "Group",
+    "id": 592761496
+   },
+   "tag": "w5",
+   "line": null,
+   "rules": [
+    "young",
+    "tag"
+   ],
+   "why": [
+    "29 days old with 10,118 playing",
+    "its name gained the tag \"w5\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Build an AI",
+   "key": "build an ai",
+   "place": 125668991074299,
+   "universe": 10776505075,
+   "page": "https://www.roblox.com/games/125668991074299",
+   "playing": 18925,
+   "change": null,
+   "against_tide": null,
+   "age_days": 23,
+   "ranks": {
+    "top-playing-now": 76,
+    "up-and-coming": 47
+   },
+   "maturity": "minimal",
+   "max_players": 6,
+   "creator": {
+    "name": "dog go brrrrr",
+    "type": "Group",
+    "id": 462910444
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new",
+    "young"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07",
+    "23 days old with 18,925 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[SURVIVAL] NIGHT WITH OPAH",
+   "key": "night with opah",
+   "place": 91246277860636,
+   "universe": 10772066587,
+   "page": "https://www.roblox.com/games/91246277860636",
+   "playing": 18575,
+   "change": null,
+   "against_tide": null,
+   "age_days": 48,
+   "ranks": {
+    "top-playing-now": 80
+   },
+   "maturity": "minimal",
+   "max_players": 25,
+   "creator": {
+    "name": "Sabun Studios",
+    "type": "Group",
+    "id": 605494132
+   },
+   "tag": "survival",
+   "line": null,
+   "rules": [
+    "new",
+    "young"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07",
+    "48 days old with 18,575 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Melt & Steal an Egg",
+   "key": "melt steal an egg",
+   "place": 111605641107400,
+   "universe": 10772158628,
+   "page": "https://www.roblox.com/games/111605641107400",
+   "playing": 17253,
+   "change": null,
+   "against_tide": null,
+   "age_days": 47,
+   "ranks": {
+    "top-playing-now": 86,
+    "top-trending": 96
+   },
+   "maturity": "minimal",
+   "max_players": 7,
+   "creator": {
+    "name": "5 For 5 Games",
+    "type": "Group",
+    "id": 429094861
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new",
+    "young"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07",
+    "47 days old with 17,253 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Horror One Block [GUNS]",
+   "key": "horror one block",
+   "place": 83267598392288,
+   "universe": 10780095983,
+   "page": "https://www.roblox.com/games/83267598392288",
+   "playing": 16007,
+   "change": null,
+   "against_tide": null,
+   "age_days": 7,
+   "ranks": {
+    "top-playing-now": 92,
+    "up-and-coming": 71
+   },
+   "maturity": "minimal",
+   "max_players": 25,
+   "creator": {
+    "name": "Splitting Point | Block Games",
+    "type": "Group",
+    "id": 126178198
+   },
+   "tag": "guns",
+   "line": null,
+   "rules": [
+    "new",
+    "young"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07",
+    "7 days old with 16,007 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "100% MURDERER",
+   "key": "100 murderer",
+   "place": 107048881548426,
+   "universe": 10776415800,
+   "page": "https://www.roblox.com/games/107048881548426",
+   "playing": 10179,
+   "change": null,
+   "against_tide": null,
+   "age_days": 24,
+   "ranks": {
+    "up-and-coming": 39
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "100% Murderer",
+    "type": "Group",
+    "id": 146566258
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new",
+    "young"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07",
+    "24 days old with 10,179 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[⛄] Roburbia [WINTER UPDATE]",
+   "key": "roburbia",
+   "place": 88188124447968,
+   "universe": 10323282681,
+   "page": "https://www.roblox.com/games/88188124447968",
+   "playing": 34604,
+   "change": 0.8710933275656969,
+   "against_tide": 0.9132104535239652,
+   "age_days": 176,
+   "ranks": {
+    "top-playing-now": 41,
+    "top-trending": 34
+   },
+   "maturity": "minimal",
+   "max_players": 8,
+   "creator": {
+    "name": "Lúmen Studio",
+    "type": "Group",
+    "id": 332868682
+   },
+   "tag": "winter update",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 87% in a day, 91 points more than the chart"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 1.34,
+    "best": {
+     "id": "UUcBJ95pWpQ",
+     "title": "Roblox roburbia…",
+     "channel": "CentiDent",
+     "views": 79954
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Steal a Country Egg!",
+   "key": "steal a country egg",
+   "place": 76740104996198,
+   "universe": 10774332747,
+   "page": "https://www.roblox.com/games/76740104996198",
+   "playing": 7865,
+   "change": 0.8138837638376384,
+   "against_tide": 0.8560008897959067,
+   "age_days": 35,
+   "ranks": {
+    "top-trending": 87,
+    "up-and-coming": 59
+   },
+   "maturity": "minimal",
+   "max_players": 7,
+   "creator": {
+    "name": "Darius Creations",
+    "type": "Group",
+    "id": 984575680
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 81% in a day, 86 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "DON'T BRAKE",
+   "key": "dont brake",
+   "place": 139648921332261,
+   "universe": 10777400233,
+   "page": "https://www.roblox.com/games/139648921332261",
+   "playing": 8686,
+   "change": 0.7551020408163265,
+   "against_tide": 0.7972191667745948,
+   "age_days": 20,
+   "ranks": {
+    "top-trending": 25,
+    "up-and-coming": 6
+   },
+   "maturity": "minimal",
+   "max_players": 20,
+   "creator": {
+    "name": "DyNz",
+    "type": "User"
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 76% in a day, 80 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "PlaneNG [Crash Physics]",
+   "key": "planeng",
+   "place": 137950688280108,
+   "universe": 10778253508,
+   "page": "https://www.roblox.com/games/137950688280108",
+   "playing": 7765,
+   "change": 0.7228755269580653,
+   "against_tide": 0.7649926529163337,
+   "age_days": 16,
+   "ranks": {
+    "top-trending": 76,
+    "up-and-coming": 41
+   },
+   "maturity": "minimal",
+   "max_players": 12,
+   "creator": {
+    "name": "pull up terrain terrain",
+    "type": "Group",
+    "id": 599717344
+   },
+   "tag": "crash physics",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 72% in a day, 76 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Blox Fruits",
+   "key": "blox fruits",
+   "place": 2753915549,
+   "universe": 994732206,
+   "page": "https://www.roblox.com/games/2753915549",
+   "playing": 517937,
+   "change": 0.7095605102899676,
+   "against_tide": 0.7516776362482359,
+   "age_days": 2882,
+   "ranks": {
+    "top-playing-now": 3,
+    "top-trending": 2
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "Gamer Robot Inc",
+    "type": "Group",
+    "id": 4372130
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 71% in a day, 75 points more than the chart"
+   ],
+   "videos": {
+    "videos": 40,
+    "channels": 15,
+    "lift": 1.34,
+    "best": {
+     "id": "RPrT1Qjy1kE",
+     "title": "OMG! My Luckiest HALLOWEEN UPDATE Day Ever In Blox Fruits..! ☠️",
+     "channel": "JuJuBo TV",
+     "views": 2480000
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPD] Feed a Black hole",
+   "key": "feed a black hole",
+   "place": 106989765434880,
+   "universe": 10774797593,
+   "page": "https://www.roblox.com/games/106989765434880",
+   "playing": 9121,
+   "change": 0.6903261675315049,
+   "against_tide": 0.7324432934897732,
+   "age_days": 32,
+   "ranks": {
+    "top-trending": 75
+   },
+   "maturity": "minimal",
+   "max_players": 8,
+   "creator": {
+    "name": "Bizzar Studios",
+    "type": "Group",
+    "id": 15059742
+   },
+   "tag": "upd",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 69% in a day, 73 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Patrol Sim 🚓",
+   "key": "patrol sim",
+   "place": 99890824883215,
+   "universe": 10768372261,
+   "page": "https://www.roblox.com/games/99890824883215",
+   "playing": 11552,
+   "change": 0.6028860829748854,
+   "against_tide": 0.6450032089331538,
+   "age_days": 71,
+   "ranks": {
+    "top-trending": 57,
+    "up-and-coming": 21
+   },
+   "maturity": "minimal",
+   "max_players": 12,
+   "creator": {
+    "name": "Blackbox Express",
+    "type": "Group",
+    "id": 481869461
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 60% in a day, 65 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🩷UPD 21.5⛩️] Anime Adventures",
+   "key": "anime adventures",
+   "place": 8304191830,
+   "universe": 3183403065,
+   "page": "https://www.roblox.com/games/8304191830",
+   "playing": 81186,
+   "change": 0.474929147591018,
+   "against_tide": 0.5170462735492863,
+   "age_days": 1812,
+   "ranks": {
+    "top-playing-now": 17
+   },
+   "maturity": "mild",
+   "max_players": 30,
+   "creator": {
+    "name": "Gomu",
+    "type": "Group",
+    "id": 10611639
+   },
+   "tag": "upd 21 5",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 47% in a day, 52 points more than the chart"
+   ],
+   "videos": {
+    "videos": 8,
+    "channels": 3,
+    "lift": 1.02,
+    "best": {
+     "id": "heifzfMLcZ8",
+     "title": "Getting the *NEW* Demon Slayer Units in Anime Adventures!",
+     "channel": "NagBlox",
+     "views": 173509
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🐉UPD 11 PART 1🎃] King Legacy",
+   "key": "king legacy",
+   "place": 4520749081,
+   "universe": 1451439645,
+   "page": "https://www.roblox.com/games/4520749081",
+   "playing": 30775,
+   "change": 0.44823529411764707,
+   "against_tide": 0.4903524200759154,
+   "age_days": 2547,
+   "ranks": {
+    "top-playing-now": 46
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "Sea King Games",
+    "type": "Group",
+    "id": 5348890
+   },
+   "tag": "upd 11 part 1",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 45% in a day, 49 points more than the chart"
+   ],
+   "videos": {
+    "videos": 18,
+    "channels": 5,
+    "lift": 0.96,
+    "best": {
+     "id": "yAx-8L-tRsk",
+     "title": "Noob To Max Using New Mythical Fruit Erebus in King Legacy",
+     "channel": "DernD",
+     "views": 372557
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "🔪 Violence District",
+   "key": "violence district",
+   "place": 93978595733734,
+   "universe": 6739698191,
+   "page": "https://www.roblox.com/games/93978595733734",
+   "playing": 51934,
+   "change": 0.42214798181718605,
+   "against_tide": 0.4642651077754544,
+   "age_days": 767,
+   "ranks": {
+    "top-playing-now": 26
+   },
+   "maturity": "mild",
+   "max_players": 6,
+   "creator": {
+    "name": "VIOLENCE DISTRICT",
+    "type": "Group",
+    "id": 8818124
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 42% in a day, 46 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPD] Ragdoll Streets",
+   "key": "ragdoll streets",
+   "place": 138682348616613,
+   "universe": 10776189082,
+   "page": "https://www.roblox.com/games/138682348616613",
+   "playing": 7687,
+   "change": 0.4009476945507564,
+   "against_tide": 0.44306482050902474,
+   "age_days": 25,
+   "ranks": {
+    "top-trending": 86,
+    "up-and-coming": 53
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "MVP concepts",
+    "type": "Group",
+    "id": 464168286
+   },
+   "tag": "upd",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 40% in a day, 44 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Evade",
+   "key": "evade",
+   "place": 9872472334,
+   "universe": 3647333358,
+   "page": "https://www.roblox.com/games/9872472334",
+   "playing": 53871,
+   "change": 0.3793624375880169,
+   "against_tide": 0.42147956354628524,
+   "age_days": 1641,
+   "ranks": {
+    "top-playing-now": 23
+   },
+   "maturity": "mild",
+   "max_players": 15,
+   "creator": {
+    "name": "Hexagon Development Community",
+    "type": "Group",
+    "id": 5693735
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 38% in a day, 42 points more than the chart"
+   ],
+   "videos": {
+    "videos": 0,
+    "channels": 0,
+    "lift": null,
+    "best": null,
+    "loose": 1,
+    "maybe": {
+     "id": "65oOvGNfDdU",
+     "title": "BeamNG.Drive PS5 UPDATE V0.6 - Challenge Scenarios EVADE Police IMPOSSIBLE....",
+     "channel": "SLAPTrain",
+     "views": 13969
+    }
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[FPS] One Tap",
+   "key": "one tap",
+   "place": 90568084448279,
+   "universe": 9294074907,
+   "page": "https://www.roblox.com/games/90568084448279",
+   "playing": 21000,
+   "change": 0.3413387838528359,
+   "against_tide": 0.3834559098111042,
+   "age_days": 368,
+   "ranks": {
+    "top-playing-now": 68
+   },
+   "maturity": "mild",
+   "max_players": 8,
+   "creator": {
+    "name": "Stringless Banjo",
+    "type": "Group",
+    "id": 1047647644
+   },
+   "tag": "fps",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 34% in a day, 38 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[❄️] Steal an Anime Pack",
+   "key": "steal an anime pack",
+   "place": 133151378618377,
+   "universe": 10701622575,
+   "page": "https://www.roblox.com/games/133151378618377",
+   "playing": 36442,
+   "change": 0.23410884215516958,
+   "against_tide": 0.2762259681134379,
+   "age_days": 115,
+   "ranks": {
+    "top-playing-now": 36
+   },
+   "maturity": "minimal",
+   "max_players": 5,
+   "creator": {
+    "name": "Anime Tuff Games",
+    "type": "Group",
+    "id": 289921005
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 23% in a day, 28 points more than the chart"
+   ],
+   "videos": {
+    "videos": 9,
+    "channels": 4,
+    "lift": 2.12,
+    "best": {
+     "id": "dkHLS5uf7QA",
+     "title": "🍀 Steal an Anime Pack Script - Auto Steal all Zone, x2 Train",
+     "channel": "Tora IsMe",
+     "views": 11962
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Fling Things and People",
+   "key": "fling things and people",
+   "place": 6961824067,
+   "universe": 2668101271,
+   "page": "https://www.roblox.com/games/6961824067",
+   "playing": 38708,
+   "change": 0.21577988567121054,
+   "against_tide": 0.25789701162947887,
+   "age_days": 2000,
+   "ranks": {
+    "top-playing-now": 32
+   },
+   "maturity": "mild",
+   "max_players": 25,
+   "creator": {
+    "name": "Horomori",
+    "type": "User"
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 22% in a day, 26 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[DAY 6 🎁] Adopt Me!",
+   "key": "adopt me",
+   "place": 920587237,
+   "universe": 383310974,
+   "page": "https://www.roblox.com/games/920587237",
+   "playing": 981128,
+   "change": 0.21198136188673833,
+   "against_tide": 0.25409848784500666,
+   "age_days": 3433,
+   "ranks": {
+    "top-playing-now": 1,
+    "top-trending": 1
+   },
+   "maturity": "minimal",
+   "max_players": 35,
+   "creator": {
+    "name": "Uplift Games",
+    "type": "Group",
+    "id": 295182
+   },
+   "tag": "day 6",
+   "line": null,
+   "rules": [
+    "rising"
+   ],
+   "why": [
+    "up 21% in a day, 25 points more than the chart"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[W2] +1 Iron Man Evolution",
+   "key": "1 iron man evolution",
+   "place": 82530812164008,
+   "universe": 10775104746,
+   "page": "https://www.roblox.com/games/82530812164008",
+   "playing": 5177,
+   "change": 0.09542953872196369,
+   "against_tide": 0.13754666468023202,
+   "age_days": 30,
+   "ranks": {
+    "top-trending": 78,
+    "up-and-coming": 93
+   },
+   "maturity": "mild",
+   "max_players": 16,
+   "creator": {
+    "name": "Shark Tower",
+    "type": "Group",
+    "id": 340926689
+   },
+   "tag": "w2",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"w2\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 0.86,
+    "best": {
+     "id": "NWgZzbSXLhs",
+     "title": "You KISS Your CRUSH in +1 Iron Man Evolution...",
+     "channel": "OmzBlox",
+     "views": 119312
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPD 2] STAND OUT",
+   "key": "stand out",
+   "place": 128828638194450,
+   "universe": 8172250815,
+   "page": "https://www.roblox.com/games/128828638194450",
+   "playing": 22602,
+   "change": 0.03569628373734135,
+   "against_tide": 0.07781340969560968,
+   "age_days": 509,
+   "ranks": {
+    "top-playing-now": 63
+   },
+   "maturity": "mild",
+   "max_players": 18,
+   "creator": {
+    "name": "Studio Umbra: Europa",
+    "type": "Group",
+    "id": 35845070
+   },
+   "tag": "upd 2",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"upd 2\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 4,
+    "channels": 4,
+    "lift": 1.45,
+    "best": {
+     "id": "r7riZLTNmOk",
+     "title": "👑*UPDATE 1.5* ALL NEW UPDATE 1.5 CODES FOR STAND OUT | ROBLOX STAND OUT CODES",
+     "channel": "B乛MaX丨Rohaan YT",
+     "views": 10262
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🎄] Hide & Block⛏️",
+   "key": "hide block",
+   "place": 79899177267858,
+   "universe": 10772740216,
+   "page": "https://www.roblox.com/games/79899177267858",
+   "playing": 19095,
+   "change": 0.017369066013106726,
+   "against_tide": 0.05948619197137506,
+   "age_days": 44,
+   "ranks": {
+    "top-playing-now": 74,
+    "top-trending": 20
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "Hide & Block",
+    "type": "Group",
+    "id": 402826117
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "44 days old with 19,095 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Block PVP",
+   "key": "block pvp",
+   "place": 104293512812895,
+   "universe": 10777186015,
+   "page": "https://www.roblox.com/games/104293512812895",
+   "playing": 16183,
+   "change": -0.03890010690105716,
+   "against_tide": 0.003217019057211168,
+   "age_days": 21,
+   "ranks": {
+    "top-playing-now": 91,
+    "top-trending": 36,
+    "up-and-coming": 35
+   },
+   "maturity": "mild",
+   "max_players": 20,
+   "creator": {
+    "name": "ShiroVerse",
+    "type": "Group",
+    "id": 539264663
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "21 days old with 16,183 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[PLUS DAYS]Sol's RNG x Ado",
+   "key": "sols rng x ado",
+   "place": 15532962292,
+   "universe": 5361032378,
+   "page": "https://www.roblox.com/games/15532962292",
+   "playing": 53578,
+   "change": -0.04495543672014257,
+   "against_tide": -0.002838310761874241,
+   "age_days": 1100,
+   "ranks": {
+    "top-playing-now": 24
+   },
+   "maturity": "mild",
+   "max_players": 20,
+   "creator": {
+    "name": "Sol's Studio",
+    "type": "Group",
+    "id": 8509669
+   },
+   "tag": "plus days",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"plus days\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[❄️] Slap Volleyball!",
+   "key": "slap volleyball",
+   "place": 129047269843989,
+   "universe": 10769832216,
+   "page": "https://www.roblox.com/games/129047269843989",
+   "playing": 18789,
+   "change": -0.04634047304842148,
+   "against_tide": -0.004223347090153151,
+   "age_days": 60,
+   "ranks": {
+    "top-playing-now": 79,
+    "top-trending": 14
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "Slap Volleyball!",
+    "type": "Group",
+    "id": 71662262
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "60 days old with 18,789 playing"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 0.7,
+    "best": {
+     "id": "AWb9FzOnxv8",
+     "title": "[FREE] The BEST Slap Volleyball Script (Auto Farm, Auto Spike, Hitbox Expander, Skin Changer+ More!)",
+     "channel": "ccr",
+     "views": 522
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[SEASON 3] KILLSTREAK",
+   "key": "killstreak",
+   "place": 90184287580174,
+   "universe": 10112019404,
+   "page": "https://www.roblox.com/games/90184287580174",
+   "playing": 7372,
+   "change": -0.0492648955377869,
+   "against_tide": -0.00714776957951857,
+   "age_days": 219,
+   "ranks": {
+    "top-trending": 71
+   },
+   "maturity": "mild",
+   "max_players": 20,
+   "creator": {
+    "name": "Legionary Studio",
+    "type": "Group",
+    "id": 16591153
+   },
+   "tag": "season 3",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"season 3\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 0,
+    "channels": 0,
+    "lift": null,
+    "best": null,
+    "loose": 4,
+    "maybe": {
+     "id": "m6Lzo-qSPNU",
+     "title": "He REGRETTED Ruining My BIGGEST KILLSTREAK EVER.. The Strongest Battlegrounds Update",
+     "channel": "Mr.Antitoxic",
+     "views": 77851
+    }
+   },
+   "loose": 2,
+   "note": "open; the word is in 2 of his titles, none of them saying roblox"
+  },
+  {
+   "name": "[⚔️] Build Your Pixel World!🔨",
+   "key": "build your pixel world",
+   "place": 127331090074558,
+   "universe": 10107420406,
+   "page": "https://www.roblox.com/games/127331090074558",
+   "playing": 11251,
+   "change": -0.13593426004147147,
+   "against_tide": -0.09381713408320314,
+   "age_days": 220,
+   "ranks": {
+    "top-trending": 47,
+    "up-and-coming": 37
+   },
+   "maturity": "minimal",
+   "max_players": 8,
+   "creator": {
+    "name": "Dillon's Games",
+    "type": "Group",
+    "id": 35479037
+   },
+   "tag": null,
+   "line": 10000,
+   "rules": [
+    "crossed"
+   ],
+   "why": [
+    "crossed 10,000 and held it on the next read"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Half Punch",
+   "key": "half punch",
+   "place": 73547227876007,
+   "universe": 10773149360,
+   "page": "https://www.roblox.com/games/73547227876007",
+   "playing": 44377,
+   "change": -0.1536921199176139,
+   "against_tide": -0.11157499395934556,
+   "age_days": 42,
+   "ranks": {
+    "top-playing-now": 29,
+    "top-trending": 10
+   },
+   "maturity": "minimal",
+   "max_players": 7,
+   "creator": {
+    "name": "The Big G Studio",
+    "type": "Group",
+    "id": 597522028
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "42 days old with 44,377 playing"
+   ],
+   "videos": {
+    "videos": 34,
+    "channels": 23,
+    "lift": 7.09,
+    "best": {
+     "id": "OhfUk0osj2M",
+     "title": "Roblox HALF PUNCH is HILARIOUSLY FUN...",
+     "channel": "bunhat",
+     "views": 52653
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[PATCH 2] fight in a town",
+   "key": "fight in a town",
+   "place": 8839087061,
+   "universe": 3347009580,
+   "page": "https://www.roblox.com/games/8839087061",
+   "playing": 9030,
+   "change": -0.21403081208112107,
+   "against_tide": -0.17191368612285274,
+   "age_days": 1755,
+   "ranks": {
+    "top-trending": 53
+   },
+   "maturity": "mild",
+   "max_players": 24,
+   "creator": {
+    "name": "Games At 3AM",
+    "type": "Group",
+    "id": 14001153
+   },
+   "tag": "patch 2",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"patch 2\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[W5🌴] +1 Keyboard Tube Slide",
+   "key": "1 keyboard tube slide",
+   "place": 116918445997939,
+   "universe": 10774085907,
+   "page": "https://www.roblox.com/games/116918445997939",
+   "playing": 5765,
+   "change": -0.2679365079365079,
+   "against_tide": -0.2258193819782396,
+   "age_days": 37,
+   "ranks": {
+    "top-trending": 64
+   },
+   "maturity": "minimal",
+   "max_players": 7,
+   "creator": {
+    "name": "SimpleSim",
+    "type": "Group",
+    "id": 565789989
+   },
+   "tag": "w5",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"w5\" (an update landed)"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 0.78,
+    "best": {
+     "id": "BwHTHDDmua0",
+     "title": "ROBLOX CHOP AND FROSTY PLAY THE +1 KEYBOARD TUBE SLIDE",
+     "channel": "FrostbiteGaming",
+     "views": 22138
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[PLUS DAYS] Tap Simulator REBORN",
+   "key": "tap simulator reborn",
+   "place": 72858262610964,
+   "universe": 10629695169,
+   "page": "https://www.roblox.com/games/72858262610964",
+   "playing": 19060,
+   "change": -0.30142207887406536,
+   "against_tide": -0.259304952915797,
+   "age_days": 125,
+   "ranks": {
+    "top-playing-now": 75
+   },
+   "maturity": "minimal",
+   "max_players": 10,
+   "creator": {
+    "name": "Cursor Makers",
+    "type": "Group",
+    "id": 35881183
+   },
+   "tag": "plus days",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"plus days\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Rideout Gang [TESTING]",
+   "key": "rideout gang",
+   "place": 119615142294173,
+   "universe": 10777600356,
+   "page": "https://www.roblox.com/games/119615142294173",
+   "playing": 10675,
+   "change": -0.3483303827605152,
+   "against_tide": -0.30621325680224687,
+   "age_days": 19,
+   "ranks": {
+    "top-trending": 24,
+    "up-and-coming": 23
+   },
+   "maturity": "minimal",
+   "max_players": 10,
+   "creator": {
+    "name": "Cyclopes Studios",
+    "type": "Group",
+    "id": 267697712
+   },
+   "tag": "testing",
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "19 days old with 10,675 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "🌳 Build Outdoor Houses!",
+   "key": "build outdoor houses",
+   "place": 132267442422228,
+   "universe": 10777339959,
+   "page": "https://www.roblox.com/games/132267442422228",
+   "playing": 17179,
+   "change": -0.36177880150091024,
+   "against_tide": -0.3196616755426419,
+   "age_days": 20,
+   "ranks": {
+    "top-playing-now": 88,
+    "top-trending": 11,
+    "up-and-coming": 3
+   },
+   "maturity": "minimal",
+   "max_players": 12,
+   "creator": {
+    "name": "Looping Rooms LLC",
+    "type": "Group",
+    "id": 937151137
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "20 days old with 17,179 playing"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Bro Vs Bro [1-8 Players]🎄",
+   "key": "bro vs bro",
+   "place": 99847426326381,
+   "universe": 10771015863,
+   "page": "https://www.roblox.com/games/99847426326381",
+   "playing": 2995,
+   "change": -0.5630288882404435,
+   "against_tide": -0.5209117622821752,
+   "age_days": 53,
+   "ranks": {
+    "top-trending": 69
+   },
+   "maturity": "mild",
+   "max_players": 40,
+   "creator": {
+    "name": "Busterbrown17",
+    "type": "User"
+   },
+   "tag": "1 8 players",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"1 8 players\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[❄️PLUS DAYS] Murderers VS Sheriffs",
+   "key": "murderers vs sheriffs",
+   "place": 135856908115931,
+   "universe": 7219654364,
+   "page": "https://www.roblox.com/games/135856908115931",
+   "playing": 20309,
+   "change": -0.6085464813708295,
+   "against_tide": -0.5664293554125611,
+   "age_days": 666,
+   "ranks": {
+    "top-playing-now": 71
+   },
+   "maturity": "mild",
+   "max_players": 30,
+   "creator": {
+    "name": "MVS Duels Community",
+    "type": "Group",
+    "id": 35551875
+   },
+   "tag": "plus days",
+   "line": null,
+   "rules": [
+    "tag"
+   ],
+   "why": [
+    "its name gained the tag \"plus days\" (an update landed)"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Draw Me! 🎨",
+   "key": "draw me",
+   "place": 80898524797320,
+   "universe": 7628118889,
+   "page": "https://www.roblox.com/games/80898524797320",
+   "playing": 36363,
+   "change": null,
+   "against_tide": null,
+   "age_days": 585,
+   "ranks": {
+    "top-playing-now": 37,
+    "top-trending": 6
+   },
+   "maturity": "minimal",
+   "max_players": 12,
+   "creator": {
+    "name": "DuoBlock",
+    "type": "Group",
+    "id": 12793998
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Mukbang Game [Testing]🍲🍖!",
+   "key": "mukbang game",
+   "place": 74188431054457,
+   "universe": 9978329815,
+   "page": "https://www.roblox.com/games/74188431054457",
+   "playing": 20597,
+   "change": null,
+   "against_tide": null,
+   "age_days": 249,
+   "ranks": {
+    "top-playing-now": 69
+   },
+   "maturity": "minimal",
+   "max_players": 25,
+   "creator": {
+    "name": "sorynn22",
+    "type": "User"
+   },
+   "tag": "testing",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "100 Days at Sea ",
+   "key": "100 days at sea",
+   "place": 70411440483149,
+   "universe": 9167377564,
+   "page": "https://www.roblox.com/games/70411440483149",
+   "playing": 19402,
+   "change": null,
+   "against_tide": null,
+   "age_days": 388,
+   "ranks": {
+    "top-playing-now": 72
+   },
+   "maturity": "minimal",
+   "max_players": 27,
+   "creator": {
+    "name": "Stranded Devs",
+    "type": "Group",
+    "id": 425035678
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "💥Super Power Training Simulator",
+   "key": "super power training simulator",
+   "place": 2202352383,
+   "universe": 767752328,
+   "page": "https://www.roblox.com/games/2202352383",
+   "playing": 17599,
+   "change": null,
+   "against_tide": null,
+   "age_days": 3041,
+   "ranks": {
+    "top-playing-now": 81
+   },
+   "maturity": "mild",
+   "max_players": 30,
+   "creator": {
+    "name": "The State of Mind",
+    "type": "Group",
+    "id": 4347428
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Shoot Arrows For Animals",
+   "key": "shoot arrows for animals",
+   "place": 128749725449995,
+   "universe": 10774784939,
+   "page": "https://www.roblox.com/games/128749725449995",
+   "playing": 16436,
+   "change": null,
+   "against_tide": null,
+   "age_days": 32,
+   "ranks": {
+    "top-playing-now": 90
+   },
+   "maturity": "minimal",
+   "max_players": 5,
+   "creator": {
+    "name": "+1 Games Club",
+    "type": "Group",
+    "id": 416799718
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "young"
+   ],
+   "why": [
+    "32 days old with 16,436 playing"
+   ],
+   "videos": {
+    "videos": 15,
+    "channels": 14,
+    "lift": 1.55,
+    "best": {
+     "id": "pqfV2O97mvg",
+     "title": "Starting Over as NOOB with OP SECRET in Shoot Arrows For Animals! (Roblox)",
+     "channel": "CoralBlox",
+     "views": 174073
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "🚨BARRY'S PRISON RUN! (OBBY)",
+   "key": "barrys prison run",
+   "place": 8712817601,
+   "universe": 3310460039,
+   "page": "https://www.roblox.com/games/8712817601",
+   "playing": 15997,
+   "change": null,
+   "against_tide": null,
+   "age_days": 1769,
+   "ranks": {
+    "top-playing-now": 93
+   },
+   "maturity": "minimal",
+   "max_players": 12,
+   "creator": {
+    "name": "PlatinumFalls",
+    "type": "User"
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 7,
+    "channels": 6,
+    "lift": 0.47,
+    "best": {
+     "id": "IB-yuz4siRM",
+     "title": "Escape Barry's Prison Run in Human Fall Flat!",
+     "channel": "ItsFunneh",
+     "views": 955000
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[2x WEEKEND] Farm Egg Evolution",
+   "key": "farm egg evolution",
+   "place": 137170053736087,
+   "universe": 10767440283,
+   "page": "https://www.roblox.com/games/137170053736087",
+   "playing": 15624,
+   "change": null,
+   "against_tide": null,
+   "age_days": 77,
+   "ranks": {
+    "top-playing-now": 94
+   },
+   "maturity": "minimal",
+   "max_players": 7,
+   "creator": {
+    "name": "SRT Makes Games",
+    "type": "Group",
+    "id": 374764205
+   },
+   "tag": "2x weekend",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🏆UPD+💰X2] Cameraman Tower Defense",
+   "key": "cameraman tower defense",
+   "place": 132929771812494,
+   "universe": 10762636904,
+   "page": "https://www.roblox.com/games/132929771812494",
+   "playing": 15445,
+   "change": null,
+   "against_tide": null,
+   "age_days": 103,
+   "ranks": {
+    "top-playing-now": 98
+   },
+   "maturity": "minimal",
+   "max_players": 30,
+   "creator": {
+    "name": "Aligators Games",
+    "type": "Group",
+    "id": 1111394813
+   },
+   "tag": "upd x2",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 37,
+    "channels": 9,
+    "lift": 1.15,
+    "best": {
+     "id": "nDzV-YxvqQ0",
+     "title": "I Spent $10,000 ROBUX in Cameraman Tower Defense..",
+     "channel": "Kwil",
+     "views": 217599
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPD] Country Race",
+   "key": "country race",
+   "place": 105376885988590,
+   "universe": 10770586480,
+   "page": "https://www.roblox.com/games/105376885988590",
+   "playing": 9970,
+   "change": null,
+   "against_tide": null,
+   "age_days": 56,
+   "ranks": {
+    "top-trending": 48
+   },
+   "maturity": "minimal",
+   "max_players": 15,
+   "creator": {
+    "name": "Fastest Country",
+    "type": "Group",
+    "id": 1045179709
+   },
+   "tag": "upd",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[SEASON 1] Killstreak FFA",
+   "key": "killstreak ffa",
+   "place": 123238318158798,
+   "universe": 10777546554,
+   "page": "https://www.roblox.com/games/123238318158798",
+   "playing": 6713,
+   "change": null,
+   "against_tide": null,
+   "age_days": 19,
+   "ranks": {
+    "up-and-coming": 78
+   },
+   "maturity": "minimal",
+   "max_players": 20,
+   "creator": {
+    "name": "MoonriseStudio",
+    "type": "Group",
+    "id": 800869803
+   },
+   "tag": "season 1",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[UPDATE 🎉] running monkeys",
+   "key": "running monkeys",
+   "place": 126402251376886,
+   "universe": 10778951107,
+   "page": "https://www.roblox.com/games/126402251376886",
+   "playing": 6636,
+   "change": null,
+   "against_tide": null,
+   "age_days": 12,
+   "ranks": {
+    "up-and-coming": 32
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "Running Monkeys",
+    "type": "Group",
+    "id": 248706814
+   },
+   "tag": "update",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Adopt and Raise a Baby!",
+   "key": "adopt and raise a baby",
+   "place": 90874561084515,
+   "universe": 10775646875,
+   "page": "https://www.roblox.com/games/90874561084515",
+   "playing": 6555,
+   "change": null,
+   "against_tide": null,
+   "age_days": 27,
+   "ranks": {
+    "up-and-coming": 52
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "It's Not Fun When it's Easy",
+    "type": "Group",
+    "id": 458239253
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[BETA!] Bed Brawl  🛌",
+   "key": "bed brawl",
+   "place": 88731063470782,
+   "universe": 10775003394,
+   "page": "https://www.roblox.com/games/88731063470782",
+   "playing": 6502,
+   "change": null,
+   "against_tide": null,
+   "age_days": 31,
+   "ranks": {
+    "up-and-coming": 36
+   },
+   "maturity": "mild",
+   "max_players": 50,
+   "creator": {
+    "name": "Starium Games",
+    "type": "Group",
+    "id": 36061010
+   },
+   "tag": "beta",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Cross Country 🚗 [Road Trip]",
+   "key": "cross country",
+   "place": 89144409092527,
+   "universe": 10777975337,
+   "page": "https://www.roblox.com/games/89144409092527",
+   "playing": 5486,
+   "change": null,
+   "against_tide": null,
+   "age_days": 17,
+   "ranks": {
+    "up-and-coming": 85
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "Albie's Arcade",
+    "type": "Group",
+    "id": 5630835
+   },
+   "tag": "road trip",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 1,
+    "best": {
+     "id": "BgMRhZN7SDk",
+     "title": "NJCAA Division 1/Cross Country Nationals! PR Ville! 🥶🦅💚🏃🏻‍♂️🔥",
+     "channel": "The Amazing Will Tube",
+     "views": 130
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[🎄X2] Gym Monster 💪",
+   "key": "gym monster",
+   "place": 74192124888778,
+   "universe": 10770904982,
+   "page": "https://www.roblox.com/games/74192124888778",
+   "playing": 4921,
+   "change": null,
+   "against_tide": null,
+   "age_days": 54,
+   "ranks": {
+    "up-and-coming": 83
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "MJ-STUDIO",
+    "type": "Group",
+    "id": 479779947
+   },
+   "tag": "x2",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 1,
+    "channels": 1,
+    "lift": 0.94,
+    "best": {
+     "id": "jH0Xe4z4Nrk",
+     "title": "AEKE K1 VS SPEEDIANCE GYM MONSTER 2 | COMPARISON",
+     "channel": "Compariffy ",
+     "views": 158
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Skip School!",
+   "key": "skip school",
+   "place": 80093199878276,
+   "universe": 10778616322,
+   "page": "https://www.roblox.com/games/80093199878276",
+   "playing": 4195,
+   "change": null,
+   "against_tide": null,
+   "age_days": 14,
+   "ranks": {
+    "top-trending": 45,
+    "up-and-coming": 16
+   },
+   "maturity": "mild",
+   "max_players": 16,
+   "creator": {
+    "name": "s00n Studios",
+    "type": "Group",
+    "id": 1007061750
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 6,
+    "channels": 6,
+    "lift": 1.33,
+    "best": {
+     "id": "mI3UlUZaKfc",
+     "title": "I Faked Being SICK To Skip School in Roblox..",
+     "channel": "eXn",
+     "views": 258655
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "[CH2] Million Nails🔩",
+   "key": "million nails",
+   "place": 102663512758665,
+   "universe": 10776574667,
+   "page": "https://www.roblox.com/games/102663512758665",
+   "playing": 4138,
+   "change": null,
+   "against_tide": null,
+   "age_days": 23,
+   "ranks": {
+    "up-and-coming": 94
+   },
+   "maturity": "minimal",
+   "max_players": 16,
+   "creator": {
+    "name": "Milion Eksera",
+    "type": "Group",
+    "id": 70351807
+   },
+   "tag": "ch2",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Phonk Admin Slap Tower 🎵 [8 ROBUX]",
+   "key": "phonk admin slap tower",
+   "place": 114465864083512,
+   "universe": 10775452414,
+   "page": "https://www.roblox.com/games/114465864083512",
+   "playing": 3392,
+   "change": null,
+   "against_tide": null,
+   "age_days": 29,
+   "ranks": {
+    "up-and-coming": 72
+   },
+   "maturity": "mild",
+   "max_players": 20,
+   "creator": {
+    "name": "Towers Perchance",
+    "type": "Group",
+    "id": 735154670
+   },
+   "tag": "8 robux",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": null,
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "The Hob🎄",
+   "key": "the hob",
+   "place": 117715242418080,
+   "universe": 10778709503,
+   "page": "https://www.roblox.com/games/117715242418080",
+   "playing": 3072,
+   "change": null,
+   "against_tide": null,
+   "age_days": 14,
+   "ranks": {
+    "up-and-coming": 44
+   },
+   "maturity": "mild",
+   "max_players": 15,
+   "creator": {
+    "name": "luii studio",
+    "type": "Group",
+    "id": 583771105
+   },
+   "tag": null,
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 7,
+    "channels": 5,
+    "lift": 3.01,
+    "best": {
+     "id": "yDivMhBT9Rg",
+     "title": "Who Is THE HOB? | If The Hob Is Near Your House... HIDE NOW",
+     "channel": "SHAZZY BLOX",
+     "views": 94116
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  },
+  {
+   "name": "Ruby Says! [HORROR]",
+   "key": "ruby says",
+   "place": 72746078378649,
+   "universe": 10776737377,
+   "page": "https://www.roblox.com/games/72746078378649",
+   "playing": 2163,
+   "change": null,
+   "against_tide": null,
+   "age_days": 23,
+   "ranks": {
+    "up-and-coming": 79
+   },
+   "maturity": "mild",
+   "max_players": 12,
+   "creator": {
+    "name": "GLCR",
+    "type": "Group",
+    "id": 806083225
+   },
+   "tag": "horror",
+   "line": null,
+   "rules": [
+    "new"
+   ],
+   "why": [
+    "new to the saved charts on 2026-12-07"
+   ],
+   "videos": {
+    "videos": 6,
+    "channels": 6,
+    "lift": 0.66,
+    "best": {
+     "id": "MsdnoDIPXf0",
+     "title": "NEVER PLAY WITH SUZY SISTER! | Tinky Winky Plays: Roblox Ruby Says",
+     "channel": "Ostrytv",
+     "views": 158133
+    },
+    "loose": 0,
+    "maybe": null
+   },
+   "loose": 0,
+   "note": null
+  }
+ ]
+}

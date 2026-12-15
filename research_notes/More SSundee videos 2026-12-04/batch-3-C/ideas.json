@@ -1,0 +1,187 @@
+[
+  {
+    "id": "thirsty-grandpa-knockout",
+    "title": "Whoever Brings Grandpa the LEAST Water Is OUT",
+    "alt_titles": ["My Grandpa Is Too THIRSTY in Roblox", "We Gave Grandpa ALL The Water in Roblox"],
+    "game": "Thirsty Grandpa",
+    "priority": "more",
+    "format": "elimination race, the slowest goes out each round",
+    "tags": ["Roblox", "Elimination race"],
+    "when": "Play today",
+    "why_now": "A new Roblox game where a crew carries water to a giant grandpa who never has enough is the widest new signal in the saved data this fortnight: videos on it from a wide spread of channels, most of them above their own normal. The biggest is Sunny and Melon pretending to be new at it, at {v:ND_c3vcjz98}, far above that channel's normal, with Dash Roblox at {v:BsfFDfiKQBc} and the Goober Gang at {v:6gGV6Rtsy3Y} on the plain version. They did well because the title is the whole joke, the thumbnail is one huge face, and the tools get visibly bigger every few minutes, so there is always a next thing to see. The pretending-to-be-new act and the chapter-by-chapter walkthroughs do not carry over: nobody wins those. What carries is the escalating tools, turned into an elimination race. The game [opened on 6 Nov and had about 4,900 playing on 4 Dec, sixteen to a server](https://www.roblox.com/games/137992029952947), and he has not posted on it.",
+    "beats": [
+      "Everyone joins one server on a fresh save with the starter tool, and a bell rings at the end of every short round.",
+      "At each bell the friend who brought Grandpa the least water that round is out, and stays in the call beside Grandpa to commentate.",
+      "Upgrades cost carrying time, so every round someone gambles on a bigger tool right before the bell.",
+      "The last two play one long final with everything they have unlocked, under one extra rule chosen by the friends who are out.",
+      "Most water to Grandpa in the final wins."
+    ],
+    "thumbnail": "The giant thirsty grandpa's face filling the frame with his mouth open, one tiny player holding up a thimble of water and another arriving with a huge tanker, and a red OUT stamp over the thimble.",
+    "caution": "Solid on the videos, thin on the game: it is small, under ten thousand players, and about a month old, so this is a bet on a game that is rising in videos, not one that is already big. It is a third big-job game next to the ocean-drinking and pyramid ideas; the elimination is what makes it different, and it should not run in the same week as both. Check in play that the game shows each player's own water total, since the rule needs it; if it does not, count trips or go by the tool each player has reached. The game's page speaks only of collecting water, feeding Grandpa and upgrading tools: the chapters and the ending are what video titles say, not the page. Its name on Roblox currently starts with an AMAZON tag, most likely an update name; check what it is before filming.",
+    "attrs": { "platform": "Roblox", "format": "race-or-challenge", "session": "one-sitting", "group_size": 5, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 0, "big_ip": 0 },
+    "lead": "ND_c3vcjz98",
+    "proof": ["BsfFDfiKQBc", "HiLFYqPwXWw", "6gGV6Rtsy3Y"],
+    "trend_match": "grandpa is thirsty|thirsty grandpa",
+    "trend_label": "Thirsty Grandpa videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["my grandpa is thirsty roblox"],
+    "own": { "label": "His water and drinking titles", "match": "thirst|\\bwater\\b|\\bdrink" },
+    "hooks": [
+      { "label": "Feeding titles", "match": "\\bfeed(ing)?\\b|\\bfed\\b|hungry" },
+      { "label": "Grandpa and granny titles", "match": "grandpa|grandma|granny" }
+    ],
+    "players": { "roblox": 137992029952947 },
+    "contest": "Friend against friend on the clock: at every bell whoever brought Grandpa the least water that round is out, and the last one carrying wins.",
+    "detail": [
+      "It opens on the joke: a grandpa the size of a building who is thirsty, and a crew holding tiny cups. He gives the rule in one line, that the slowest carrier at every bell is out, and the first round is everyone scrambling between the water and Grandpa with the worst tools in the game.",
+      "The turn comes when the first upgrades appear. Buying a better tool costs time away from carrying, so every round someone gambles on an upgrade just before the bell and either flies past the others or goes out holding a shiny new bucket. Each friend who goes out stays in the call next to Grandpa, heckling and calling the gap.",
+      "The last stretch is the final two with everything they have unlocked, on one long round, with the eliminated friends choosing one extra rule for it. The laughs come from the size of Grandpa against the size of the cups and from the gambles going wrong; the tension is the count getting close at each bell."
+    ],
+    "options": [
+      { "name": "Two rival teams", "text": "Split into two teams sharing one Grandpa. At each bell the team that carried less loses a member, until one team is gone." },
+      { "name": "One long race", "text": "Nobody goes out: one straight session, and whoever has carried the most water when the clock stops wins. Simpler to film and to follow." },
+      { "name": "Leader sits out", "text": "Whoever is in front at each bell has to stand still for the start of the next round, so the lead keeps changing hands. Most water at the end wins." },
+      { "name": "First out forfeit", "text": "Keep the eliminations, and the first friend out takes a forfeit picked by the winner and shown at the end. It gives the opening round real stakes." },
+      { "name": "Another hauling game", "text": "The bell-and-elimination rule fits any game where a crew hauls something and buys bigger tools, so it can move to whichever of those the group is already playing." }
+    ]
+  },
+  {
+    "id": "battlegrounds-protect-vip",
+    "title": "Protect The VIP or LOSE in Strongest Battlegrounds",
+    "alt_titles": ["I Hired My Friends as BODYGUARDS in Roblox", "My Bodyguards Are The WORST in Strongest Battlegrounds"],
+    "game": "The Strongest Battlegrounds",
+    "priority": "more",
+    "format": "protect-the-VIP team fight",
+    "tags": ["Roblox", "Team fight"],
+    "when": "Play today",
+    "why_now": "The Strongest Battlegrounds has just had a long-awaited update, and the videos about it are well above their channels' normal. FloatyZone's video on the update has {v:tNj4JGAtahE}, far above that channel's normal, the same channel's list of secrets has {v:7mD8TNAkmLA}, and KTG Gaming trying every limited emote has {v:S6ofH2nBrjk}, also above normal. Those did well because a change people had waited for landed in a game with a huge standing audience, and viewers wanted to see it straight away. The update news does not carry over, since his is not a channel people come to for patch notes, and neither do the second-person story skits that fill the rest of the list, which have no winner. What carries is the moment: the game is busy and freshly updated, and its fights are short and easy to read for someone who has never played. A team game with one job, keep your VIP standing, gives him a reason to be there that is not news. The game had [about 50,000 playing on 4 Dec, fifteen to a server](https://www.roblox.com/games/10449761463), and he has no video on it.",
+    "beats": [
+      "Two teams in one server. Each team names a VIP, who may block and run but never throw a punch.",
+      "A round ends the moment a VIP goes down. Bodyguards come straight back in; the VIP gets one life.",
+      "The VIP changes every round, so everyone has a turn as the one who cannot fight back.",
+      "First team to win three rounds takes it, and in the deciding round each team's weakest fighter is the VIP."
+    ],
+    "thumbnail": "His character in a suit and sunglasses cowering behind two friends dressed as bodyguards, a glowing fist flying in from the other side, and a VIP badge on his chest.",
+    "caution": "Thin: the lift is on specialist channels covering an update, plus story skits, and neither is what he makes; across all videos on battlegrounds games the reading is about normal, so the lift is the update, not the game. His one battlegrounds-style video ran at {m:CYZuK1Knhw8} of his normal at the time, and his recent Roblox fighting titles have run under his normal, so the VIP rule and the friends have to carry this, not the game's name. The game's page describes training and fighting others and lists the controls, nothing more: check in play that the group can get a server to themselves, since strangers would wreck the rule, and that blocking and dashing are enough for a VIP to last a while. Roblox rates the game mild, for cartoon fighting. It is a second fighting game beside the winner-stays-on duels already in the set; the team job is what makes it different.",
+    "attrs": { "platform": "Roblox", "format": "versus", "session": "one-sitting", "group_size": 6, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 0, "big_ip": 0 },
+    "lead": "tNj4JGAtahE",
+    "proof": ["S6ofH2nBrjk", "7mD8TNAkmLA", "KLcCf1WyslQ"],
+    "trend_match": "strongest battlegrounds|\\btsb\\b|jujutsu shenanigans",
+    "trend_label": "Battlegrounds videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["the strongest battlegrounds", "strongest battlegrounds with friends"],
+    "own": { "label": "His Roblox fighting titles", "match": "roblox.*\\b(fight|pvp|duel|punch|slap)|\\b(fight|pvp|duel|punch|slap).*roblox|battlegrounds" },
+    "hooks": [
+      { "label": "Protect and bodyguard titles", "match": "bodyguard|\\bprotect|\\bvip\\b" },
+      { "label": "\"Strongest\" titles", "match": "\\bstrongest\\b" }
+    ],
+    "players": { "roblox": 10449761463 },
+    "contest": "Team against team: each side guards one friend who is not allowed to fight back, a round ends when a VIP goes down, and the first team to three rounds wins.",
+    "detail": [
+      "It opens with the picking: two teams, and each has to name the friend it will guard. The first round is chaos, because nobody has worked out yet that the quickest way to win is to ignore the bodyguards and go straight for the VIP.",
+      "The turn is the swap. Every round a different friend becomes the VIP, so the best fighter on each team has to spend a round running and blocking while the weakest tries to protect them. Plans appear: a decoy VIP, a wall of bodyguards, hiding at the far edge of the map.",
+      "The last stretch is the deciding round, with each team's weakest player as VIP and everything riding on it. The laughs come from bodyguards abandoning their post and a VIP who cannot punch back being chased around the map; the tension is how fast one mistake ends a round."
+    ],
+    "options": [
+      { "name": "One VIP only", "text": "One friend is the VIP and everyone else is split into guards and hunters. Time how long each VIP lasts, and the longest survival wins." },
+      { "name": "Pairs bracket", "text": "Teams of two, one VIP and one bodyguard, in a bracket. Rounds are quicker and there is a clear final." },
+      { "name": "VIP fights back", "text": "For the second half the VIP may fight, but only as the character the other team picks for them. The round still ends when a VIP goes down." },
+      { "name": "Losers stand guard", "text": "The losing team become the winners' bodyguards in a public server for the last part of the video and must follow every order." },
+      { "name": "Jujutsu Shenanigans instead", "text": "The same VIP rule fits Jujutsu Shenanigans, a busier game of the same kind whose fights break the map, which leaves a VIP fewer places to hide." }
+    ]
+  },
+  {
+    "id": "ballpit-split-room",
+    "title": "Who Can Clean a GIANT Ball Pit The FASTEST?",
+    "alt_titles": ["We Split a GIANT Ball Pit in Half", "We Cleaned The World's BIGGEST Ball Pit"],
+    "game": "Clean The Ballpit!",
+    "priority": "more",
+    "format": "split the room, first half spotless wins",
+    "tags": ["Roblox", "Split room"],
+    "when": "Play today",
+    "why_now": "A Roblox game about emptying rooms full of plastic balls has become one of the busier new games of the month, and small and mid-sized channels are getting lifts from it: Yasi_ has {v:BR11y27hifU}, well above that channel's normal, with a Sunny and Melon side channel at {v:4xTqo7cePmg} and a QuarterJade clips channel at {v:0V5qPXquNQU}, both a little above. They did well on the satisfying picture of a room going from buried to spotless, which is a before-and-after thumbnail by itself. Relaxed cleaning for its own sake does not carry over to his channel; two teams and a line down the middle do. The game [opened on 31 Oct, had about 30,000 playing on 4 Dec with six to a server, and lists a Christmas event with new maps for 5 Dec](https://www.roblox.com/games/126221718321318), which gives a reason to post this week. He has not posted on it.",
+    "beats": [
+      "Pick a map and draw a line down the middle of the pit. Two teams, one half each.",
+      "Everyone cleans at once. The first team with a spotless half wins the map.",
+      "Agree before the start whether balls may be shoved over the line; if they may, expect a war at the border.",
+      "Best of three maps, and the last one is the busiest map the game has."
+    ],
+    "thumbnail": "A room of coloured balls with a bright line down the middle: one half spotless with his team cheering, the other half still buried with a friend's head poking out of the balls.",
+    "caution": "Thin: the lifts are on small channels, two other channels' videos on it ran under their normal, there are too few videos on it with real views to read a trend, and cleaning-game videos as a whole run under their channels' normal. His own cleaning titles have run a little under his normal, the moon-cleaning one at {m:UiTNG7Tc2YM} of his normal at the time, so the rivalry has to carry it, not the cleaning. It is a third big-job game next to the ocean and pyramid ideas. The split-room rule is ours, not the game's: check in play whether balls can be pushed across a line, whether a half can be judged clean by eye, and how long one map takes, since a long clean means the smallest map. The Christmas date is from the game's own page; check the maps are out.",
+    "attrs": { "platform": "Roblox", "format": "versus", "session": "one-sitting", "group_size": 6, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 1, "big_ip": 0 },
+    "lead": "BR11y27hifU",
+    "proof": ["4xTqo7cePmg", "0V5qPXquNQU"],
+    "trend_match": "ball ?pit",
+    "trend_label": "Ball pit videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["clean the ballpit roblox"],
+    "own": { "label": "His cleaning titles", "match": "\\bclean" },
+    "hooks": [
+      { "label": "Fastest and speedrun titles", "match": "fastest|speed ?run" },
+      { "label": "\"Who can\" titles", "match": "\\bwho (can|is|will)\\b" }
+    ],
+    "players": { "roblox": 126221718321318 },
+    "contest": "Team against team in one ball pit: a line down the middle, a half each, and the first team with a spotless half wins the map, best of three.",
+    "detail": [
+      "It opens on a room buried in plastic balls and a line drawn down the middle. Two teams take a half each and the rule is one sentence: the first half to be spotless wins. The first minutes are pure speed, both sides sweeping and shouting about how far ahead they are.",
+      "The turn is the border. Balls near the line belong to nobody, and sooner or later one rolls, or is helped, onto the wrong side. From then on half of each team is cleaning and the other half is guarding the line and arguing about what counts.",
+      "The last stretch is the deciding map, with both halves almost clear and each team hunting its final few balls in the corners. The laughs come from the border war and the accusations; the tension is two nearly empty floors and one ball nobody can find."
+    ],
+    "options": [
+      { "name": "Solo stopwatch runs", "text": "Each friend cleans the same map alone while the others commentate. The fastest total over the maps wins." },
+      { "name": "One against the rest", "text": "The best cleaner takes a small corner alone and everyone else shares the rest of the room. Whichever side is spotless first wins." },
+      { "name": "Rare object hunt", "text": "Ignore the floor: the winner is whoever finds the most rare objects hidden under the balls on one map." },
+      { "name": "Losers clean alone", "text": "The losing team has to clean the biggest map by themselves at the end while the winners add rules as they go." },
+      { "name": "Christmas maps only", "text": "Run the whole match on the new Christmas maps once they are out, one map per round, first half spotless still winning each." }
+    ]
+  },
+  {
+    "id": "tinier-obby-race",
+    "title": "Roblox Obby But We Get TINIER Every Stage",
+    "alt_titles": ["Whoever Ends Up The SMALLEST Wins", "This Obby Shrinks You Every Time You Win"],
+    "game": "obby but you get tinier every stage",
+    "priority": "more",
+    "format": "timed obby race, smallest at the bell wins",
+    "tags": ["Roblox", "Obby race"],
+    "when": "Play today",
+    "why_now": "An obstacle course where every stage you clear makes your character smaller turns a race into a picture: the friend in the lead is the one you can barely see. More Techy's video on the idea has {v:EECrp1fXWqI}, about that channel's normal. Twist obbies do well when the twist shows in the thumbnail and gets worse the further you go, and this one does both. Playing it alone as a walkthrough does not carry over; with friends it is a race, and size is the scoreboard. The game [opened on 5 Nov and had about 10,800 playing on 4 Dec, twelve to a server](https://www.roblox.com/games/80263474558659), and he has not posted on it.",
+    "beats": [
+      "Everyone starts on the first stage at full size, and the clock starts.",
+      "Every stage cleared makes that player smaller, so jumps that were a step become a leap and the leader gets hard to find.",
+      "No skipping stages and no riding on a friend. Falling costs only time.",
+      "When the clock stops everyone lines up side by side: the smallest player, the one who got furthest, wins."
+    ],
+    "thumbnail": "A line-up of the friends by size, from full height down to a speck under a magnifying glass, with a crown on the speck.",
+    "caution": "The thinnest of this batch: one source video on this exact twist, and it ran at its channel's normal, not above, while obby videos as a whole run a little under their channels' normal. That video's title says smaller, and there is an older game of that name which this one says it was inspired by and which now has far fewer players; check which of the two the video was on, the rule is the same in both. The game's page says racing friends is planned for its next update, so it is not in the game yet: run the race on a stopwatch and count stages. The page also warns that stages get moved and the game may change heavily between updates, so look at it on the day. He has no Roblox obby video, and his tiny and parkour titles are mixed. The set already has another twist obby, the shared-body one, so this is a second of a kind.",
+    "attrs": { "platform": "Roblox", "format": "race-or-challenge", "session": "one-sitting", "group_size": 5, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 1, "big_ip": 0 },
+    "lead": "EECrp1fXWqI",
+    "proof": [],
+    "trend_match": "\\bobby\\b",
+    "trend_label": "Roblox obby videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["obby but you get tinier every stage", "obby but you get smaller every stage"],
+    "own": { "label": "His tiny and shrinking titles", "match": "\\btiny\\b|tinier|shrink|shrunk|smaller|\\bsmall\\b" },
+    "hooks": [
+      { "label": "Parkour and obby titles", "match": "\\bobby\\b|obstacle|parkour" },
+      { "label": "\"Every\" titles", "match": "\\bevery\\b" }
+    ],
+    "players": { "roblox": 80263474558659 },
+    "contest": "Friend against friend on one clock: every stage cleared shrinks you, and when time is up the smallest player, the one who got furthest, wins.",
+    "detail": [
+      "It opens with everyone at full size on the first stage and one rule: when the clock stops, the smallest player wins. The first stages are easy and the group shrinks together, arguing about who is already shorter.",
+      "The turn is when size starts to matter. Gaps that were a step become a leap, the leader is hard to find on screen, and the friends behind are giants by comparison who can see the whole stage but cannot catch up. Someone misses the same jump again and again while the rest close in.",
+      "The last stretch is a countdown with two friends within a stage of each other, both almost too small to see, and then the line-up side by side to settle it. The laughs come from the size gap between first and last; the tension is the clock and one long jump."
+    ],
+    "options": [
+      { "name": "Race to the end", "text": "No clock: the first friend to finish the whole obby wins, however long it takes. Better if the course turns out to be short." },
+      { "name": "Pairs with a guide", "text": "Pairs race, one playing and one calling the jumps from a zoomed-out view. The first pair to an agreed stage wins, then they swap and go again." },
+      { "name": "Leader has to wait", "text": "Whoever is in front must stand still at each checkpoint until the next friend arrives, which keeps the pack together. The smallest at the end still wins." },
+      { "name": "Biggest takes forfeit", "text": "The friend who ends up biggest, the one who got the least far, takes a forfeit from the winner at the line-up." },
+      { "name": "Another twist obby", "text": "The same timed race fits any obby whose twist gets worse the further you go. If this one has changed, pick the busiest of that kind on the day." }
+    ]
+  }
+]

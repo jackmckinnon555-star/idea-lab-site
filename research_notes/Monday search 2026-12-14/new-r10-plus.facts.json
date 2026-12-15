@@ -1,0 +1,10 @@
+{
+ "w14-r10-moon-players": {
+  "text": "[10,451 were playing on Steam on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5335510), against [11,241 on our radar read of 4 Dec](https://store.steampowered.com/app/5335510/)",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5335510"
+ },
+ "w14-r10-moon-game": {
+  "text": "It came out on [23 Oct 2026](https://store.steampowered.com/app/5335510/) and takes [up to 16 players in online co-op](https://store.steampowered.com/app/5335510/), starting with one toothbrush",
+  "source": "https://store.steampowered.com/app/5335510/"
+ }
+}

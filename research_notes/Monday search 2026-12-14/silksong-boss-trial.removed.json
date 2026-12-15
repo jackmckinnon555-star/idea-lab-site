@@ -1,0 +1,82 @@
+{
+ "id": "silksong-boss-trial",
+ "title": "Fastest Boss Kill Wins: Silksong's NEW Bosses vs My Friends",
+ "alt_titles": [
+  "Who Can Beat Silksong's New Boss Fastest?",
+  "We Raced Every New Silksong Boss"
+ ],
+ "game": "Hollow Knight: Silksong (Sea of Sorrow)",
+ "priority": "more",
+ "format": "boss time trial",
+ "tags": [
+  "Steam",
+  "Platformer"
+ ],
+ "when": "Play today",
+ "why_now": "Silksong's free expansion came out this week: {f:w14-r4pe-silksong-sea}. Its first days are already above normal on ViewStats. Sirloin's Hollow Knight Silksong: Sea of Sorrow - All Boss Fights + Secret Boss has {v:y_038NYC5uM}, {m:y_038NYC5uM} its channel's normal on ViewStats, three days old, and his guide to unlocking its secret boss has {v:QST6sfS7rA4}, {m:QST6sfS7rA4} its channel's normal, also three days old; Therm's video on completing all of Hollow Knight: Silksong has {v:cL3Z8iuLGJM}, {m:cL3Z8iuLGJM} its channel's normal, four days old. [About 66,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=1030300), one read only. It is rising: the expansion is three days old and every outlier on it is from those days. Two of the three come from one channel, so the spread across creators is thin. The bosses are the draw in all three; friends racing the clock on the same boss is the contest.",
+ "beats": [
+  "Four friends, each on his own save at the expansion's first boss, timers ready.",
+  "Everyone starts the fight on the count, screens side by side.",
+  "Die and you restart the fight; the clock keeps running.",
+  "The first clean kill wins the round; three bosses in all.",
+  "Most rounds won takes it."
+ ],
+ "detail": [
+  "It opens with four players who have never seen the new boss all walking into it at once, and four very different first deaths. The side-by-side screens make it a race you can follow at a glance.",
+  "It turns when someone finds a pattern and starts calling it out, then realises he has helped the others catch up. The last ten minutes are the final boss of the three, two players on their last bit of health at the same moment."
+ ],
+ "options": [
+  {
+   "name": "New saves",
+   "title": "New Silksong Save: First To Beat The First Boss Wins",
+   "text": "Everyone starts a brand-new save and races to beat the first boss. The first kill wins."
+  },
+  {
+   "name": "No healing",
+   "title": "Silksong Boss Race But NO HEALING",
+   "text": "The same trial with healing banned. The fastest clean kill wins each round."
+  },
+  {
+   "name": "Fewest hits",
+   "title": "Fewest Hits Taken Wins (Silksong Boss Race)",
+   "text": "No clock: each friend gets three tries at the boss and the kill with the fewest hits taken wins."
+  },
+  {
+   "name": "Secret boss",
+   "title": "First To Find And Beat Silksong's SECRET Boss",
+   "text": "A race through the expansion to its hidden boss. The first to beat it wins."
+  }
+ ],
+ "thumbnail": "Four split screens of the same giant sea boss, three showing a death screen and one with the boss going down, him in front holding a stopwatch. Text: FASTEST KILL.",
+ "caution": "The expansion's bosses need a save that has reached them, so each friend should bring one, or play the new-save option on the base game's first boss. The expansion is three days old: keep the thumbnail and title clear of the secret boss's look for the first days. The game has no blood.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "y_038NYC5uM",
+ "proof": [
+  "QST6sfS7rA4",
+  "cL3Z8iuLGJM"
+ ],
+ "trend_match": "silksong|hollow knight",
+ "trend_label": "Silksong videos",
+ "ready_to_play": true,
+ "search": [
+  "silksong sea of sorrow"
+ ],
+ "own": {
+  "label": "His Hollow Knight videos",
+  "match": "silksong|hollow knight"
+ },
+ "hooks": [
+  {
+   "label": "Boss titles",
+   "match": "\\bboss(es)?\\b"
+  }
+ ],
+ "players": {
+  "steam": 1030300
+ },
+ "contest": "Four friends fight the same new Silksong boss at the same time, each on his own save: the fastest kill wins the round, and most rounds won takes it.",
+ "shelf": "PC and console games"
+}

@@ -1,0 +1,95 @@
+{
+ "id": "blox-gacha-brawl",
+ "title": "Random Fruit Every Round: Last One Standing WINS (Blox Fruits)",
+ "alt_titles": [
+  "We Can Only Use The Fruit The Gacha Gives Us",
+  "Blox Fruits But Every Round Is a NEW Random Fruit"
+ ],
+ "game": "Blox Fruits",
+ "priority": "more",
+ "format": "gacha fruit each round, free-for-all",
+ "tags": [
+  "Roblox",
+  "Big game"
+ ],
+ "when": "Play today",
+ "why_now": "Blox Fruits had three videos in ViewStats' sweep this week, all news. Meenyu's Blox Fruits Just Did WHAT? has {v:HAsJfupFBYs}, at {m:HAsJfupFBYs} its channel's normal on ViewStats; kittgaming's Blox Fruits NEW ISLANDS!! has {v:-MvzjmHhjs4}, at {m:-MvzjmHhjs4}; and wenloco's Every Blox Fruit Is Getting a SKILL TREE has {v:VVc2pg_YhfA}, at {m:VVc2pg_YhfA}. We found no official patch notes for the new islands or the skill tree, so treat the update as talk until it lands. What is not talk is the audience: it had [about 278,000 playing on 14 Dec, up to 12 to a server](https://games.roblox.com/v1/games?universeIds=994732206). None of the three is friends fighting each other. A random fruit is a hook he has used: I Got The Most OVERPOWERED Fruit in Roblox Anime Fruit ran at {m:JVEqtKbjecw} against his normal at the time, on a different fruit game.",
+ "beats": [
+  "Four friends on one server, each with a character high enough to fight.",
+  "Every round starts at the fruit gacha: each player rolls once and has to eat what comes out.",
+  "Two minutes to learn the moves, then a free-for-all in one agreed spot.",
+  "The last one standing wins the round.",
+  "Five rounds, five new fruits. The most round wins takes it."
+ ],
+ "detail": [
+  "The opening is the first roll: four fruits nobody chose, and four players reading the moves out loud to each other. Whoever rolls a strong fruit starts as the favourite and everyone turns on him.",
+  "It turns in the middle rounds, when a weak fruit wins a round on its own trick and the leader gets a bad roll. The laughs are in the two minutes of practice, everyone trying moves on rocks before the fight.",
+  "The last round is played for the win, with the leader praying for a good roll. It ends on one last fight between whoever is left."
+ ],
+ "options": [
+  {
+   "name": "Swap fruits",
+   "title": "I Have To Use My Friend's Fruit in Blox Fruits",
+   "text": "After rolling, everyone hands their fruit to the player on their left before the fight, if the game lets fruits be dropped. Last one standing wins each round."
+  },
+  {
+   "name": "Loser rerolls",
+   "title": "Only The LOSER Gets a New Fruit in Blox Fruits",
+   "text": "Only the player knocked out first in a round rolls again. Winners keep their fruit. The most round wins takes it."
+  },
+  {
+   "name": "1v1 bracket",
+   "title": "Random Fruit Tournament in Blox Fruits",
+   "text": "A knockout bracket of one-on-one fights, a new roll before every match. The last one unbeaten wins."
+  },
+  {
+   "name": "New island",
+   "title": "Random Fruit Fight on Blox Fruits' NEW Island",
+   "text": "If the new islands land, fight every round on them. Last one standing wins each round."
+  }
+ ],
+ "thumbnail": "Four avatars on a beach, each holding a different glowing fruit, his one a tiny weak-looking fruit while his friend holds a huge flaming one. Text: RANDOM FRUIT.",
+ "caution": "The sweep's videos are news, and the update they talk about is not confirmed: if it has not landed, the idea works on the current map. PvP and the gacha both need levels and money, so check the group's accounts first; if one is far ahead, use fresh accounts and fight once all are past the level where PvP opens. The gacha may have a cooldown between rolls: if so, buy random fruits from the dealer instead, or play fewer rounds. The Dandy's World idea on this page also hands each friend a random pick and plays for last one standing: make one of the two.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "HAsJfupFBYs",
+ "proof": [
+  "-MvzjmHhjs4",
+  "VVc2pg_YhfA"
+ ],
+ "trend_match": "blox fruits?",
+ "trend_label": "Blox Fruits videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "blox fruits",
+  "blox fruits random fruit with friends"
+ ],
+ "own": {
+  "label": "Blox Fruits videos",
+  "match": "blox fruits?"
+ },
+ "hooks": [
+  {
+   "label": "Random titles",
+   "match": "random"
+  },
+  {
+   "label": "Last one standing titles",
+   "match": "last one|standing"
+  }
+ ],
+ "players": {
+  "roblox": 2753915549
+ },
+ "contest": "Everyone against everyone: each round every player eats a random fruit from the gacha and fights a free-for-all, the last one standing wins the round, and the most rounds won wins.",
+ "shelf": "Roblox: head to head"
+}

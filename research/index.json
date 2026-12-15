@@ -1,0 +1,405 @@
+{
+ "built_at": "2026-12-14T15:23:53.512Z",
+ "pieces": [
+  {
+   "id": "ssundee-plus-uploads",
+   "kind": "study",
+   "date": "2026-12-14",
+   "title": "SSundee Plus so far",
+   "finding": "Every video on the second channel, with views and dates.",
+   "big": {
+    "value": "15",
+    "label": "uploads"
+   },
+   "parts": [
+    {
+     "label": "The videos",
+     "type": "uploads",
+     "file": "../../data/pulls/2026-12-14/ssundee-plus-uploads.json",
+     "bytes": 0
+    }
+   ]
+  },
+  {
+   "id": "daily-2026-12-07",
+   "kind": "daily",
+   "date": "2026-12-07",
+   "title": "Since the last report, Snipe For Animals kept climbing and now has an All Out dinosaur counterpart, egg throwing and ragdoll soccer reached the charts, and Suzy Says started repeating across channels",
+   "finding": "6 ideas, 12 trending videos, 9 games, 12 channels.",
+   "big": {
+    "value": "127",
+    "label": "channel pages read"
+   },
+   "parts": [
+    {
+     "label": "The report",
+     "type": "daily",
+     "file": "daily-2026-12-07/report.json",
+     "bytes": 25570
+    },
+    {
+     "label": "As printed (PDF)",
+     "type": "pdf",
+     "file": "daily-2026-12-07/report.pdf",
+     "bytes": 882594
+    }
+   ]
+  },
+  {
+   "id": "daily-2026-12-02",
+   "kind": "daily",
+   "date": "2026-12-02",
+   "title": "Steal An Egg boss Shorts still lead the scan list, on sixteen channels",
+   "finding": "6 ideas, 12 trending videos, 8 games, 12 channels.",
+   "big": {
+    "value": "127",
+    "label": "channel pages read"
+   },
+   "parts": [
+    {
+     "label": "The report",
+     "type": "daily",
+     "file": "daily-2026-12-02/report.json",
+     "bytes": 26332
+    },
+    {
+     "label": "As printed (PDF)",
+     "type": "pdf",
+     "file": "daily-2026-12-02/report.pdf",
+     "bytes": 948325
+    }
+   ]
+  },
+  {
+   "id": "outliers-2026-12-02",
+   "kind": "sweep",
+   "date": "2026-12-02",
+   "run": "2026-12-02",
+   "title": "Every niche: what is working on YouTube right now",
+   "finding": "74 concepts across all niches, 23 in Gaming.",
+   "big": {
+    "value": "1,211",
+    "label": "videos read"
+   },
+   "parts": [
+    {
+     "label": "rows.json",
+     "type": "outlier-data",
+     "file": "outliers-2026-12-02/rows.json",
+     "bytes": 450677
+    },
+    {
+     "label": "groups.json",
+     "type": "outlier-data",
+     "file": "outliers-2026-12-02/groups.json",
+     "bytes": 62426
+    },
+    {
+     "label": "slices.json",
+     "type": "outlier-data",
+     "file": "outliers-2026-12-02/slices.json",
+     "bytes": 35455
+    }
+   ]
+  },
+  {
+   "id": "outliers-2026-12-02-ssundee",
+   "kind": "sweep",
+   "date": "2026-12-02",
+   "run": "2026-12-02-ssundee",
+   "title": "Gaming this week, sorted by what fits SSundee",
+   "finding": "17 concepts that fit, in two lanes: main channel and SSundee Plus.",
+   "big": {
+    "value": "703",
+    "label": "videos read"
+   },
+   "parts": [
+    {
+     "label": "rows.json",
+     "type": "outlier-data",
+     "file": "outliers-2026-12-02-ssundee/rows.json",
+     "bytes": 246773
+    },
+    {
+     "label": "groups.json",
+     "type": "outlier-data",
+     "file": "outliers-2026-12-02-ssundee/groups.json",
+     "bytes": 73234
+    },
+    {
+     "label": "slices.json",
+     "type": "outlier-data",
+     "file": "outliers-2026-12-02-ssundee/slices.json",
+     "bytes": 33586
+    }
+   ]
+  },
+  {
+   "id": "ssundee-fortnite-history",
+   "kind": "study",
+   "date": "2026-12-02",
+   "title": "SSundee's Fortnite history",
+   "finding": "Every Fortnite video on his channel with a view count, and which formats did best.",
+   "big": {
+    "value": "379",
+    "label": "Fortnite videos"
+   },
+   "parts": [
+    {
+     "label": "The videos",
+     "type": "uploads",
+     "file": "../../data/pulls/2026-12-02/ssundee-fortnite.json",
+     "bytes": 0
+    }
+   ]
+  },
+  {
+   "id": "allout-idea-board",
+   "kind": "ideas",
+   "date": "2026-12-01",
+   "title": "All Out Idea Board",
+   "finding": "Sniper and ragdoll Shorts ideas for the All Out channel, with storyboards.",
+   "big": {
+    "value": "2",
+    "label": "boards and a PDF"
+   },
+   "parts": [
+    {
+     "label": "Idea board",
+     "type": "html",
+     "file": "allout-idea-board/idea-board.html",
+     "bytes": 54254
+    },
+    {
+     "label": "Sniper and ragdoll board",
+     "type": "html",
+     "file": "allout-idea-board/sniper-and-ragdoll-board.html",
+     "bytes": 53977
+    },
+    {
+     "label": "Video ideas report (PDF)",
+     "type": "pdf",
+     "file": "allout-idea-board/video-ideas-report-pdf.pdf",
+     "bytes": 747207
+    }
+   ]
+  },
+  {
+   "id": "allout-shorts-format",
+   "kind": "study",
+   "date": "2026-12-01",
+   "title": "How an All Out Short is built",
+   "finding": "Beat sheet with timings, caption style, title formulas, hits against misses.",
+   "big": {
+    "value": "187",
+    "label": "uploads studied"
+   },
+   "parts": [
+    {
+     "label": "The format, beat by beat",
+     "type": "md",
+     "file": "allout-shorts-format/the-format-beat-by-beat.md",
+     "bytes": 66741
+    },
+    {
+     "label": "Shorts patterns across gaming",
+     "type": "md",
+     "file": "allout-shorts-format/shorts-patterns-across-gaming.md",
+     "bytes": 90603
+    },
+    {
+     "label": "The ragdoll wave",
+     "type": "md",
+     "file": "allout-shorts-format/the-ragdoll-wave.md",
+     "bytes": 78693
+    },
+    {
+     "label": "Snipe For Animals",
+     "type": "md",
+     "file": "allout-shorts-format/snipe-for-animals.md",
+     "bytes": 65705
+    },
+    {
+     "label": "Every upload, with views",
+     "type": "md",
+     "file": "allout-shorts-format/every-upload-with-views.md",
+     "bytes": 105114
+    }
+   ]
+  },
+  {
+   "id": "daily-2026-12-01",
+   "kind": "daily",
+   "date": "2026-12-01",
+   "title": "Gaming's outliers this month belong to Grand Theft Auto, which is not for his channel",
+   "finding": "8 ideas, 12 trending videos, 9 games, 12 channels.",
+   "big": {
+    "value": "127",
+    "label": "channel pages read"
+   },
+   "parts": [
+    {
+     "label": "The report",
+     "type": "daily",
+     "file": "daily-2026-12-01/report.json",
+     "bytes": 46229
+    },
+    {
+     "label": "As printed (PDF)",
+     "type": "pdf",
+     "file": "daily-2026-12-01/report.pdf",
+     "bytes": 1689888
+    }
+   ]
+  },
+  {
+   "id": "roblox-trends",
+   "kind": "games",
+   "date": "2026-12-01",
+   "title": "Roblox hits now burn out in weeks",
+   "finding": "Which Roblox formats are rising, peaking and fading, and how long a wave lasts.",
+   "big": {
+    "value": "53",
+    "label": "of the top 99 games are new"
+   },
+   "parts": [
+    {
+     "label": "The report",
+     "type": "md",
+     "file": "roblox-trends/the-report.md",
+     "bytes": 41830
+    },
+    {
+     "label": "Notes: charts and risers",
+     "type": "md",
+     "file": "roblox-trends/notes-charts-and-risers.md",
+     "bytes": 173827
+    },
+    {
+     "label": "Notes: trend formats",
+     "type": "md",
+     "file": "roblox-trends/notes-trend-formats.md",
+     "bytes": 78676
+    },
+    {
+     "label": "Notes: creator coverage on YouTube",
+     "type": "md",
+     "file": "roblox-trends/notes-creator-coverage-on-youtube.md",
+     "bytes": 93378
+    },
+    {
+     "label": "Notes: games outside Roblox",
+     "type": "md",
+     "file": "roblox-trends/notes-games-outside-roblox.md",
+     "bytes": 76887
+    }
+   ]
+  },
+  {
+   "id": "stored-ideas",
+   "kind": "ideas",
+   "date": "2026-12-01",
+   "title": "The stored idea bank",
+   "finding": "Earlier ideas for All Out, Roblox and other games, each with titles, thumbnails and beats.",
+   "big": {
+    "value": "172",
+    "label": "ideas"
+   },
+   "parts": [
+    {
+     "label": "All 172 ideas",
+     "type": "idea-bank",
+     "file": "stored-ideas/all-172-ideas.json",
+     "bytes": 446984
+    }
+   ]
+  },
+  {
+   "id": "ssundee-last-12-months",
+   "kind": "study",
+   "date": "2026-11-30",
+   "title": "SSundee's last 12 months",
+   "finding": "Among Us mods ran 1.47x his normal. Roblox, his most-posted game, ran 0.95x.",
+   "big": {
+    "value": "256",
+    "label": "videos read"
+   },
+   "parts": [
+    {
+     "label": "What the watch notes show",
+     "type": "md",
+     "file": "ssundee-last-12-months/what-the-watch-notes-show.md",
+     "bytes": 52097
+    }
+   ]
+  },
+  {
+   "id": "gta6-npc-video-ideas",
+   "kind": "ideas",
+   "date": "2026-11-23",
+   "title": "GTA 6 NPC video ideas",
+   "finding": "The short list and the in-depth version.",
+   "big": {
+    "value": "2",
+    "label": "versions"
+   },
+   "parts": [
+    {
+     "label": "Video ideas (PDF)",
+     "type": "pdf",
+     "file": "gta6-npc-video-ideas/video-ideas-pdf.pdf",
+     "bytes": 8169
+    },
+    {
+     "label": "Video ideas in depth (PDF)",
+     "type": "pdf",
+     "file": "gta6-npc-video-ideas/video-ideas-in-depth-pdf.pdf",
+     "bytes": 48144
+    }
+   ]
+  },
+  {
+   "id": "gta6-npcs",
+   "kind": "games",
+   "date": "2026-11-23",
+   "title": "GTA 6: everything NPCs do",
+   "finding": "The full report, the expanded edition, the moves guide and the interactive Leonida map.",
+   "big": {
+    "value": "5",
+    "label": "pieces"
+   },
+   "parts": [
+    {
+     "label": "Interactive Leonida NPC map",
+     "type": "html",
+     "file": "gta6-npcs/interactive-leonida-npc-map.html",
+     "bytes": 548139
+    },
+    {
+     "label": "The report",
+     "type": "md",
+     "file": "gta6-npcs/the-report.md",
+     "bytes": 199274
+    },
+    {
+     "label": "Expanded edition",
+     "type": "md",
+     "file": "gta6-npcs/expanded-edition.md",
+     "bytes": 255079
+    },
+    {
+     "label": "Easy-read edition (PDF)",
+     "type": "pdf",
+     "file": "gta6-npcs/easy-read-edition-pdf.pdf",
+     "bytes": 416470
+    },
+    {
+     "label": "NPC moves guide (PDF)",
+     "type": "pdf",
+     "file": "gta6-npcs/npc-moves-guide-pdf.pdf",
+     "bytes": 1669863
+    }
+   ]
+  }
+ ]
+}

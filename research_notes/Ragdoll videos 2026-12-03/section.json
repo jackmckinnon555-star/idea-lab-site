@@ -1,0 +1,424 @@
+{
+ "id": "ragdoll-videos",
+ "was": ["ragdoll-shorts"],
+ "kind": "spotlight",
+ "name": "Ragdoll videos",
+ "title": "Ragdoll Lab videos where a number climbs",
+ "intro": "Full-length videos for {ao:6b0c7b8c2745d86e702bf363}, each a contest between us where a number climbs: 1, then 10, then 100. Every one names the game, puts its toys on screen and ends by sending the viewer to play it. Crushing 1, then 10, then 1,000 is already planned, so it is not pitched again here. The dummies are props: they are launched, stacked and bounced, and they get back up. One thing to settle before recording: we could not check from here which toys the game has, so each card says what to check first.",
+ "showcase": { "game": "Ragdoll Lab", "ao": "6b0c7b8c2745d86e702bf363", "toys": "The toys" },
+ "overview": {
+  "what": "{ao:6b0c7b8c2745d86e702bf363} is our own game on All Out. Up to eight can play at once, which is the whole crew in one lab. Nothing we could read shows what is inside it, so the list below is what games of this kind usually have, each marked as not yet checked. Tell us which are really there and the cards will be tightened to match.",
+  "facts": [],
+  "whats_new": [
+   { "group": "The toys", "title": "Fan", "text": "Blows a dummy across the floor. Read on the pages of two Roblox games of the same kind (a giant fan in one, a wind tunnel in the other).", "source": "https://games.roblox.com/v1/games?universeIds=10773618503", "confirmed": false },
+   { "group": "The toys", "title": "Cannon", "text": "Fires a dummy across the room. Read on the page of Dummy Lab, a Roblox game of the same kind.", "source": "https://games.roblox.com/v1/games?universeIds=10775166914", "confirmed": false },
+   { "group": "The toys", "title": "Trampoline", "text": "Bounces a dummy into the air. Read from a badge in a Roblox game of the same kind.", "source": "https://badges.roblox.com/v1/universes/10773926254/badges?limit=100&sortOrder=Asc", "confirmed": false },
+   { "group": "The toys", "title": "Rocket sled", "text": "Carries a dummy down a track at speed. Read on the page of Dummy Lab.", "source": "https://games.roblox.com/v1/games?universeIds=10775166914", "confirmed": false },
+   { "group": "The toys", "title": "Drop tower", "text": "Drops a dummy from a height. Read on the page of Dummy Lab.", "source": "https://games.roblox.com/v1/games?universeIds=10775166914", "confirmed": false },
+   { "group": "The toys", "title": "Wrecking ball", "text": "Swings into a dummy or a stack of them. Read from a badge in a Roblox game of the same kind.", "source": "https://badges.roblox.com/v1/universes/10773926254/badges?limit=100&sortOrder=Asc", "confirmed": false },
+   { "group": "The toys", "title": "Freezer", "text": "Freezes a dummy solid. Read on the page of Dummy Lab.", "source": "https://games.roblox.com/v1/games?universeIds=10775166914", "confirmed": false },
+   { "group": "The toys", "title": "Centrifuge", "text": "Spins a dummy round. Read on the page of Dummy Lab.", "source": "https://games.roblox.com/v1/games?universeIds=10775166914", "confirmed": false },
+   { "group": "The toys", "title": "Balloon", "text": "Ties to a dummy and lifts him. Read from a badge in a Roblox game of the same kind.", "source": "https://badges.roblox.com/v1/universes/10773926254/badges?limit=100&sortOrder=Asc", "confirmed": false },
+   { "group": "The toys", "title": "Growth syringe", "text": "Makes a dummy swell up or grow giant. Read on the page of a Roblox game of the same kind.", "source": "https://games.roblox.com/v1/games?universeIds=10773926254", "confirmed": false },
+   { "group": "The toys", "title": "Slow time", "text": "Slows the room down to watch a hit. Read on the page of a Roblox game of the same kind.", "source": "https://games.roblox.com/v1/games?universeIds=10776162764", "confirmed": false },
+   { "group": "The toys", "title": "X-ray", "text": "Shows what a test did to a dummy. Read on the page of Dummy Lab.", "source": "https://games.roblox.com/v1/games?universeIds=10775166914", "confirmed": false },
+   { "group": "The toys", "title": "Revive", "text": "Stands every dummy back up at one press. Read in a guide to a Roblox game of the same kind.", "source": "https://progameguides.com/roblox/complete-hyper-realistic-ragdoll-beginners-guide-roblox/", "confirmed": false },
+   { "group": "The toys", "title": "Crusher (press)", "text": "Flattens a dummy, who pops back up. The crush video already planned uses it, so no idea here does.", "source": "https://games.roblox.com/v1/games?universeIds=10773618503", "confirmed": false }
+  ],
+  "posting": {
+   "note": "A zero means no such video was shown to us, not that nobody is posting one. Titles that sell hurting the dummies are left out of the labs row.",
+   "rows": [
+    { "label": "Ragdoll games, any title", "search": "roblox ragdoll", "match": "ragdoll" },
+    { "label": "Reaction titles: too realistic, gone too far", "search": "roblox ragdoll", "match": "ragdoll.*((too|so|most|hyper) realistic|too far|truth|disturb|diabolical|cursed|banned)|((too|so|most|hyper) realistic|too far|truth|disturb|diabolical|cursed|banned).*ragdoll" },
+    { "label": "Labs, simulators and experiments", "search": "roblox ragdoll", "match": "^(?!.*(tortur|blood|brutal|violen|gore|kill)).*(ragdoll.*(machine|experiment|\\btest|\\blab\\b|simulator|research)|(machine|experiment|\\btest|\\blab\\b|simulator|research).*ragdoll)" },
+    { "label": "Ragdoll sport", "search": "ragdoll soccer roblox", "match": "ragdoll.*(soccer|football|mma|boxing|wrestl|basketball|golf)|(soccer|football|mma|boxing|wrestl|basketball|golf).*ragdoll" },
+    { "label": "A count on a ragdoll title", "search": "roblox ragdoll", "match": "\\b\\d[\\d,]*\\+?\\s*(ragdolls|dummies|npcs)\\b" },
+    { "label": "Price ladders, on any subject", "search": "$1 vs $1,000,000", "match": "\\$\\s?1\\b.*\\bvs\\.?\\s.*\\$\\s?[\\d,]{4,}" }
+   ]
+  },
+  "lessons": [
+   { "title": "Show the top of the ladder first", "text": "The biggest step is on screen in the first seconds, then the video goes back to step one. MrBeast's $1 vs $1,000,000,000 video ({v:pAnGwRiQ4-4}) spends its opening on it, and Dr Ryan's Hot Wheels price ladder ({v:bv6y29pFTGk}) shows its last step blurred under the words \"coming up\".", "source": "https://www.youtube.com/watch?v=pAnGwRiQ4-4" },
+   { "title": "The count never leaves the screen", "text": "A label in the corner of every shot: the price in MrBeast's ladder ({v:pAnGwRiQ4-4}), the step out of eight in Dummyology's tornado video ({v:1stl92O3cQs}), a clock in Stay Wild's 100 layers ({v:34RvFp9bONk}).", "source": "https://www.youtube.com/watch?v=1stl92O3cQs" },
+   { "title": "Show the whole ladder once, early", "text": "MrBeast Gaming's build ladder ({v:Vo6QTBMdUfU}) lists every step on screen a little over a minute in, with the one being played lit up. It climbs seven steps in twenty minutes: under three minutes a step.", "source": "https://www.youtube.com/watch?v=Vo6QTBMdUfU" },
+   { "title": "Every step beats the last", "text": "MrBeast's leaked production handbook calls this stair stepping: each step tops the one before and the record-size step is saved for the end. It also says two videos in one format should not run back to back, so space the ladders out.", "source": "https://www.alexanderjarvis.com/memo-how-to-succeed-in-mrbeast-production/" },
+   { "title": "Name the game in the first ten seconds", "text": "The ragdoll videos that name their game do it at once: Mel's ({v:o_LqOvc8AFM}) opens on the game's own page and Foltyn's Ragdoll Soccer ({v:Z0uXHadf_VE}) on its sign. Two of the month's biggest never showed the name in the frames we read, and neither has a count or a winner.", "source": "https://www.youtube.com/watch?v=o_LqOvc8AFM" },
+   { "title": "Keep the dummies props", "text": "YouTube's ad rules pay in full for game violence that is \"unrealistic, playful, and generally acceptable for all ages\", and take ads off anything graphic in the thumbnail or the first seven seconds. The Roblox labs write injuries on screen. Ours do not: what grows is the stunt, and every dummy gets back up.", "source": "https://support.google.com/youtube/answer/10291745?hl=en" },
+   { "title": "He has made count videos before", "text": "His own channel has run a count against a crowd, 1 vs 100 in Among Us ({v:Hf2MZR3RqeE} at {m:Hf2MZR3RqeE} his normal), and huge-number Roblox titles such as his wall-punching one ({v:W37K_6C3Ayk} at {m:W37K_6C3Ayk}). He has no ragdoll video yet.", "source": "https://www.youtube.com/watch?v=Hf2MZR3RqeE" }
+  ]
+ },
+ "ideas": [
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-price-launcher",
+   "title": "$1 vs $1,000,000 Ragdoll Launcher",
+   "alt_titles": [
+    "We Built a $1,000,000 Launcher in Ragdoll Lab",
+    "$1 vs $1,000,000 Ragdoll Cannon"
+   ],
+   "priority": "first",
+   "format": "price ladder: the farthest launch on each budget",
+   "tags": ["Price ladder", "Farthest launch"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "The price ladder is the biggest full-length format we found outside gaming: {v:pAnGwRiQ4-4} for MrBeast's $1 vs $1,000,000,000. It works on a launch track too, with nobody on camera: {v:bv6y29pFTGk} for Dr Ryan's Hot Wheels price ladder. Full-length ragdoll videos are being watched this month ({v:JovU2aj29jg} for Milo 2's lab tour), and none that YouTube showed us runs a price ladder.",
+   "contest": "Each round has a budget and everyone builds a launcher inside it. The dummy that lands farthest wins the round; the most rounds wins the video.",
+   "beats": [
+    "Open in Ragdoll Lab on the million-dollar launch, blurred, under the words COMING UP. Then: \"this is Ragdoll Lab, and we each have one dollar\".",
+    "The price list goes up once: a throw by hand is $1, the rocket sled is $1,000, the cannon is $1,000,000. The price sits in the corner from here on.",
+    "$1: everyone throws their dummy by hand. Each landing is marked in the thrower's colour.",
+    "$1,000: one rocket sled each, aimed off a ramp. The farthest landing takes the round.",
+    "$1,000,000: the cannon, with the rocket sled as its run-up. Whoever is losing fires first.",
+    "Measure it and crown the winner, who is then fired out of their own launcher."
+   ],
+   "ladder": [
+    { "n": "$1", "text": "Thrown by hand. The dummy lands at our feet." },
+    { "n": "$1,000", "text": "The rocket sled hits the ramp and the dummy clears the room." },
+    { "n": "$1,000,000", "text": "Sled into cannon: the dummy leaves the lab and keeps going." }
+   ],
+   "payoff": "The winner climbs into the million-dollar launcher and is fired past their own record.",
+   "sells": {
+    "toys": ["Rocket sled", "Cannon"],
+    "play_it": "Ragdoll Lab is free on All Out. Build your own launcher and beat our distance."
+   },
+   "thumbnail": "Split in two. Left: a hand flicking a dummy, labelled $1. Right: a giant gold cannon firing a dummy over the horizon, labelled $1,000,000.",
+   "caution": "Check first that Ragdoll Lab has a rocket sled and a cannon: neither has been checked in the game. The prices are our own house rule, so any two launch toys the lab has will do.",
+   "lead": "pAnGwRiQ4-4",
+   "proof": ["bv6y29pFTGk", "Jye-lUA9Vw8"],
+   "search": ["$1 vs $1,000,000", "roblox ragdoll"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Money in the title", "match": "\\$\\s?\\d" },
+    { "label": "Launcher and cannon titles", "match": "launch|cannon" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-hide-among",
+   "title": "Find the Real Player Among 1, 10 and 100 Ragdolls",
+   "alt_titles": [
+    "Hide and Seek in Ragdoll Lab, But Everyone Looks the Same",
+    "We Hid in a Pile of 100 Ragdolls"
+   ],
+   "priority": "first",
+   "format": "hide among a growing crowd",
+   "tags": ["Hide and seek", "Crowd"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "Hiding in plain sight takes a ladder well: {v:uKH45IPZk6U} for Topper Guild's price ladder on camouflage. The hide-as-anything video from MrBeast Gaming ({v:gVE2t-LRK-s}) is one of the biggest gaming videos we have on file. Hide and seek is his own ground too. Ragdoll Lab adds what no other game has: a floor covered in dummies to lie down among. It needs almost nothing from the game, so it is the safest to record first.",
+   "contest": "One seeker, seven hiders lying among the dummies. Three wrong pokes and the seeker loses the round; the hider found last wins it.",
+   "beats": [
+    "Open in Ragdoll Lab on a hundred dummies on the floor and one of them blinking. \"This is Ragdoll Lab. Seven of these are us.\"",
+    "Show the ladder once: 1 dummy, 10 dummies, 100 dummies. The seeker's wrong-poke count sits in the corner.",
+    "1 dummy: eight on the floor and seven are players. It is over in seconds, which is the joke.",
+    "10 dummies: the seeker gets one X-ray scan. Hiders may crawl while the seeker's back is turned.",
+    "100 dummies: one scan, three wrong pokes. Every wrong poke sends that dummy across the lab.",
+    "Time up: the seeker presses Revive. Every dummy stands up, and so do the hiders nobody found."
+   ],
+   "ladder": [
+    { "n": "1 dummy", "text": "One dummy with seven of us lying beside him. Found in four seconds." },
+    { "n": "10 dummies", "text": "A neat row of seventeen. One of them sneezes." },
+    { "n": "100 dummies", "text": "A pile to the ceiling. The seeker pokes the wrong one and it flies off." }
+   ],
+   "payoff": "Revive: a hundred dummies stand up at once, and the winner is the one still lying there, asleep.",
+   "sells": {
+    "toys": ["X-ray", "Revive"],
+    "play_it": "Ragdoll Lab is free on All Out. Go and hide in the pile: your friends will never find you."
+   },
+   "thumbnail": "A huge pile of identical white dummies, one with its eyes wide open, a seeker leaning in with a magnifying glass. Text: WHICH ONE?",
+   "caution": "Check first that a player can lie down and pass for a dummy, and whether Ragdoll Lab has an X-ray and a Revive button: none of it has been checked in the game. It still plays with neither toy: the seeker just pokes.",
+   "lead": "uKH45IPZk6U",
+   "proof": ["gVE2t-LRK-s"],
+   "search": ["roblox ragdoll", "$1 vs $1,000,000"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Hide and seek titles", "match": "hide (and|n|&) seek" },
+    { "label": "100 in the title", "match": "\\b100\\b" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-toy-draft",
+   "title": "We Drafted Every Toy in Ragdoll Lab",
+   "alt_titles": [
+    "Every Ragdoll Lab Toy vs One Dummy",
+    "Which Ragdoll Lab Toy Sends a Dummy Farthest?"
+   ],
+   "priority": "first",
+   "format": "draft every toy, knock them out line by line",
+   "tags": ["Draft", "Every toy"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "This is the video the ragdoll wave is already making, with a winner added. The month's big ones walk through a lab's toys one by one with no contest and no count: {v:JovU2aj29jg} for Milo 2 and {v:o_LqOvc8AFM} for Mel. The same walk with a count exists: Dummyology's every-tornado video ({v:1stl92O3cQs}) runs each step against one dummy with a counter in the corner. It is also the one idea that shows everything the game has.",
+   "contest": "A snake draft: we each pick toys until none are left. Every toy launches one dummy at a line, and a toy that falls short is out. The owner of the last toy in wins.",
+   "beats": [
+    "Open in Ragdoll Lab on the final launch sailing past the last line, then cut: \"this is Ragdoll Lab, it has all of these, and we are about to draft them\".",
+    "The draft, fast: every toy on screen as a card, each player's picks in their colour. Argue over the first pick.",
+    "Line one, 10 metres: every toy gets one launch. A toy that falls short is crossed off the board.",
+    "Line two, 100 metres: owners may aim their toy and pose the dummy. Nothing else.",
+    "Line three, 1,000 metres: the toys still in, one launch each. The farthest wins it for its owner.",
+    "The winning toy gets a trophy. The first toy out is used on the player who drafted it."
+   ],
+   "ladder": [
+    { "n": "10 metres", "text": "Every toy clears it except the balloon, which goes straight up." },
+    { "n": "100 metres", "text": "Half the board is crossed off. The fan gets its dummy there on a technicality." },
+    { "n": "1,000 metres", "text": "Two toys left. One dummy is still in the air when we stop filming." }
+   ],
+   "payoff": "The toy that went out first is used on the player who drafted it.",
+   "sells": {
+    "toys": ["Fan", "Cannon", "Trampoline", "Rocket sled", "Drop tower", "Wrecking ball", "Centrifuge", "Balloon"],
+    "play_it": "Every toy you just saw is in Ragdoll Lab, free on All Out. Go and pick your favourite."
+   },
+   "thumbnail": "A draft board of toy cards with half crossed out in red, and a dummy flying past a marker that reads 1,000. Text: WHICH TOY WINS?",
+   "caution": "The draft runs on whatever toys Ragdoll Lab really has. None has been checked in the game from here, so write out the real list first, and mark your own three lines to fit the room.",
+   "lead": "JovU2aj29jg",
+   "proof": ["1stl92O3cQs", "o_LqOvc8AFM"],
+   "search": ["roblox ragdoll", "crash test dummy experiment"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Experiment and test titles", "match": "experiment|\\btest" },
+    { "label": "Huge-number Roblox titles", "match": "\\d{1,3}(,\\d{3})+.*roblox" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-layers-race",
+   "title": "Escaping 100 Layers of Frozen Ragdolls",
+   "alt_titles": [
+    "We Got Walled In by 100 Ragdolls in Ragdoll Lab",
+    "1 Layer vs 100 Layers of Ragdolls"
+   ],
+   "priority": "more",
+   "format": "two teams race out through layers",
+   "tags": ["Layers", "Team race"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "Breaking out through layers gets re-made because it works: {v:34RvFp9bONk} for Stay Wild's glass against rock, {v:nGc5dIqZ52w} for their candy against toys, and {v:4OJmjUqWJ0Q} for Preston's version. Two sides in two colours, a clock in the corner, and both get out in the last minute. In a ragdoll lab the wall can be frozen, swung at and knocked flat.",
+   "contest": "Two teams, orange and blue, each walled in by layers of frozen dummies. The first team with everyone out wins the round; best of three wins the video.",
+   "beats": [
+    "Open in Ragdoll Lab on both teams bursting out of the last wall at the same moment, freeze the frame, then back to the start: \"this is Ragdoll Lab, and that wall is made of dummies\".",
+    "Show the ladder once: 1 layer, 10 layers, 100 layers. Each team's layer count sits in its own top corner, in its own colour.",
+    "1 layer: bare hands. Lift the frozen dummies out of the way one at a time.",
+    "10 layers: each team gets the wrecking ball once. Swing it, or push dummies into its path.",
+    "100 layers: every toy is allowed. The team that is behind picks first.",
+    "First team out wins. The losers are frozen and stacked on the pile as layer 101."
+   ],
+   "ladder": [
+    { "n": "1 layer", "text": "One wall of frozen dummies. We lift them out by hand, politely." },
+    { "n": "10 layers", "text": "The wrecking ball goes through three walls and one teammate." },
+    { "n": "100 layers", "text": "A hundred walls deep. Both teams break out in the same second." }
+   ],
+   "payoff": "The losing team is frozen solid and stacked on the pile as layer 101.",
+   "sells": {
+    "toys": ["Freezer", "Wrecking ball"],
+    "play_it": "Ragdoll Lab is free on All Out. Freeze a wall of dummies and see who gets out first."
+   },
+   "thumbnail": "Two of us, one orange and one blue, punching out through a wall of stacked frozen white dummies. Text: 100 LAYERS.",
+   "caution": "Check first that Ragdoll Lab has a freezer and a wrecking ball, and that frozen dummies stack: none of it has been checked in the game. The walls are built before recording. If a hundred layers slows the lab down, run one, five and twenty-five.",
+   "lead": "34RvFp9bONk",
+   "proof": ["nGc5dIqZ52w", "4OJmjUqWJ0Q"],
+   "search": ["1 vs 1000 layers", "roblox ragdoll"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Wall titles", "match": "\\bwalls?\\b" },
+    { "label": "Escape titles", "match": "escap" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-fan-percent",
+   "title": "Last One Standing vs a Fan at 1%, 100% and 1000%",
+   "alt_titles": [
+    "We Turned the Ragdoll Lab Fan Up to 1000%",
+    "1% Fan vs 1000% Fan"
+   ],
+   "priority": "more",
+   "format": "last one standing against one toy turned up",
+   "tags": ["Power", "Last one standing"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "Last one in is the biggest contest shape we have on file: {v:zRtGL0-5rg4} for MrBeast's last-to-leave video. A wind that climbs step by step already works on one dummy ({v:1stl92O3cQs} for Dummyology's tornado ladder) and on Roblox ({v:A3j_3i4Ml3A} for Neotastic's price ladder against a tornado). Put the two together and every one of us is the dummy.",
+   "contest": "All of us on one platform in front of the fan. The last one standing on it wins the round; best of three wins the video.",
+   "beats": [
+    "Open in Ragdoll Lab on the fan at 1000% and one of us leaving the map, then cut back: \"this is Ragdoll Lab, and that fan started at one percent\".",
+    "1%: everyone on the platform. Nothing moves. The first to step off out of boredom loses a life.",
+    "100%: the slide. Grabbing each other is allowed. Two go over the edge.",
+    "Every close call is settled by a slow-time replay: whoever touched the floor last stays in.",
+    "1000%: the wall behind the platform goes. The last one standing takes the round."
+   ],
+   "ladder": [
+    { "n": "1%", "text": "The fan clicks on. Nobody moves. We wait." },
+    { "n": "100%", "text": "Everyone slides backwards, still facing the fan." },
+    { "n": "1000%", "text": "The platform is empty and the wall behind it has gone." }
+   ],
+   "payoff": "The winner turns the dial past 1000% and leaves the map too.",
+   "sells": {
+    "toys": ["Fan", "Slow time"],
+    "play_it": "Ragdoll Lab is free on All Out: turn the fan up and see how long you last."
+   },
+   "thumbnail": "A dial at 1000%, a huge fan, four of us flat against a cracking wall. Text: 1000%.",
+   "caution": "Check first that Ragdoll Lab has a fan whose strength can be set, and a slow-time switch: neither has been checked in the game. If the fan has one speed, climb by adding fans: one, ten, a hundred.",
+   "lead": "zRtGL0-5rg4",
+   "proof": ["1stl92O3cQs", "A3j_3i4Ml3A"],
+   "search": ["roblox ragdoll", "1% vs 1000%"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "One against many titles", "match": "\\b\\d+ vs\\.? \\d+" },
+    { "label": "Surviving titles", "match": "surviv" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-bounce",
+   "title": "1 Trampoline vs 100 Trampolines: Highest Bounce Wins",
+   "alt_titles": [
+    "We Covered Ragdoll Lab in 100 Trampolines",
+    "Dropping Ragdolls Onto 1, 10 and 100 Trampolines"
+   ],
+   "priority": "more",
+   "format": "highest bounce on more and more trampolines",
+   "tags": ["Count", "Highest bounce"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "Trampolines carry a ladder outside gaming, twice over for Unspeakable: {v:L6svo4VEKKE} for a price ladder on trampoline parks and {v:n3qfLCu0TP0} for the world's biggest trampoline. In a ragdoll lab the bounce is the whole show, and a dummy can be dropped from as high as the tower goes.",
+   "contest": "One drop each from the tower onto the trampolines. The highest bounce on the height marker wins the round; the most rounds wins the video.",
+   "beats": [
+    "Open in Ragdoll Lab on a dummy bouncing out of frame off a hundred trampolines, then cut: \"this is Ragdoll Lab, and we started with one\".",
+    "1 trampoline: drop from the tower and try to hit it at all. A miss scores nothing and looks great.",
+    "10 trampolines: each of us lays out our own ten before the drop. Stairs, a funnel, a wall.",
+    "100 trampolines: the whole floor. Height is read off a marker beside the tower, and the record sits in the corner.",
+    "Tie-break: all of us jump at once. The last one still bouncing wins."
+   ],
+   "ladder": [
+    { "n": "1", "text": "One trampoline. The dummy misses it." },
+    { "n": "10", "text": "Ten in a staircase. The dummy bounces up it, then back down it." },
+    { "n": "100", "text": "A hundred, wall to wall. The dummy never lands again." }
+   ],
+   "payoff": "All eight of us jump off the tower at once and nobody comes down.",
+   "sells": {
+    "toys": ["Trampoline", "Drop tower"],
+    "play_it": "Ragdoll Lab is free on All Out. Bring a trampoline and beat our bounce."
+   },
+   "thumbnail": "A dummy rocketing up past a drop tower from a floor of trampolines, a height marker reading off the top. Text: 100 TRAMPOLINES.",
+   "caution": "Check first that Ragdoll Lab has trampolines that can be placed in numbers, and a drop tower: neither has been checked in the game. With one fixed trampoline, climb by drop height instead.",
+   "lead": "L6svo4VEKKE",
+   "proof": ["n3qfLCu0TP0", "9g3ZkJ3M63k"],
+   "search": ["world's largest vs world's smallest", "roblox ragdoll"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Bouncy titles", "match": "bounc|trampolin" },
+    { "label": "Huge-number Roblox titles", "match": "\\d{1,3}(,\\d{3})+.*roblox" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-carry-race",
+   "title": "Who Can Carry the Most Ragdolls? 1 vs 10 vs 100",
+   "alt_titles": [
+    "The Ragdoll Lab Delivery Race",
+    "Carrying 100 Ragdolls Across Ragdoll Lab"
+   ],
+   "priority": "more",
+   "format": "relay race with a bigger load each round",
+   "tags": ["Race", "Count"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "A crowd pushed through one obstacle after another is a proven watch outside gaming: {v:uyPJC8i6sTw} for TerraGreen's thousand ants against challenges. MrBeast's race across every age ({v:9WEQts7b8Pw}) is one where the count is the field itself. Here the crowd is limp, the obstacle spins, and the balloons help until they do not.",
+   "contest": "A race across the lab and through the centrifuge. Only dummies that cross the line count; the most delivered wins the round.",
+   "beats": [
+    "Open in Ragdoll Lab on one of us dragging a hundred dummies on balloons past the camera. \"This is Ragdoll Lab. First we carry one.\"",
+    "1 dummy: a straight sprint through the spinning centrifuge. Drop him and you go back for him.",
+    "10 dummies: any way you like. Balloons are handed out: tie them on and the load gets lighter, and floatier.",
+    "100 dummies: teams of two. Each team's delivered count sits in its own top corner.",
+    "Count what crossed the line. Dummies stuck on the ceiling do not count."
+   ],
+   "ladder": [
+    { "n": "1", "text": "One dummy over the shoulder. Easy. The centrifuge takes him anyway." },
+    { "n": "10", "text": "Ten on balloons. Six arrive. Four are on the ceiling." },
+    { "n": "100", "text": "A hundred tied to one bunch of balloons. The whole lot lifts off, and so do we." }
+   ],
+   "payoff": "The winner is carried over the line by the dummies, on balloons.",
+   "sells": {
+    "toys": ["Balloon", "Centrifuge"],
+    "play_it": "Ragdoll Lab is free on All Out. Grab a dummy and race a friend across the lab."
+   },
+   "thumbnail": "One of us sprinting with a towering armful of white dummies, some floating away on balloons. Text: 100?",
+   "caution": "Check first that a player can pick up and carry a dummy, and that Ragdoll Lab has balloons and a centrifuge: none of it has been checked in the game. Any obstacle in the middle of the room will do.",
+   "lead": "uyPJC8i6sTw",
+   "proof": ["9WEQts7b8Pw"],
+   "search": ["1 vs 1000 layers", "roblox ragdoll"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Race titles", "match": "\\brace\\b" },
+    { "label": "100 in the title", "match": "\\b100\\b" }
+   ]
+  },
+  {
+   "game": "Ragdoll Lab",
+   "trend_match": "ragdoll",
+   "trend_label": "Ragdoll videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "rv-tower",
+   "title": "10 vs 100 vs 1,000 Ragdoll Tower: Tallest Wins",
+   "alt_titles": [
+    "We Built a Tower of 1,000 Ragdolls in Ragdoll Lab",
+    "Tallest Ragdoll Tower Wins"
+   ],
+   "priority": "more",
+   "format": "build the tallest tower with more and more pieces",
+   "tags": ["Build", "Tallest"],
+   "when": "Any day: Ragdoll Lab is live on All Out",
+   "why_now": "Build contests on a ladder are the biggest gaming videos in the format: {v:Vo6QTBMdUfU} and {v:XrAoDZLZZ1g} for MrBeast Gaming's two build challenges. The three-step count works on builds outside gaming too ({v:38DR0jgUwpY} for a cardboard-house build). His own tall-tower video in Roblox did well, {v:G9cZ-Z7Lbjo} at {m:G9cZ-Z7Lbjo} his normal, and a tower of dummies falls over better than a tower of blocks.",
+   "contest": "Each of us stacks frozen dummies against the clock. The tallest tower still standing at the buzzer wins the round.",
+   "beats": [
+    "Open in Ragdoll Lab on a tower of a thousand dummies starting to lean, then cut: \"this is Ragdoll Lab, and we each got ten\".",
+    "Show the ladder once: 10 dummies, 100 dummies, 1,000 dummies. A height bar for each builder runs up the side of the screen.",
+    "10 dummies: freeze them and stack. Two minutes. Each tower is measured against its builder.",
+    "100 dummies: one giant dummy each from the growth syringe, as a base or as a problem.",
+    "1,000 dummies: two teams of four, one tower each. At the buzzer everyone steps back and waits.",
+    "The tallest still standing wins. Then we all push the winner's over."
+   ],
+   "ladder": [
+    { "n": "10", "text": "Ten frozen dummies. The tower is shorter than its builder." },
+    { "n": "100", "text": "A giant dummy at the bottom holds the other ninety-nine on his head." },
+    { "n": "1,000", "text": "It reaches the roof, leans, and comes down across the whole lab." }
+   ],
+   "payoff": "A thousand dummies come down across the lab and bury every one of us.",
+   "sells": {
+    "toys": ["Freezer", "Growth syringe"],
+    "play_it": "Ragdoll Lab is free on All Out. Stack your own tower and tell us how tall it got."
+   },
+   "thumbnail": "A wobbling tower of white dummies as tall as the lab with a giant one at the bottom, and one of us holding it up with one hand. Text: 1,000.",
+   "caution": "Check first that Ragdoll Lab has a freezer and a growth syringe, and that dummies stack: none of it has been checked in the game. If a thousand dummies slows the lab down, run ten, fifty and two hundred.",
+   "lead": "Vo6QTBMdUfU",
+   "proof": ["XrAoDZLZZ1g", "38DR0jgUwpY"],
+   "search": ["1 vs 100 vs 1000", "roblox ragdoll"],
+   "own": { "label": "Ragdoll videos", "match": "ragdoll" },
+   "hooks": [
+    { "label": "Tower titles", "match": "\\btower" },
+    { "label": "Building titles", "match": "\\bbuild" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+# Idea Lab: a static site (dist/). Open to anyone with the link since 2 Dec 2026 (owner's decision);
+# search engines are still told not to list it. To put the password back, set "locked": true in
+# config.json and deploy: tools/deploy.mjs then ships lock/gate.js as an edge function.
+# Deploys go through "npm run deploy" only; see README.md. The build needs no network.
+[build]
+  publish = "dist"
+  command = "node tools/build.mjs"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"

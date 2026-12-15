@@ -1,0 +1,92 @@
+{
+ "id": "mc-random-loot-brawl",
+ "title": "Every Block Drops Something RANDOM: Best Kit Wins The ARENA (Minecraft)",
+ "alt_titles": [
+  "Breaking Dirt Gave Me a GOD Sword in Minecraft",
+  "RANDOM Drops, One Arena, Last One Standing (Minecraft)"
+ ],
+ "game": "Minecraft (loot randomizer datapack)",
+ "priority": "more",
+ "format": "random-drop gear-up, then a last-standing arena",
+ "tags": [
+  "Minecraft",
+  "Mods"
+ ],
+ "when": "Play today",
+ "why_now": "Custom-rule Minecraft is moving on ViewStats this month. Minecraft But, Sheering Sheep Gives Infinity Items has {v:prmpWtv7jPE}, {m:prmpWtv7jPE} its channel's normal on ViewStats, posted a week ago. Minecraft, But Recipes are Backwards has {v:_KgqN_Idxg0}, {m:_KgqN_Idxg0} its channel's normal on ViewStats, two weeks ago, and Minecraft but you Die to Upgrade has {v:NM72m21rnqA}, {m:NM72m21rnqA} its channel's normal on ViewStats, about a month ago. The newest of the three scores above the oldest, so the wave is holding, not fading. All three are solo or duo challenges: none turns the random rule into a fight between a big group of friends. A public loot randomizer datapack does that with no mod made for the video: every block and mob drops something else, so twenty minutes of digging gives every player a different, lopsided kit, and the arena settles it. His own Minecraft record is custom rules (Crafting a sword, Lucky Blocks), and the backing below shows how those ran.",
+ "beats": [
+  "Eight friends, one fresh world with a loot randomizer datapack on. Nobody knows what anything drops.",
+  "Twenty minutes to dig, kill and break whatever they like. A dirt block might drop a diamond sword; a diamond ore might drop a carrot.",
+  "Calls go out as they find things, true or bluffed, so nobody knows who is strong.",
+  "The timer ends and everyone is pulled into one walled arena with the kit they have.",
+  "Last one standing wins. Best of three, a new seed each round so the drops change."
+ ],
+ "detail": [
+  "The first part is pure discovery. Each friend learns a few of the shuffled drops by trial, and the good ones turn into secrets: whoever finds out that oak leaves drop enchanted armour will not say so on the call.",
+  "The fight is where the randomness pays off. One player walks in in full armour with a stack of ender pearls, another holds a bucket of fish and a bow. Upsets are part of it, and the loudest moment is usually the friend with the worst kit surviving longest.",
+  "A new seed each round reshuffles every drop, so nobody can repeat a winning route. Round three is the decider."
+ ],
+ "options": [
+  {
+   "name": "Shared map, no arena",
+   "title": "RANDOM Drops Minecraft: Last One Alive Wins",
+   "text": "No timer and no arena: PvP is on from the start, and the last player alive in the world wins."
+  },
+  {
+   "name": "Teams of two",
+   "title": "Teams of Two But Every Drop Is RANDOM (Minecraft)",
+   "text": "Pairs share what they learn. A pair is out when both are down, and the last pair left wins."
+  },
+  {
+   "name": "Ender Dragon finish",
+   "title": "First To Kill The Dragon With RANDOM Drops Wins",
+   "text": "No fighting each other: the first player to beat the dragon with only shuffled drops wins."
+  },
+  {
+   "name": "Swap at half time",
+   "title": "We SWAP Our Random Loot Halfway Through (Minecraft)",
+   "text": "At ten minutes every player hands his whole inventory to the player on his left, then keeps digging. Last one standing in the arena wins."
+  }
+ ],
+ "thumbnail": "One friend in glowing full armour beside a dirt block bursting with diamond gear, another holding only a raw fish, facing each other across an arena. Text: DIRT = OP?",
+ "caution": "Use a public loot randomizer datapack (several are free on Modrinth and Planet Minecraft); check it covers mob drops as well as blocks and test one round before filming. A bad seed can leave one player with nothing to fight with: the swap option or a basic sword for all evens it out. The ViewStats videos are solo or duo challenges, so nothing yet shows a big group playing it.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "modded-or-custom-rules",
+  "session": "one-sitting",
+  "group_size": 8,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "prmpWtv7jPE",
+ "proof": [
+  "_KgqN_Idxg0",
+  "NM72m21rnqA"
+ ],
+ "trend_match": "minecraft,? but",
+ "trend_label": "Minecraft But custom-rule videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "minecraft but",
+  "minecraft random drops pvp"
+ ],
+ "own": {
+  "label": "Minecraft random drops and loot rules",
+  "match": "random(ized)? (drops?|loot)|drops? (are|were) random|loot randomi[sz]er"
+ },
+ "hooks": [
+  {
+   "label": "LOOT in a Minecraft title",
+   "match": "\\bloot\\b"
+  },
+  {
+   "label": "Minecraft But titles",
+   "match": "minecraft,? but"
+  }
+ ],
+ "contest": "Everyone against everyone: twenty minutes to gather random drops, then one arena, and the last player standing wins the round. Best of three wins.",
+ "shelf": "Minecraft"
+}

@@ -1,0 +1,155 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-junk-drag",
+ "title": "Junkyard Drag",
+ "format": "scavenge a junkyard for engine parts, build, then drag race",
+ "tags": [
+  "Race",
+  "2 to 8 players"
+ ],
+ "topic": {
+  "name": "Find it, fix it: the abandoned-car restoration videos (GTA 6) and the Roblox engine builders",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": "the videos are GTA 6 (Rockstar's); finding and fixing up an old car is nobody's",
+  "alternatives": [
+   "A race to pull the best parts out of a junkyard, bolt them into an engine and win a drag race with it"
+  ],
+  "seen": [
+   {
+    "text": "Advanced Engine Simulator, a Roblox game about building an engine part by part for the biggest dyno number, climbed fast after reaching the charts on 11 Dec",
+    "source": "https://games.roblox.com/v1/games?universeIds=10779609311"
+   }
+  ],
+  "match": "abandoned (car|muscle car|corvette|skyline|hot rod|vamos)|restor(e|ed|ing)( an?)? abandoned|engine simulator|junkyard",
+  "search": [
+   "gta 6 abandoned car restore",
+   "advanced engine simulator roblox"
+  ]
+ },
+ "pitch": "Everyone starts with a rusty shell and an empty engine bay in the same junkyard. Run the piles for parts before your friends grab them, bolt them in slot by slot, then line up for a drag race. Best build that gets off the line clean wins.",
+ "video_title": "We Built Race Cars Out Of JUNK, Then Raced Them",
+ "alt_titles": [
+  "Best Junkyard Car Wins",
+  "10 Minutes To Build A Car From Scrap"
+ ],
+ "contest": "Everyone against everyone: build an engine from junkyard parts against the clock, then drag race, and the first car over the line wins the round. Best of three builds takes the trophy.",
+ "caution": "The source videos are GTA 6, a game for adults. The idea takes only the find-it, fix-it, race-it shape: no GTA cars, places or story.",
+ "why_now": "The lead is camodogaming's I Found an Abandoned Nissan Skyline GT-R and Restored It in GTA 6!, {v:Y1lbIEgFf5o}, {m:Y1lbIEgFf5o} its channel's normal on ViewStats, a week old. Other channels found the same idea two weeks ago: gameriot's How to Find & Restore Abandoned Cars, {v:jCmEW2lzQrg}, {m:jCmEW2lzQrg} its channel's normal on ViewStats, and hellaflush's towing and restoring video, {v:p7gUTu_WZPE}, {m:p7gUTu_WZPE} its channel's normal on ViewStats. Camodogaming keeps posting a new find every few days and his Corvette from four days ago is still above his normal, {v:K-FS_laCuAo}, {m:K-FS_laCuAo} its channel's normal on ViewStats. On Roblox the building half is climbing fast: {f:w14-r6-engine-sim}. The direction: level on YouTube (the biggest scores were two to three weeks ago, the newest run steady above normal) and up on Roblox. Why the source did well: the before and after, a wreck nobody wanted turned into a fast car, and the reveal when it starts. What carries over: the hunt for parts, the build and the reveal, made into a race between friends. What does not: GTA 6 itself and its cars. He has posted a car-dealer video that bought abandoned cars himself, so his audience knows the fantasy.",
+ "beats": [
+  "Everyone gets a rusty car with an empty engine bay, parked at the edge of the same junkyard.",
+  "The piles hold parts: blocks, pistons, turbos, exhausts, tyres. Good parts glint, and there is only one of each in the yard.",
+  "Carry one part at a time back to your car and drop it in its slot. Grab a part someone else is carrying by bumping them.",
+  "When the clock runs out every car gets one dyno pull, and the number goes up on a board.",
+  "Then the drag strip: a light tree, one launch, first over the line wins. Best of three builds."
+ ],
+ "thumbnail": "A rusty old car mid-launch off a drag strip line with smoke pouring off the tyres, his avatar at the wheel, a junk pile behind and a rival car with its engine falling out.",
+ "lead": "Y1lbIEgFf5o",
+ "proof": [
+  "jCmEW2lzQrg",
+  "p7gUTu_WZPE",
+  "K-FS_laCuAo"
+ ],
+ "trend_match": "abandoned (car|muscle car|corvette|skyline|hot rod)|restor(e|ed|ing)( an?)? abandoned|engine simulator",
+ "trend_label": "Abandoned-car restoration and engine-building videos",
+ "search": [
+  "gta 6 abandoned car restore",
+  "advanced engine simulator roblox"
+ ],
+ "players": {
+  "roblox": 122370225980929
+ },
+ "own": {
+  "label": "Abandoned car and car-building videos",
+  "match": "abandoned cars?|restor(e|ed|ing)|junkyard|drag race|engine"
+ },
+ "hooks": [
+  {
+   "label": "\"Abandoned\" titles",
+   "match": "abandoned"
+  },
+  {
+   "label": "\"Built\" titles",
+   "match": "\\bbuil(t|d|ding)\\b"
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "One junkyard, one car body with a dozen part slots, a set of parts with three grades each, a carry-one-at-a-time rule and a straight drag strip. The launch is the part to get right: one tap on the green, too early and you stall. Prove it with two players and five parts first."
+ },
+ "all_out_like": [
+  {
+   "id": "6b08d6f9b1848a255a53cbf4",
+   "why": "A car-building game by its name",
+   "differs": "By its name you design a car; ours is a race against friends for the few good parts in one yard, then a drag race with what you built."
+  },
+  {
+   "id": "686457fc03f05351e6baa0f9",
+   "why": "Another car-building game by its name, now quiet",
+   "differs": "A joke car built for its own sake; ours scores the build on a drag strip every round."
+  }
+ ],
+ "on_all_out": "Two car-building games are there ({ao:6b08d6f9b1848a255a53cbf4} and the quiet {ao:686457fc03f05351e6baa0f9}). Nothing found by name is a scramble for parts in a junkyard or a drag race. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Sprint through the junk piles, grab the best part you can carry and bolt it into your engine before a rival takes it.",
+  "get": "A dyno number on the board and a drag race won or lost on one launch.",
+  "again": "A round is a few minutes, the yard is reshuffled, and the loser wants first pick of the next pile."
+ },
+ "case": "Restoring an abandoned car is a steady run of outliers on ViewStats, kept going by one creator posting every few days and joined by other channels, and the Roblox game about building an engine for the biggest dyno number climbed quickly this week. All Out has car builders, but nothing where friends race each other for parts and then race the cars.",
+ "holds": "Every round has two fights: the scramble in the yard, where you can steal a part off a rival's back, and the launch, where a perfect start can beat a better engine.",
+ "risk": "The YouTube side is level, not climbing, and most of it is one channel. The Roblox engine game is two weeks old and could fade as fast as it rose. If the build step is slow on a phone the round drags.",
+ "too_close": "No GTA cars, places, logos or story, and no real car makers' names. Our own rust buckets and our own parts.",
+ "outside": [
+  {
+   "label": "ViewStats",
+   "text": "camodogaming's [I Found an Abandoned Nissan Skyline GT-R and Restored It in GTA 6!](https://www.youtube.com/watch?v=Y1lbIEgFf5o) ran at {m:Y1lbIEgFf5o} against his channel's normal, and gameriot's [How to Find & Restore Abandoned Cars](https://www.youtube.com/watch?v=jCmEW2lzQrg) at {m:jCmEW2lzQrg}, both read in the ViewStats Outliers sweep of 14 Dec."
+  },
+  {
+   "label": "Roblox",
+   "text": "[Advanced Engine Simulator](https://www.roblox.com/games/122370225980929) had [15,316 playing on 14 Dec](https://games.roblox.com/v1/games?universeIds=10779609311), and its own page describes building an engine part by part for the biggest dyno number on the server."
+  },
+  {
+   "label": "Against",
+   "text": "The newest restoration videos, such as [the Corvette](https://www.youtube.com/watch?v=K-FS_laCuAo), run above normal but below the scores of two and three weeks ago, so the YouTube side is level."
+  }
+ ],
+ "detail": [
+  "A new player understands the game from the first screen: a rusty car with its hood up and an empty engine bay, and a yard full of junk piles. They run to a pile, pick up a part that glints, carry it back and drop it into the glowing slot, and a meter on the car fills a little.",
+  "The middle of a round is the scramble. The good parts are few and everyone wants them, so players bump each other to knock a part loose, guard a pile, or gamble on a cheap part now instead of a great one later. Some parts only fit together, so a smart build beats a greedy one.",
+  "The round ends at the drag strip. Each car gets one dyno pull to show off, then the lights count down and one tap launches the car. Too early and you stall, too late and you are behind. First over the line wins the round, and the yard reshuffles for the next build."
+ ],
+ "options": [
+  {
+   "name": "Two cars, five parts",
+   "text": "The smallest first version: one yard, two players, five part slots and a straight strip. It proves the scramble and the launch before anything else is built."
+  },
+  {
+   "name": "Teams of two",
+   "text": "One finds parts, the other bolts them in and drives. The pair whose car wins the drag race takes the round."
+  },
+  {
+   "name": "Swap at the line",
+   "text": "Before the race, everyone hands their car to the player on their left. You race what someone else built. Fastest car still wins."
+  },
+  {
+   "name": "Demolition finish",
+   "text": "Instead of a drag strip, the built cars go into a small ring and bump until one is left running. The last car still running wins."
+  },
+  {
+   "name": "Snow yard",
+   "text": "A winter yard for January: the strip is icy and the launch is harder, but the piles hold snow tyres. Won the same way."
+  }
+ ],
+ "attrs": {
+  "platform": "All Out",
+  "format": "race",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0,
+  "group_size": 8
+ }
+}

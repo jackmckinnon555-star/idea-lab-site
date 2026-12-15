@@ -1,0 +1,728 @@
+{
+ "note": "All Out game ideas taken out of the set of 30 Nov on 4 Dec 2026, whole, so any can be put back. \"why\" is the line shown under the cards.",
+ "ideas": [
+  {
+   "why": "The proof was toy sales, not videos: videos on it run no higher than their own channels' normal, and opening bags is not much of a contest.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-squish-swap",
+    "title": "Squish Up",
+    "format": "grab, merge and grow",
+    "tags": [
+     "Party",
+     "2 to 8 players"
+    ],
+    "topic": {
+     "name": "Squishies and fidget trading",
+     "kind": "film-show-toy",
+     "source": "films-shows-toys",
+     "owned_by": null,
+     "alternatives": [
+      "Our own squishy shapes and names, with no toy brand on them",
+      "The playground trading game: more, no, deal"
+     ],
+     "wiki": "NeeDoh",
+     "match": "squish|fidget trad",
+     "search": [
+      "squishy dumpling",
+      "fidget trading"
+     ],
+     "seen": [
+      {
+       "text": "Fidget trading: the silent swap game played with three hand signals, and the shop owner whose clips of it went viral",
+       "source": "https://www.businessobserverfl.com/news/2026/oct/21/viral-manatee-store-owner-rides-fame-wave/"
+      }
+     ]
+    },
+    "pitch": "A giant claw machine rains blind bags on the arena. Rip one open, slam two matching squishies together and they merge into a bigger, rarer one. One short of a match? Toss a trade to a friend, or snatch one off the floor. The first to merge the rarest squishy in the machine wins.",
+    "video_title": "Trading Squishies Until One Of Us Has The RAREST",
+    "alt_titles": [
+     "I Traded A Common Squishy For The RAREST One",
+     "Whoever Ends With The Best Squishies Wins"
+    ],
+    "why_now": "{f:squishy-sales}, and the craze has reached kids' gaming channels: {v:wUYA3rKuWRw} on Milo and Chip's squishy dumpling video and {v:RsGGOT9wZwg} on Unspeakable's factory one. The trading game that goes with the toys is a craze of its own: {f:fidget-trading}.",
+    "beats": [
+     "The claw machine drops blind bags everywhere and everyone sprints: a bag is yours once you rip it open.",
+     "Two of the same squishy slam together into the next size up. Five sizes, from a marble to one you have to roll.",
+     "A trade is a throw: toss yours, they toss theirs. Nothing makes them throw back.",
+     "Big squishies slow you down and can be bumped out of your arms. Whatever hits the floor is anyone's.",
+     "The first to make the giant rare one wins. It goes on their shelf, and the machine picks a new rare for the next round."
+    ],
+    "thumbnail": "His avatar hugging a glittering squishy dumpling three times his size, a friend sneaking up behind to bump it loose, blind bags raining from a giant claw. Text: RAREST.",
+    "lead": "RsGGOT9wZwg",
+    "attrs": {
+     "platform": "All Out",
+     "format": "collection-hunt",
+     "session": "one-sitting",
+     "group_size": 8,
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0
+    },
+    "trend_match": "squish|fidget trad",
+    "trend_label": "Squishy videos",
+    "search": [
+     "squishy dumpling"
+    ],
+    "own": {
+     "label": "Squishy and trading videos",
+     "match": "squish|fidget|\\btrad(e|ed|ing)\\b"
+    },
+    "hooks": [
+     {
+      "label": "RAREST titles",
+      "match": "rarest|\\brare\\b"
+     },
+     {
+      "label": "\"Whoever ... wins\" contests",
+      "match": "whoever|\\bwins\\b|winner"
+     }
+    ],
+    "build": {
+     "size": "small",
+     "text": "One arena, a claw that drops bags on a timer, forty squishies in five sizes, a merge when two match, and carrying that slows you down."
+    },
+    "contest": "Everyone against everyone: the first to merge the rarest squishy in the machine wins the round, and the first to three rounds wins.",
+    "loop": {
+     "do": "Grab a blind bag, rip it open, and slam two matching squishies together.",
+     "get": "A bigger, rarer squishy with every merge, and someone trying to bump it out of your arms.",
+     "again": "The rare one changes every round, and the shelf of giants you have made stays."
+    }
+   }
+  },
+  {
+   "why": "Its videos did well because big channels played a Roblox game that already exists, not because of the idea, and they run no higher than those channels' normal. Clearing snow is a chore, and a copy of it built by us would not be fun.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-snow-day",
+    "title": "Dig Out the Street",
+    "format": "two crews, one clean-up race",
+    "tags": [
+     "Versus",
+     "2 to 8 players"
+    ],
+    "topic": {
+     "name": "Clean The Ballpit! and Moon Sweepers (clean-up games)",
+     "kind": "game-trend",
+     "source": "roblox",
+     "owned_by": "their developers (tidying up is nobody's)",
+     "alternatives": [
+      "Two crews race to dig their own street out of the snow"
+     ],
+     "roblox": [
+      126221718321318
+     ],
+     "match": "clean (the|up|every)|ball ?pit|moon sweepers",
+     "search": [
+      "roblox clean the ballpit",
+      "moon sweepers"
+     ],
+     "seen": [
+      {
+       "text": "Moon Sweepers on Steam: up to 16 players cleaning the Moon with a toothbrush",
+       "source": "https://store.steampowered.com/app/5335510"
+      }
+     ]
+    },
+    "pitch": "Two streets buried to the rooftops, two crews, the same snow. Start with a spoon, end with a snow cannon. The first crew to dig their whole street out wins, and snow can be thrown over the fence.",
+    "video_title": "First To Shovel EVERY Snowflake Wins",
+    "alt_titles": [
+     "We Raced To Dig Out An ENTIRE Street",
+     "I Dumped My Snow On Their Street"
+    ],
+    "why_now": "Tidy-everything games are a steady win on Roblox: {f:ballpit-exn}, and {f:ballpit-rise}. The same idea is one of the season's co-op hits on Steam: {f:moon-sweepers}. Snow lasts until spring, so this is not only a December game.",
+    "beats": [
+     "Two crews, two buried streets side by side, a spoon each.",
+     "Clearing snow earns coins. Spend them on a shovel, a blower, a plough, or on a catapult that dumps your snow next door.",
+     "Things turn up as the snow goes: a car, a sledge, a frozen snowman that has to be carried off.",
+     "Halfway through, a blizzard drops fresh snow on whichever street is ahead.",
+     "The first street cleared to the last flake wins. The losers shovel the winners' path."
+    ],
+    "thumbnail": "Two streets split down the middle: one spotless with a smug avatar on a snow plough, the other buried, with a catapult flinging snow across the fence.",
+    "attrs": {
+     "platform": "All Out",
+     "format": "race-or-challenge",
+     "session": "one-sitting",
+     "group_size": 8,
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0
+    },
+    "trend_match": "clean (the|up|every)|ball ?pit|shovel|moon sweepers",
+    "trend_label": "Clean-up videos",
+    "trend_topic": "clean the ballpit",
+    "players": {
+     "roblox": 126221718321318
+    },
+    "search": [
+     "roblox clean the ballpit"
+    ],
+    "own": {
+     "label": "Clean-up videos",
+     "match": "clean (the|up|every)|ball ?pit|shovel|moon sweepers"
+    },
+    "hooks": [
+     {
+      "label": "ENTIRE / every-last completion",
+      "match": "entire|every (single|last)|100%|\\bwhole\\b"
+     },
+     {
+      "label": "\"Whoever ... wins\" contests",
+      "match": "whoever|\\bwins\\b|winner"
+     }
+    ],
+    "build": {
+     "size": "small",
+     "text": "Snow as a field of pieces that disappear when touched, four tools, two mirrored streets and one catapult. Nothing to balance beyond the blizzard."
+    },
+    "all_out_like": [
+     {
+      "id": "6a72c015d2a4fd9d63ce14ef",
+      "why": "Dig a sunken city clean"
+     },
+     {
+      "id": "6ab2dbdbfb70354db89e994d",
+      "why": "A clean-up shift"
+     }
+    ],
+    "on_all_out": "Clean-up games are there and small (the table). These were read from their names and figures, not played.",
+    "contest": "Crew against crew on matching streets: the first crew to clear every last snowflake wins.",
+    "loop": {
+     "do": "Scoop snow and fling it: off your street, or over the fence onto theirs.",
+     "get": "Coins for every scoop and a bigger tool every minute: shovel, blower, snow cannon.",
+     "again": "A dig is five minutes, what is buried changes every time, and the losing crew wants a rematch."
+    }
+   }
+  },
+  {
+   "why": "The views belong to the show, and it opens before a game could be built. Too few videos on it to read.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-last-flag",
+    "title": "Last Flag Standing",
+    "format": "elimination show with bribes",
+    "tags": [
+     "Party",
+     "6 to 8 players"
+    ],
+    "topic": {
+     "name": "Beast Games: World Champions",
+     "kind": "film-show-toy",
+     "source": "films-shows-toys",
+     "owned_by": "MrBeast and Amazon",
+     "alternatives": [
+      "Our own elimination show where every player carries a flag",
+      "Bribe rounds: take the coins and leave, or stay in"
+     ],
+     "wiki": "Beast_Games",
+     "date": {
+      "on": "2026-12-16",
+      "what": "Season three opens on Prime Video",
+      "source": "https://www.aboutamazon.com/news/entertainment/mr-beast-prime-video-beast-games-season-three"
+     },
+     "match": "beast games",
+     "search": [
+      "beast games"
+     ]
+    },
+    "pitch": "Every player carries a flag into a run of thirty-second knock-out games: the dropping floor, the tug of war, the bridge with one safe path. Between games the host offers a bribe: take the coins and walk, or stay in for the lot.",
+    "video_title": "Last Country Standing Wins",
+    "alt_titles": [
+     "Would You Quit For 1,000,000 Coins?",
+     "We Played Beast Games (But It's Ours)"
+    ],
+    "why_now": "{f:beast-date}. {f:beast-s1}, so a country-against-country elimination show will be the thing people are watching for a month.",
+    "beats": [
+     "Each player picks a flag. All flags go up on the big board.",
+     "Round one: sprint for a tile before half of them drop.",
+     "Before each next game the host puts coins on the table. Anyone can take them and leave. The pot for the winner shrinks if they do.",
+     "Games get meaner and shorter: a tug of war, a wall to scramble over, a bridge with one safe path. Players who are out pull the levers on the next one.",
+     "Last flag on the board takes whatever is left in the pot."
+    ],
+    "thumbnail": "A wall of flags with all but two crossed out, a pile of gold between the last two players, one of them reaching for it.",
+    "attrs": {
+     "platform": "All Out",
+     "format": "versus",
+     "session": "one-sitting",
+     "group_size": 8,
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0
+    },
+    "trend_match": "beast games|squid game|last to",
+    "trend_label": "Elimination show videos",
+    "search": [
+     "beast games"
+    ],
+    "own": {
+     "label": "Elimination show videos",
+     "match": "beast games|squid game|mr ?beast"
+    },
+    "hooks": [
+     {
+      "label": "Last one standing",
+      "match": "last (one|to|man|person)\\b"
+     },
+     {
+      "label": "\"Whoever ... wins\" contests",
+      "match": "whoever|\\bwins\\b|winner"
+     }
+    ],
+    "build": {
+     "size": "medium",
+     "text": "A lobby, a flag board, four or five short elimination games and the bribe step between them. The games can be simple; the bribe is the part people will talk about."
+    },
+    "all_out_like": [
+     {
+      "id": "6acbd9a44ccec7b5f0003665",
+      "why": "An elimination show, named after the series"
+     }
+    ],
+    "on_all_out": "The one elimination show there is small (the table). These were read from their names and figures, not played.",
+    "contest": "Everyone against everyone: the last flag on the board wins whatever is left in the pot.",
+    "loop": {
+     "do": "Sprint, grab, pull and balance through a new thirty-second knock-out game.",
+     "get": "A flag crossed off the board every half minute, and a pot that grows as they go.",
+     "again": "The games come in a new order every run, and everyone remembers the bribe they turned down."
+    }
+   }
+  },
+  {
+   "why": "The views belong to the film and its characters, which a game of ours cannot use. Videos on it run no higher than their own channels' normal, and the film is out before a game could be built.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-power-draft",
+    "title": "Power Draft",
+    "format": "random powers against one boss",
+    "tags": [
+     "Versus",
+     "5 to 8 players"
+    ],
+    "topic": {
+     "name": "Avengers: Doomsday",
+     "kind": "film-show-toy",
+     "source": "films-shows-toys",
+     "owned_by": "Marvel (Disney)",
+     "alternatives": [
+      "Heroes of our own with a random power each round, against one player-run villain"
+     ],
+     "wiki": "Avengers:_Doomsday",
+     "date": {
+      "on": "2026-12-18",
+      "what": "In cinemas",
+      "source": "https://www.boxofficemojo.com/calendar/2026-12-01/"
+     },
+     "match": "avengers|doomsday",
+     "search": [
+      "avengers doomsday"
+     ]
+    },
+    "pitch": "Seven heroes, one villain, and nobody chooses their power. Each round everyone spins for one: super speed, tiny size, a very long arm. The villain spins too.",
+    "video_title": "Random SUPERPOWERS vs One Supervillain",
+    "alt_titles": [
+     "We Each Got A RANDOM Superpower",
+     "The Villain Got The Best Power..."
+    ],
+    "why_now": "{f:avengers-trailer}, and {f:avengers-date}. A hero game is already pulling plays on All Out days after it went up: {ao:6b07521e173b6d8b42e4037b}.",
+    "beats": [
+     "One player is picked as the villain and gets a lair, a mask and a health bar the size of the screen.",
+     "Everyone spins a wheel for a power. Some are great. Some are \"can talk to pigeons\".",
+     "Heroes have three minutes to work out how their powers fit together and bring the bar down.",
+     "The villain spins every minute and may get lucky.",
+     "Win or lose, the best hero is the villain next round."
+    ],
+    "thumbnail": "A spinning wheel of power icons in front, his avatar in a homemade cape looking horrified at the result: a pigeon.",
+    "attrs": {
+     "platform": "All Out",
+     "format": "versus",
+     "session": "one-sitting",
+     "group_size": 8,
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0
+    },
+    "trend_match": "avengers|superhero|super hero|superpower",
+    "trend_label": "Superhero videos",
+    "search": [
+     "avengers doomsday"
+    ],
+    "own": {
+     "label": "Superhero and superpower videos",
+     "match": "avengers|doomsday|super ?hero|superpower|super power"
+    },
+    "hooks": [
+     {
+      "label": "Random, wheel and draft titles",
+      "match": "random|wheel|blind|draft"
+     },
+     {
+      "label": "1v1 and duel titles",
+      "match": "1v1|\\bduel|\\bvs\\b|versus"
+     }
+    ],
+    "build": {
+     "size": "medium",
+     "text": "One arena, a boss with a few attacks and a list of powers that each change one thing. Ten powers is enough to start; the wheel does the rest."
+    },
+    "all_out_like": [
+     {
+      "id": "6b07521e173b6d8b42e4037b",
+      "why": "A superhero game, built as a tycoon"
+     },
+     {
+      "id": "6a860666ed7418a622af8cd0",
+      "why": "An older superhero tycoon"
+     },
+     {
+      "id": "6ab543c7365d32f1e8648d0c",
+      "why": "Random powers, as a roll for rare ones"
+     }
+    ],
+    "on_all_out": "Superheroes are on All Out as tycoons (the table). None of them looks like a fight where the powers are dealt at random. These were read from their names and figures, not played.",
+    "contest": "Seven heroes against one villain: the heroes win by emptying the health bar in three minutes, the villain by outlasting them.",
+    "loop": {
+     "do": "Spin for a power and throw it at the villain: super speed, tiny size, a very long arm.",
+     "get": "A new power every round and a screen-wide health bar dropping in chunks.",
+     "again": "The best hero plays the villain next, and there is always a power nobody has rolled yet."
+    }
+   }
+  },
+  {
+   "why": "A clip's views are not a game's. Too few videos on it to read, and none shown above normal.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-dino-town",
+    "title": "Dino Delivery",
+    "format": "delivery race with a player as the pterodactyl",
+    "tags": [
+     "Race",
+     "3 to 6 players"
+    ],
+    "topic": {
+     "name": "The \"pterodactyl sighting\" clips",
+     "kind": "meme",
+     "source": "memes-shorts",
+     "owned_by": null,
+     "alternatives": [
+      "A pizza-delivery race through a small town full of dinosaurs"
+     ],
+     "seen": [
+      {
+       "text": "Know Your Meme: the clip and the jokes that dinosaurs are still about",
+       "source": "https://knowyourmeme.com/memes/dinosaurs-pterodactyl-in-mexico"
+      },
+      {
+       "text": "IBTimes on whether the footage is real, 18 November",
+       "source": "https://www.ibtimes.co.uk/mexico-pterodactyl-videos-bird-ai-footage-1833046"
+      },
+      {
+       "text": "Know Your Meme's weekly roundup: the joke has widened from one pterodactyl to dinosaurs of every kind",
+       "source": "https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more"
+      }
+     ],
+     "match": "pterodactyl|pterosaur",
+     "search": [
+      "pterodactyl sighting",
+      "dinosaur horror mod minecraft"
+     ]
+    },
+    "pitch": "A pizza race through a town full of dinosaurs, and one of the players is the pterodactyl. Riders duck under the long-neck, bounce off the sleeper's belly and floor it for the door; the pterodactyl dives, grabs whoever is in front and drops them in the lake.",
+    "video_title": "Deliver The Pizza Before The PTERODACTYL Takes You",
+    "alt_titles": [
+     "I Became The PTERODACTYL",
+     "Most Pizzas Delivered Wins"
+    ],
+    "why_now": "A shaky clip of a \"pterodactyl\" over a town set off a run of jokes that dinosaurs never left: {f:ptero-kym}. Dinosaurs were already pulling on kids' channels: {f:maizen-dino}.",
+    "beats": [
+     "Everyone gets a scooter and a stack of orders. One player gets wings instead.",
+     "The streets are an obstacle course of dinosaurs: under the long-neck's legs, off the sleeper's belly like a trampoline, through the gap before the tail swings.",
+     "The pterodactyl dives on any rider it likes, carries them off and drops them in the lake. A boost at the right moment dodges the grab.",
+     "A dropped pizza can be picked up by anyone. So can somebody else's.",
+     "Five minutes on the clock. The most pizzas at the right doors wins, and the winner flies next round."
+    ],
+    "thumbnail": "His avatar on a scooter with a pizza box, lifted clean off the road by a pterodactyl, a T-rex politely waiting at a zebra crossing behind.",
+    "caution": "Leave the country out of the joke: the town is any small town.",
+    "attrs": {
+     "platform": "All Out",
+     "format": "race-or-challenge",
+     "session": "one-sitting",
+     "group_size": 6,
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0
+    },
+    "trend_match": "pterodactyl|dinosaur|\\bdinos?\\b|t-?rex",
+    "trend_label": "Dinosaur videos",
+    "search": [
+     "dinosaur horror mod minecraft"
+    ],
+    "own": {
+     "label": "Dinosaur videos",
+     "match": "pterodactyl|dinosaur|\\bdinos?\\b|t-?rex|jurassic"
+    },
+    "hooks": [
+     {
+      "label": "Animals and pets",
+      "match": "animals?\\b|\\bpets?\\b"
+     },
+     {
+      "label": "\"Whoever ... wins\" contests",
+      "match": "whoever|\\bwins\\b|winner"
+     }
+    ],
+    "build": {
+     "size": "medium",
+     "text": "One small town, scooters with a boost, four dinosaurs on simple paths that act as obstacles, and one flying player who can pick riders up and drop them."
+    },
+    "all_out_like": [
+     {
+      "id": "6b04b940abc8ee1862a4dd35",
+      "why": "Dig up dinosaurs"
+     },
+     {
+      "id": "6b027e20d748c81a6c113493",
+      "why": "Pull dinosaurs to collect"
+     },
+     {
+      "id": "68f92e7ba4d3a8ccd67ccb0b",
+      "why": "A dinosaur park"
+     }
+    ],
+    "on_all_out": "Dinosaurs are on All Out to dig up and collect (the table). None looks like a town to get through. These were read from their names and figures, not played.",
+    "contest": "Riders against each other and the pterodactyl: the most pizzas delivered in five minutes wins, and the winner flies next round.",
+    "loop": {
+     "do": "Riders weave, bounce and boost with a pizza; the pterodactyl dives and grabs.",
+     "get": "A delivery or a snatch every few seconds.",
+     "again": "Whoever delivers most flies as the pterodactyl next round, and tips buy a faster scooter."
+    }
+   }
+  },
+  {
+   "why": "The proof was toy sales, not videos: videos on it run no higher than their own channels' normal, and running a shop is not a contest.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-pack-shop",
+    "title": "Pack Shop",
+    "format": "open packs, grade and trade",
+    "tags": [
+     "Tycoon",
+     "1 to 6 players"
+    ],
+    "topic": {
+     "name": "Card packs and blind boxes",
+     "kind": "film-show-toy",
+     "source": "films-shows-toys",
+     "owned_by": "The Pokémon Company (the cards); opening packs is nobody's",
+     "alternatives": [
+      "Packs of our own creature cards to open, grade and trade across the counter"
+     ],
+     "wiki": "Pokémon_Trading_Card_Game",
+     "match": "pack opening|opening packs|pokemon cards|pok.mon card|blind box|mystery (box|pack)|trading cards|make cards",
+     "search": [
+      "pokemon cards opening",
+      "roblox make cards"
+     ]
+    },
+    "pitch": "Run a card shop. Open packs of creature cards, send the shiny ones off to be graded, and decide what to keep and what to sell before your friends' shops undercut you.",
+    "video_title": "I Opened 1,000 MYSTERY Packs",
+    "alt_titles": [
+     "I Pulled The RAREST Card In The Game",
+     "Whoever Pulls The Best Card Wins"
+    ],
+    "why_now": "{f:cards-circana}. Draw-it-yourself games are getting views on Roblox as well: {f:cards-draw}.",
+    "beats": [
+     "A small shop, a box of packs and a few coins.",
+     "Open a pack: five cards, one of them might be shiny.",
+     "Shiny cards can be sent for grading. A ten is worth a fortune; a six is worth the postage.",
+     "Customers and friends walk in with offers. Sell now or wait for the set to finish.",
+     "When the last pack in the box is opened, every shop is valued. The richest one wins."
+    ],
+    "thumbnail": "His avatar holding a glowing card up to the light, a mountain of torn pack wrappers behind him, a friend's avatar staring through the shop window.",
+    "attrs": {
+     "platform": "All Out",
+     "format": "collection-hunt",
+     "session": "one-sitting",
+     "group_size": 6,
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0
+    },
+    "trend_match": "pack opening|opening packs|pokemon cards|mystery (box|pack)",
+    "trend_label": "Pack-opening videos",
+    "search": [
+     "pokemon cards opening"
+    ],
+    "own": {
+     "label": "Pack-opening videos",
+     "match": "pack opening|opening packs|pokemon cards|pok.mon card|blind box|mystery (box|pack)|trading cards"
+    },
+    "hooks": [
+     {
+      "label": "RAREST titles",
+      "match": "rarest|\\brare\\b"
+     },
+     {
+      "label": "\"Whoever ... wins\" contests",
+      "match": "whoever|\\bwins\\b|winner"
+     }
+    ],
+    "build": {
+     "size": "medium",
+     "text": "A shop, packs with odds, a set of original creature cards and a way to trade. The cards need drawing, which is most of the time."
+    },
+    "all_out_like": [
+     {
+      "id": "6ae3c1fa2bf75e8cf7fafe84",
+      "why": "Opening boxes"
+     },
+     {
+      "id": "6a0b2efb9d39d00078fe1576",
+      "why": "Rolling for rare finds"
+     },
+     {
+      "id": "6ab215f268c5942386136145",
+      "why": "Cards, as duels"
+     }
+    ],
+    "on_all_out": "Opening things and rolling for rare ones is there in small games (the table). None looks like a shop to run. These were read from their names and figures, not played.",
+    "contest": "Shop against shop, from the same box of packs: the shop worth the most when the last pack is opened wins.",
+    "loop": {
+     "do": "Rip open a pack and flip the five cards one at a time.",
+     "get": "A shiny pull inside the first few packs, and a friend's shop undercutting your price.",
+     "again": "The chase card is one in hundreds, and every pull goes in a binder you keep."
+    }
+   }
+  },
+  {
+   "why": "Well played on two platforms, but videos on it run no higher than their own channels' normal, on a small sample. It can come back if that changes.",
+   "idea": {
+    "game": "All Out",
+    "priority": "more",
+    "family_friendly": true,
+    "proof": [],
+    "id": "ao-last-block",
+    "title": "Last Block Standing",
+    "format": "one block each, random items, last one standing",
+    "tags": [
+     "Party",
+     "4 to 12 players"
+    ],
+    "topic": {
+     "name": "Pillars (Fortnite) and One Block Horrors But Gun (Roblox)",
+     "kind": "game-trend",
+     "source": "roblox",
+     "owned_by": "their creators (a block and a random item are nobody's)",
+     "alternatives": [
+      "Everyone starts on one block of their own: mine it for random gear, build out, knock the others off"
+     ],
+     "seen": [
+      {
+       "text": "Pillars is among the most-played things in Fortnite",
+       "source": "https://fortnite.gg/island/7786-0958-2481"
+      },
+      {
+       "text": "One Block Horrors But Gun is on Roblox's Top Trending chart",
+       "source": "https://www.roblox.com/charts"
+      }
+     ],
+     "match": "pillars|one block horror|1 block horror|towers of fortune",
+     "search": [
+      "fortnite pillars",
+      "one block horrors but gun roblox"
+     ]
+    },
+    "exists_match": "pillar|one block",
+    "pitch": "Everyone starts alone on a single block in the sky. Mine it and something random drops out: a plank, a spring, a fishing rod, a chicken. Build across, knock the others off. Last one standing wins.",
+    "video_title": "Last One Standing On ONE BLOCK Wins",
+    "alt_titles": [
+     "Every 10 Seconds We Get A RANDOM Item",
+     "I Won With Only A Fishing Rod"
+    ],
+    "contest": "Everyone against everyone: knocked off your block and you are out, and the last one standing wins.",
+    "why_now": "The same small idea is busy on two platforms at once. In Fortnite, {f:pillars-now}. On Roblox, {f:one-block-gun}, and {f:towers-fortune}. The videos have not caught up with the players yet, which is the gap to get into.",
+    "beats": [
+     "Twelve blocks float in a ring, one player on each. Nothing else.",
+     "Mine your block and a random item drops: a plank, a spring, a snowball launcher, a chicken. Every ten seconds, another.",
+     "Build out with whatever you get. Reach a neighbour and you can shove them, or cut their bridge.",
+     "The ring shrinks: blocks nobody is standing on fall away.",
+     "The last one standing wins and picks one item to ban next round."
+    ],
+    "thumbnail": "Twelve tiny blocks in the sky with one avatar on each, his avatar on the nearest holding a fishing rod with a rival dangling from the hook.",
+    "attrs": {
+     "platform": "All Out",
+     "format": "versus",
+     "session": "one-sitting",
+     "spends_money": 0,
+     "clear_winner": 1,
+     "thumb_before_after": 0,
+     "big_ip": 0,
+     "group_size": 12
+    },
+    "trend_match": "pillars|one block",
+    "trend_label": "Pillars and one-block videos",
+    "search": [
+     "fortnite pillars"
+    ],
+    "own": {
+     "label": "One-block and pillar videos",
+     "match": "pillars?\\b|one block|1 block|skyblock"
+    },
+    "hooks": [
+     {
+      "label": "Last one standing",
+      "match": "last (one|to|man|person)\\b"
+     },
+     {
+      "label": "Random, wheel and draft titles",
+      "match": "random|wheel|blind|draft"
+     }
+    ],
+    "build": {
+     "size": "small",
+     "text": "A ring of blocks, a timer that drops a random item, a way to place and break what you are given and a shrinking edge. Thirty items make a first version. It can be tried unlisted first: {f:ao-share-link}."
+    },
+    "all_out_like": [
+     {
+      "id": "6b0be45ea406b2b8c23268be",
+      "why": "One block to start from, by its name",
+      "differs": "By its name, one block to build up from on your own. This is a round between players, won by knocking the others off."
+     },
+     {
+      "id": "6a103125781ea90f02780a6a",
+      "why": "An arena to survive, by its name"
+     }
+    ],
+    "on_all_out": "One new game there starts from a single block (the table). Nothing found by name puts every player on a block of their own with random items. These were read from their names and figures, not played.",
+    "loop": {
+     "do": "Mine your block, grab what drops, then build across or bash someone off.",
+     "get": "A random item every ten seconds: a plank, a spring, a chicken.",
+     "again": "The drops are never the same twice, a round lasts three minutes, and the winner bans an item."
+    }
+   }
+  }
+ ]
+}

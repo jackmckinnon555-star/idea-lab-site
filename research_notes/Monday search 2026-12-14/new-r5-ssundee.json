@@ -1,0 +1,568 @@
+[
+ {
+  "id": "flood-house-race",
+  "title": "First To FLOOD Their Whole House Wins (Roblox)",
+  "alt_titles": [
+   "We Raced To Turn Our Houses Into FISH TANKS (Roblox)",
+   "Whoever Floods Their House FASTEST Wins in Roblox Flood a House"
+  ],
+  "game": "Flood a House",
+  "priority": "more",
+  "format": "first to fill the house, before and after",
+  "tags": [
+   "Roblox",
+   "Before and after"
+  ],
+  "when": "Play today",
+  "why_now": "Flood a House is a new Roblox game with a one-line goal: [Grandma left the house to her goldfish, and you fill every room with water before the cousin gets it, upgrading from cups to buckets to water guns; about 15,800 playing on 14 Dec, up to 16 in a server](https://games.roblox.com/v1/games?universeIds=10774945867). Most of the videos in this week's search on it are from the last five days, from channels in many countries: Mister Cempreng GG's I Have to Flood My House to Get My Inheritance! has {v:rtlnTD3AIrs}, Lia's WE FLOODED OUR HOUSE! has {v:p5GVXWhanBI}, Maizen's JJ and Mikey has {v:dlujl-ARJvE} and Melon and Sunny's has {v:5_jIqlPgiMc}. ViewStats has one video on it, more-techy's I Flooded My ENTIRE House in Roblox, {v:KnZk3_meVBo}, at {m:KnZk3_meVBo} its channel's normal. The direction is up: our daily log has more playing this Monday than last Monday, and more visits a day over the last three days than the four before. Every video we read floods one house alone or as a team, and none races. His own water games did well: Making BILLIONS Draining The Water in Roblox ran at {m:UhIsRyMrMew} of his normal at the time, and the thumbnail is a before and after by itself.",
+  "beats": [
+   "Every friend starts a fresh house at the same moment, each in his own server, with the same starting cup.",
+   "Money from each room filled buys the next tool: buckets, hoses, then the sinks and dishwashers. Spending is the whole strategy.",
+   "Every ten minutes everyone screenshots his house from the front door, so the video can cut the before and after side by side.",
+   "The first friend whose last room is full wins. If nobody finishes in an hour, the most rooms full wins.",
+   "The last place does the final reveal of his half-dry house for everyone."
+  ],
+  "detail": [
+   "It opens on six dry houses and six cups, everyone splashing the first room by hand and complaining about it. The first choice is the one that splits the group: spend on a bucket straight away or fill one more room the slow way first.",
+   "The middle is the upgrade race. Whoever reaches the water guns and the sinks first pulls ahead fast, and the cuts between the ten-minute screenshots show the gap growing: one living room up to the ceiling, another with a puddle in it.",
+   "The last ten minutes are two or three friends on their final rooms, calling out how much is left, while the rest watch the water climb. It ends on the winner's last room going under and the side-by-side of every house."
+  ],
+  "options": [
+   {
+    "name": "One house, six hoses",
+    "title": "6 Friends FLOOD One House: Whoever Fills The Most Rooms Wins",
+    "text": "Everyone in one server and one house. Each friend claims rooms, and whoever has filled the most rooms when the house is full wins."
+   },
+   {
+    "name": "Cups only",
+    "title": "We Can ONLY Use a Cup To Flood Our House (Roblox)",
+    "text": "No upgrades past the first bucket. The most rooms full after half an hour wins."
+   },
+   {
+    "name": "Best fish tank",
+    "title": "Whose House Is The BEST Fish Tank? (Roblox Flood a House)",
+    "text": "Thirty minutes to flood and decorate, then everyone tours the others' houses and votes. You cannot vote for yourself, and the most votes wins."
+   },
+   {
+    "name": "Loser drains",
+    "title": "Last To Flood Their House Has To START OVER (Roblox)",
+    "text": "Three short rounds. The last to finish each round restarts from a dry house in the next. The most rounds won wins."
+   }
+  ],
+  "thumbnail": "Two houses side by side, the left one dry with a lone cup on the floor, the right one full to the ceiling with a goldfish swimming past the window, two friends' faces pressed to the glass. Text: FULL.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one video on this game, at about its channel's normal; the case is our YouTube searches and the game's players. The game says friends can flood a house together, so check whether friends in one server share a house; if they do, play in separate servers and race over voice. Most of the big videos are on young kids' channels, so the title and thumbnail should lean on the race, not the goldfish.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0
+  },
+  "lead": "KnZk3_meVBo",
+  "proof": [
+   "rtlnTD3AIrs",
+   "p5GVXWhanBI",
+   "dlujl-ARJvE"
+  ],
+  "trend_match": "flood a house|flood(ed|ing)? (my|our|the|your) (entire |whole )?house",
+  "trend_label": "Flood a House videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox flood a house"
+  ],
+  "own": {
+   "label": "Flood a House videos",
+   "match": "flood a house|flood(ed|ing)? (my|our|the|your) (entire |whole )?house"
+  },
+  "hooks": [
+   {
+    "label": "\"First to\" titles",
+    "match": "first to\\b"
+   },
+   {
+    "label": "Water in his Roblox titles",
+    "match": "\\b(water|flood\\w*|drain\\w*)\\b"
+   }
+  ],
+  "players": {
+   "roblox": 137903283126131
+  },
+  "contest": "Everyone against everyone, each in his own house: the first friend to fill every room with water wins, and if nobody finishes in an hour, the most rooms full wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ },
+ {
+  "id": "mm2-house-points",
+  "title": "12 Players, 1 Scoreboard: Whoever Scores The Most in MM2 WINS",
+  "alt_titles": [
+   "We Played Murder Mystery 2 With a POINTS Table (Roblox)",
+   "Shoot The Wrong Person And You LOSE Points (Roblox MM2)"
+  ],
+  "game": "Murder Mystery 2",
+  "priority": "more",
+  "format": "points league in a twelve-player server",
+  "tags": [
+   "Roblox",
+   "Full lobby"
+  ],
+  "when": "Play today",
+  "why_now": "Murder Mystery 2 is twelve years old and getting busier: [about 190,000 playing on 14 Dec, twelve to a server](https://games.roblox.com/v1/games?universeIds=66654135), and our daily log has more playing this Monday than last Monday, with more visits a day this week than the week before. Its videos last ran well above normal three weeks ago: bundun's I Accidentally Made The Funniest MM2 Lobby has {v:Ss5aJwchvJg}, at {m:Ss5aJwchvJg} its channel's normal on ViewStats, and valekis' This MM2 Player Can't Be Killed has {v:Jn_N9PH61i0}. ViewStats shows none in the last ten days. The case is the full lobby and his own record on the same rules: his Fortnite Murder Mystery ran at {m:ZPcIQyu7Lf4} of his normal at the time, and Murder Run in Minecraft has {v:XAl2hxfKNTU}. A server of twelve is a lobby of friends, the size his best group videos use, and a points table turns MM2's short rounds into one contest across the whole video.",
+  "beats": [
+   "A private server, every friend he can get, up to twelve. One friend keeps the table on screen.",
+   "Points: one for surviving a round, one for each player the murderer tags out, three for the sheriff or hero who stops the murderer.",
+   "The house rule that makes it: shooting an innocent costs three points, so nobody fires on a guess.",
+   "Twelve rounds, so most players get a turn with the knife or the gun.",
+   "The most points after twelve rounds wins. The lowest score sits out the bonus round and watches."
+  ],
+  "detail": [
+   "The opening rounds are loud and careless, everyone sprinting for coins and the sheriff firing at the first person who looks guilty. The first wrong shot costs three points and changes the room: after that, every sheriff waits.",
+   "It turns around the halfway mark, when the table is close and the friends near the top stop helping anyone. An innocent who could point out the murderer stays quiet if the murderer is in last place, and the murderer goes after the leader first.",
+   "The last three rounds decide it, with the top two a few points apart and one of them likely to get a role. It ends on the twelfth round and the table."
+  ],
+  "options": [
+   {
+    "name": "Public server",
+    "title": "Only My Friends Count: Who Wins MM2 In a PUBLIC Server?",
+    "text": "Friends spread across one public server with strangers. Only friends score, and the most points after an hour wins."
+   },
+   {
+    "name": "Murderer bounty",
+    "title": "Whoever Catches Me As Murderer Gets 10 POINTS (Roblox MM2)",
+    "text": "One friend is the bounty each round he is the murderer: stop him and score double. The most points after twelve rounds wins."
+   },
+   {
+    "name": "Coins only",
+    "title": "Most Coins In MM2 Wins, Even If You DIE (Roblox)",
+    "text": "No role points at all: coins picked up across ten rounds are the score, so dying early costs the most. The most coins wins."
+   },
+   {
+    "name": "Knockout league",
+    "title": "Lowest Score Is OUT Every 3 Rounds (Roblox MM2)",
+    "text": "After every three rounds the lowest score leaves the server. The last friend in wins."
+   }
+  ],
+  "thumbnail": "A full MM2 lobby of twelve avatars mid-round, one sheriff aiming at a friend who has his hands up, a big scoreboard down the side with one name in red at minus three. Text: WRONG GUY.",
+  "caution": "Not aligned with evidence from ViewStats: its MM2 outliers are three weeks old and none is newer; the case is the game's players, up on the week, and his murder-format record. Check that a private server can be had and filled to twelve. Keep the words to tagging out and knocking out on the cards and the title, as with his Murder Run videos.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "social-deduction",
+   "session": "one-sitting",
+   "group_size": 12,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "Ss5aJwchvJg",
+  "proof": [
+   "Jn_N9PH61i0",
+   "ZPcIQyu7Lf4"
+  ],
+  "trend_match": "murder mystery 2|\\bmm2\\b",
+  "trend_label": "Murder Mystery 2 videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "mm2 roblox",
+   "murder mystery 2 roblox"
+  ],
+  "own": {
+   "label": "Murder Mystery 2 videos",
+   "match": "murder mystery 2|\\bmm2\\b"
+  },
+  "hooks": [
+   {
+    "label": "Murder-format titles",
+    "match": "murder (mystery|run)"
+   },
+   {
+    "label": "Lobby-size numbers in a title",
+    "match": "\\b(12|twelve) players\\b"
+   }
+  ],
+  "players": {
+   "roblox": 142823291
+  },
+  "contest": "Every friend in one twelve-player server against everyone else: points for surviving, tagging out and stopping the murderer, three off for shooting an innocent, and the most points after twelve rounds wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "fn-loot-spin",
+  "title": "Whatever The Wheel Says Is ALL We Can Use (Fortnite Infinite)",
+  "alt_titles": [
+   "Marvel ONLY vs Pirate ONLY vs Grey ONLY in Fortnite",
+   "Random Loot RULES For Every Friend in Fortnite Infinite"
+  ],
+  "game": "Fortnite",
+  "priority": "more",
+  "format": "spin decides each player's loot rule",
+  "tags": [
+   "Fortnite",
+   "For LOOT"
+  ],
+  "when": "Play today",
+  "why_now": "The loot-rule challenge is the format big Fortnite channels keep coming back to since the new season: Tomato's The INFINITE *MARVEL ONLY* Challenge has {v:Lm9R6AfJgXw} five days after it went up, TG Plays' Pirate Captain Loot *ONLY* Challenge has {v:tcmB8bEdyzQ}, PWR's Color = LOADOUT! has {v:YnsKPQTrghE} and Overstrand's Your Rank = Your Loot has {v:brgk52BxJpk}. ViewStats caught one of them, Overstrand's I Tested PWR LOADOUTS in Fortnite!, at {m:TudJ_SmwH-o} its channel's normal when it was a day old. Each of those is one player against a lobby; none sets friends against each other with a different rule each. For LOOT is the rule he built on Fortnite, and its random-rule versions did some of his best work: Emote Wheel For LOOT ran at {m:B9cbKRupyVI} of his normal at the time and RANDOM CONSOLE Loot GUN GAME at {m:PAFSAAsXtm0}. A fresh season's loot pool gives the wheel something new on every slice.",
+  "beats": [
+   "Four friends, a squad, and a wheel with eight slices: Marvel only, pirate only, grey only, first gun you touch, no guns, healing only, one slot, anything gold.",
+   "Before every match each friend spins his own rule. Breaking it costs the round.",
+   "The squad plays the match together, but only eliminations count, and each friend counts his own.",
+   "Five matches, a new spin every time.",
+   "The most eliminations over five matches wins, and the friend with the fewest spins the forfeit wheel."
+  ],
+  "detail": [
+   "The first spin sets the tone: one friend lands anything gold and celebrates, another lands no guns and has to win fights with items and building. The first match is a mess of friends shouting what they are and are not allowed to pick up.",
+   "The middle is where the rules start to matter. A friend stuck on healing only becomes the squad's medic and scores nothing, while the one on Marvel only hunts the map for one item. The squad still needs each other to survive, so every pickup becomes an argument about who gets it.",
+   "The last match decides it, with the tally close and two friends hoping for a good slice. It ends on the final fight and the count."
+  ],
+  "options": [
+   {
+    "name": "Solo queue",
+    "title": "We All Spin a Loot RULE, Then Fight In The Same Fortnite Match",
+    "text": "Everyone queues solo into the same match with his rule, if the group can land in one lobby. The highest placement wins."
+   },
+   {
+    "name": "Pick for a friend",
+    "title": "My Friends Pick The WORST Loot Rule For Me (Fortnite)",
+    "text": "No wheel: each friend chooses the rule for the friend on his left. The most eliminations over five matches wins."
+   },
+   {
+    "name": "Vault rule",
+    "title": "We Can ONLY Use Loot From The New INFINITE VAULTS (Fortnite)",
+    "text": "One rule for everyone: only what comes out of the new season's vaults. The most eliminations wins."
+   },
+   {
+    "name": "Swap on a knock",
+    "title": "Get Knocked And You SWAP Rules With Your Friend (Fortnite)",
+    "text": "Whoever is knocked swaps his rule with the friend who revives him. The most eliminations over five matches wins."
+   }
+  ],
+  "thumbnail": "A big spinning wheel of loot rules behind four skins, one holding a grey pistol and looking furious, another holding a gold rifle and grinning. Text: NO GUNS?!",
+  "caution": "Not aligned with evidence from ViewStats: it shows one video on this format, two weeks old; the case is our YouTube searches and his own For LOOT record. Check the season's loot pool before filling the wheel: a slice nobody can meet (no Marvel items left, say) is swapped before recording. The Winterfest cabin idea on this page is also a For LOOT video on Fortnite: make one of the two.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "modded-or-custom-rules",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "Lm9R6AfJgXw",
+  "proof": [
+   "tcmB8bEdyzQ",
+   "TudJ_SmwH-o",
+   "YnsKPQTrghE"
+  ],
+  "trend_match": "only\\*? challenge|= ?(your )?(loadout|loot)\\b|pwr loadouts",
+  "trend_label": "Fortnite loot-rule challenges",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "fortnite for loot",
+   "fortnite only challenge"
+  ],
+  "own": {
+   "label": "Fortnite loot-rule challenges",
+   "match": "only\\*? challenge|= ?(your )?(loadout|loot)\\b|pwr loadouts"
+  },
+  "hooks": [
+   {
+    "label": "Wheel and random titles",
+    "match": "\\b(wheel|random|spin)\\b"
+   },
+   {
+    "label": "ONLY titles",
+    "match": "\\bonly\\b"
+   }
+  ],
+  "history": {
+   "kind": "fortnite",
+   "key": "random"
+  },
+  "contest": "Friend against friend over five matches, each playing under the loot rule he spun before the match: the most eliminations over the five wins, and breaking your rule costs the round.",
+  "shelf": "PC, browser and card games"
+ },
+ {
+  "id": "dead-rails-bond-count",
+  "title": "One Train, 6 Friends: Whoever Carries The Most BONDS Wins (Roblox Dead Rails)",
+  "alt_titles": [
+   "Die And You DROP Your Bonds in Roblox Dead Rails",
+   "We Raced For BONDS All The Way To Mexico (Roblox)"
+  ],
+  "game": "Dead Rails",
+  "priority": "more",
+  "format": "one train, own bond count",
+  "tags": [
+   "Roblox",
+   "Custom rules"
+  ],
+  "when": "Play today",
+  "why_now": "Dead Rails is a co-op train ride to Mexico through a desert of zombies, [about 35,300 playing on 14 Dec, up to 16 in a server](https://games.roblox.com/v1/games?universeIds=7018190066), and it is climbing: our daily log has more playing this Monday than last Monday, and more visits a day over the last three days than the four before. ViewStats shows no outlier on it, and our saved searches have none on it, so the case is the players and his own record: his zombie videos do well, Shooting 1,914,850 Zombies in Roblox ran at {m:4rKX88lv3Ms} of his normal at the time. The game is co-op by design, with one train and one shared run; counting each friend's bonds on his own turns the ride into a contest without a mod.",
+  "beats": [
+   "Six friends, one train, one run to Mexico. Bonds, the game's collectible, are the score, and each friend keeps what he picks up.",
+   "Nobody may hand bonds over. Whoever finds a stop first loots it first.",
+   "Die and the bonds you carry are lost from your count, even if a friend revives you.",
+   "The train still needs fuel and drivers, so whoever stays on the train to keep it running is trusting the others not to leave him behind.",
+   "The most bonds at the end of the line wins. If the train never reaches Mexico, the most bonds when it stops wins."
+  ],
+  "detail": [
+   "The first stops are a land grab: six friends jumping off the train at the same town, sprinting for the buildings, and arguing about who saw the bond first. The friend left driving the train scores nothing and says so.",
+   "It turns once someone dies carrying a big count. From then on every friend near the top plays it safe and lets the others take the risky buildings, and the train becomes a negotiation: who drives, who loots, who covers whom.",
+   "The last stretch is the whole group low on fuel and ammunition, with the leader trying to reach the end without one more fight. It ends at the border, or where the train stops, and the count."
+  ],
+  "options": [
+   {
+    "name": "Two trains",
+    "title": "3 vs 3: Which Train Brings Home The Most BONDS? (Roblox Dead Rails)",
+    "text": "Two teams of three on two trains in the same server. The team with the most bonds at the end of the line wins."
+   },
+   {
+    "name": "Driver's cut",
+    "title": "Whoever DRIVES The Train Gets Double BONDS (Roblox)",
+    "text": "Every bond the driver picks up counts twice, and the driving changes every town. The most bonds wins."
+   },
+   {
+    "name": "No guns",
+    "title": "Dead Rails But We Can Only Use MELEE (Roblox)",
+    "text": "Melee weapons only for the whole run. The most bonds at the end wins."
+   },
+   {
+    "name": "Last one aboard",
+    "title": "Last One Alive On The Train WINS (Roblox Dead Rails)",
+    "text": "No bonds: the last friend still alive when the train reaches the end, or stops, wins."
+   }
+  ],
+  "thumbnail": "Six friends on top of a speeding steam train in the desert, five fighting over one glowing bond in the middle, the sixth alone in the cab shouting. Text: MINE.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game, and our searches have none; the case is the game's players and his zombie record. It is a zombie shooter: check the content setting and keep the cards on the train and the bonds. Check in play whether dying drops the bonds you carry; if it does not, keep the house rule and count them off by hand.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "modded-or-custom-rules",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "4rKX88lv3Ms",
+  "proof": [],
+  "trend_match": "dead rails",
+  "trend_label": "Dead Rails videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "dead rails roblox"
+  ],
+  "own": {
+   "label": "Dead Rails videos",
+   "match": "dead rails"
+  },
+  "hooks": [
+   {
+    "label": "Train titles",
+    "match": "\\btrains?\\b"
+   },
+   {
+    "label": "\"Most\" titles",
+    "match": "\\bmost\\b"
+   }
+  ],
+  "players": {
+   "roblox": 116495829188952
+  },
+  "contest": "Every friend for himself on one shared train: each counts the bonds he picks up, dying loses what you carry, and the most bonds at the end of the line wins.",
+  "shelf": "Roblox: survive and escape"
+ },
+ {
+  "id": "jjs-server-knockout-race",
+  "title": "First To 25 KNOCKOUTS In a Full Server Wins (Jujutsu Shenanigans)",
+  "alt_titles": [
+   "6 Friends vs a FULL Server in Roblox Jujutsu Shenanigans",
+   "Who Can Win a PUBLIC Server First? (Roblox Jujutsu Shenanigans)"
+  ],
+  "game": "Jujutsu Shenanigans",
+  "priority": "more",
+  "format": "public-server knockout race",
+  "tags": [
+   "Roblox",
+   "Full lobby"
+  ],
+  "when": "Play today",
+  "why_now": "Jujutsu Shenanigans is one of Roblox's biggest fighting games and it is still growing: [about 103,600 playing on 14 Dec, up to 20 in a server](https://games.roblox.com/v1/games?universeIds=3508322461), and our daily log has more playing this Monday than last Monday, with more visits a day over the last three days than the four before. Its ViewStats outliers are two weeks old: swonkyneb's YOU Unlocked GROX Moveset has {v:u9fliGT3aoA}, at {m:u9fliGT3aoA} its channel's normal, and floatyzone's VR video has {v:QCi9IB9PwTE}. ViewStats shows none in the last ten days. His own battlegrounds video, Buying Overpowered Abilities in Roblox Battlegrounds, ran at {m:CYZuK1Knhw8} of his normal at the time. A server of twenty is the full lobby his best group videos use, and racing for knockouts in it, not fighting each other in a private ring, is a different shape from the duels already on this page.",
+  "beats": [
+   "Six friends join one full public server, each on a different character he picks blind from a hat.",
+   "Every knockout on a stranger is a point. A knockout on a friend is worth three, and being knocked out by a friend costs one.",
+   "The scoreboard stays on screen, and the leader has to call out his score every five knockouts, so the others know who to hunt.",
+   "First to twenty-five wins. If nobody gets there in half an hour, the highest score wins.",
+   "Second round: everyone swaps characters with the friend below him on the table."
+  ],
+  "detail": [
+   "It opens as chaos: six friends scattered through a server of strangers, every one of them farming the nearest fight. The early leader is whoever lands in the busiest corner.",
+   "It turns the first time a friend calls out a big score. Three points for a friend means the leader is suddenly the most wanted player in the server, and the strangers do not know why five players are chasing one.",
+   "The last minutes are two friends close to twenty-five, each trying to finish strangers without being found by the rest. It ends on the winning knockout and the table."
+  ],
+  "options": [
+   {
+    "name": "Friends only",
+    "title": "Only My Friends Count: Who Wins Jujutsu Shenanigans?",
+    "text": "Strangers score nothing. The friend with the most knockouts on other friends after twenty minutes wins."
+   },
+   {
+    "name": "Weakest character",
+    "title": "The LEADER Has To Play The Weakest Character (Roblox)",
+    "text": "Whoever leads after every five minutes swaps to the character the group votes weakest. The highest score at the end wins."
+   },
+   {
+    "name": "Teams of two",
+    "title": "2v2v2 In a FULL Jujutsu Shenanigans Server",
+    "text": "Three pairs sharing one score each. The first pair to forty knockouts wins."
+   },
+   {
+    "name": "King of the server",
+    "title": "Whoever Tops The Server Scoreboard WINS (Roblox)",
+    "text": "No house points at all: the friend highest on the game's own board after half an hour wins."
+   }
+  ],
+  "thumbnail": "A crowded arena of twenty fighters, five friends with arrows over their heads all charging one sixth friend who has a crown and a 24 over him. Text: GET HIM.",
+  "caution": "Not aligned with evidence from ViewStats: its outliers on this game are two weeks old and none is newer; the case is the game's players, up on the week, and his battlegrounds record. RIVALS gun game on this page is also a knockout race in a Roblox fighting game: the difference is the full public server, so record this one in a busy server and not a private one. Check how the game shows knockouts before fixing the score.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "u9fliGT3aoA",
+  "proof": [
+   "QCi9IB9PwTE",
+   "CYZuK1Knhw8"
+  ],
+  "trend_match": "jujutsu shenanigans",
+  "trend_label": "Jujutsu Shenanigans videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "jujutsu shenanigans",
+   "jujutsu shenanigans with friends"
+  ],
+  "own": {
+   "label": "Jujutsu Shenanigans videos",
+   "match": "jujutsu shenanigans"
+  },
+  "hooks": [
+   {
+    "label": "Full server titles",
+    "match": "\\b(full|public) server\\b"
+   },
+   {
+    "label": "\"First to\" titles",
+    "match": "first to\\b"
+   }
+  ],
+  "players": {
+   "roblox": 9391468976
+  },
+  "contest": "Every friend against a full public server and each other: a point for each knockout on a stranger, three for one on a friend, and the first to twenty-five wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "bee-shared-field",
+  "title": "6 Friends, 1 Field: Most HONEY In 45 Minutes WINS (Bee Swarm Simulator)",
+  "alt_titles": [
+   "We All Started Bee Swarm From ZERO In The Same Server",
+   "Steal My Pollen And You WIN (Roblox Bee Swarm Simulator)"
+  ],
+  "game": "Bee Swarm Simulator",
+  "priority": "more",
+  "format": "shared-field honey race",
+  "tags": [
+   "Roblox",
+   "Same field"
+  ],
+  "when": "Play today",
+  "why_now": "Bee Swarm Simulator is busier than it has been all month: [about 89,600 playing on 14 Dec, six to a server](https://games.roblox.com/v1/games?universeIds=601130232), and our daily log shows it rising every day we read it this month, with more playing this Monday than last Monday. Starting over is what its recent outliers do: rextav2's Starting Over In Bee Swarm Simulator, Noob To Pro Episode 1, ran at {m:Cmyjj-mJyec} its channel's normal on ViewStats, and yarikzbss' Bee Swarm Simulator, But Bee Abilities Are MULTIPLIED x1,000! has {v:El5YE5ub3cs}. Both are over two weeks old, and ViewStats shows none in the last ten days. A server holds six, which is his usual group, and every new player starts in the same small field, so a race from nothing puts six swarms on the same flowers.",
+  "beats": [
+   "Six friends, one server, six new hives. Everyone starts with the same first bee.",
+   "For the first fifteen minutes nobody may leave the starting field, so every friend is fighting the others for the same pollen.",
+   "After that the map opens, and every upgrade is a choice between more bees and a bigger bag.",
+   "Honey is the score, read off each friend's screen at the end.",
+   "The most honey after forty-five minutes wins, and the least has his hive named by the winner."
+  ],
+  "detail": [
+   "It opens with six tiny swarms on one patch of flowers, everyone walking over each other's pollen and accusing each other of stealing. The first upgrade splits the group: one friend buys a second bee, another saves for a bag.",
+   "It turns when the map opens. Whoever planned the route up the mountain pulls ahead, and the friend who stayed in the starting field to farm it alone either catches up or falls far behind.",
+   "The last ten minutes are a scramble to turn pollen into honey before the clock, everyone running back to the hive with full bags. It ends on the count."
+  ],
+  "options": [
+   {
+    "name": "One field only",
+    "title": "We Can NEVER Leave The First Field in Bee Swarm Simulator",
+    "text": "The whole race happens in the starting field. The most honey after half an hour wins."
+   },
+   {
+    "name": "Pairs",
+    "title": "3 Teams of 2: Which Hive Makes The Most HONEY? (Roblox)",
+    "text": "Three pairs, and a pair's honey is added together. The highest total after forty-five minutes wins."
+   },
+   {
+    "name": "Rarest bee",
+    "title": "Whoever Hatches The RAREST Bee Wins (Bee Swarm Simulator)",
+    "text": "Fresh hives, forty-five minutes, every egg the game gives. The rarest bee in a hive at the end wins."
+   },
+   {
+    "name": "Mountain race",
+    "title": "First To The TOP of The Mountain Wins (Bee Swarm Simulator)",
+    "text": "Fresh hives, and the first friend to unlock the highest zone wins."
+   }
+  ],
+  "thumbnail": "Six tiny bee swarms crashing into each other over one patch of flowers, a friend in the middle holding an empty bag and shouting at the others. Text: MY FLOWERS.",
+  "caution": "Not aligned with evidence from ViewStats: its outliers on this game are over two weeks old and none is newer; the case is the game's players, rising all month, and the start-over videos above. His own record on it is none, so this is a bet on the game. Fresh accounts are needed so nobody starts ahead; check that a new account can join friends in one server.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "Cmyjj-mJyec",
+  "proof": [
+   "El5YE5ub3cs"
+  ],
+  "trend_match": "bee swarm",
+  "trend_label": "Bee Swarm Simulator videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "bee swarm simulator"
+  ],
+  "own": {
+   "label": "Bee Swarm Simulator videos",
+   "match": "bee swarm"
+  },
+  "hooks": [
+   {
+    "label": "\"Most\" titles",
+    "match": "\\bmost\\b"
+   },
+   {
+    "label": "Start-over titles",
+    "match": "starting over|from zero|noob to pro"
+   }
+  ],
+  "players": {
+   "roblox": 1537690962
+  },
+  "contest": "Six friends with new hives in one server, the first fifteen minutes on the same field: the most honey after forty-five minutes wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "mm2-every-role",
+    "title": "First To Win As EVERY Role in Murder Mystery WINS",
+    "alt_titles": ["I Have To Win As The MURDERER in Roblox", "We Finally Played Murder Mystery 2"],
+    "game": "Murder Mystery 2",
+    "priority": "more",
+    "format": "first to win as every role",
+    "tags": ["Roblox", "Role checklist"],
+    "when": "Play today",
+    "why_now": "Roblox's long-running Murder Mystery game is one of the biggest on the platform that he has never posted on, and a few videos on it are well above their channels' normal this month. Sunny and Melon's friends faking dead to survive a round has {v:S8wr1v9bdCg}, above that channel's normal; Valekis on a player nobody could catch has {v:Jn_N9PH61i0}, further above; and Nizarisaqt has {v:hezL8gj1UBQ}. Each did well because it is one clear trick inside a game every Roblox viewer already knows, so the title needs no explaining. The tricks themselves do not carry over, since they are played on strangers and nobody wins. What carries is the known game with one clear rule on top. Not every video on it is up: the Goofy Gang with proximity chat has {v:jj1ALrz-ocM}, about their normal. The game had [about 175,000 playing on 4 Dec, twelve to a server](https://www.roblox.com/games/142823291).",
+    "beats": [
+      "A server for the group. Every round the game deals one murderer, one sheriff and the rest innocents.",
+      "Each friend has a card with three boxes: win as an innocent, win as the sheriff, win as the murderer.",
+      "Only a win ticks a box: the murderer must get everyone, the sheriff must land the shot, an innocent must be alive at the end.",
+      "First to tick all three wins. If the agreed cap of rounds comes first, most boxes wins, and a tie goes to whoever has the murderer box.",
+      "Anyone caught throwing a round to block a friend's last box loses a box."
+    ],
+    "thumbnail": "Three role icons in a row, an innocent, a sheriff's badge and a toy knife, two with green ticks and the knife still empty, with his character holding the knife and his friends running.",
+    "caution": "Thin on the trend, and under the line on the full reading: taken together, videos on this game run a little under their channels' normal, and the lift is in a few single-trick videos. The stronger ground is his own record: his Fortnite murder mystery titles ran above his normal, though all of them are years old, so this leans on his back catalogue as much as on the game. The Fortnite page this week also has a murder mystery idea; this is a different game and a different rule, but two in one week may be one too many. Roblox rates this game moderate, a step above mild, for its cartoon knife and gun: weigh that against the family bar before it goes in. Roles are dealt at random, so a strict race can drag: agree a cap of rounds first. Check in play that the group can get a server to themselves and how many players a round needs to start.",
+    "attrs": { "platform": "Roblox", "format": "social-deduction", "session": "one-sitting", "group_size": 6, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 0, "big_ip": 0 },
+    "lead": "S8wr1v9bdCg",
+    "proof": ["Jn_N9PH61i0", "hezL8gj1UBQ", "jj1ALrz-ocM"],
+    "trend_match": "murder mystery 2|\\bmm2\\b|roblox murder mystery|murder mystery.*roblox",
+    "trend_label": "Murder Mystery 2 videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["murder mystery 2 roblox", "mm2 with friends"],
+    "own": { "label": "His murder mystery titles", "match": "murder mystery|\\bmm2\\b" },
+    "hooks": [
+      { "label": "Role titles", "match": "\\broles?\\b" },
+      { "label": "Murderer and sheriff titles", "match": "murderer|sheriff|\\bkiller\\b" }
+    ],
+    "players": { "roblox": 142823291 },
+    "contest": "Friend against friend: each has a card with the three roles on it, only a win ticks a box, and the first to win as innocent, sheriff and murderer takes it.",
+    "detail": [
+      "It opens with the card: three boxes, one for each role, and the rule that only a win ticks a box. The first rounds go fast, and somebody ticks the easy box, surviving as an innocent, almost at once.",
+      "The turn comes when the cards fill unevenly. One friend needs only the murderer box and cannot get dealt it; another keeps being sheriff and keeps missing. By now everyone knows what the others need, so the group starts hunting whoever is one box from winning, and innocents hide from a friend more than from the murderer.",
+      "The last stretch is two or three friends each one box away, with every round able to end the video. The laughs come from the accusations and from wins thrown away by a missed shot; the tension is that the game, not the players, decides who gets the role they need."
+    ],
+    "options": [
+      { "name": "Team card race", "text": "Two teams share one card each and need every role won by any member. The first team to fill its card wins." },
+      { "name": "Murderer box only", "text": "A shorter version: only murderer wins count, and the first friend to win a round as the murderer takes it while everyone else tries to stop them." },
+      { "name": "Boxes in order", "text": "The boxes must be ticked in order, innocent, then sheriff, then murderer, so a lucky early deal is wasted. First to finish the order wins." },
+      { "name": "Emptiest card forfeit", "text": "Whoever has the emptiest card at the end takes a forfeit picked by the winner, which keeps the friends at the bottom fighting to the last round." },
+      { "name": "Fortnite map version", "text": "The same card works on a Fortnite murder mystery map, where his older murder mystery videos were made, if the team would sooner stay on a game his audience already knows from him." }
+    ]
+  }
+]

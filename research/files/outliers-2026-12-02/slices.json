@@ -1,0 +1,998 @@
+{
+ "day": "2026-12-02",
+ "videos": 1211,
+ "searches": 108,
+ "complete": 65,
+ "splitIntoNarrower": 43,
+ "unresolved": [],
+ "allSearch": {
+  "n": 40,
+  "ended": false
+ },
+ "onlyInAllSearch": 0,
+ "pageLoads": 91,
+ "crawlState": "done",
+ "list": [
+  {
+   "url": "/pro/outliers?isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "All",
+   "niche": "All",
+   "cat": null,
+   "n": 40,
+   "ended": false,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education",
+   "niche": "Education",
+   "cat": 27,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=26&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Howto & Style",
+   "niche": "Howto & Style",
+   "cat": 26,
+   "n": 26,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=1&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Film & Animation",
+   "niche": "Film & Animation",
+   "cat": 1,
+   "n": 27,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=28&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Science & Technology",
+   "niche": "Science & Technology",
+   "cat": 28,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=23&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Comedy",
+   "niche": "Comedy",
+   "cat": 23,
+   "n": 31,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=2&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Autos & Vehicles",
+   "niche": "Autos & Vehicles",
+   "cat": 2,
+   "n": 28,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=19&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Travel & Events",
+   "niche": "Travel & Events",
+   "cat": 19,
+   "n": 14,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=15&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Pets & Animals",
+   "niche": "Pets & Animals",
+   "cat": 15,
+   "n": 9,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=29&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Nonprofits & Activism",
+   "niche": "Nonprofits & Activism",
+   "cat": 29,
+   "n": 5,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=30&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "undefined",
+   "niche": "undefined",
+   "cat": 30,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=31&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "undefined",
+   "niche": "undefined",
+   "cat": 31,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=32&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "undefined",
+   "niche": "undefined",
+   "cat": 32,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=101&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Vlogs",
+   "niche": "Vlogs",
+   "cat": 101,
+   "n": 8,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=104&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Food/Cooking",
+   "niche": "Food/Cooking",
+   "cat": 104,
+   "n": 6,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=106&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "ASMR",
+   "niche": "ASMR",
+   "cat": 106,
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=100&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "DIY",
+   "niche": "DIY",
+   "cat": 100,
+   "n": 1,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=102&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Art",
+   "niche": "Art",
+   "cat": 102,
+   "n": 2,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=105&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Podcasts",
+   "niche": "Podcasts",
+   "cat": 105,
+   "n": 5,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=107&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Fitness",
+   "niche": "Fitness",
+   "cat": 107,
+   "n": 9,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=108&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Experiments",
+   "niche": "Experiments",
+   "cat": 108,
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=110&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Documentaries",
+   "niche": "Documentaries",
+   "cat": 110,
+   "n": 4,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=111&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Try not to laugh",
+   "niche": "Try not to laugh",
+   "cat": 111,
+   "n": 2,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=112&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Finance",
+   "niche": "Finance",
+   "cat": 112,
+   "n": 7,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 230K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs, views 50K-230K",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs, views 230K+",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 23,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 230K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education, views 50K-230K",
+   "niche": "Education",
+   "cat": 27,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education, views 230K+",
+   "niche": "Education",
+   "cat": 27,
+   "n": 20,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 50K-230K",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 230K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=28&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Science & Technology, views 50K-230K",
+   "niche": "Science & Technology",
+   "cat": 28,
+   "n": 29,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=28&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Science & Technology, views 230K+",
+   "niche": "Science & Technology",
+   "cat": 28,
+   "n": 27,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K, score 2.8-7",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K, score 7+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 230K+, score 2.8-7",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 37,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 230K+, score 7+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 28,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs, views 50K-230K, score 2.8-7",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs, views 50K-230K, score 7+",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 32,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K, score 2.8-7",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K, score 7+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 230K+, score 2.8-7",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 230K+, score 7+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 37,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education, views 50K-230K, score 2.8-7",
+   "niche": "Education",
+   "cat": 27,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education, views 50K-230K, score 7+",
+   "niche": "Education",
+   "cat": 27,
+   "n": 12,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 230K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 20,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K, score 2.8-7, subs 300K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K, score 7+, subs 1K-300K",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 9,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-230K, score 7+, subs 300K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs, views 50K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 20,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=22&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "People & Blogs, views 50K-230K, score 2.8-7, subs 300K+",
+   "niche": "People & Blogs",
+   "cat": 22,
+   "n": 23,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 2,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K, score 2.8-7, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K, score 7+, subs 1K-300K",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 2,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-230K, score 7+, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 230K+, score 2.8-7, subs 1K-300K",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 2,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 230K+, score 2.8-7, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education, views 50K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "Education",
+   "cat": 27,
+   "n": 8,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=27&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Education, views 50K-230K, score 2.8-7, subs 300K+",
+   "niche": "Education",
+   "cat": 27,
+   "n": 36,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 50K-230K, score 2.8-7",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 50K-230K, score 7+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 30,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 230K+, score 2.8-7",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 230K+, score 7+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 34,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K, score 2.8-7",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K, score 7+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 230K+, score 2.8-7",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=7&viewCountMin=230000&subscriberCountMin=1000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 230K+, score 7+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 32,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-100K, score 2.8-7, subs 300K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 100K-230K, score 2.8-7, subs 300K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 27,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-100K, score 7+, subs 300K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 25,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Entertainment, views 100K-230K, score 7+, subs 300K+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 22,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-100K, score 2.8-7, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 22,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 100K-230K, score 2.8-7, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 25,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 50K-100K, score 7+, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 21,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 100K-230K, score 7+, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 19,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 230K-700K, score 2.8-7, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 34,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=25&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=700000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "News & Politics, views 700K+, score 2.8-7, subs 300K+",
+   "niche": "News & Politics",
+   "cat": 25,
+   "n": 15,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 50K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 13,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 50K-230K, score 2.8-7, subs 300K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 230K+, score 2.8-7, subs 1K-300K",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 3,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 230K+, score 2.8-7, subs 300K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K, score 2.8-7, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K, score 7+, subs 1K-300K",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 30,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=7&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-230K, score 7+, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 20,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 230K+, score 2.8-7, subs 1K-300K",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 17,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 230K+, score 2.8-7, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&maxDuration=1080&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-100K, score 2.8-7, subs 300K+, length 5m-18m",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 18,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=24&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Entertainment, views 50K-100K, score 2.8-7, subs 300K+, length 18m+",
+   "niche": "Entertainment",
+   "cat": 24,
+   "n": 31,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 50K-100K, score 2.8-7, subs 300K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 22,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 100K-230K, score 2.8-7, subs 300K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 28,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 230K-700K, score 2.8-7, subs 300K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 19,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=17&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=700000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Sports, views 700K+, score 2.8-7, subs 300K+",
+   "niche": "Sports",
+   "cat": 17,
+   "n": 25,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-100K, score 2.8-7, subs 1K-300K",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 27,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=1000&subscriberCountMax=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 100K-230K, score 2.8-7, subs 1K-300K",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 26,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 50K-100K, score 2.8-7, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 31,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 100K-230K, score 2.8-7, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 37,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 230K-700K, score 2.8-7, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 28,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2.8&outlierScoreMax=7&viewCountMin=700000&subscriberCountMin=300000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 700K+, score 2.8-7, subs 300K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "n": 22,
+   "ended": true,
+   "split": false
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "id": "cobblemon-eyes-starter",
+ "title": "We Picked Our Starter Pokemon From ONLY Its Eyes, Then Raced To Evolve It",
+ "alt_titles": [
+  "First To FULLY EVOLVE a Starter Picked From Its Eyes Wins",
+  "Choose Your Starter By Its EYES (Cobblemon)"
+ ],
+ "game": "Minecraft (Cobblemon)",
+ "priority": "more",
+ "format": "eyes-only starter pick, first to fully evolve",
+ "tags": [
+  "Minecraft",
+  "Pokemon"
+ ],
+ "when": "Play today",
+ "why_now": "Choose-your-starter videos with a blind rule are a run of outliers on ViewStats. Vintendo's Choose Your Starter Pokemon By Only Seeing Its Eyes has {v:zEZDMTyoE8E}, {m:zEZDMTyoE8E} its channel's normal, RaidAway's Choose Your Starter Pokemon From Their Location Theme! has {v:exDiErv3Bp0}, {m:exDiErv3Bp0}, and two weeks earlier Vintendo's choose-your-starter video with a hidden extra starter had {v:Nl_UqyHFNRA}, {m:Nl_UqyHFNRA}. These are picking-and-reacting videos, not friends playing, so the race is ours: pick by the eyes, then be the first to fully evolve what you got. Cobblemon makes it play-today in Minecraft: {f:w14-cobblemon}. His Pokemon-in-Minecraft videos beat his normal: I GIVE IN! I'LL PLAY PIXELMON! ran at {m:O0nyiSASzpY} against his normal at the time.",
+ "beats": [
+  "Each player is shown a sheet of starter eyes, cropped so only the eyes show, and picks one without knowing what it is.",
+  "Everyone gets the starter he picked, in a fresh Cobblemon world.",
+  "Then a race: the first player whose starter reaches its final form wins.",
+  "Battles between players are allowed once, at the halfway point, and the winner takes a rare candy from the loser.",
+  "If nobody has finished by the time limit, the highest level starter wins."
+ ],
+ "detail": [
+  "The opening is the reveal: everyone picks from a row of eyes, then sees what he actually chose, and somebody always ends up with the starter he least wanted.",
+  "It turns at the halfway battle. The leader is the target, the player behind gets one chance to slow him down, and the rare candy changes the race.",
+  "The last ten minutes are the grind to the last evolution, everyone fighting wild Pokemon as fast as he can, with the evolution animation as the finish line."
+ ],
+ "options": [
+  {
+   "name": "By location",
+   "title": "Pick Your Starter From Its LOCATION, Then We Battle",
+   "text": "Picks are made from a picture of where each starter lives, not its face. First to fully evolve wins."
+  },
+  {
+   "name": "Friends choose",
+   "title": "My Friends Picked My Starter (Cobblemon Race)",
+   "text": "Each player picks the eyes for the player on his left. First to fully evolve wins."
+  },
+  {
+   "name": "Tournament end",
+   "title": "Eyes-Only Starters, Then a 1v1 TOURNAMENT",
+   "text": "One hour of training, then a knockout of starter against starter. The last one unbeaten wins."
+  },
+  {
+   "name": "Silhouette only",
+   "title": "Pick Your Starter From Its SHADOW in Minecraft",
+   "text": "The same race, with each starter shown only as a black shape. First to fully evolve wins."
+  }
+ ],
+ "thumbnail": "A row of four close-cropped pairs of Pokemon eyes on a black strip, with his shocked face over the one he picked and the real starter revealed beside it. Text: WAIT WHAT.",
+ "caution": "The three sweep videos are picking-and-reacting videos, not a group playing, so nothing shows the race version yet. The earlier Pixelmon idea of one hour of catching then a tournament was taken out this week: this is a different race (one starter, first to evolve), but do not make both. Set up the eye sheets before recording and check the starter screen in Cobblemon lets each player take the one he picked. The hook is steady, but Cobblemon's own audience is well below its best and falling.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "modded-or-custom-rules",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 1
+ },
+ "lead": "zEZDMTyoE8E",
+ "proof": [
+  "exDiErv3Bp0",
+  "Nl_UqyHFNRA",
+  "O0nyiSASzpY"
+ ],
+ "trend_match": "choose your starter|cobblemon",
+ "trend_label": "Choose-your-starter and Cobblemon videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "cobblemon with friends",
+  "choose your starter pokemon"
+ ],
+ "own": {
+  "label": "Choose-your-starter and Cobblemon videos",
+  "match": "choose your starter|cobblemon"
+ },
+ "hooks": [
+  {
+   "label": "Only-its-eyes titles",
+   "match": "\\beyes\\b"
+  },
+  {
+   "label": "Evolve race titles",
+   "match": "\\bevolv(e|es|ed|ing)\\b"
+  }
+ ],
+ "contest": "Everyone picks a starter Pokemon from only its eyes, then races in Cobblemon: the first whose starter reaches its final form wins.",
+ "shelf": "Minecraft"
+}

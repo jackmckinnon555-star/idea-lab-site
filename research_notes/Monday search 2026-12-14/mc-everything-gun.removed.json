@@ -1,0 +1,84 @@
+{
+ "id": "mc-everything-gun",
+ "title": "Everything Is a GUN: Last One Standing Wins (Minecraft)",
+ "alt_titles": [
+  "Minecraft But Every Item Is a Gun PvP",
+  "We Fought With Guns Made From Blocks"
+ ],
+ "game": "Minecraft (Custom Guns datapack)",
+ "priority": "more",
+ "format": "every item a weapon",
+ "tags": [
+  "Minecraft",
+  "Datapack"
+ ],
+ "when": "Play today",
+ "why_now": "His own video turning every item into a gun has {v:EkeNjAq89r8} at {m:EkeNjAq89r8} his normal, from September. That one was a showcase. [The Custom Guns datapack turns any item you hold into a gun with one command](https://modrinth.com/datapack/customguns), so the same idea runs as a fight with friends on a public pack, nothing made for the video. ViewStats shows no outlier on this game in the last 30 days, so the case rests on his own record.",
+ "beats": [
+  "Six players in a small arena. Every round, each player draws a random item from a chest.",
+  "The item becomes their gun: a bed, a cake, a fishing rod. Its stats are whatever the pack gives it.",
+  "Fight. The last one standing wins the round.",
+  "Between rounds the loser of each round picks first from the chest next time.",
+  "Best of five rounds."
+ ],
+ "thumbnail": "Him aiming a cake that fires a beam across the arena, a friend diving behind a wall holding a bed like a rifle. Text: EVERYTHING IS A GUN.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own record and the other channels in the backing. The pack needs Minecraft 1.20.5 or later. Try a few items first and keep a list of the silly ones, so the draw has some in every round.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "modded-or-custom-rules",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "EkeNjAq89r8",
+ "proof": [],
+ "trend_match": "everything (is )?a gun|every item (is )?a gun",
+ "trend_label": "Everything-is-a-gun videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "minecraft everything is a gun"
+ ],
+ "own": {
+  "label": "His Minecraft gun and weapon videos",
+  "match": "minecraft.*\\b(guns?|weapons?)\\b|\\b(guns?|weapons?)\\b.*minecraft"
+ },
+ "hooks": [
+  {
+   "label": "\"Last one standing\" titles",
+   "match": "last one|standing"
+  }
+ ],
+ "contest": "Everyone against everyone: every round you fight with whatever item you drew, and the last one standing wins the round, best of five.",
+ "detail": [
+  "The joke is the draw. Every round starts with six players pulling something useless out of a chest and finding out what kind of gun it makes. A sword might be weak; a cake might be the strongest thing in the arena.",
+  "Letting the loser pick first next round keeps it close, so the lead changes hands. Five rounds is enough for a comeback and short enough to stay a fight."
+ ],
+ "options": [
+  {
+   "name": "Teams",
+   "title": "3v3 But Every Item Is a GUN",
+   "text": "Two teams of three, same random draw. The last team standing wins each round, best of five."
+  },
+  {
+   "name": "Keep your gun",
+   "title": "Whatever You Pick Up First Is Your Gun FOREVER",
+   "text": "One draw for the whole game, no swaps. The last one standing wins."
+  },
+  {
+   "name": "Survival",
+   "title": "Minecraft Survival But Everything You Hold Is a Gun",
+   "text": "A short survival round, then a final fight with whatever each player ends up holding. The last one standing wins."
+  },
+  {
+   "name": "Hide and seek",
+   "title": "Hide And Seek But The Seeker's Gun Is RANDOM",
+   "text": "The seeker draws a new item-gun every minute. The last hider found wins."
+  }
+ ],
+ "shelf": "Minecraft",
+ "carried": "2026-12-07"
+}

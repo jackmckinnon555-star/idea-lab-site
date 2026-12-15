@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "daily",
+  "query": "roblox dont slip",
+  "filter": "month",
+  "id": "dont-slip"
+ },
+ {
+  "kind": "daily",
+  "query": "dont slip roblox game",
+  "filter": "month",
+  "id": "dont-slip"
+ },
+ {
+  "kind": "daily",
+  "query": "anime pixel legends",
+  "filter": "month",
+  "id": "anime-pixel-legends"
+ },
+ {
+  "kind": "daily",
+  "query": "anime pixel legends roblox",
+  "filter": "month",
+  "id": "anime-pixel-legends"
+ },
+ {
+  "kind": "daily",
+  "query": "put out the sun game",
+  "filter": "month",
+  "id": "put-out-the-sun"
+ },
+ {
+  "kind": "daily",
+  "query": "put out the sun",
+  "filter": "month",
+  "id": "put-out-the-sun"
+ },
+ {
+  "kind": "daily",
+  "query": "gilla vr",
+  "filter": "month",
+  "id": "gilla"
+ },
+ {
+  "kind": "daily",
+  "query": "gilla monster",
+  "filter": "month",
+  "id": "gilla"
+ }
+]

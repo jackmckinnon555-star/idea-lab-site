@@ -1,0 +1,561 @@
+[
+ {
+  "id": "poe2-campaign-race",
+  "title": "First To Beat Path of Exile 2's CAMPAIGN Wins",
+  "alt_titles": [
+   "Path of Exile 2 Launch Race Against My Friends",
+   "Random Class Each: Who Gets Furthest in Path of Exile 2?"
+  ],
+  "game": "Path of Exile 2",
+  "priority": "more",
+  "format": "launch-week campaign race",
+  "tags": [
+   "RPG",
+   "Steam"
+  ],
+  "when": "Play today: free to play since 11 Dec",
+  "why_now": "Path of Exile 2 is the biggest new release in this week's ViewStats rows: {f:w14-r3b-poe2-launch}. Steam shows [a 24-hour peak of 681,518 when read on 14 Dec, against a November average of 11,130](https://steamcharts.com/app/2694490), so the players are still arriving. Fubgun's league-start tier list has {v:fJQnG0HP9vQ}, {m:fJQnG0HP9vQ} his channel's normal on ViewStats at four days old, NovaGaming's 1.0 patch notes have {v:JrQw3-AT6fY}, {m:JrQw3-AT6fY} its channel's normal on ViewStats, and Ziggyd's Act 1 levelling showcase has {v:fzvPz29UOCs}, {m:fzvPz29UOCs} his channel's normal on ViewStats. All three are guides, not friends playing: the people watching are new players working out how to start. A race through the campaign between friends who are just as new is the part none of them make.",
+  "beats": [
+   "Four friends, four fresh characters, each class picked at random off a wheel.",
+   "Everyone starts at the same moment, each in his own game, no trading.",
+   "A chat line on screen each time someone beats an act's last boss.",
+   "The first to beat the campaign's final boss wins.",
+   "If the session runs out first, whoever reached the furthest act wins."
+  ],
+  "detail": [
+   "It opens on the wheel: nobody chooses his class, so the friend who wanted a big sword ends up throwing spells and has to learn it live. The first stretch is four people dying to the same early bosses at different times, and the cuts between them show who reads the skill tree and who presses everything.",
+   "It turns once someone's build clicks and he starts clearing whole screens while the others are stuck. The last part is the chase on the leader: everyone else knows where he is from the chat lines, and the race is decided at a boss door."
+  ],
+  "options": [
+   {
+    "name": "Teams",
+    "title": "Duo vs Duo: Which Team Finishes Path of Exile 2 First?",
+    "text": "Two parties of two play together. The first party to beat the final boss wins."
+   },
+   {
+    "name": "One act",
+    "title": "First To Beat ACT ONE Wins (Path of Exile 2)",
+    "text": "A short race for one sitting: the first to beat the first act's last boss wins."
+   },
+   {
+    "name": "No shops",
+    "title": "Path of Exile 2 Race But We Can't Buy ANYTHING",
+    "text": "No buying from vendors, only what drops. The first to beat the campaign wins."
+   },
+   {
+    "name": "Swap",
+    "title": "We SWAPPED Characters Halfway Through Path of Exile 2",
+    "text": "At the halfway act everyone hands his character to the player on his left. The first to finish wins."
+   }
+  ],
+  "thumbnail": "Four characters on one split screen, his in front of a huge boss with a lit finish flag behind it, the others still in the first town. Text: FIRST TO FINISH.",
+  "caution": "The full campaign is long: set a time cap for one session and score by the furthest act reached, or run it as a two-part series. Keep the thumbnail on the characters and the race, since some of the game's areas and bosses are grim. The game is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "fJQnG0HP9vQ",
+  "proof": [
+   "JrQw3-AT6fY",
+   "fzvPz29UOCs"
+  ],
+  "trend_match": "path of exile 2|\\bpoe ?2\\b",
+  "trend_label": "Path of Exile 2 videos",
+  "ready_to_play": true,
+  "search": [
+   "path of exile 2"
+  ],
+  "own": {
+   "label": "His Path of Exile 2 videos",
+   "match": "path of exile 2|\\bpoe ?2\\b"
+  },
+  "hooks": [
+   {
+    "label": "Race titles",
+    "match": "\\brace\\b|first to"
+   }
+  ],
+  "players": {
+   "steam": 2694490
+  },
+  "contest": "Four friends with random classes race through the campaign: the first to beat the final boss wins."
+ },
+ {
+  "id": "acevo-traffic-race",
+  "title": "We Raced Through REAL TRAFFIC in Assetto Corsa EVO",
+  "alt_titles": [
+   "First To The Finish Through Traffic Wins (Assetto Corsa EVO)",
+   "Loser Picks The Next Car: Assetto Corsa EVO Free Roam"
+  ],
+  "game": "Assetto Corsa EVO",
+  "priority": "more",
+  "format": "open-road race series",
+  "tags": [
+   "Racing",
+   "Steam"
+  ],
+  "when": "Play today: free roam added 9 Dec",
+  "why_now": "Assetto Corsa EVO's new free roam is the driving game in this week's ViewStats sweep: {f:w14-r3b-acevo-freeroam}. Three videos on it are three to five days old: ar12gaming's first look has {v:0H4p-at2JOw}, {m:0H4p-at2JOw} his channel's normal on ViewStats, Project Sim Racing driving like a maniac has {v:-Qdn_yTBwq0}, {m:-Qdn_yTBwq0} its channel's normal on ViewStats, and eerieissss has {v:qhysse1fBtw}, {m:qhysse1fBtw} his channel's normal on ViewStats. Players rose with the update: Steam shows [a 24-hour peak of 7,351 when read on 14 Dec, against a November peak of 1,866](https://steamcharts.com/app/3058630). It is still a small game next to the others here. The videos are solo first looks and drives; friends racing each other through the traffic is not among them.",
+  "beats": [
+   "Four friends on one private server, same car for everyone in the first race.",
+   "A start and a finish picked on the free-roam map, open roads with traffic.",
+   "First to the finish wins the race; a crash into traffic means a full stop first.",
+   "The loser of each race picks the next car for everyone.",
+   "Most race wins at the end takes it."
+  ],
+  "detail": [
+   "The first race is in something sensible, and it is still chaos: four people who think they can drive meet a lorry on a blind bend. The cuts between the cockpits show who brakes for traffic and who takes the gap on the wrong side.",
+   "It turns once the losers start picking the cars. The last place driver has every reason to choose something awful, and the leader has to win in it. The last race is the decider on the narrowest road on the map."
+  ],
+  "options": [
+   {
+    "name": "Sprint mode",
+    "title": "Assetto Corsa EVO Sprint Races: Best Of Five Wins",
+    "text": "Use the game's own closed-road Sprint Race for four drivers. Most wins over five races takes it."
+   },
+   {
+    "name": "Cheap cars",
+    "title": "Slowest Car Wins? Assetto Corsa EVO Free Roam Race",
+    "text": "Everyone picks the slowest car he can find for each race. First to the finish still wins."
+   },
+   {
+    "name": "Time attack",
+    "title": "Who Sets The Fastest Lap On REAL Roads?",
+    "text": "One route, one car each, the game's Time Attack timer. The fastest time after an hour wins."
+   },
+   {
+    "name": "No mirrors",
+    "title": "Assetto Corsa EVO Race But Only Cockpit View",
+    "text": "Cockpit camera only, no chase view. First to the finish wins each race, most wins takes it."
+   }
+  ],
+  "thumbnail": "Four cars side by side squeezing past a lorry on a narrow country road, his car on two wheels at the edge. Text: THROUGH TRAFFIC.",
+  "caution": "Check before recording that a private server holds all four and that traffic is on; it is an early-access sim and the multiplayer free roam is new. Set the same driving assists for everyone so the result is fair on a pad. Racing sims are new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "0H4p-at2JOw",
+  "proof": [
+   "-Qdn_yTBwq0",
+   "qhysse1fBtw"
+  ],
+  "trend_match": "assetto corsa|\\bac evo\\b",
+  "trend_label": "Assetto Corsa EVO videos",
+  "ready_to_play": true,
+  "search": [
+   "assetto corsa evo free roam"
+  ],
+  "own": {
+   "label": "His Assetto Corsa videos",
+   "match": "assetto corsa|\\bac evo\\b"
+  },
+  "hooks": [
+   {
+    "label": "Traffic titles",
+    "match": "\\btraffic\\b"
+   }
+  ],
+  "players": {
+   "steam": 3058630
+  },
+  "contest": "Four friends race point to point through open traffic, loser picks the next car: the most race wins takes it."
+ },
+ {
+  "id": "ufc6-pride-bracket",
+  "title": "I Hosted A PRIDE Tournament For My Friends (UFC 6)",
+  "alt_titles": [
+   "One Loss And You're OUT: UFC 6 PRIDE Bracket",
+   "Last Fighter Standing in UFC 6's PRIDE Expansion"
+  ],
+  "game": "EA Sports UFC 6",
+  "priority": "more",
+  "format": "knockout fight bracket",
+  "tags": [
+   "Sports",
+   "Console"
+  ],
+  "when": "Play today: PRIDE expansion out since 11 Dec",
+  "why_now": "UFC 6 got its PRIDE expansion this week: {f:w14-r3b-ufc6-pride}. Two videos on it in the ViewStats sweep are three and four days old: Nebality playing the PRIDE mode early has {v:LoWt9djltPk}, {m:LoWt9djltPk} his channel's normal on ViewStats, and nazufc's PRIDE mode stream has {v:l1TmnAYHifU}, {m:l1TmnAYHifU} his channel's normal on ViewStats. Both are one player trying the new mode against the computer. The mode itself is a tournament, so the same bracket played between friends is the obvious contest, and nobody in the sweep has made it. UFC 6 is on consoles only, so there is no public player count and its direction is not known; this rests on the two videos and the release date.",
+  "beats": [
+   "Four friends draft fighters in turn from the PRIDE roster, no repeats.",
+   "A drawn bracket: two semi-finals, then the final.",
+   "Every fight under PRIDE rules in the four-cornered ring.",
+   "One loss and you are out.",
+   "The last fighter unbeaten wins the belt."
+  ],
+  "detail": [
+   "It opens on the draft, and that is half the video: four people who know nothing about PRIDE picking fighters by how they look, and one friend who looked them up and takes the best one first. The semi-finals are the first time anyone learns the new rules, mostly by losing to them.",
+   "It turns in the final, when the two left know each other's habits from watching the semis. The losers sit in as commentators for the final, so the last ten minutes have the whole group shouting over one fight."
+  ],
+  "options": [
+   {
+    "name": "Round robin",
+    "title": "Everyone Fights Everyone: UFC 6 PRIDE League",
+    "text": "Each friend fights each of the others once. Most wins takes it, with a final fight to break a tie."
+   },
+   {
+    "name": "Random fighters",
+    "title": "UFC 6 Tournament But Our Fighters Are RANDOM",
+    "text": "Fighters picked at random for each fight in place of a draft. The last one unbeaten wins."
+   },
+   {
+    "name": "Winner stays",
+    "title": "Winner Stays On: How Long Can I Last in UFC 6?",
+    "text": "The winner keeps fighting the next friend in line. The longest run of wins in the session takes it."
+   },
+   {
+    "name": "Mismatch",
+    "title": "Smallest Fighter vs Biggest: UFC 6 Openweight Bracket",
+    "text": "The bracket runs on openweight matchups, so the draft has to weigh size against skill. The last one unbeaten wins."
+   }
+  ],
+  "thumbnail": "Him in the four-cornered ring with the belt held up, three friends' fighters slumped against the ropes behind him. Text: ONE LOSS = OUT.",
+  "caution": "The expansion is paid on the standard edition and runs on PS5 and Xbox only. Fights show cuts on faces: keep the thumbnail on the belt and the ring, not on a fighter's face after a fight. Fighting games are new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "LoWt9djltPk",
+  "proof": [
+   "l1TmnAYHifU"
+  ],
+  "trend_match": "\\bufc ?6\\b",
+  "trend_label": "UFC 6 videos",
+  "ready_to_play": true,
+  "search": [
+   "ufc 6 pride"
+  ],
+  "own": {
+   "label": "His UFC 6 videos",
+   "match": "\\bufc ?6\\b"
+  },
+  "hooks": [
+   {
+    "label": "Tournament titles",
+    "match": "\\btournament\\b|\\bbracket\\b"
+   }
+  ],
+  "contest": "Four friends in a one-loss-and-out bracket of PRIDE fights: the last one unbeaten wins."
+ },
+ {
+  "id": "elden-randomizer-race",
+  "title": "Elden Ring RANDOMIZER Race Against My Friends",
+  "alt_titles": [
+   "Same Seed, Random Everything: Who Wins The Elden Ring Race?",
+   "Everything in Elden Ring Is RANDOM And We're Racing"
+  ],
+  "game": "Elden Ring (Race Randomizer mod)",
+  "priority": "more",
+  "format": "same-seed randomizer race",
+  "tags": [
+   "Randomizer",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Star0chris's Elden Ring randomizer race between friends has {v:9dZMump3aLk}, {m:9dZMump3aLk} its channel's normal on ViewStats, the clearest friends-racing video in the 30-day sweep. The format is still being made: YoJosherino's three Souls games randomized together is six days old with {v:IZMQW0JG8pM}, {m:IZMQW0JG8pM} his channel's normal on ViewStats, and MajinPhil's Zelda randomized with Donkey Kong is two days old with {v:vPnxoLltpIA}, {m:vPnxoLltpIA} his channel's normal on ViewStats. The newer ones are on smaller channels and running well above their own normal, so the format reads as steady, not fading. Elden Ring itself is flat: [a 30-day average of 20,221 players against 19,987 in November, read on 14 Dec](https://steamcharts.com/app/1245620). There is a public mod made for exactly this: {f:w14-r3b-er-race-randomizer}.",
+  "beats": [
+   "Four friends, one shared seed: the same scrambled game for everyone.",
+   "Everyone starts at the same moment at a random spot on the map.",
+   "Weapons, enemies and bosses are all shuffled, so nobody's memory of the game helps much.",
+   "The goal is set before the start: the first to beat the boss named at the start wins.",
+   "Chat lines on screen each time someone finds a strong weapon or dies."
+  ],
+  "detail": [
+   "The opening is everyone finding out what the seed has done: a tiny enemy in the starting area turns out to be a boss, the first chest has a weapon nobody can lift. Because the seed is shared, the same surprise lands on each of them in turn, and the cuts show four different reactions to one thing.",
+   "It turns when one friend finds a weapon that breaks the run open and the others have to decide whether to go and look for it too. The last stretch is two of them at the goal boss at once, on different screens, racing to land the last hit."
+  ],
+  "options": [
+   {
+    "name": "Duo race",
+    "title": "Duo vs Duo Elden Ring Randomizer Race",
+    "text": "Two pairs play in seamless co-op on the same seed. The first pair to beat the goal boss wins."
+   },
+   {
+    "name": "Most bosses",
+    "title": "Most Bosses Killed In One Hour Wins (Elden Ring Randomizer)",
+    "text": "No single goal: an hour on the clock, and whoever has beaten the most bosses when it ends wins."
+   },
+   {
+    "name": "Starting class",
+    "title": "Elden Ring Randomizer Race But We Start With NOTHING",
+    "text": "Everyone starts as the class with no gear on the shared seed. The first to beat the goal boss wins."
+   },
+   {
+    "name": "Three games",
+    "title": "Three Souls Games, One Race: First To Beat All Three",
+    "text": "Shorter seeds in three Souls games back to back. The first to beat all three goals wins."
+   }
+  ],
+  "thumbnail": "Four screens of the same boss arena, each with a different weapon in his hand, his character landing the last hit. Text: SAME SEED, WHO WINS?",
+  "caution": "Randomizers change the game's files: play offline, on a copy of the save, and test the seed on every machine before recording. A full game is too long for one session, so name a goal boss before the start. Elden Ring is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "9dZMump3aLk",
+  "proof": [
+   "IZMQW0JG8pM",
+   "vPnxoLltpIA"
+  ],
+  "trend_match": "randomi[sz](er|ed|ing)",
+  "trend_label": "Randomizer videos",
+  "ready_to_play": true,
+  "search": [
+   "elden ring randomizer race"
+  ],
+  "own": {
+   "label": "His randomizer videos",
+   "match": "randomi[sz](er|ed|ing)"
+  },
+  "hooks": [
+   {
+    "label": "Race titles",
+    "match": "\\brace\\b|first to"
+   }
+  ],
+  "players": {
+   "steam": 1245620
+  },
+  "contest": "Four friends on one shared randomizer seed: the first to beat the goal boss wins."
+ },
+ {
+  "id": "dirt-town-crew-race",
+  "title": "Two Crews, One Mountain: Richest Mine Wins (Dirt Town)",
+  "alt_titles": [
+   "Who Builds The Richest Mine in Dirt Town?",
+   "Duo vs Duo: Most Money In One Hour Wins (Dirt Town)"
+  ],
+  "game": "Dirt Town",
+  "priority": "more",
+  "format": "crew against crew money race",
+  "tags": [
+   "Sim",
+   "Steam"
+  ],
+  "when": "Play today: on sale until 18 Dec",
+  "why_now": "Dirt Town is the new machinery game in this week's ViewStats sweep: {f:w14-r3b-dirt-town}. Drae's mining-empire video has {v:yFKEE-u3wIo}, {m:yFKEE-u3wIo} his channel's normal on ViewStats at six days old, and RyaStream's pipe-laying video has {v:aSkDC-frAzY}, {m:aSkDC-frAzY} its channel's normal on ViewStats. Both are one player or one crew building; a race between two crews is not in the sweep. On players, {f:w14-r3b-dirt-town-20k}, and [16,553 were playing when read on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5275590), so it is holding near its launch level in its second week. There is no longer history to read yet, so the direction after that is not known.",
+  "beats": [
+   "Two duos, two fresh worlds on the same map, recorded side by side.",
+   "Each duo starts with the same money and the same starter machine.",
+   "Dig, haul, sell and buy bigger machines: anything the game allows.",
+   "A money check on screen every twenty minutes.",
+   "The duo with the most money when the timer ends wins."
+  ],
+  "detail": [
+   "The first minutes are two duos learning heavy machinery at the same time, and the cuts between them are where the jokes are: one pair digs a neat road, the other tips its only truck into its own pit. Every money check shows who is ahead, and the gap makes the trailing pair take risks.",
+   "It turns when one duo spends almost everything on a bigger machine and has to earn it back before the clock runs out. The last ten minutes are both crews hauling their final loads to sell, and the final count decides it."
+  ],
+  "options": [
+   {
+    "name": "Track race",
+    "title": "We Built Dirt Bike Tracks, Then Raced Each Other's",
+    "text": "Each duo builds a dirt bike track in its own world. Everyone races both tracks, and the best combined finish wins."
+   },
+   {
+    "name": "Solo",
+    "title": "Four Friends, Four Mines: Who Gets Richest in Dirt Town?",
+    "text": "Everyone plays his own world alone. The most money at the end wins."
+   },
+   {
+    "name": "Shovel start",
+    "title": "Dirt Town But We Can Only Buy ONE Machine",
+    "text": "Each duo may buy only one machine for the whole session. The most money at the end wins."
+   },
+   {
+    "name": "Road race",
+    "title": "First To Build A Road Up The Mountain Wins",
+    "text": "No money count: the first duo to finish a drivable road from the bottom of the map to the top wins."
+   }
+  ],
+  "thumbnail": "Two digger crews on either side of a split mountain, one with a pile of gravel and a cash counter, the other with a truck tipped into a hole. Text: RICHEST MINE WINS.",
+  "caution": "Co-op money is shared inside one world, so each duo needs its own world on the same map; set that up before recording. It is in Early Access, so check that a save holds through a long session. The game is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "yFKEE-u3wIo",
+  "proof": [
+   "aSkDC-frAzY"
+  ],
+  "trend_match": "dirt town",
+  "trend_label": "Dirt Town videos",
+  "ready_to_play": true,
+  "search": [
+   "dirt town"
+  ],
+  "own": {
+   "label": "His Dirt Town videos",
+   "match": "dirt town"
+  },
+  "hooks": [
+   {
+    "label": "Versus titles",
+    "match": "\\bvs\\.?\\b|wins\\b"
+   }
+  ],
+  "players": {
+   "steam": 5275590
+  },
+  "contest": "Duo against duo, same start, same map: the crew with the most money when the timer ends wins."
+ },
+ {
+  "id": "fc27-squad-showdown",
+  "title": "FC 27 Squad Builder Showdown Against My Friends",
+  "alt_titles": [
+   "We Built FC 27 Teams With One Weird Rule, Then Played",
+   "Best Team Under The Same Rule Wins (FC 27)"
+  ],
+  "game": "EA Sports FC 27",
+  "priority": "more",
+  "format": "squad builder showdown",
+  "tags": [
+   "Sports",
+   "Console"
+  ],
+  "when": "Play today",
+  "why_now": "Squad builder showdowns are running as an advent series this month. Jamie O'Doherty's day ten has {v:SB8zepUEA7g}, {m:SB8zepUEA7g} his channel's normal on ViewStats at four days old, and AJ3's day seven has {v:RYkPkT56hQA}, {m:RYkPkT56hQA} his channel's normal on ViewStats. Both are two friends building teams under one rule and then playing each other, which is the whole format. The second runs only a little above its channel's normal, so this is a thinner read than the others here. Football games are new to this channel, so how his audience takes one is the part this cannot settle in advance.",
+  "beats": [
+   "Four friends, one rule for every team (one nation, one colour of kit, players under a set age).",
+   "Each builds his team in Ultimate Team's squad builder, in secret.",
+   "The teams are shown side by side before kick-off.",
+   "Semi-finals and a final, one match each.",
+   "The last team unbeaten wins."
+  ],
+  "detail": [
+   "The reveal is the first laugh: four teams built to the same rule, and one friend who read the rule in a way nobody else did. The semi-finals show whether a team that looks strong on paper plays well, and usually it does not.",
+   "It turns in the final, where the two left know each other's squads and change tactics for it. The others commentate, and the last minutes of the final decide the whole video."
+  ],
+  "options": [
+   {
+    "name": "Wheel rule",
+    "title": "A Wheel Picks Our Rule: FC 27 Squad Builder Showdown",
+    "text": "A new rule spun on a wheel before each round. The last team unbeaten wins."
+   },
+   {
+    "name": "Cheapest",
+    "title": "Cheapest Team Wins? FC 27 Budget Showdown",
+    "text": "Everyone builds to the same small budget. The winner of the final takes it."
+   },
+   {
+    "name": "Swap",
+    "title": "We Built Teams For Each Other in FC 27",
+    "text": "Each friend builds the team the friend on his left must play with. The last team unbeaten wins."
+   },
+   {
+    "name": "League",
+    "title": "FC 27 Squad Builder League: Everyone Plays Everyone",
+    "text": "Each team plays each of the others once. Most points takes it."
+   }
+  ],
+  "thumbnail": "Four team sheets side by side, his with one huge star player card glowing in the middle, the others full of unknowns. Text: SAME RULE, BEST TEAM?",
+  "caution": "This is a thin read: the second video runs only a little above its normal, and he has no football record at all. Check that Ultimate Team's squad builder lets everyone build the teams without paying before recording.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "SB8zepUEA7g",
+  "proof": [
+   "RYkPkT56hQA"
+  ],
+  "trend_match": "squad builder",
+  "trend_label": "Squad builder videos",
+  "ready_to_play": true,
+  "search": [
+   "fc 27 squad builder showdown"
+  ],
+  "own": {
+   "label": "His squad builder videos",
+   "match": "squad builder"
+  },
+  "hooks": [
+   {
+    "label": "Showdown titles",
+    "match": "\\bshowdown\\b"
+   }
+  ],
+  "contest": "Four friends build teams under the same rule, then play a knockout: the last team unbeaten wins."
+ },
+ {
+  "id": "tarkov-fresh-stash",
+  "title": "Fresh Start in Tarkov: Richest Stash Wins",
+  "alt_titles": [
+   "We All Started Tarkov From NOTHING: Who Gets Richest?",
+   "Same Raids, Same Start: Biggest Stash in Tarkov Wins"
+  ],
+  "game": "Escape from Tarkov",
+  "priority": "more",
+  "format": "fresh-profile stash race",
+  "tags": [
+   "Survival",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Tarkov is the extraction game running in this week's ViewStats survival group, and the play videos are new. Itz_sleek finishing all of Tarkov's PvE has {v:_mXtGWcD9V4}, {m:_mXtGWcD9V4} his channel's normal on ViewStats at two days old, and 2lew's most addicting weapon has {v:1FNsGBKcV_E}, {m:1FNsGBKcV_E} his channel's normal on ViewStats at three days old. AirWingMarine's guide to the coming Season 2 has {v:Fkg1T3sOirk}, {m:Fkg1T3sOirk} his channel's normal on ViewStats, but that one is news, not play. All three are one player; friends starting level from nothing and racing to the biggest stash is the part they do not show. Most players run the game from its own launcher, so the Steam count misses most of them and its direction is not known.",
+  "beats": [
+   "Four friends, four brand-new PvE profiles, so strangers cannot decide it.",
+   "The same number of raids each, on maps picked in turn.",
+   "Everything you extract with is yours; die in a raid and you lose what you carried.",
+   "The trader value of each stash is checked on screen after every round of raids.",
+   "The richest stash after the last raid wins."
+  ],
+  "detail": [
+   "The first raids are four new players with almost nothing, and most of the laughs come from someone dying with his best find in his bag. Cutting between them shows who plays it safe and who runs for the expensive rooms.",
+   "It turns at the stash checks, when the player behind has to gamble his kit on a risky map to catch up. The last raid is everyone deciding between extracting with what they have and staying for one more room, and the final count decides it."
+  ],
+  "options": [
+   {
+    "name": "Duos",
+    "title": "Duo vs Duo: Richest Stash in Tarkov Wins",
+    "text": "Two pairs raid together and share a stash. The richer pair after the last raid wins."
+   },
+   {
+    "name": "Pistol only",
+    "title": "Tarkov But We Only Get PISTOLS: Richest Stash Wins",
+    "text": "Nobody may carry anything bigger than a pistol. The richest stash at the end wins."
+   },
+   {
+    "name": "One life",
+    "title": "One Death And You're OUT: Tarkov Fresh Start",
+    "text": "Die once and your stash is frozen where it is. The richest stash at the end still wins."
+   },
+   {
+    "name": "Season start",
+    "title": "Tarkov Season 2 Starts: Who Gets Rich First?",
+    "text": "Run the same race on the first day of the new season, once it has a date."
+   }
+  ],
+  "thumbnail": "Four stash grids side by side, his overflowing with gold items and a big price counter, one friend's almost empty. Text: RICHEST STASH WINS.",
+  "caution": "Play the PvE mode so the result is decided by the group, not by strangers. The game costs more than most here and shows injuries, so keep the thumbnail on the stash screens and gear. Tarkov is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "_mXtGWcD9V4",
+  "proof": [
+   "1FNsGBKcV_E",
+   "Fkg1T3sOirk"
+  ],
+  "trend_match": "\\btarkov\\b",
+  "trend_label": "Tarkov videos",
+  "ready_to_play": true,
+  "search": [
+   "escape from tarkov"
+  ],
+  "own": {
+   "label": "His Tarkov videos",
+   "match": "\\btarkov\\b"
+  },
+  "hooks": [
+   {
+    "label": "Fresh-start titles",
+    "match": "fresh start|from nothing"
+   }
+  ],
+  "players": {
+   "steam": 3932890,
+   "note": "Most players use the game's own launcher, so the Steam count misses most of them."
+  },
+  "contest": "Four friends start new profiles from nothing: after the same number of raids, the richest stash wins."
+ }
+]

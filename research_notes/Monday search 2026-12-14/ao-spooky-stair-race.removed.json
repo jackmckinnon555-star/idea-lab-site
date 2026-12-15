@@ -1,0 +1,142 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "proof": [
+  "On7GsgUAl5I",
+  "YpYOZTtP4BY",
+  "Ou13eVEQ4xs"
+ ],
+ "id": "ao-spooky-stair-race",
+ "title": "Haunted Steps",
+ "format": "stair race where last place sets the scares",
+ "tags": [
+  "Race",
+  "4 to 10 players"
+ ],
+ "topic": {
+  "name": "Climb Scary Stairs (the Roblox scary-stairs games)",
+  "kind": "game-trend",
+  "source": "roblox",
+  "owned_by": "several Roblox developers (climbing stairs with a scare is nobody's)",
+  "alternatives": [
+   "A race up one tall staircase where the players at the back get to spring mild scares on the leaders"
+  ],
+  "match": "(scary|scariest|terrifying|terror) stairs",
+  "search": [
+   "roblox scary stairs"
+  ]
+ },
+ "pitch": "A race up one very tall staircase. Every so often the steps play a trick: they flatten into a slide, a ghost hand grabs, the lights go out. The player in last place chooses which trick and who it hits.",
+ "video_title": "First To The Top Of The SCARY Stairs Wins",
+ "alt_titles": [
+  "Last Place Controls The Scares",
+  "We Raced Up The Haunted Stairs"
+ ],
+ "contest": "Everyone races up the same staircase: the first to the top wins, and whoever is in last place gets to throw the scares at the leaders.",
+ "why_now": "The lead is OmarG's climb on one of the Roblox scary-stairs games, {v:0xEVDbmQt0s}, and kid channels keep posting them: {v:On7GsgUAl5I}; {v:YpYOZTtP4BY}. Much of that comes from those channels' own viewers and from games already on Roblox, so neither carries to ours. What carries is a climb with a mild scare on the next step. The scare games are walks; ours turns the climb into a race and hands the scares to the players behind.",
+ "beats": [
+  "Everyone starts at the bottom of one tall staircase in a creaky old tower.",
+  "Run and jump up. Every flight has one trick waiting: a step that drops, stairs that turn into a slide, a ghost hand on your ankle.",
+  "Every twenty seconds the player in last place picks a trick from three and picks who it hits.",
+  "Halfway up the lights go out and only the steps right around each player glow.",
+  "The first to ring the bell at the top wins. Best of three towers."
+ ],
+ "thumbnail": "His avatar mid-jump near the top of a spiral staircase, the steps behind him flattening into a slide, three friends tumbling down it past a ghostly hand.",
+ "lead": "0xEVDbmQt0s",
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 10
+ },
+ "trend_match": "(scary|scariest|terrifying|terror) stairs",
+ "trend_label": "Scary stairs videos",
+ "trend_topic": "(scary|scariest|terrifying|terror) stairs",
+ "search": [
+  "roblox scary stairs"
+ ],
+ "own": {
+  "label": "Scary stairs videos",
+  "match": "(scary|scariest|terrifying|terror) stairs"
+ },
+ "hooks": [
+  {
+   "label": "First to the top",
+   "match": "first to (the )?(top|finish|end)"
+  },
+  {
+   "label": "Scary titles",
+   "match": "scary|scariest|terrifying|haunted"
+  }
+ ],
+ "case": "Races already draw plays on All Out ({ao:6b131eedbcf7a47c8742ddff}), and so do games sold on a scare ({ao:6b02c3d6b85ea97fdadfa2ea}). This puts the two together, with the scares in players' hands instead of a script.",
+ "on_all_out": "A race is busy there ({ao:6b131eedbcf7a47c8742ddff}), a scary game is busy too ({ao:6b02c3d6b85ea97fdadfa2ea}), and the climbing games found by name are small ({ao:6acc57a773afe96a9ce26d64}). Nothing found by name is a stair race with scares. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "6b131eedbcf7a47c8742ddff",
+   "why": "A race between players"
+  },
+  {
+   "id": "6b02c3d6b85ea97fdadfa2ea",
+   "why": "A game sold on a scare"
+  },
+  {
+   "id": "6acc57a773afe96a9ce26d64",
+   "why": "Climb and jump upward"
+  }
+ ],
+ "holds": "The player in last place always has something to do, so a bad start is still fun, and leads change often. Tricks are small scripts, so a new one each week is cheap, and a new tower is a reason to come back.",
+ "risk": "Scares lose their bite once players know them, so the race has to be fun with the scares known. The videos on the source games are smaller than the other trends this week, so the topic's pull is the weakest of the four.",
+ "too_close": "Stay clear of any one scary-stairs game's name, monsters and tower look. Keep the scares mild and silly (no gore), and keep anomaly-spotting out of it: spot-the-difference games are already on All Out several times.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "Kid channels climb these games every week: {v:0xEVDbmQt0s}; {v:On7GsgUAl5I}; {v:YpYOZTtP4BY}."
+  },
+  {
+   "label": "Against",
+   "text": "No single game holds the trend, and none of the scary-stairs games showed on Roblox's trending list on 13 December: [Trendoday, 13 Dec](https://trendoday.com/roblox/trending/2026/12/13)."
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One tall staircase, a handful of tricks the steps can play, and a picker for the player in last place. Each trick is small, and the tower can be built from repeated flights."
+ },
+ "loop": {
+  "do": "Sprint and jump up the steps, dodge the trick on each flight, and fire a scare at the leader when you are last.",
+  "get": "A friend sliding past you back down the stairs, or a scare you sent hitting the leader.",
+  "again": "A tower takes a few minutes, leads change on every flight, and a new trick each week."
+ },
+ "detail": [
+  "A first session starts at the bottom of the tower with everyone sprinting at once, and the first flight teaches the game: one step drops away and half the group tumbles back. Inside a minute a new player has also been last, picked a trick from three and sent it at the leader.",
+  "The middle of a race is the lights going out halfway up, when only the steps near each player glow. Leads change on nearly every flight, because the leader is always the one being targeted, so nobody is ever safely ahead.",
+  "A race ends at the bell on the top floor. Best of three towers takes about ten minutes, and the player who was last most often usually wants another go."
+ ],
+ "options": [
+  {
+   "name": "Twenty flights first",
+   "text": "A short tower with five tricks and no lights-out. First to the top still wins. Enough to see whether last place setting the scares is fun."
+  },
+  {
+   "name": "Pairs on one rope",
+   "text": "Players are tied in pairs, so one slip drags both down a flight. The first pair to ring the bell wins."
+  },
+  {
+   "name": "Down is faster",
+   "text": "The race runs both ways: up to grab a bell, then back down the slide stairs. The first back at the bottom with the bell wins."
+  },
+  {
+   "name": "A snowy tower",
+   "text": "A winter coat with icy steps and snowballs from the windows. Won the same way, first to the top."
+  },
+  {
+   "name": "Tower of the week",
+   "text": "One featured tower each week with a board for the fastest climb, so players have a day to come back on."
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+[
+ {
+  "id": "gmod-prop-hunt-last-found",
+  "title": "Last One FOUND Wins: Garry's Mod Prop Hunt",
+  "alt_titles": [
+   "Hide And Seek But We're FURNITURE (Gmod)",
+   "My Friends Couldn't Find Me As a Prop"
+  ],
+  "game": "Garry's Mod (Prop Hunt)",
+  "priority": "more",
+  "format": "prop hide-and-seek",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Hide and seek among friends is running above normal in more than one game in the ViewStats sweeps. Gentoi's Garry's Mod hide and seek has {v:sDI1jDeg-jI}, {m:sDI1jDeg-jI} his channel's normal on ViewStats; slat's Gilla hide and seek, played as every monster, has {v:nTS42QbO3qk}, {m:nTS42QbO3qk} his channel's normal on ViewStats; and in the 2 Dec sweep cheappickle's Minecraft hide and seek mode has {v:raNJG3I-6xo}, {m:raNJG3I-6xo} its channel's normal on ViewStats. That is three channels and three games with one format, and none of the three is a guide or news. Only the first is Garry's Mod, so the game itself rests on one video and the format on all three. Prop Hunt is the Garry's Mod way to play it: [hiders turn into props found around the map, and a hunter who shoots a real prop hurts himself](https://wiki.facepunch.com/gmod/gamemodes/PropHunt), so every wrong guess costs the seeker, which is the joke and the tension in one rule.",
+  "beats": [
+   "One hunter, everyone else a prop. The hunter waits while the props pick their disguise.",
+   "Shooting a real prop costs the hunter health, so guesses have to be careful.",
+   "The last prop found wins the round and is the next hunter.",
+   "A point for each round won; after the last map, the most points wins.",
+   "The player with the fewest points hunts alone on a final, bigger map for the forfeit."
+  ],
+  "detail": [
+   "The opening rounds are on a small map so everyone learns the trick: a mug on a desk is fine, a mug on the ceiling is not. The laughs come early from bad disguises and from the hunter shooting a real filing cabinet and losing half his health.",
+   "It turns when the players start reading each other: the friend who always hides in the kitchen, the one who never moves. By the last map the hunter knows every habit and the props have to break them, and the final rounds are decided by who dares to hide somewhere silly in plain sight."
+  ],
+  "options": [
+   {
+    "name": "Two hunters",
+    "title": "2 Hunters vs 4 Props: Last One FOUND Wins",
+    "text": "Two hunters share the search and race each other for finds. The last prop found wins, and the hunter with more finds beats the other hunter."
+   },
+   {
+    "name": "Never move",
+    "title": "Prop Hunt But If You MOVE You're Out",
+    "text": "Once a prop is placed it may not move again for the round. The last prop found wins."
+   },
+   {
+    "name": "Pick for a rival",
+    "title": "We Picked Each Other's DISGUISES in Prop Hunt",
+    "text": "Each player chooses the prop the player on his left must be. The last prop found wins the round."
+   },
+   {
+    "name": "Taunt timer",
+    "title": "Prop Hunt But We Have To TAUNT Every Minute",
+    "text": "Every prop must play a taunt sound once a minute. The last prop found wins the round."
+   }
+  ],
+  "thumbnail": "An office full of chairs and mugs, one mug with eyes, and his character aiming at the wrong chair. Text: FIND ME.",
+  "caution": "Prop Hunt is a Workshop add-on and not part of Garry's Mod itself: put the same version on every machine and play one round on a private server before recording. Read Gentoi's video for how the mode he used is set up, since it is the only Garry's Mod video behind this idea.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "sDI1jDeg-jI",
+  "proof": [
+   "nTS42QbO3qk",
+   "raNJG3I-6xo"
+  ],
+  "trend_match": "prop ?hunt|hide (and|&|n) seek",
+  "trend_label": "Hide and seek videos",
+  "ready_to_play": true,
+  "search": [
+   "gmod prop hunt",
+   "gmod hide and seek"
+  ],
+  "own": {
+   "label": "His Prop Hunt videos",
+   "match": "prop ?hunt"
+  },
+  "hooks": [
+   {
+    "label": "Last-one titles",
+    "match": "\\blast (one|to)\\b"
+   }
+  ],
+  "players": {
+   "steam": 4000
+  },
+  "contest": "One hunter against everyone hidden as props: the last prop found wins each round, and the most rounds won takes the video."
+ },
+ {
+  "id": "rust-raid-race",
+  "title": "2 Bases, 1 Rust Server: First To RAID The Other Wins",
+  "alt_titles": [
+   "We Built Bases And RAIDED Each Other in Rust",
+   "Duo vs Duo: Who Raids FIRST in Rust?"
+  ],
+  "game": "Rust",
+  "priority": "more",
+  "format": "base against base raid race",
+  "tags": [
+   "Survival",
+   "Steam"
+  ],
+  "when": "Play today: on sale until 17 Dec",
+  "why_now": "Base fights and raids are what is running in the ViewStats sweeps' survival group. Et8ne's Rust video about making a clan quit has {v:FKrqpBeTdlo}, {m:FKrqpBeTdlo} his channel's normal on ViewStats; in the 2 Dec sweep enardo's door camp with the new nailguns has {v:_5dE5CWtmwg}, {m:_5dE5CWtmwg} his channel's normal on ViewStats, and panduhrust's quad raiding a whole server has {v:micaZsHC9MQ}, {m:micaZsHC9MQ} his channel's normal on ViewStats. All three are Rust server fights by players, and none is a guide or news. They are one player or one clan against strangers; a race between two halves of one friend group, on a server they share, is the part nobody in the sweep has made. Rust was [half price on Steam until 17 Dec, read on 14 Dec](https://store.steampowered.com/app/252490/Rust/), so the whole group can get it this week.",
+  "beats": [
+   "Two duos spawn on the same freshly wiped server, at opposite ends of the map.",
+   "Build, gather and craft: each duo has to protect its own loot box.",
+   "Raiding opens after the first hour; before that, no attacking the other base.",
+   "The first duo to break into the other's base and take the box wins.",
+   "If nobody is in when time runs out, the duo with more loot in its own box wins."
+  ],
+  "detail": [
+   "The first hour is a building race shown side by side: one duo makes a tiny stone box and hides it, the other builds big and proud. Each half knows the other will be coming, so every choice of door and wall is made with the raid in mind, and the cuts between the two make the plan on each side funny before it is tested.",
+   "It turns when raiding opens. Both duos have to choose between attacking and staying home, and a duo that leaves to raid leaves its own base empty. The last stretch is the two raids happening at once, and the winner is decided by minutes."
+  ],
+  "options": [
+   {
+    "name": "Solos",
+    "title": "4 Bases, 4 Friends: Last Base Standing in Rust",
+    "text": "Everyone builds alone. A base that is broken into is out; the last base standing wins."
+   },
+   {
+    "name": "Hide the box",
+    "title": "We Hid Our Loot Somewhere in Rust: First To FIND It Wins",
+    "text": "No big bases: each duo hides one small box anywhere on the map. The first duo to find and empty the other's box wins."
+   },
+   {
+    "name": "Swap halfway",
+    "title": "We SWAPPED Bases Halfway Through Rust",
+    "text": "After the first hour the duos trade bases and must raid the base they built. The first to get in wins."
+   },
+   {
+    "name": "Stone only",
+    "title": "Rust Raid Race But We Can Only Use STONE Tools",
+    "text": "No guns and no explosives on either side. The first duo to break into the other's base wins."
+   }
+  ],
+  "thumbnail": "Two stone bases facing each other across a field, his duo blowing a door on one while the other duo climbs the back wall of his. Text: WHO GETS IN FIRST?",
+  "caution": "Rust's store page says [blood and nudity can be turned off in the options](https://store.steampowered.com/app/252490/Rust/): turn both off on every machine before recording. Play on a rented or private server with a fresh wipe, so strangers do not decide the result. Rust is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "FKrqpBeTdlo",
+  "proof": [
+   "_5dE5CWtmwg",
+   "micaZsHC9MQ"
+  ],
+  "trend_match": "\\brust\\b",
+  "trend_label": "Rust videos",
+  "ready_to_play": true,
+  "search": [
+   "rust gameplay",
+   "rust raid"
+  ],
+  "own": {
+   "label": "His Rust videos",
+   "match": "\\brust\\b"
+  },
+  "hooks": [
+   {
+    "label": "Raid titles",
+    "match": "\\braid(s|ed|ing)?\\b"
+   }
+  ],
+  "players": {
+   "steam": 252490
+  },
+  "contest": "Duo against duo on one server: the first duo to break into the other's base and take its loot wins."
+ },
+ {
+  "id": "gta6-undetected-race",
+  "title": "Who Can Breach The PRISON Undetected? (GTA 6)",
+  "alt_titles": [
+   "One Wanted Star And You're OUT: GTA 6 Prison Race",
+   "We Raced To Breach GTA 6's Prison Without Getting Caught"
+  ],
+  "game": "GTA 6",
+  "priority": "more",
+  "format": "undetected break-in race",
+  "tags": [
+   "GTA 6",
+   "Race"
+  ],
+  "when": "Play today",
+  "why_now": "The biggest GTA 6 concept in the ViewStats sweep of 14 Dec is one rule on one target. Hjdoogan's prison breached undetected has {v:ENVC5G6A4mY}, {m:ENVC5G6A4mY} his channel's normal on ViewStats, and his nuclear plant follow-up has {v:WXo35q3HAPw}, {m:WXo35q3HAPw} his channel's normal on ViewStats. The rule is not his alone: in the 2 Dec sweep legends6k's every gang robbed undetected has {v:78KEbemEHE0}, {m:78KEbemEHE0} his channel's normal on ViewStats, and hjdoogan's military base done the same way has {v:62wkPJ0t-UI}, {m:62wkPJ0t-UI} his channel's normal on ViewStats. All four are players doing the run, not guides. All are solo runs; the same target raced by a group, with a wanted star as the way out, is what is new.",
+  "beats": [
+   "GTA 6 has no multiplayer, so each friend plays on their own save while on a call.",
+   "Same target for everyone: get into the prison yard and back out.",
+   "One wanted star and that run is over.",
+   "The fastest clean run wins; everyone gets three tries.",
+   "If nobody gets a clean run, the one who got furthest wins."
+  ],
+  "detail": [
+   "It opens with everyone describing a plan out loud, then all of them start at once. The first tries go wrong fast and loudly, and the call becomes a running commentary of who just got spotted and how.",
+   "It turns when one friend finds a way in that works and the others have to decide whether to copy it or find their own. The last tries are tense: one clean run on the board and everyone else chasing its time, each one star away from losing."
+  ],
+  "options": [
+   {
+    "name": "Different targets",
+    "title": "We Each Breached A DIFFERENT Place in GTA 6",
+    "text": "Each player draws a target from a hat: prison, power plant, military base. A clean run scores; the fastest clean run wins."
+   },
+   {
+    "name": "Rob it too",
+    "title": "Breach It AND Rob It: GTA 6 Race",
+    "text": "Get in, take something from inside, get out with no star. The most money out with a clean run wins."
+   },
+   {
+    "name": "No weapons",
+    "title": "Breach GTA 6's Prison With NO Weapons",
+    "text": "Every player starts the run unarmed. The fastest clean run wins."
+   },
+   {
+    "name": "Back seat",
+    "title": "My Friends Tell Me Where To Go in GTA 6's Prison",
+    "text": "One player runs it while the others call the route by turns. The friend whose call keeps the run cleanest for longest wins."
+   }
+  ],
+  "thumbnail": "Him on the prison wall at night under a searchlight, three friends' faces in boxes above, one with a red wanted star. Text: DON'T GET CAUGHT.",
+  "caution": "His GTA 6 videos on this channel have run well below its normal (see the number), and GTA 6 videos on other channels run below theirs as well, so this is the one GTA 6 idea in the batch and should be made only if the team wants a GTA 6 video this week. Check the prison can be reached in free roam on every save before recording.",
+  "history": {
+   "kind": "plus",
+   "key": "GTA 6"
+  },
+  "lead": "ENVC5G6A4mY",
+  "proof": [
+   "WXo35q3HAPw",
+   "78KEbemEHE0",
+   "62wkPJ0t-UI"
+  ],
+  "trend_match": "gta ?(6|vi)\\b",
+  "trend_label": "GTA 6 videos",
+  "ready_to_play": true,
+  "search": [
+   "gta 6 gameplay",
+   "gta 6 undetected"
+  ],
+  "own": {
+   "label": "His GTA 6 videos",
+   "match": "gta ?(6|vi)\\b"
+  },
+  "hooks": [
+   {
+    "label": "Undetected titles",
+    "match": "undetected|without getting caught|nobody noticed"
+   }
+  ],
+  "contest": "Each friend breaches the same prison on their own save: a wanted star ends a run, and the fastest clean run wins."
+ }
+]

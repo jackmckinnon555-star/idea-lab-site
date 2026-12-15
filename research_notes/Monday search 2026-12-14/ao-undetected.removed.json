@@ -1,0 +1,146 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-undetected",
+ "title": "Undetected",
+ "format": "sneak in past player guards",
+ "tags": [
+  "Sneak",
+  "1 guard to 3 sneakers"
+ ],
+ "topic": {
+  "name": "Breaking in undetected (the GTA 6 breach and robbery videos)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": "Rockstar Games (GTA 6); sneaking past guards is nobody's",
+  "alternatives": [
+   "A museum after closing where some players guard and the rest sneak in for the prize without being seen"
+  ],
+  "match": "undetected",
+  "search": [
+   "gta 6 undetected",
+   "breached undetected"
+  ]
+ },
+ "pitch": "Some players are guards with torches. Everyone else sneaks into a museum after closing, grabs the prize and gets out. Step into a torch beam and you are caught.",
+ "video_title": "Steal The Diamond Without Being Seen",
+ "alt_titles": [
+  "If The Guards See You, You Lose",
+  "We Broke In UNDETECTED"
+ ],
+ "contest": "Guards against sneakers: sneakers win if one of them carries the prize out, and the guards win if they catch every sneaker first.",
+ "why_now": "The lead is hjdoogan's I Breached The Prison UNDETECTED in GTA 6, {v:ENVC5G6A4mY} at {m:ENVC5G6A4mY} its channel's normal on ViewStats. The same rule carries other GTA 6 videos this week: typicalgamer's Robbing TRILLIONAIRE Mansions has {v:AAbVu3r0mAI} at {m:AAbVu3r0mAI} its channel's normal. Why they did well: GTA 6 is new, and the one rule (get in without being seen) turns free roam into a contest. Strike what will not carry: GTA 6's own launch and its older audience, and its guns and police. What is left is the rule, which works with torches, a museum and friends as the guards.",
+ "beats": [
+  "Teams of guards and sneakers. Guards carry torches whose beams show on the floor.",
+  "Sneakers start outside and pick a way in: a window, a vent, the roof.",
+  "Inside, the prize sits in the middle room behind lasers that switch off for a few seconds at a time.",
+  "A caught sneaker goes to a cell, and a free sneaker can open it.",
+  "If one sneaker carries the prize out, the sneakers win. If every sneaker is caught, the guards win. Sides swap each round."
+ ],
+ "thumbnail": "His avatar in black hanging from a rope over a glowing diamond, a guard's torch beam passing a hand's width below his feet.",
+ "lead": "ENVC5G6A4mY",
+ "proof": [
+  "AAbVu3r0mAI",
+  "WXo35q3HAPw"
+ ],
+ "attrs": {
+  "platform": "All Out",
+  "format": "hide-and-seek",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 8
+ },
+ "trend_match": "undetected",
+ "trend_label": "Undetected videos",
+ "trend_topic": "undetected",
+ "search": [
+  "gta 6 undetected",
+  "breached undetected"
+ ],
+ "own": {
+  "label": "Undetected break-in videos",
+  "match": "undetected"
+ },
+ "hooks": [
+  {
+   "label": "Without being seen",
+   "match": "undetected|without being (seen|caught)|\\bunseen\\b"
+  },
+  {
+   "label": "Steal or rob titles",
+   "match": "\\b(steal|stole|rob|robbing|robbed)\\b"
+  }
+ ],
+ "case": "Cops-and-robbers games are on All Out but small ({ao:6aac6db0c28cd2a40819faf6}, {ao:69fe17f5c7d3f2ab7f86587e}), and a one-hunter game is busy ({ao:6b02c3d6b85ea97fdadfa2ea}). Ours puts the sneaking first: guards who can only see what their torch lights, and one prize.",
+ "on_all_out": "Cops and robbers is there twice, with few players ({ao:6aac6db0c28cd2a40819faf6}, {ao:69fe17f5c7d3f2ab7f86587e}), and a one-monster hunt is busy ({ao:6b02c3d6b85ea97fdadfa2ea}). Nothing found by name is a sneak-in heist. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "6aac6db0c28cd2a40819faf6",
+   "why": "Robbers and police, by its name",
+   "differs": "Its name points to a chase across a city. Ours is one building, guards who see only by torchlight, and one prize to carry out."
+  },
+  {
+   "id": "69fe17f5c7d3f2ab7f86587e",
+   "why": "Cops against robbers",
+   "differs": "Ours has no chase on foot: being seen is being caught."
+  },
+  {
+   "id": "6b02c3d6b85ea97fdadfa2ea",
+   "why": "A hunter against a group",
+   "differs": "There, one player hunts as a monster. Ours has several guards, no scare, and the sneakers win by escaping with the prize."
+  }
+ ],
+ "holds": "Sides swap every round, so everyone gets to guard and to sneak. Each way in plays differently, and a new building is a cheap monthly update.",
+ "risk": "The wave rides GTA 6's launch, and that game's audience is older than his. Only one of the breach videos ran far above normal: hjdoogan's next one, the power plant, ran at {m:WXo35q3HAPw}. A sneak game needs guards who are fun to play, or nobody wants that side.",
+ "too_close": "Nothing from GTA 6: no city, cars, guns, police or its characters. Ours is a museum with torches. Stay clear of Hush Hall's hunter-by-noise rule: here guards see, and noise does nothing.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "The undetected rule did best of all the GTA 6 play videos in the sweep: {m:ENVC5G6A4mY} for the prison, and {m:AAbVu3r0mAI} for robbing mansions."
+  },
+  {
+   "label": "Against",
+   "text": "It is one creator's series, and the follow-up fell back to about his normal: {m:WXo35q3HAPw}."
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "One museum with three ways in, torch beams that show on the floor, lasers on a timer, a cell and a prize. The beams have to be easy to read on a phone."
+ },
+ "loop": {
+  "do": "Creep past torch beams, time the lasers, and grab the prize.",
+  "get": "A near miss every few seconds, and a catch or an escape inside a few minutes.",
+  "again": "Sides swap every round, so the guard who caught you is the one you sneak past next."
+ },
+ "detail": [
+  "A first round starts outside the museum. A new sneaker learns in a minute that the torch beam on the floor is the danger, and a new guard learns that standing still in a doorway catches more than running about.",
+  "The middle of a round is the prize room. Lasers switch off for a few seconds at a time, so sneakers bunch up waiting, and that is when a guard walks in. A caught sneaker sits in a cell until a friend opens it.",
+  "A round ends with the prize out of the door or the last sneaker caught. Sides swap, the building gets a new way in, and the group goes again."
+ ],
+ "options": [
+  {
+   "name": "One guard",
+   "text": "The first version: one guard, three sneakers, one floor. It tests whether the beams are fair before anything else is built. The sneakers win by getting the prize out."
+  },
+  {
+   "name": "Lights out",
+   "text": "Every minute the power cuts for five seconds and the torches are all the light there is. Same win."
+  },
+  {
+   "name": "Two prizes",
+   "text": "Two prizes in two rooms, and the sneakers have to get both out. The guards win by stopping either."
+  },
+  {
+   "name": "Snowed-in lodge",
+   "text": "A winter coat: a lodge in the snow where footprints show for a few seconds. Won the same way."
+  },
+  {
+   "name": "A new building each month",
+   "text": "A bank, a castle, a toy shop: one new building a month with its own ways in. A board counts the most prizes carried out."
+  }
+ ]
+}

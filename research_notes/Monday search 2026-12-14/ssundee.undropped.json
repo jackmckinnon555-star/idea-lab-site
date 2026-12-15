@@ -1,0 +1,47 @@
+[
+ {
+  "id": "among-us-ghost-clue",
+  "trend": "Among Us",
+  "game": "Among Us",
+  "own": {
+   "label": "His Among Us videos",
+   "match": "among us"
+  },
+  "search": [
+   "among us but",
+   "among us with friends"
+  ],
+  "why": "It stayed in on Wednesday 2 Dec as a game that had lost about half. Read again on Friday 4 Dec, the views on new Among Us house-rule videos had fallen further and its players on Steam were well under their best month this year, so it came out. Read again on Monday 7 Dec it is still under the line. His own Among Us record is not what changed.",
+  "players": {
+   "steam": 945360,
+   "note": "Steam only. Most Among Us players are on phones and consoles, which Steam does not count, so read this as the direction, not the size."
+  }
+ },
+ {
+  "id": "lucky-block-switch",
+  "trend": "Minecraft lucky blocks",
+  "game": "Minecraft lucky blocks",
+  "own": {
+   "label": "His Minecraft lucky block videos",
+   "match": "^(?!.*roblox).*lucky ?block"
+  },
+  "search": [
+   "minecraft lucky blocks",
+   "minecraft mods from our childhood"
+  ],
+  "why": "The switched-loot idea was here on his own long record with lucky blocks, and that record has not changed. What changed is the audience: this week's search found very few new lucky block videos, and what they drew is under the line against the best months of the year. It can come back if new ones start landing."
+ },
+ {
+  "id": "mc-dino-battle",
+  "trend": "Minecraft dinosaur mods",
+  "game": "Minecraft (BehindFossils mod)",
+  "own": {
+   "label": "His dinosaur videos",
+   "match": "dinosaurs?|\\bdinos?\\b|\\brex\\b"
+  },
+  "search": [
+   "minecraft dinosaur mod"
+  ],
+  "why": "Screened on Monday evening on his own dinosaur video, which reads well, and a public mod would carry it. But new Minecraft dinosaur-mod videos now get a small part of what they did at their best, so the audience is not there to bring it in."
+ }
+]

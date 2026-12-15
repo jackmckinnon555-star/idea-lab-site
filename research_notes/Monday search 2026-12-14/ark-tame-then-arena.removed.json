@@ -1,0 +1,82 @@
+{
+ "id": "ark-tame-then-arena",
+ "title": "1 Hour To Tame An Army, Then We FIGHT (ARK)",
+ "alt_titles": [
+  "Whoever Tames The Strongest Dino Wins",
+  "ARK But We Only Have 1 Hour, Then It's War"
+ ],
+ "game": "ARK: Survival Ascended",
+ "priority": "more",
+ "format": "timed tame-up, then arena battle",
+ "tags": [
+  "Survival",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "ARK has a new expansion this week: {f:w14-r4pd-ark-skyworld}. The videos on it are above normal and recent. syntac's Every New Creature in the ARK: Dragontopia DLC has {v:DdFVe2o0quk}, {m:DdFVe2o0quk} its channel's normal on ViewStats, three days old; Vitality's Surviving SOLO In My Secret Underwater Base a Day 1 ARK Movie! has {v:s5GRDMAs1EI}, {m:s5GRDMAs1EI} its channel's normal, a week old; and juztify's Kaiju Ark, But it's 1000x Rates has {v:nyOzKj4SRyw}, {m:nyOzKj4SRyw} its channel's normal, about two and a half weeks old. The last is the format: a sped-up server where taming takes minutes, so one session can hold a whole build-up and a fight. [About 30,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2399830), one read only, so the direction on Steam is not known; the expansion's date and the three-day-old video say it is rising this week.",
+ "beats": [
+  "Four friends on a private server with taming and gathering turned way up.",
+  "One hour to tame and level whatever creatures each can.",
+  "Everyone brings their best three to a walled arena.",
+  "Free-for-all, one creature each at a time, until three of the four are out.",
+  "The last player with a creature standing wins."
+ ],
+ "detail": [
+  "It opens in a rush, everyone sprinting for the biggest thing they can see and getting eaten by it. The middle is the trading of tips nobody should trust and someone taming a flyer while the others are on the ground.",
+  "It turns at the reveal, when the four armies line up in the arena for the first time. The last ten minutes are the fights, small creatures beating big ones and the friend who tamed only one huge animal hoping it is enough."
+ ],
+ "options": [
+  {
+   "name": "Dragons only",
+   "title": "We Each Got A DRAGON, Then We Fought (ARK Dragontopia)",
+   "text": "On the new expansion: one hour to bond with a dragon and level it, then dragon against dragon. The last dragon in the air wins."
+  },
+  {
+   "name": "Random tames",
+   "title": "ARK But We Must Tame The First Thing We See",
+   "text": "Each player must tame the first creature he finds, then the next, until the hour ends. The last creature standing in the arena wins."
+  },
+  {
+   "name": "Smallest army",
+   "title": "Smallest Dinos Only: ARK Arena Battle",
+   "text": "Only creatures smaller than a person may be tamed. The last player with one standing wins."
+  },
+  {
+   "name": "Base raid",
+   "title": "1 Hour To Build, Then We RAID Each Other (ARK)",
+   "text": "An hour to build a base and tame defenders, then everyone raids. The last base with its core standing wins."
+  }
+ ],
+ "thumbnail": "Four tamed creatures facing each other in a stone arena, a small raptor at the front staring up at a giant one, him riding the smallest. Text: 1 HOUR ARMY.",
+ "caution": "Set the server's rates before recording and test that taming really takes minutes, or the hour is spent watching a bar fill. The dragon option needs the paid expansion on every account. ARK fights can show blood: turn it down where the settings allow and keep the thumbnail on the creatures, not the fight.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "DdFVe2o0quk",
+ "proof": [
+  "s5GRDMAs1EI",
+  "nyOzKj4SRyw"
+ ],
+ "trend_match": "\\bark\\b.*(survival|ascended|dragontopia|rates|tame|dino)|(survival|ascended|dragontopia).*\\bark\\b",
+ "trend_label": "ARK videos",
+ "ready_to_play": true,
+ "search": [
+  "ark dragontopia",
+  "ark survival ascended with friends"
+ ],
+ "own": {
+  "label": "His ARK videos",
+  "match": "\\bark\\b"
+ },
+ "hooks": [
+  {
+   "label": "One hour titles",
+   "match": "\\b(1|one) hour\\b"
+  }
+ ],
+ "players": {
+  "steam": 2399830
+ },
+ "contest": "Four friends get one hour on a fast ARK server to tame an army, then fight in an arena: the last player with a creature standing wins."
+}

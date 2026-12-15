@@ -1,0 +1,80 @@
+{
+ "id": "gta6-undetected-race",
+ "title": "Who Can Breach The PRISON Undetected? (GTA 6)",
+ "alt_titles": [
+  "One Wanted Star And You're OUT: GTA 6 Prison Race",
+  "We Raced To Breach GTA 6's Prison Without Getting Caught"
+ ],
+ "game": "GTA 6",
+ "priority": "more",
+ "format": "undetected break-in race",
+ "tags": [
+  "GTA 6",
+  "Race"
+ ],
+ "when": "Play today",
+ "why_now": "The biggest GTA 6 concept in the ViewStats sweep of 14 Dec is one rule on one target. Hjdoogan's prison breached undetected has {v:ENVC5G6A4mY}, {m:ENVC5G6A4mY} his channel's normal on ViewStats, and his nuclear plant follow-up has {v:WXo35q3HAPw}, {m:WXo35q3HAPw} his channel's normal on ViewStats. The rule is not his alone: in the 2 Dec sweep legends6k's every gang robbed undetected has {v:78KEbemEHE0}, {m:78KEbemEHE0} his channel's normal on ViewStats, and hjdoogan's military base done the same way has {v:62wkPJ0t-UI}, {m:62wkPJ0t-UI} his channel's normal on ViewStats. All four are players doing the run, not guides. All are solo runs; the same target raced by a group, with a wanted star as the way out, is what is new.",
+ "beats": [
+  "GTA 6 has no multiplayer, so each friend plays on their own save while on a call.",
+  "Same target for everyone: get into the prison yard and back out.",
+  "One wanted star and that run is over.",
+  "The fastest clean run wins; everyone gets three tries.",
+  "If nobody gets a clean run, the one who got furthest wins."
+ ],
+ "detail": [
+  "It opens with everyone describing a plan out loud, then all of them start at once. The first tries go wrong fast and loudly, and the call becomes a running commentary of who just got spotted and how.",
+  "It turns when one friend finds a way in that works and the others have to decide whether to copy it or find their own. The last tries are tense: one clean run on the board and everyone else chasing its time, each one star away from losing."
+ ],
+ "options": [
+  {
+   "name": "Different targets",
+   "title": "We Each Breached A DIFFERENT Place in GTA 6",
+   "text": "Each player draws a target from a hat: prison, power plant, military base. A clean run scores; the fastest clean run wins."
+  },
+  {
+   "name": "Rob it too",
+   "title": "Breach It AND Rob It: GTA 6 Race",
+   "text": "Get in, take something from inside, get out with no star. The most money out with a clean run wins."
+  },
+  {
+   "name": "No weapons",
+   "title": "Breach GTA 6's Prison With NO Weapons",
+   "text": "Every player starts the run unarmed. The fastest clean run wins."
+  },
+  {
+   "name": "Back seat",
+   "title": "My Friends Tell Me Where To Go in GTA 6's Prison",
+   "text": "One player runs it while the others call the route by turns. The friend whose call keeps the run cleanest for longest wins."
+  }
+ ],
+ "thumbnail": "Him on the prison wall at night under a searchlight, three friends' faces in boxes above, one with a red wanted star. Text: DON'T GET CAUGHT.",
+ "caution": "His GTA 6 videos on this channel have run well below its normal (see the number), and GTA 6 videos on other channels run below theirs as well, so this is the one GTA 6 idea in the batch and should be made only if the team wants a GTA 6 video this week. Check the prison can be reached in free roam on every save before recording.",
+ "history": {
+  "kind": "plus",
+  "key": "GTA 6"
+ },
+ "lead": "ENVC5G6A4mY",
+ "proof": [
+  "WXo35q3HAPw",
+  "78KEbemEHE0",
+  "62wkPJ0t-UI"
+ ],
+ "trend_match": "gta ?(6|vi)\\b",
+ "trend_label": "GTA 6 videos",
+ "ready_to_play": true,
+ "search": [
+  "gta 6 gameplay",
+  "gta 6 undetected"
+ ],
+ "own": {
+  "label": "His GTA 6 videos",
+  "match": "gta ?(6|vi)\\b"
+ },
+ "hooks": [
+  {
+   "label": "Undetected titles",
+   "match": "undetected|without getting caught|nobody noticed"
+  }
+ ],
+ "contest": "Each friend breaches the same prison on their own save: a wanted star ends a run, and the fastest clean run wins."
+}

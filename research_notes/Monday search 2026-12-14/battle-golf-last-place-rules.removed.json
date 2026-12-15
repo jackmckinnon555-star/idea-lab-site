@@ -1,0 +1,82 @@
+{
+ "id": "battle-golf-last-place-rules",
+ "title": "Last Place Picks The Rules In Super Battle Golf",
+ "alt_titles": [
+  "Losing Lets You Change The Game",
+  "Every Hole Gets WORSE For The Leader"
+ ],
+ "game": "Super Battle Golf",
+ "priority": "more",
+ "format": "loser picks the rule",
+ "tags": [
+  "Party",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "Super Battle Golf is having a second run nearly a year after launch: [its Steam page shows 1,289 reviews in the last 30 days, 97% positive, for 1 to 8 players online](https://store.steampowered.com/app/4069520/). Today's screen found three channels past its line this month: Hello Datto!'s video comparing a collapse in the game to a famous basketball collapse ({v:qnXosticxNU}), the J Team party-games video ({v:qN0YO0b4MHI}) and CyYuVtuber's ({v:oCE2248o0OQ}). Newer titles, such as Chris Melberger's Pushing Friends into Lava During Golf ({v:rW4jKOdrtNQ}), are about a new volcano course. The groups playing it now lean older (Northernlion's friends, the Gassy Mexican crew), which is the Plus audience. This is a thin read, and it takes the collapse in the lead video and makes it a rule: the leader is handed a worse game every hole.",
+ "beats": [
+  "Eight players, nine holes, everyone golfing at once.",
+  "After each hole the player in last place picks one rule for the next hole.",
+  "Rules stack: a ban on carts, items only for the leader's rivals, putting with one hand on the keyboard.",
+  "A scoreboard between holes shows who set which rule and who it hurt.",
+  "Fewest strokes over the nine holes wins."
+ ],
+ "thumbnail": "Him on the green in first place with seven friends' golf carts bearing down on him, a mine at his feet. Text: LAST PLACE RULES.",
+ "caution": "He posted SUPER BATTLE GOLF is HILARIOUS on the main channel in February ({v:IzaMc_pK62A}, {m:IzaMc_pK62A} against his normal at the time), and it ran below his normal. That is why this is a Plus idea with a scoring rule the first video did not have, and why it is not marked to do first. Agree the list of allowed rules before recording, so every rule is something the game already lets players do.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "qnXosticxNU",
+ "proof": [
+  "qN0YO0b4MHI",
+  "oCE2248o0OQ",
+  "rW4jKOdrtNQ"
+ ],
+ "trend_match": "super ?battle ?golf",
+ "trend_label": "Super Battle Golf videos",
+ "ready_to_play": true,
+ "search": [
+  "super battle golf"
+ ],
+ "own": {
+  "label": "His Super Battle Golf videos",
+  "match": "super ?battle ?golf"
+ },
+ "hooks": [
+  {
+   "label": "Last place and loser titles",
+   "match": "last place|\\blos(er|ing)\\b"
+  }
+ ],
+ "players": {
+  "steam": 4069520
+ },
+ "contest": "Eight friends over nine holes: last place sets a rule for the next hole each time, and the fewest strokes at the end wins.",
+ "detail": [
+  "The first hole is plain golf with mines and carts, so everyone learns the chaos. From the second hole the player in last place picks a rule, and the whole group starts aiming its rules at whoever is leading.",
+  "It turns around the middle, when the rules have stacked up and the leader is playing a much harder game than everyone else. The last ten minutes are the final holes with every rule in force, where a big lead can fall apart in two shots, and the scoreboard decides it."
+ ],
+ "options": [
+  {
+   "name": "Pairs",
+   "title": "2v2 Super Battle Golf: Worst Team Picks The Rules",
+   "text": "Teams of two add their strokes together, and the last-placed team picks the rule. The lowest team total wins."
+  },
+  {
+   "name": "Volcano nine",
+   "title": "Nine Holes On The VOLCANO: Fewest Strokes Wins",
+   "text": "The same rule game on the new volcano course, if the update has nine holes there. Fewest strokes wins."
+  },
+  {
+   "name": "Knockout",
+   "title": "Last To Sink Each Hole Is OUT",
+   "text": "No stroke count: the last player to sink each hole is out. The last golfer left wins."
+  },
+  {
+   "name": "Hole in one",
+   "title": "First HOLE IN ONE Wins Everything",
+   "text": "Play on until someone holes it in one shot. That player wins outright, however bad their score."
+  }
+ ]
+}

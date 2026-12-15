@@ -1,0 +1,95 @@
+{
+ "id": "fart-raft-race",
+ "title": "Raft Race But The Only Engine is FARTS (Fart Together)",
+ "alt_titles": [
+  "This Game is Powered ENTIRELY By Farts",
+  "2 Teams, 2 Rafts, Farts Only: Who Wins?"
+ ],
+ "game": "Fart Together",
+ "priority": "more",
+ "format": "team raft race, best of three courses",
+ "tags": [
+  "Party",
+  "Steam"
+ ],
+ "when": "Play today: it came out on Steam on 7 Dec",
+ "why_now": "Fart Together [came out on Steam on 7 Dec, at $4.24 when read on 10 Dec](https://store.steampowered.com/app/5117550/): friends steer one shared raft down an obstacle course on fart power, two to four to a raft, with a Team Race for rival rafts of up to sixteen players. Its demo has been played on a lot of small and mid-size channels already. Two of the bigger ones we hold are {v:gRBnWU4HD3Y} for TEAM MBG and {v:4XO6Ygg04PY} for MrJayPlays, and a Roblox version has {v:aoTnrk6GTxI} for Melon and Sunny Games. The ones we read are co-op: everyone on one raft, laughing at the steering. Team Race is the part they have not used, and it turns the same joke into a contest.",
+ "beats": [
+  "Two teams of three, one raft each, in Team Race.",
+  "Three courses. First raft across the line takes the course.",
+  "House rule: only one player on each raft may give orders, and it changes every course.",
+  "The losing team of each course gives up its best steerer to the other team for the next one.",
+  "Best of three. The losing team does the last course again with nobody allowed to speak."
+ ],
+ "detail": [
+  "It opens with a practice run that goes badly: nobody can steer, the raft spins, and the joke lands in the first minute. Then the teams are picked and the first course is raced properly.",
+  "It turns on the trade. The losing team hands over its best steerer, so the second course is closer than the first, and the one voice allowed to give orders on each raft is by then the least trusted player on it.",
+  "The third course decides it, and the losers run it once more in silence, which is the funniest two minutes of the video and the ending."
+ ],
+ "options": [
+  {
+   "name": "One raft, against the clock",
+   "title": "Which Crew Is FASTEST On a Fart Powered Raft?",
+   "text": "Everyone on one raft in Classic mode, in three line-ups. The line-up with the fastest time wins."
+  },
+  {
+   "name": "Captains pick",
+   "title": "Captains Pick Teams For a FART Powered Raft Race",
+   "text": "Two captains pick teams one player at a time before every course. The captain with more course wins takes it."
+  },
+  {
+   "name": "The saboteur",
+   "title": "One of Us Is SABOTAGING Our Fart Raft",
+   "text": "One player on each raft is secretly steering for the other team. The first raft across still wins, and a team that names its saboteur gets a head start on the next course."
+  },
+  {
+   "name": "The Roblox version",
+   "title": "Fart Powered Raft Race in ROBLOX",
+   "text": "The same race in the Roblox game of the same name, if the group would sooner stay on Roblox. The first raft across wins."
+  }
+ ],
+ "thumbnail": "Two cartoon rafts neck and neck in rapids, each crew leaning the wrong way, a green cloud behind both. Text: FARTS ONLY.",
+ "caution": "It is one joke for a whole video, so keep it to three courses. It is out and Steam showed a price on 10 Dec; the free demo is the fallback if you do not want to buy copies for everyone. Team Race is described on the store page and is not something we have seen played: if it is not in the release, race two rafts in two Classic lobbies against the clock. The biggest videos on it are not from large English group channels, so how it lands for his audience is untested. His own raft and boat race titles have run well under his normal (see the backing below), so it is the joke that has to carry the video, not the race.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "gRBnWU4HD3Y",
+ "proof": [
+  "4XO6Ygg04PY",
+  "aoTnrk6GTxI"
+ ],
+ "trend_match": "fart together",
+ "trend_label": "Fart Together videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "fart together game"
+ ],
+ "own": {
+  "label": "Fart Together videos",
+  "match": "fart together"
+ },
+ "hooks": [
+  {
+   "label": "Fart-joke titles",
+   "match": "\\bfarts?\\b|\\bfarting\\b"
+  },
+  {
+   "label": "Raft and boat race titles",
+   "match": "\\braft|boat race"
+  }
+ ],
+ "players": {
+  "steam": 5117550
+ },
+ "contest": "Raft against raft over three courses: the first raft across the line takes the course, and the best of three wins.",
+ "shelf": "PC, browser and card games",
+ "carried": "2026-12-07"
+}

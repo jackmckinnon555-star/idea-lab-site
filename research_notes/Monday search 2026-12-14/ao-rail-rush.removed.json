@@ -1,0 +1,132 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-rail-rush",
+ "title": "Rail Rush",
+ "format": "crew train race, shovel coal and switch tracks",
+ "tags": [
+  "Teams",
+  "4 to 12 players"
+ ],
+ "topic": {
+  "name": "Train games on Roblox (Dead Rails, Hideout, Survive the Liminal Train)",
+  "kind": "game-trend",
+  "source": "roblox",
+  "owned_by": "its Roblox developers (trains are nobody's)",
+  "alternatives": [
+   "Two crews racing their own steam trains across a snowy map"
+  ],
+  "roblox": [
+   116495829188952,
+   126585979330205,
+   111362636621019
+  ],
+  "seen": [
+   {
+    "text": "Dead Rails had 35,422 playing on 14 Dec, against 19,035 in our log on 2 Dec",
+    "source": "https://games.roblox.com/v1/games?universeIds=7018190066"
+   }
+  ],
+  "match": "dead rails|liminal train|hideout roblox|train race",
+  "search": [
+   "roblox survive the liminal train",
+   "dead rails roblox"
+  ]
+ },
+ "pitch": "Two crews, two steam trains, one long track across the snow. Shovel coal to go faster, jump out to clear the line, and pull the levers at the junctions. Send the other train down the slow line if you get there first.",
+ "video_title": "2 Trains, 1 Finish Line: First Crew There Wins",
+ "alt_titles": [
+  "Keep The Train Moving",
+  "We Raced Steam Trains"
+ ],
+ "contest": "Crew against crew: the first train to reach the last station wins, and a crew can throw a junction lever to send the other train the long way.",
+ "caution": "Not aligned with evidence from ViewStats: it shows one train video, two weeks old, and that one is a prank; the case is Roblox's player counts for three train games.",
+ "why_now": "Three train games are gaining players on Roblox at once. {f:w14-r5-deadrails}. {f:w14-r5-hideout}. {f:w14-r5-liminal}. The direction is up on all three across the week. On ViewStats there is one train video above normal, a video pranking a train driver, {v:VJlfhQnfGYk}, {m:VJlfhQnfGYk} its channel's normal on ViewStats, two weeks old. Why they did well: a train is a moving base that the group has to keep running together while the world goes past. Strike what will not carry: the Roblox games' own players and their zombie and horror stories. What is left is a crew keeping a train going, which we can turn into a race between two crews. All Out has no train game by name.",
+ "beats": [
+  "Two trains side by side at the first station, a crew in each.",
+  "The fire needs coal: shovel it and the train speeds up, stop and it slows.",
+  "Snowdrifts, a fallen tree and stray cows block the line. Someone has to jump down and clear them.",
+  "At each junction the first crew there can throw the lever and send the other train the long way.",
+  "The first train into the last station wins."
+ ],
+ "thumbnail": "Two steam trains racing side by side through snow, his avatar leaning out of the cab with a shovel, a friend on the other train yanking a lever.",
+ "proof": [
+  "VJlfhQnfGYk"
+ ],
+ "trend_match": "dead rails|liminal train|train race",
+ "trend_label": "Roblox train game videos",
+ "search": [
+  "roblox survive the liminal train",
+  "dead rails roblox"
+ ],
+ "own": {
+  "label": "Train game videos",
+  "match": "dead rails|liminal train|\\btrains?\\b"
+ },
+ "hooks": [
+  {
+   "label": "\"First\" titles",
+   "match": "\\bfirst\\b"
+  },
+  {
+   "label": "Number titles",
+   "match": "\\b2\\b"
+  }
+ ],
+ "players": {
+  "roblox": 116495829188952
+ },
+ "build": {
+  "size": "medium",
+  "text": "Two trains on one track with junctions, a firebox that turns shovelling into speed, a few things that block the line, and levers. The shovel and the lever have to feel good; the rest is a map. Prove it with one train against a clock first."
+ },
+ "all_out_like": [],
+ "on_all_out": "Nothing found by name is a train or rail game. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Shovel coal, jump down to clear the line, and race to the junction lever.",
+  "get": "The train speeding up, the rival train slowed, and a lead that changes at every junction.",
+  "again": "A race is ten minutes, crews swap jobs, and the junctions mean the losing crew is never far behind."
+ },
+ "case": "Three train games are all gaining players on Roblox this week, the biggest of them close to doubling in under two weeks. All Out has no train game, and a race between two crews turns a co-op chore into a contest.",
+ "holds": "Every job on the train matters, the lead changes at each junction, and the crews can swap jobs between races.",
+ "risk": "ViewStats shows almost nothing on trains, so the case is player counts, not videos. The train games' players come for survival stories we are not copying. Shovelling can turn into a chore if the speed it buys is not felt.",
+ "too_close": "No zombies, no Frostbitten, nothing from Dead Rails, Hideout or the Liminal Train's maps. Our trains, our track.",
+ "outside": [
+  {
+   "label": "Train games on Roblox",
+   "text": "{f:w14-r5-hideout}."
+  },
+  {
+   "label": "Against",
+   "text": "One ViewStats video, and it is a prank on a driver, not a race."
+  }
+ ],
+ "detail": [
+  "A new player learns the game in the first minute: the whistle goes, the fire is low, and the coal pile is right there. Shovel and the train picks up; stop and the other train pulls ahead. Then the first snowdrift appears on the line and someone has to jump down.",
+  "The middle is the junctions. Each one has a lever the first crew can throw, so crews send a runner ahead on foot to get there first, and the trains trade the lead. Crews learn to split the jobs: a shoveller, a clearer and a runner.",
+  "The last stretch is a straight run to the station with both trains flat out. The first in wins, and the losing crew always knows which junction cost them, so they ask to swap jobs and go again."
+ ],
+ "options": [
+  {
+   "name": "One train, one clock",
+   "text": "The smallest first version: one crew races a clock to the station. The fastest crew of the day wins, and it proves the shovel and the lever."
+  },
+  {
+   "name": "Four trains",
+   "text": "Four crews of two on a map with more junctions. The first train in wins."
+  },
+  {
+   "name": "Cargo run",
+   "text": "Crates fall off on rough track and have to be thrown back on. The first train in with all its cargo wins."
+  },
+  {
+   "name": "Night line",
+   "text": "A dark coat for January: lamps on the trains, a line lit only by the headlamp. Won the same way."
+  },
+  {
+   "name": "Line of the month",
+   "text": "A new track each month with a board for the fastest run. Races are still won on the first train in."
+  }
+ ]
+}

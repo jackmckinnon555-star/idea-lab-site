@@ -1,0 +1,463 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-ad-gauntlet",
+  "title": "Ad Gauntlet",
+  "format": "same-puzzle race through mobile-ad puzzles",
+  "tags": [
+   "Party",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Mobile-ad puzzle games (pull the pin, save the dog, the weird ads)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "the mobile studios behind each ad game (the pull-the-pin puzzle itself is nobody's)",
+   "alternatives": [
+    "Our own one-screen puzzles with our own characters: pull a pin, draw a wall, pick a door, cut a rope",
+    "A race where everyone gets the same puzzle at the same moment and a wrong answer puts you out"
+   ],
+   "match": "mobile ads?\\b|games from (mobile )?ads|\\bad games\\b|pull the pin|save the doge|tricky puzzle",
+   "search": [
+    "games from mobile ads",
+    "mobile ad games"
+   ]
+  },
+  "pitch": "Every round is one of those puzzles from the mobile ads: pull the right pin, draw the wall that keeps the bees off the dog, pick the door with no slime behind it. Everyone gets the same puzzle at once. Get it wrong and you are out.",
+  "video_title": "We Raced The Mobile Ad Games And Wrong Answers Were OUT",
+  "alt_titles": [
+   "Pull The WRONG Pin And You Lose",
+   "The Mobile Ad Games, But We Race Each Other"
+  ],
+  "contest": "Everyone against everyone on the same puzzle at once: a wrong answer puts you out, the slowest right answer goes out too, and the last player left wins.",
+  "why_now": "Games from mobile ads are having a week on YouTube. beckbroplays' I Played the Weirdest Games From Mobile Ads... One More Time has {v:G93kphOVEOA}, {m:G93kphOVEOA} its channel's normal on ViewStats, and its title says it is a return to a series. gameredballs' run of small games with Help Me Tricky Puzzle and Save The Doge in the title has {v:bMoBYE4RbhM}, {m:bMoBYE4RbhM} its channel's normal on ViewStats, and his next one has {v:b1HbjQnYihA}, {m:b1HbjQnYihA} its channel's normal on ViewStats. Next to them, socksreact guessing what Japanese ads are selling has {v:N0CuZpqDJl4}, {m:N0CuZpqDJl4} its channel's normal on ViewStats. All four went up in the past week and nothing older on the subject is in either sweep, so this reads as new; whether it is still rising cannot be read yet. Why they did well: everyone has seen these ads, the puzzles look easy, and every viewer is sure they would have pulled the right pin. Strike what will not carry: the joke that the real game is never the one in the ad, and the channels' own audiences. What is left is the puzzle itself, one screen and one choice with an answer you see in a second, and that is a race friends can play against each other.",
+  "beats": [
+   "Up to twelve players stand side by side, each in front of the same one-screen puzzle.",
+   "The puzzles are the ones the ads made famous: pull a pin so the gold falls and the slime does not, draw a wall to keep the bees off the dog, pick which rope to cut.",
+   "A wrong answer ends your run on the spot with a splash of slime or a buzz of bees, and the slowest right answer goes out as well.",
+   "Each round is faster and has one more step. Players who are out vote on the next puzzle from three, so they keep playing.",
+   "The last player standing wins, and their screen is shown to the whole lobby."
+  ],
+  "thumbnail": "A row of avatars in front of giant pin puzzles, one pulling a pin that drops green slime onto his own treasure while the player beside him cheers over a pile of gold.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "G93kphOVEOA",
+  "proof": [
+   "b1HbjQnYihA",
+   "bMoBYE4RbhM",
+   "N0CuZpqDJl4"
+  ],
+  "trend_match": "mobile ads?\\b|games from (mobile )?ads|\\bad games\\b|pull the pin|save the doge|tricky puzzle",
+  "trend_label": "Mobile-ad game videos",
+  "search": [
+   "games from mobile ads",
+   "mobile ad games"
+  ],
+  "own": {
+   "label": "Mobile-ad game videos",
+   "match": "mobile ads?\\b|games from (mobile )?ads|\\bad games\\b|pull the pin|save the doge|tricky puzzle"
+  },
+  "hooks": [
+   {
+    "label": "Ad titles",
+    "match": "\\bads?\\b"
+   },
+   {
+    "label": "Wrong answer and out titles",
+    "match": "\\bwrong\\b|\\bout\\b"
+   },
+   {
+    "label": "Weirdest and every titles",
+    "match": "weirdest|\\bevery\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "A puzzle player with a few kinds of puzzle (pins, a drawn wall, a pick of doors, a rope to cut), a row of booths and a voting screen. Each puzzle has to read on a phone in a second, and many are needed, so a small tool for making them quickly is part of the build."
+  },
+  "all_out_like": [
+   {
+    "id": "6ab6d922768e659ad421bcea",
+    "why": "A drawing race",
+    "differs": "Drawing a picture for the lobby to judge; ours is drawing one line to solve a puzzle that has a right answer."
+   },
+   {
+    "id": "691b5f9c9ec7906deeee87da",
+    "why": "A game named after saving something, the ad puzzles' favourite word",
+    "differs": "Its name and figures say nothing of puzzles or racing. Play it before building."
+   }
+  ],
+  "on_all_out": "No game found by name is a puzzle race or uses the mobile-ad puzzles. The nearest are a drawing race ({ao:6ab6d922768e659ad421bcea}) and a game named after saving something ({ao:691b5f9c9ec7906deeee87da}). These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Solve the same one-screen puzzle as everyone else, as fast as you dare.",
+   "get": "A cleared puzzle or a funny fail every few seconds, and the lobby sees both.",
+   "again": "A game lasts a few minutes, the puzzles change every game, and being out still gives you a vote."
+  },
+  "case": "Every kid with a phone knows these puzzles, and this week several channels are playing them. Nobody owns pulling a pin. A race where everyone gets the same puzzle and a wrong answer puts you out turns something people watch alone into a contest with friends.",
+  "holds": "Games are a few minutes long, the puzzles change every game and every week, and players who are out still vote on the next one, so nobody sits waiting.",
+  "risk": "Puzzle games are harder to make fun for a crowd than physics games, and this one needs a steady supply of new puzzles. The wave is a week old with nothing older to compare, and part of its draw is the joke that the ads lie, which a real game cannot share.",
+  "too_close": "No ad game's name, characters or art: no doge, no little man with a big head. Drawn walls stay puzzles with a right answer, never a picture judged by a vote, so the drawing contests in the section's already list are not touched.",
+  "outside": [
+   {
+    "label": "Mobile-ad games on YouTube",
+    "text": "beckbroplays' latest run through the weirdest mobile-ad games ran at {m:G93kphOVEOA} against its channel's normal, and gameredballs' video with Save The Doge and Help Me Tricky Puzzle at {m:bMoBYE4RbhM}."
+   },
+   {
+    "label": "Against",
+    "text": "Much of the draw is the creator laughing at the ads rather than the puzzles: socksreact's video, at {m:N0CuZpqDJl4}, is guessing what ads sell, with no game in it at all."
+   }
+  ],
+  "detail": [
+   "A new player learns the game on the first puzzle: one screen, a few pins or a pen, and a clock. Pull the wrong pin and the slime lands on your treasure; draw a weak wall and the bees get through. The puzzles look easy on purpose, which is the whole pull of the ads, so the first wrong answer is a laugh and not a lesson.",
+   "The middle of a game is the field thinning. Each round adds a step: two pins in the right order, a wall that has to hold while the bees push, a door and then a lever. The slowest right answer goes out too, so playing safe is not enough. Players who are out vote on the next puzzle from three, which keeps them watching and gives the room someone to blame.",
+   "A game ends with two players on one last puzzle with no clock, only the race. The whole thing lasts a few minutes, so the lobby goes again at once, and a fresh set of puzzles each game keeps the second go from being the first one again."
+  ],
+  "options": [
+   {
+    "name": "Duels first",
+    "text": "The smallest first version: two players, one pin puzzle at a time, first to five right answers wins. It proves the puzzles are fun before there are many of them."
+   },
+   {
+    "name": "Teams on one screen",
+    "text": "Teams of three share a puzzle and each player can only touch one pin. The team that clears the most puzzles before the clock runs out wins."
+   },
+   {
+    "name": "The winner adds a pin",
+    "text": "The winner of each round draws one extra pin into the next puzzle for everyone else. The last player standing still wins."
+   },
+   {
+    "name": "Guess the ad",
+    "text": "A bonus round between games: a made-up ad plays for a made-up product and players guess what it is selling. The most right guesses earns a head start in the next game."
+   },
+   {
+    "name": "A new pack each week",
+    "text": "A fresh pack of puzzles every week, with the lobby's favourite from last week kept. Won the same way: last player standing."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-ban-hammer",
+  "title": "Ban Hammer",
+  "format": "one open hacker against the moderators",
+  "tags": [
+   "Versus",
+   "1 hacker against up to 9"
+  ],
+  "topic": {
+   "name": "Catching hackers (the Minecraft server hacker videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "alternatives": [
+    "One player with open cheats against everyone else, on a map of our own"
+   ],
+   "match": "catching hackers?|invite a hacker|hackers? (in|on|to) (a |my )?(manhunt|server|smp)",
+   "search": [
+    "catching hackers minecraft",
+    "hacker manhunt"
+   ]
+  },
+  "pitch": "One player is the hacker: he can fly, run fast and see through walls, and everyone can see he is cheating. Everyone else is a moderator with a ban hammer. One hit bans him, and whoever lands it is the hacker next.",
+  "video_title": "ONE Hacker vs ALL The Mods: Ban Him Before He Wins",
+  "alt_titles": [
+   "Catch The Hacker Or He Wins",
+   "Whoever Bans The Hacker BECOMES The Hacker"
+  ],
+  "contest": "One hacker against the moderators: he wins the round by grabbing five coins before he is banned, the mod who bans him is the hacker next, and the most coins over a game wins.",
+  "why_now": "Catching hackers is a format kids' Minecraft channels keep making. painful's Catching Hackers on My Minecraft Server! went up this weekend and has {v:IIN0KPvXR3g}, {m:IIN0KPvXR3g} its channel's normal on ViewStats; his first video with the same title, a fortnight earlier, has {v:2jUb28lKnKM}, {m:2jUb28lKnKM} its channel's normal on ViewStats, so the second drew far more views. truoriginal's Never Invite a Hacker to a Manhunt has {v:clnIQeS0Sw0}, {m:clnIQeS0Sw0} its channel's normal on ViewStats, and a month ago sonnydeacle's catching-hackers video ran at {m:oZ-4Z_Ix3UU}. Three channels, and the newest video has the most views of them all, so the format is holding up, not fading. Why they did well: every player has met a cheater, watching one get caught is payback, and the hacks themselves (flying, seeing through walls) are fun to watch. Strike what will not carry: Minecraft's own audience, the servers and the real cheaters. What is left is the setup, one player who can do impossible things against everyone else, and in a game both sides of it are fun to play.",
+  "beats": [
+   "Up to ten players on a small town map. One is the hacker, glowing so everyone knows.",
+   "The hacker starts with one cheat, a short flight, and picks up another with every coin: speed, then seeing everyone through walls, then a dash through doors.",
+   "Everyone else is a moderator with a ban hammer that only lands up close. Mods can set a cage trap, and once a round they can call a freeze vote.",
+   "Five coins and the hacker wins the round. One hammer hit and he is banned, with a big BANNED stamp across the screen.",
+   "The mod who banned him is the next hacker. Coins are kept, and the most coins when the game ends wins."
+  ],
+  "thumbnail": "A glowing avatar flying over rooftops with a trail of gold coins, a crowd of moderators below swinging huge hammers, a red BANNED stamp half across the screen.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 10
+  },
+  "lead": "IIN0KPvXR3g",
+  "proof": [
+   "clnIQeS0Sw0",
+   "2jUb28lKnKM",
+   "oZ-4Z_Ix3UU"
+  ],
+  "trend_match": "catching hackers?|invite a hacker|hackers? (in|on|to) (a |my )?(manhunt|server|smp)",
+  "trend_label": "Catching-hacker videos",
+  "search": [
+   "catching hackers minecraft",
+   "hacker manhunt"
+  ],
+  "own": {
+   "label": "Catching-hacker videos",
+   "match": "catching hackers?|invite a hacker|hackers? (in|on|to) (a |my )?(manhunt|server|smp)"
+  },
+  "hooks": [
+   {
+    "label": "Hacker titles",
+    "match": "\\bhack(er|ers|s)?\\b"
+   },
+   {
+    "label": "\"vs\" titles",
+    "match": "\\bvs\\.?\\b"
+   },
+   {
+    "label": "One against all titles",
+    "match": "\\b(one|1)\\b.*\\b(all|every)\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One small town map, a hacker with a handful of cheats that stack, hammers that hit at close range, a cage trap and a freeze vote. The cheats have to feel strong but beatable by a group working together, and that tuning is most of the work."
+  },
+  "all_out_like": [
+   {
+    "id": "6b14e3199bfb937f454cb878",
+    "why": "A new and busy game about cheating",
+    "differs": "Its name says cheating on a school test; ours is one player with open game cheats hunted by everyone else."
+   },
+   {
+    "id": "6b079b2faa612bc443c670ae",
+    "why": "A chase game, busy this week",
+    "differs": "Tag between equals; ours is one strong player with cheats against a team, ended by a ban and not a tag."
+   },
+   {
+    "id": "6af8a6cfea995f8010df5d71",
+    "why": "A game named after admin abuse, where one player has powers",
+    "differs": "Its name says horror; ours has no scares, and the player with powers is the one being hunted."
+   },
+   {
+    "id": "698a72b5bec3a37de86775c7",
+    "why": "One side hunting the other, long public",
+    "differs": "The caught join the hunters there; ours hands the hacker's powers to whoever lands the ban."
+   }
+  ],
+  "on_all_out": "Cheating is on the board as a school-test game ({ao:6b14e3199bfb937f454cb878}), chase games are busy ({ao:6b079b2faa612bc443c670ae}), and an admin-abuse horror game ({ao:6af8a6cfea995f8010df5d71}) gives one player powers. None found by name is one open cheater hunted by the rest. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Chase the hacker with a hammer, or be him and fly off with the coins.",
+   "get": "A coin and a new cheat, or a BANNED stamp, every few seconds.",
+   "again": "Rounds are short, and banning the hacker is how you get to be him."
+  },
+  "case": "Catching a hacker is a format kids' Minecraft channels keep coming back to, and the newest video is its biggest. Everyone has met a cheater online. A game where you can be the cheater for a round, or the one who bans him, gives the player both halves of that video.",
+  "holds": "Banning the hacker makes you the hacker, so every chase has a prize, and the cheats stack, so a long round gets louder. Rounds last a few minutes.",
+  "risk": "The videos lean on Minecraft servers and on real cheaters getting caught, which a game where cheating is the rule cannot fully share. One strong player against many is hard to balance: if the hacker wins too often the mods stop trying, and if he never wins nobody wants the turn.",
+  "too_close": "No server names, no creators' names, no Minecraft blocks. The hacker is never hidden: the hidden-traitor games in the section's already list are the opposite of this, a cheater everyone can see. No real cheat tools or how-to; the cheats are game powers.",
+  "outside": [
+   {
+    "label": "Catching hackers on YouTube",
+    "text": "painful's newest Catching Hackers on My Minecraft Server! ran at {m:IIN0KPvXR3g} against its channel's normal, and truoriginal's Never Invite a Hacker to a Manhunt at {m:clnIQeS0Sw0}."
+   },
+   {
+    "label": "Against",
+    "text": "The highest score is the oldest: sonnydeacle's video a month ago ran at {m:oZ-4Z_Ix3UU}, and his next at {m:b5tHNDxIpxs}, so that single huge one may have been a one-off."
+   }
+  ],
+  "detail": [
+   "A first round explains itself. The hacker glows and floats off a roof in the opening seconds, the mods chase with hammers, and the first coin he grabs gives him a new cheat, shown in big letters over his head. A new player learns both sides inside a minute: what it is like to be outplayed, and what it takes to land the hammer.",
+   "The middle of a round is the hacker getting stronger. Every coin adds a cheat, so a hacker with three coins is hard to catch and the mods have to work together: one to herd him, one at the cage trap, one waiting round a corner. The freeze vote, once a round, stops him for a moment and is the room's big call.",
+   "A round ends with a ban or a fifth coin. Being the hacker is the prize everyone wants, and the player who bans him gets it, so every mod is trying for the last hit. A game is a run of short rounds, and the most coins at the end wins."
+  ],
+  "options": [
+   {
+    "name": "One cheat only",
+    "text": "The smallest first version: one hacker, one cheat (flight), three coins, mods with hammers. If being the hacker is fun with one cheat, the rest can follow. Most coins still wins."
+   },
+   {
+    "name": "Two hackers",
+    "text": "For a full lobby, two hackers share the coins and can free each other from a cage. The hacker side wins the round at five coins between them, and the most coins over a game wins."
+   },
+   {
+    "name": "Pick your cheats",
+    "text": "Before a round the hacker picks three cheats from six, and the mods see which ones. Same win: five coins or the ban."
+   },
+   {
+    "name": "Snow town",
+    "text": "A winter coat: icy streets that slide, and snowballs that slow the hacker for a moment. Won the same way."
+   },
+   {
+    "name": "A new cheat each month",
+    "text": "Every month one new cheat joins the list and the lobby votes an old one out. The most coins wins."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-last-roof",
+  "title": "Last Roof",
+  "format": "rooftop holdout against a doubling horde",
+  "tags": [
+   "Team survival",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "A million zombies (the horde-size videos)",
+   "kind": "creature",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "alternatives": [
+    "Cartoon zombies of our own climbing the roofs of a small town"
+   ],
+   "match": "millions? (of )?zombies|thousands? (of )?zombies|[0-9][0-9,.]* zombies|zombie apocalypse",
+   "search": [
+    "vs 1 million zombies",
+    "survive zombie apocalypse"
+   ]
+  },
+  "pitch": "A town, four rooftops and a horde of cartoon zombies that doubles every minute. Teams hold their roof by shoving climbers off and pulling up ladders. A zombie you push off walks to the next roof.",
+  "video_title": "Can We Survive A MILLION Zombies On One Roof?",
+  "alt_titles": [
+   "Last Team On The Roof Wins",
+   "The Zombies DOUBLE Every Minute"
+  ],
+  "contest": "Team against team, each on its own roof: a player grabbed by a zombie is out, and the last team with anyone left on its roof wins.",
+  "why_now": "Zombies by the thousand and the million are a subject several channels keep returning to. tacticatgaming's Can You Build a Colony in a Zombie Apocalypse? has {v:lvNKKW3DZrk}, {m:lvNKKW3DZrk} its channel's normal on ViewStats, and idlecub's Upgrading my Turrets to Shoot MILLIONS OF ZOMBIES!, from this weekend, has {v:tx0A3CLiuIQ}, {m:tx0A3CLiuIQ} its channel's normal on ViewStats. battleseverytime's video where a chemical turns everyone into zombies has {v:S7Tn7Xks0yU} at {m:S7Tn7Xks0yU}, and earlier baron's Lord of the Rings against a million zombies ran at {m:PeXxbsLdN0Q} and a video of Gondor against a hundred thousand at {m:yrY4hXUXgR0}. Their scores now sit about where they were a month ago, so this is a subject that keeps coming back, level and not rising. Why they did well: the number, a horde too big to count, and the question of whether anyone can hold out. Strike what will not carry: each video is of a different game or mod, and those games' and channels' audiences stay with them. What is left is the scale and the holdout, and both can be built.",
+  "beats": [
+   "Four teams, four rooftops in one small town, and a counter in the sky showing how many zombies there are.",
+   "Zombies climb ladders and drainpipes. Players shove them off with a paddle, pull ladders up, and drop crates on the climbers.",
+   "Every minute the counter doubles. A zombie shoved off your roof wanders to the nearest other roof, so a good shove sends trouble to a rival.",
+   "A zombie that reaches the top grabs a player and carries him down: he is out and watches from a camera over the town.",
+   "The last team with someone on its roof wins the round, and the counter shows how many zombies they outlasted."
+  ],
+  "thumbnail": "Four avatars back to back on a rooftop swinging paddles at a sea of green cartoon zombies climbing the walls, a huge counter in the sky reading a million.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "lvNKKW3DZrk",
+  "proof": [
+   "tx0A3CLiuIQ",
+   "S7Tn7Xks0yU",
+   "PeXxbsLdN0Q"
+  ],
+  "trend_match": "millions? (of )?zombies|thousands? (of )?zombies|[0-9][0-9,.]* zombies|zombie apocalypse",
+  "trend_label": "Zombie horde videos",
+  "search": [
+   "vs 1 million zombies",
+   "survive zombie apocalypse"
+  ],
+  "own": {
+   "label": "Zombie horde videos",
+   "match": "millions? (of )?zombies|thousands? (of )?zombies|[0-9][0-9,.]* zombies|zombie apocalypse"
+  },
+  "hooks": [
+   {
+    "label": "\"Can we survive\" titles",
+    "match": "can (we|you|i|it|they)\\b.*surviv"
+   },
+   {
+    "label": "Million titles",
+    "match": "\\bmillions?\\b"
+   },
+   {
+    "label": "Last team titles",
+    "match": "last (team|one|to)\\b"
+   }
+  ],
+  "build": {
+   "size": "large",
+   "text": "A small town of roofs, a crowd of simple zombies that climb and fall, a shove, ladders and crates. Many moving zombies on a phone is the hard part: they have to be cheap to draw and to move, with the counter in the sky doing much of the work of showing how many there are."
+  },
+  "all_out_like": [
+   {
+    "id": "6accdff7eb76efae4a7ba168",
+    "why": "Surviving a huge horde, by its name",
+    "differs": "Its name says surviving a horde of monkeys; ours is teams each holding a roof and shoving the horde onto each other. Play it before building."
+   },
+   {
+    "id": "698a72b5bec3a37de86775c7",
+    "why": "One side catching the other, long public",
+    "differs": "The caught join the hunters there; ours has no player zombies, only the horde, and team against team."
+   },
+   {
+    "id": "6acafa730a8b09a78aa909d9",
+    "why": "Zombies by name",
+    "differs": "Tag between players; ours is holding a place against a crowd."
+   },
+   {
+    "id": "6750e3c3e905a4db3fee057a",
+    "why": "Hold a spot against others",
+    "differs": "One hill fought over by players; ours gives each team a roof with a horde in between."
+   },
+   {
+    "id": "6a89a0266d74098fc8a9b7cc",
+    "why": "Defending against waves, against other players",
+    "differs": "Towers do the work there; here players shove the climbers off with their own hands."
+   }
+  ],
+  "on_all_out": "Zombies and hordes are on the board: {ao:698a72b5bec3a37de86775c7}, {ao:6acafa730a8b09a78aa909d9} and {ao:6accdff7eb76efae4a7ba168}, which by its name is the nearest. Holding a spot is played in {ao:6750e3c3e905a4db3fee057a}, and wave defence against other players in {ao:6a89a0266d74098fc8a9b7cc}. None found by name has teams holding roofs against a horde. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Shove climbers off, pull ladders up, and aim the falling zombies at another roof.",
+   "get": "A cleared ladder, or a rival roof swamped, every few seconds.",
+   "again": "Rounds last a few minutes, the count outlasted is a score to beat, and the town changes every round."
+  },
+  "case": "Zombies by the hundred thousand and the million are a subject several channels have run above their normal all month. A game where the horde doubles every minute and each team holds its own roof gives players the scale those videos sell, with other teams to beat.",
+  "holds": "Rounds are short and end in a rush, the count outlasted is a score to beat, and sending the horde onto a rival roof makes each round play out differently.",
+  "risk": "This is a subject that keeps coming back, not a new wave: its videos score about the same now as a month ago, and they are videos of other games (Resilient, Totally Accurate Battle Simulator, a Lord of the Rings mod). Many zombies on a phone is a real build cost, and the zombie games already on All Out show the subject alone does not fill a lobby.",
+  "too_close": "No names, units or maps from the games in the videos. Cartoon zombies, no bites and no blood: a grab and a carry down. No player ever turns into a zombie, so it stays clear of the infection and zombie-tag games.",
+  "outside": [
+   {
+    "label": "Zombie hordes on YouTube",
+    "text": "tacticatgaming's Can You Build a Colony in a Zombie Apocalypse? ran at {m:lvNKKW3DZrk} against its channel's normal, and idlecub's Upgrading my Turrets to Shoot MILLIONS OF ZOMBIES! at {m:tx0A3CLiuIQ}."
+   },
+   {
+    "label": "Against",
+    "text": "The highest-scoring zombie video in the sweep is the oldest, antikleaper's at {m:gMa0OeExHjs} a month ago. The newer ones are smaller, though still above their channels' normal."
+   }
+  ],
+  "detail": [
+   "The first minute is quiet on purpose: a few slow zombies, a ladder to pull up and a paddle to learn the shove. By the time the counter has doubled twice every team knows the three things it can do, and the streets below have started to fill.",
+   "The middle is the horde and the neighbours. Shoved zombies walk to the nearest roof, so teams start aiming their shoves, and a team in trouble can drag the horde onto a rival. Crates are few, ladders come back, and someone has to watch the back of the roof.",
+   "A round ends when one roof is left. It lasts a few minutes, because the doubling brings the end on fast, and the winning team's count of zombies outlasted is the number everyone wants to beat next time."
+  ],
+  "options": [
+   {
+    "name": "One roof first",
+    "text": "The smallest first version: one roof, the whole lobby on it, and the player who shoves the most zombies off before the roof falls wins. It proves the shove and the swarm before teams are added."
+   },
+   {
+    "name": "A roof each",
+    "text": "Free for all on small roofs, one player each. The last player on a roof wins."
+   },
+   {
+    "name": "Build before the horde",
+    "text": "Each team gets a short time and a pile of planks to build a fence, or a bridge to a neighbour's roof, before the first zombie. The last roof standing still wins."
+   },
+   {
+    "name": "Snowed in",
+    "text": "A winter coat: slippery roofs, and snowballs that knock climbers back. Won the same way."
+   },
+   {
+    "name": "A new street each month",
+    "text": "Each month the town grows by a street with one new kind of climber, such as a fast one or a big one that knocks ladders down. The last roof wins."
+   }
+  ]
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "mc-secret-hacker-race",
+  "title": "One Of Us Is Secretly HACKING: First To Full Diamond Wins (Minecraft)",
+  "alt_titles": [
+   "Catch The Hacker Before He Wins",
+   "I Gave One Friend Hacks And Didn't Tell Anyone"
+  ],
+  "game": "Minecraft (private server, one hacked client)",
+  "priority": "more",
+  "format": "secret hacker in a gear race, one accusation each",
+  "tags": [
+   "Minecraft",
+   "Social deduction"
+  ],
+  "when": "Play today",
+  "why_now": "Catching hackers on Minecraft servers is the Minecraft topic still climbing on ViewStats. Painful's Catching Hackers on My Minecraft Server! from two days ago has {v:IIN0KPvXR3g}, {m:IIN0KPvXR3g} its channel's normal on ViewStats, far above his own video of the same name two weeks earlier at {v:2jUb28lKnKM}, {m:2jUb28lKnKM} its channel's normal on ViewStats, and sonnydeacle's Catching hackers on sunnysmp.net has {v:b5tHNDxIpxs}, {m:b5tHNDxIpxs} its channel's normal on ViewStats. Our searches show the same: several channels posted catching-hackers videos in the last month. Those videos are an admin watching strangers. This turns it into a game for the group: one friend is secretly cheating inside a normal race, and the rest have to spot him before he wins. It sits next to the Plus videos about cheating that ran well, Trying To Cheat in School and Don't Gamble With Cheaters.",
+  "beats": [
+   "Five players on a fresh private world; the race is to a full set of diamond armor.",
+   "Before the start, one player is picked in secret and gets a hacked client (x-ray and speed).",
+   "Each player has one accusation. A right call knocks the hacker out; a wrong call knocks out the accuser.",
+   "The hacker has to win without looking like he is hacking: going straight to diamonds gives him away.",
+   "The first player in full diamond wins, hacker or not."
+  ],
+  "thumbnail": "Him in a cave staring through stone at glowing diamonds, four friends behind him pointing at each other. Text: WHO IS HACKING?",
+  "caution": "Use a private server and a client the group has tested, never a public server, and say in the first minute that the hacker was picked on purpose. The All Out games section has a hacker game this week (Catch The Hacker): keep this one as a Minecraft race with a hidden cheater, not an open hacker against moderators.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "2jUb28lKnKM",
+  "proof": [
+   "IIN0KPvXR3g",
+   "b5tHNDxIpxs"
+  ],
+  "trend_match": "hack(er|ers|ing)|cheat(er|ers|ing)",
+  "trend_label": "Catching hackers videos",
+  "ready_to_play": true,
+  "search": [
+   "catching hackers minecraft"
+  ],
+  "own": {
+   "label": "His hacker and cheating videos",
+   "match": "hack(er|ers|ing)|cheat(er|ers|ing)"
+  },
+  "hooks": [
+   {
+    "label": "Secretly titles",
+    "match": "secretly"
+   }
+  ],
+  "contest": "A race to full diamond armor with one secret hacker: the first player in full diamond wins, and a wrong accusation knocks out the accuser.",
+  "detail": [
+   "It plays like a normal Minecraft race until someone finds diamonds too fast. From then on every lucky find looks like cheating, and the honest players start doubting each other.",
+   "The hacker has the hardest job: he has the tools to win in minutes but has to slow himself down to stay hidden. The accusations are the big moments, because a wrong one costs the accuser the whole game."
+  ],
+  "options": [
+   {
+    "name": "Two hackers",
+    "title": "TWO Of Us Are Hacking And Nobody Knows Who",
+    "text": "Two secret hackers who do not know each other. The first player in full diamond wins."
+   },
+   {
+    "name": "Everyone hacks",
+    "title": "We ALL Think We're The Only Hacker",
+    "text": "Every player is told in private that he alone has the hacks. The first in full diamond wins."
+   },
+   {
+    "name": "Dragon",
+    "title": "First To Kill The DRAGON Wins, But One Of Us Is Hacking",
+    "text": "A longer race with the Ender Dragon as the finish and the same one-accusation rule."
+   },
+   {
+    "name": "Rotating hacker",
+    "title": "New Secret Hacker Every Round",
+    "text": "Five short rounds, a new secret hacker each time. Points for winning a round and for catching the hacker; most points wins."
+   }
+  ],
+  "shelf": "Minecraft"
+ },
+ {
+  "id": "moon-sweepers-patch-vote",
+  "title": "Cleanest Crater WINS, Dirtiest Gets The TOOTHBRUSH (Moon Sweepers)",
+  "alt_titles": [
+   "Last Place Has To Use The Toothbrush",
+   "We Each Got One Crater: Whose Is Cleanest?"
+  ],
+  "game": "Moon Sweepers",
+  "priority": "more",
+  "format": "own patch each, timed rounds, worst patch gets the worst tool",
+  "tags": [
+   "PC",
+   "Co-op job sim"
+  ],
+  "when": "Play today",
+  "why_now": "Moon Sweepers is the co-op job sim that ViewStats keeps flagging. SMii7Y's We are Going to Sweep... THE MOON! has {v:ldggxkmdG8I}, {m:ldggxkmdG8I} its channel's normal on ViewStats, letsgameitout's factory video has {v:HLzkcYqdIik}, {m:HLzkcYqdIik} its channel's normal on ViewStats, and new ones are still coming: dextag's mod video from three days ago has {v:gKqDoeXL2U0}, {m:gKqDoeXL2U0} its channel's normal on ViewStats, and Dude Perfect Gaming posted their own two days ago. The first videos were the biggest and the later ones are smaller, so the wave is past its peak and holding, not climbing. Players are about level: {f:w14-r10-moon-players}. {f:w14-r10-moon-game}. It is the same kind of job game as Scam With Your Friends and We Opened a Bar on Plus, and this version adds a winner.",
+  "beats": [
+   "Each player gets one crater, marked with a flag, and the same starting tools.",
+   "Ten-minute rounds: clean your own crater, sell your own dust, buy your own tools.",
+   "At the end of each round everyone flies over the craters and the group votes for the dirtiest one, but nobody can vote for their own.",
+   "The dirtiest crater's owner has to use only the toothbrush in the next round.",
+   "After three rounds, the player whose crater won the most rounds wins."
+  ],
+  "thumbnail": "Him on a shiny white crater holding a trophy, a friend in a grey crater next door scrubbing with a toothbrush. Text: LOSER GETS THE TOOTHBRUSH.",
+  "caution": "The crew shares the host's upgrades and money, so set it up as everyone for himself on one map: buy only personal tools and vehicles, and keep to your own crater. Earlier this month the radar passed on it, saying cleaning-game videos ran under their channels' normal. The outliers above say otherwise for this game, but it is past its first peak.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "ldggxkmdG8I",
+  "proof": [
+   "HLzkcYqdIik",
+   "gKqDoeXL2U0",
+   "-h25KU-WIWo"
+  ],
+  "trend_match": "moon sweep|sweep.{0,12}moon|clean(ing)? .{0,10}moon",
+  "trend_label": "Moon Sweepers videos",
+  "ready_to_play": true,
+  "search": [
+   "moon sweepers"
+  ],
+  "own": {
+   "label": "His Moon Sweepers videos",
+   "match": "moon sweepers"
+  },
+  "hooks": [
+   {
+    "label": "Toothbrush titles",
+    "match": "toothbrush"
+   }
+  ],
+  "players": {
+   "steam": 5335510
+  },
+  "contest": "Each player cleans his own crater in timed rounds and the group votes on the dirtiest one: the player whose crater wins the most rounds takes it, and the dirtiest crater's owner gets only the toothbrush next round.",
+  "detail": [
+   "The game is about one ridiculous job, and giving each player his own patch of it turns that into a race you can see. From above, the craters are white or grey, so everyone can tell who is ahead.",
+   "The toothbrush rule keeps last place in it: it is a real handicap, and it makes the vote a fight. Players will say a rival's crater is dirtier than it is just to hand him the toothbrush."
+  ],
+  "options": [
+   {
+    "name": "Most dust",
+    "title": "Whoever Sells The MOST Moon Dust Wins",
+    "text": "No craters: one shift, and the player who sold the most dust by himself wins."
+   },
+   {
+    "name": "Sabotage",
+    "title": "Cleanest Crater Wins, But We Can DUMP Dust On Each Other",
+    "text": "Each player may dump a load of dust onto a rival's crater once a round. The cleanest crater wins."
+   },
+   {
+    "name": "Vehicle race",
+    "title": "First To Buy The BIGGEST Sweeper Truck Wins",
+    "text": "Everyone saves alone; the first player to afford the top vehicle wins."
+   },
+   {
+    "name": "2v2",
+    "title": "2v2: Which Team Cleans Its Half Of The Crater First?",
+    "text": "One big crater split down the middle. The first pair to clear their half wins."
+   }
+  ],
+  "shelf": "PC and console games"
+ }
+]

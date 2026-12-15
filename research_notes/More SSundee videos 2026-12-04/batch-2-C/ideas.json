@@ -1,0 +1,116 @@
+[
+  {
+    "id": "bloxng-last-to-brake",
+    "title": "Last To Brake WINS (Roblox Crash Physics)",
+    "alt_titles": [
+      "Whoever Stops Closest To The Wall Wins in Roblox",
+      "We Played Chicken With REAL Crash Physics in Roblox"
+    ],
+    "game": "BloxNG",
+    "priority": "more",
+    "format": "last to brake, closest stop to the wall",
+    "tags": ["Roblox", "Nerve test"],
+    "when": "Play today",
+    "why_now": "BloxNG is the other big game in Roblox's crash-physics wave, and videos on it are beating their channels' normal on channels that have nothing to do with each other: one small channel crashing the game's most expensive car has {v:1SVsDkP65g4}, another's first look has {v:8bCc5wUAgpM}, both far above their normal, Elitelupus has {v:Zhf1AJdSP-c}, well above his, and a money guide for the game has {v:By_8fyVd7tw} on a channel that rarely gets near that. None of them leans on a personality or a collab. What they share is the wreck, metal that folds where it is hit, so it carries. The game [opened on 13 Oct and had about 27,000 playing on 4 Dec, ten to a server](https://www.roblox.com/games/83784149502814), and its page says speed, angle and weight shape every crash. That is what makes braking late a real gamble: get it wrong and the car shows it for the rest of the game.",
+    "beats": [
+      "Six friends on one server, the same car each, lined up facing one wall.",
+      "Everyone floors it together. The car that stops closest to the wall without touching it takes the point.",
+      "Touch the wall and the round scores nothing, and the dents stay: no repairs, no swapping cars.",
+      "Each round the start line moves back, so every run-up is faster than the last.",
+      "First to three points wins. A car that can no longer move is out."
+    ],
+    "thumbnail": "His car stopped a hair from a concrete wall with a thin red arrow marking the gap, a friend's car folded flat against the same wall beside him. Text: TOO LATE.",
+    "caution": "This would be the third idea on this page from Roblox's crash-physics wave, after the road-building one on Crash Engine and the plane landings: make one of the three, not all of them. This is the one with the least to set up, since it needs a wall and nothing else. His record does not back it: he has nothing on crash games, and his car and driving titles have run a little under his normal. The page promises the damage model, not a repair rule or a shared garage, so check on one server that everyone can drive the same car and that a dented car keeps its dents between rounds. The gap is judged by eye, so one friend referees each round.",
+    "attrs": { "platform": "Roblox", "format": "race-or-challenge", "session": "one-sitting", "group_size": 6, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 0, "big_ip": 0 },
+    "lead": "1SVsDkP65g4",
+    "proof": ["8bCc5wUAgpM", "Zhf1AJdSP-c", "By_8fyVd7tw"],
+    "trend_match": "crash engine|bloxng|blox ng|crash simulator|car crash|crash physics",
+    "trend_label": "Roblox crash-physics videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["bloxng roblox"],
+    "own": { "label": "His car-crash videos", "match": "crash engine|bloxng|car crash|crash (test|sim)" },
+    "hooks": [
+      { "label": "Cars and driving", "match": "\\bcars?\\b|\\bdriv(e|ing)\\b" },
+      { "label": "\"Whoever ... wins\" contests", "match": "whoever|\\bwins\\b|winner" }
+    ],
+    "players": { "roblox": 83784149502814 },
+    "contest": "Everyone against everyone: each round the car that stops closest to the wall without touching it takes a point, and the first to three points wins."
+  },
+  {
+    "id": "pyramid-pharaoh-shifts",
+    "title": "I Made My Friends Build Me a GIANT Pyramid",
+    "alt_titles": [
+      "Whoever Is The Best Pharaoh WINS",
+      "My Friends Built a Pyramid One Brick at a Time"
+    ],
+    "game": "How They Built the Pyramids",
+    "priority": "more",
+    "format": "take turns as boss, best shift wins",
+    "tags": ["PC game", "Turns as boss"],
+    "when": "Play today",
+    "why_now": "How They Built the Pyramids is three weeks old and working on friend-group channels: Sigils making his friends build one has {v:834VNms03Zo}, far above his normal, his second video on it has {v:Uvc9OgMPk_8}, also above it, and Dr_Horse's has {v:bURb9-iGYB8}, a little above his. The pull is the one behind Drink the Ocean: a job far too big, done by hand. Sigils's title adds something that carries because it is a job and not a personality: one friend gives the orders and the rest do the lifting. The game is [on Steam for one to eight players, out since 13 Nov, with about 5,700 playing on 4 Dec](https://store.steampowered.com/app/5458210), and its page has players carrying bricks, throwing them to each other and hiring helpers.",
+    "beats": [
+      "Five friends, one fresh site. Each takes a turn as pharaoh: the pharaoh gives every order and may not touch a brick. The other four are the crew.",
+      "A shift lasts six minutes. Its score is the bricks added to the pyramid in that time, read off before and after.",
+      "The crew are rivals, so they have every reason to work slowly. After each shift the pharaoh names the laziest worker, who loses the first minute of their own next shift.",
+      "Everyone gets two shifts, the second round in reverse order, so nobody is stuck with only the slow early ones.",
+      "The most bricks across both shifts wins."
+    ],
+    "thumbnail": "Him on a golden throne at the foot of a half-built pyramid, pointing, while four friends stagger past under stacks of bricks and one drops the lot. Text: FASTER.",
+    "caution": "Thin on evidence: the above-normal results come from two channels, and one of those is the same channel twice. It has the same pull as the Drink the Ocean idea on this page, so make one of the two. The boss rule is ours, not the game's, and it needs the game to show a running count of bricks laid: its page gives the total the pyramid needs but does not say a counter is on screen, so check before recording. Later shifts inherit helpers and machines, which is why the order is reversed for the second round. His nearest video, cleaning the moon in Roblox in November, ran at {m:UiTNG7Tc2YM} of his normal at the time, so his record does not help. It is a paid game, so every player needs a copy.",
+    "attrs": { "platform": "Other game", "format": "race-or-challenge", "session": "one-sitting", "group_size": 5, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 0, "big_ip": 0 },
+    "lead": "834VNms03Zo",
+    "proof": ["Uvc9OgMPk_8", "bURb9-iGYB8"],
+    "trend_match": "how they built the pyramids|buil[dt]\\w*.{0,25}pyramid|pyramide?.{0,25}(factory|bri(ck|que))",
+    "trend_label": "Pyramid-building videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["how they built the pyramids game"],
+    "own": { "label": "His pyramid videos", "match": "pyramid|pharaoh|egypt" },
+    "hooks": [
+      { "label": "\"My friends\" titles", "match": "\\bmy friends\\b" },
+      { "label": "Build titles", "match": "\\bbuild(ing|s)?\\b|\\bbuilt\\b" }
+    ],
+    "players": { "steam": 5458210 },
+    "contest": "Friend against friend as boss: each runs the crew for two timed shifts, and whoever's shifts add the most bricks to the pyramid wins."
+  },
+  {
+    "id": "mimic-party-copy-the-sound",
+    "title": "Try Not To LAUGH While We Copy These Sounds",
+    "alt_titles": [
+      "COPY The Sound or Lose (Mimic Party)",
+      "A Game Scored Our WORST Animal Impressions"
+    ],
+    "game": "Mimic Party",
+    "priority": "more",
+    "format": "copy-the-sound contest scored by the game",
+    "tags": ["PC game", "Voice party game"],
+    "when": "Play today",
+    "why_now": "Mimic Party is a game where the whole table copies a sound out loud at once and the game marks each attempt. It filled feeds in other languages this autumn: Live Insaan's video has {v:IGa1yav2LJc}, SQUEEZIE GAMING's has {v:p3dcQikyiCk}, RoxiCake Gamer's has {v:qwoTAVPdNr8} and Karim Juega's has {v:aWN63qhMZVc}, those last two about double their channels' normal. Roblox has its own versions, and steak's video on one of them has {v:4Vfhi858cWU}. Those creators share no audience and no language, so it is the game doing it: friends making terrible noises and being marked on them, which needs no translation. It sits beside videos of his own. His no-laughing video ran at {m:z8nz09I9Ijg} of his normal at the time, and his Guess The Sound videos were mixed, from {m:ZBcxa5IrXgU} down to {m:k0Pf9kUa8CU}. The game is [on Steam for one to five players, ten minutes a game, with about 360 playing on 4 Dec](https://store.steampowered.com/app/5053820).",
+    "beats": [
+      "Five friends in one lobby. Each round the game plays a sound: an animal, a machine, a meme.",
+      "Everyone records a copy at the same moment. One take, no retries. The game plays the takes back one by one and scores each.",
+      "The wheel between rounds hands out bonuses and sabotages: an echo, a pitch shift, or a take swapped for a silly noise.",
+      "House rule on top: laugh during someone else's playback and lose a point.",
+      "The highest total after three games wins. Last place performs the winner's choice of sound alone, to camera."
+    ],
+    "thumbnail": "Him mid-screech with his eyes shut, a sound wave coming out of his mouth next to a picture of a goat, and a score card held up reading ZERO. Text: NAILED IT?",
+    "caution": "Thin: the big results are about two months old and mostly in other languages, and videos on it in the last month have run at their channels' normal. The game's public count is small. That matters less than usual, because it is a paid party game played in private lobbies of friends, but it does show the wave has passed. What is left is a format that suits a friend group and a record of his own that is mixed. It needs five microphones and five copies of the game. Players can add their own sound packs, so play one game first to check the sounds suit the channel. A free Roblox version, [Mimic Battle, had about 4,200 playing on 4 Dec](https://www.roblox.com/games/107361936242892), but it needs Roblox voice chat switched on for everyone.",
+    "attrs": { "platform": "Other game", "format": "race-or-challenge", "session": "one-sitting", "group_size": 5, "spends_money": 0, "clear_winner": 1, "thumb_before_after": 0, "big_ip": 0 },
+    "lead": "qwoTAVPdNr8",
+    "proof": ["aWN63qhMZVc", "IGa1yav2LJc", "p3dcQikyiCk"],
+    "trend_match": "mimic party|mimic battle|make that sound",
+    "trend_label": "Mimic Party videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": ["mimic party game", "mimic party with friends"],
+    "own": { "label": "His sound and no-laughing videos", "match": "guess the sounds?|no laughing|try not to laugh|you laugh" },
+    "hooks": [
+      { "label": "Laughing titles", "match": "laugh" },
+      { "label": "Guess The Sound videos", "match": "guess the sounds?" }
+    ],
+    "players": { "steam": 5053820 },
+    "contest": "Everyone against everyone: the game scores every copy of every sound, and the highest total after three games wins."
+  }
+]

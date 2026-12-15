@@ -1,0 +1,162 @@
+[
+ {
+  "id": "stuck-on-me-pop",
+  "title": "Guess The Card On Your Head Or You POP",
+  "alt_titles": [
+   "Last Puppet Standing Wins",
+   "I Had No Idea What Was On My Head"
+  ],
+  "game": "Stuck On Me",
+  "priority": "more",
+  "format": "hidden-card guessing knockout",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "This one is early. [Stuck On Me came out on Steam on 10 Dec, for 2 to 8 players online with room codes](https://store.steampowered.com/app/5589670/), and today's YouTube search for it found no video of the game yet, so the case rests on the Steam page and not on anyone's numbers. It is a forehead card game: each player has a card they cannot see, asks yes or no questions over voice chat and makes a secret guess, and a wrong guess bursts their felt puppet. The nearest video we hold is the Kevin Langue channel's Guess Who Game: Celebrity Edition ({v:D-UMttRZCog}), the same guess-who idea played in person with friends, not this game. He has made many Guess Who videos on the main channel; this would be the first on Plus, and being early means his could be one of the first big videos on it.",
+  "beats": [
+   "Eight players, eight felt puppets, a card on every forehead.",
+   "Each turn a player asks one yes or no question about their own card.",
+   "Anyone may lock in a secret guess at any time; a wrong guess pops their puppet.",
+   "Popped players stay in voice and can only answer, never ask.",
+   "The last puppet standing wins the round; most round wins takes the video."
+  ],
+  "thumbnail": "Eight felt puppets in a circle, one bursting into stuffing, his puppet in front with a card on its head he cannot see. Text: DON'T POP.",
+  "caution": "The Steam page says its trailers use AI voices for the narrator; the game itself runs on the players' own voice chat. Read the live player counter before buying copies: one early read looked high next to its handful of reviews.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "D-UMttRZCog",
+  "proof": [],
+  "trend_match": "stuck on me",
+  "trend_label": "Stuck On Me videos",
+  "ready_to_play": true,
+  "search": [
+   "stuck on me game"
+  ],
+  "own": {
+   "label": "His Stuck On Me videos",
+   "match": "stuck on me"
+  },
+  "hooks": [
+   {
+    "label": "Guess who titles",
+    "match": "guess (who|the card)"
+   }
+  ],
+  "players": {
+   "steam": 5589670
+  },
+  "contest": "Eight friends, a card on every head: guess yours right before anyone else, a wrong guess pops you, and the last puppet standing wins.",
+  "detail": [
+   "It opens fast: everyone gets a card they cannot see and can read everyone else's. The first laughs come from the questions, because the friends answering know exactly how close the asker is and try not to give it away.",
+   "It turns when someone guesses too early and pops. Each burst puppet stays in the call and keeps answering, so the table gets louder as it gets smaller. The last ten minutes are a final round where two or three players are one question from the answer and nobody wants to be the one who guesses first and wrong."
+  ],
+  "options": [
+   {
+    "name": "Fewest questions",
+    "title": "Who Can Guess Their Card In The FEWEST Questions?",
+    "text": "No knockouts: every player keeps a count of the questions they needed. The lowest total after five rounds wins."
+   },
+   {
+    "name": "Pairs",
+    "title": "2v2 Guess The Card On Your Head",
+    "text": "Teams of two share one guess between them. The last team with a puppet standing wins."
+   },
+   {
+    "name": "First to five",
+    "title": "First To FIVE Right Guesses WINS",
+    "text": "A series of short rounds. The first player to five correct guesses wins."
+   },
+   {
+    "name": "Popped picks the pack",
+    "title": "Pop First And You Pick The Next Deck",
+    "text": "The first player out each round chooses the card pack for the next one. The last puppet standing in the final round wins."
+   }
+  ]
+ },
+ {
+  "id": "battle-golf-last-place-rules",
+  "title": "Last Place Picks The Rules In Super Battle Golf",
+  "alt_titles": [
+   "Losing Lets You Change The Game",
+   "Every Hole Gets WORSE For The Leader"
+  ],
+  "game": "Super Battle Golf",
+  "priority": "more",
+  "format": "loser picks the rule",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Super Battle Golf is having a second run nearly a year after launch: [its Steam page shows 1,289 reviews in the last 30 days, 97% positive, for 1 to 8 players online](https://store.steampowered.com/app/4069520/). Today's screen found three channels past its line this month: Hello Datto!'s video comparing a collapse in the game to a famous basketball collapse ({v:qnXosticxNU}), the J Team party-games video ({v:qN0YO0b4MHI}) and CyYuVtuber's ({v:oCE2248o0OQ}). Newer titles, such as Chris Melberger's Pushing Friends into Lava During Golf ({v:rW4jKOdrtNQ}), are about a new volcano course. The groups playing it now lean older (Northernlion's friends, the Gassy Mexican crew), which is the Plus audience. This is a thin read, and it takes the collapse in the lead video and makes it a rule: the leader is handed a worse game every hole.",
+  "beats": [
+   "Eight players, nine holes, everyone golfing at once.",
+   "After each hole the player in last place picks one rule for the next hole.",
+   "Rules stack: a ban on carts, items only for the leader's rivals, putting with one hand on the keyboard.",
+   "A scoreboard between holes shows who set which rule and who it hurt.",
+   "Fewest strokes over the nine holes wins."
+  ],
+  "thumbnail": "Him on the green in first place with seven friends' golf carts bearing down on him, a mine at his feet. Text: LAST PLACE RULES.",
+  "caution": "He posted SUPER BATTLE GOLF is HILARIOUS on the main channel in February ({v:IzaMc_pK62A}, {m:IzaMc_pK62A} against his normal at the time), and it ran below his normal. That is why this is a Plus idea with a scoring rule the first video did not have, and why it is not marked to do first. Agree the list of allowed rules before recording, so every rule is something the game already lets players do.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "qnXosticxNU",
+  "proof": [
+   "qN0YO0b4MHI",
+   "oCE2248o0OQ",
+   "rW4jKOdrtNQ"
+  ],
+  "trend_match": "super ?battle ?golf",
+  "trend_label": "Super Battle Golf videos",
+  "ready_to_play": true,
+  "search": [
+   "super battle golf"
+  ],
+  "own": {
+   "label": "His Super Battle Golf videos",
+   "match": "super ?battle ?golf"
+  },
+  "hooks": [
+   {
+    "label": "Last place and loser titles",
+    "match": "last place|\\blos(er|ing)\\b"
+   }
+  ],
+  "players": {
+   "steam": 4069520
+  },
+  "contest": "Eight friends over nine holes: last place sets a rule for the next hole each time, and the fewest strokes at the end wins.",
+  "detail": [
+   "The first hole is plain golf with mines and carts, so everyone learns the chaos. From the second hole the player in last place picks a rule, and the whole group starts aiming its rules at whoever is leading.",
+   "It turns around the middle, when the rules have stacked up and the leader is playing a much harder game than everyone else. The last ten minutes are the final holes with every rule in force, where a big lead can fall apart in two shots, and the scoreboard decides it."
+  ],
+  "options": [
+   {
+    "name": "Pairs",
+    "title": "2v2 Super Battle Golf: Worst Team Picks The Rules",
+    "text": "Teams of two add their strokes together, and the last-placed team picks the rule. The lowest team total wins."
+   },
+   {
+    "name": "Volcano nine",
+    "title": "Nine Holes On The VOLCANO: Fewest Strokes Wins",
+    "text": "The same rule game on the new volcano course, if the update has nine holes there. Fewest strokes wins."
+   },
+   {
+    "name": "Knockout",
+    "title": "Last To Sink Each Hole Is OUT",
+    "text": "No stroke count: the last player to sink each hole is out. The last golfer left wins."
+   },
+   {
+    "name": "Hole in one",
+    "title": "First HOLE IN ONE Wins Everything",
+    "text": "Play on until someone holes it in one shot. That player wins outright, however bad their score."
+   }
+  ]
+ }
+]

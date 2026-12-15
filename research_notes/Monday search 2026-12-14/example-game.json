@@ -1,0 +1,125 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "proof": [],
+ "id": "ao-boom-ball",
+ "title": "Boom Ball",
+ "format": "volleyball with a bomb",
+ "tags": [
+  "Versus",
+  "2 to 12 players"
+ ],
+ "topic": {
+  "name": "Volley Bomb (and the Roblox volleyball games)",
+  "kind": "game-trend",
+  "source": "roblox",
+  "owned_by": "its Roblox developers (volleyball is nobody's)",
+  "alternatives": [
+   "Keep-it-up over a net with a ball that goes off where it lands"
+  ],
+  "seen": [
+   {
+    "text": "RBLXSTAT's weekly report: volleyball games are setting records on Roblox",
+    "source": "https://rblxstat.com/blog/roblox-weekly-report-2026-11-29"
+   }
+  ],
+  "match": "volley ?bomb|slap volleyball|volleyball legends",
+  "search": [
+   "volley bomb roblox"
+  ]
+ },
+ "pitch": "Volleyball on a grid of squares, with a bomb for a ball. Bump it, set it, spike it. If it lands in your square, the square is gone and so are you.",
+ "video_title": "Volleyball, But The Ball Is A BOMB",
+ "alt_titles": [
+  "Last Square Standing Wins",
+  "Don't Let The Bomb Land On You"
+ ],
+ "contest": "Team against team over a net: lose your square and you are out, and the last team standing wins.",
+ "why_now": "Volleyball is having a month on Roblox: {f:volley-legends}. The silly versions are growing too: {f:volley-bomb}, and {f:slap-volley}. He posted a Volley Bomb video himself on 1 Dec: {v:ZcFhXqUrj5A}.",
+ "beats": [
+  "Two teams, a net, and a floor of squares: one square for each player.",
+  "The ball is a bomb on a timer. Bump it, set it, spike it. It has to cross the net before it goes off.",
+  "Where it lands, the square is gone, and so is whoever was standing on it.",
+  "Every tenth hit the ball changes: bigger, faster, two at once.",
+  "The last team with a square left wins the set. Best of three."
+ ],
+ "thumbnail": "A cartoon bomb with a lit fuse in mid-air over a net, his avatar leaping to spike it, the other team diving out of a glowing square.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "trend_match": "volley",
+ "trend_label": "Volleyball videos",
+ "search": [
+  "volley bomb roblox"
+ ],
+ "own": {
+  "label": "Volleyball and dodgeball videos",
+  "match": "volley|dodgeball|blade ball"
+ },
+ "hooks": [
+  {
+   "label": "Last one standing",
+   "match": "last (one|to|man|person)\\b"
+  },
+  {
+   "label": "\"But\" rule titles",
+   "match": "\\bbut\\b"
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One court, a ball with a fuse, three ways to hit it and squares that fall away. The feel of the hit is the part to get right."
+ },
+ "all_out_like": [
+  {
+   "id": "6aee48bc5b3a2d0437940d80",
+   "why": "A team ball game with players knocked out"
+  },
+  {
+   "id": "6ac9d13274047311b3f4fb9b",
+   "why": "Keep a dangerous ball away from you"
+  }
+ ],
+ "on_all_out": "Ball games with knock-outs are played there (the table). Nothing found by name is volleyball. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Bump, set and spike a bomb before its fuse runs out.",
+  "get": "A square blown away, and whoever was on it, at the end of every rally.",
+  "again": "A rally lasts seconds, the court keeps shrinking, and it is best of three."
+ },
+ "detail": [
+  "A first rally teaches the game: the ball is a bomb with its fuse on show, it has to cross the net before it goes off, and where it lands a square of floor is gone along with whoever stood on it. Rallies last seconds, so a new player has seen the whole loop inside a minute.",
+  "The middle of a set is the court shrinking. With fewer squares on each side players bunch up, and a spike aimed at the gap between two of them is worth more than power. Every tenth hit the ball changes, so a long rally always ends in something bigger.",
+  "A set ends when one side has no floor left. Best of three keeps a whole match under ten minutes, and a player who loses their square early can be given a job on the sideline, such as slapping a stray ball back in."
+ ],
+ "options": [
+  {
+   "name": "Two against two",
+   "text": "A small court with four squares a side. The quickest version to build and the easiest to fill. The last pair with floor wins."
+  },
+  {
+   "name": "Hot potato, no net",
+   "text": "Everyone stands in a ring on their own square, passing one bomb. Whoever holds it when the fuse runs out loses their square. The last player with floor wins."
+  },
+  {
+   "name": "A fuse you can spend",
+   "text": "Holding the ball longer makes the spike harder to return, so players gamble on the fuse. Same win: the last team standing."
+  },
+  {
+   "name": "Three balls in the decider",
+   "text": "Sets play as normal until the deciding one, which starts with three bombs in the air at once."
+  },
+  {
+   "name": "A new court each month",
+   "text": "The same court in a new place each month, a beach and then snow, with one change to how the ball bounces. Won the same way."
+  }
+ ],
+ "carried": "2026-11-30"
+}

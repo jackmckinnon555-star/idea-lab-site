@@ -1,0 +1,2381 @@
+{
+ "week": "2026-12-14",
+ "gathered_on": "2026-12-14",
+ "warnings": [
+  "Daily trend report: 7 days old. The weekday Idea Lab task writes it; check that task ran.",
+  "Outlier sweep (ViewStats): 12 days old. Collect one first (\"ViewStats first\" in WEEKLY.md). If it cannot be collected (signed out or refused), say so in the set summary and write from the scan and his own numbers."
+ ],
+ "owner_notes": [],
+ "last_set": {
+  "week": "2026-12-07",
+  "state": "confirmed",
+  "online_on": "2026-12-10",
+  "confirmed_on": "2026-12-10"
+ },
+ "freshness": [
+  {
+   "what": "Channel scan (the trend test)",
+   "day": "2026-12-14",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  },
+  {
+   "what": "Daily trend report",
+   "day": "2026-12-07",
+   "age_days": 7,
+   "stale": true,
+   "fix": "The weekday Idea Lab task writes it; check that task ran."
+  },
+  {
+   "what": "Outlier sweep (ViewStats)",
+   "day": "2026-12-02",
+   "age_days": 12,
+   "stale": true,
+   "fix": "Collect one first (\"ViewStats first\" in WEEKLY.md). If it cannot be collected (signed out or refused), say so in the set summary and write from the scan and his own numbers."
+  },
+  {
+   "what": "SSundee uploads",
+   "day": "2026-12-14",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  },
+  {
+   "what": "SSundee Plus uploads",
+   "day": "2026-12-14",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  }
+ ],
+ "model": {
+  "day": "2026-12-14",
+  "videos": 247,
+  "skill_r2": 0.0974,
+  "permutation_p": 0.0033
+ },
+ "posted_since_last_set": [
+  {
+   "channel_key": "ssundee",
+   "video_id": "uCx65hUn2KM",
+   "title": "Surviving an Alien Invasion in Road To Area 51",
+   "views": 169574,
+   "published": "2026-12-13",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee-plus",
+   "video_id": "mV-cDYwC1B0",
+   "title": "Training To Beat Off The Chaos Dragon - Sky Factory EP 14",
+   "views": 334804,
+   "published": "2026-12-13",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee",
+   "video_id": "I55ocYoldSM",
+   "title": "TROLLING With Admin Commands in Snipe For Dinos",
+   "views": 429018,
+   "published": "2026-12-11",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee-plus",
+   "video_id": "75qM7w-ZLZA",
+   "title": "Minecraft, But We Can't Stop Gambling...",
+   "views": 539814,
+   "published": "2026-12-10",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee",
+   "video_id": "nnooeqRW3NE",
+   "title": "Breaking the Earth in 0.082 Seconds",
+   "views": 507398,
+   "published": "2026-12-09",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee-plus",
+   "video_id": "hRkI0jlH5I4",
+   "title": "You Must Kill Him...",
+   "views": 375801,
+   "published": "2026-12-09",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee",
+   "video_id": "JqRo_ctk8j8",
+   "title": "I Spent $3,781,902,948 on Bouncy Balls in Roblox",
+   "views": 484766,
+   "published": "2026-12-08",
+   "read_at": "2026-12-14"
+  },
+  {
+   "channel_key": "ssundee",
+   "video_id": "QK9igZZ5kpk",
+   "title": "Starting as a NOOB in SNIPE For ANIMALS",
+   "views": 534962,
+   "published": "2026-12-07",
+   "read_at": "2026-12-14"
+  }
+ ],
+ "his_record": {
+  "runs_above": [
+   {
+    "label": "Among Us (against Roblox)",
+    "multiplier": 1.111,
+    "lo": 1.07,
+    "hi": 1.146
+   },
+   {
+    "label": "Minecraft (against Roblox)",
+    "multiplier": 1.098,
+    "lo": 1.023,
+    "hi": 1.17
+   },
+   {
+    "label": "longer video (per doubling)",
+    "multiplier": 1.093,
+    "lo": 1.02,
+    "hi": 1.263
+   },
+   {
+    "label": "modded-or-custom-rules (against race-or-challenge)",
+    "multiplier": 1.089,
+    "lo": 1.034,
+    "hi": 1.141
+   },
+   {
+    "label": "before-and-after thumbnail",
+    "multiplier": 1.074,
+    "lo": 1.031,
+    "hi": 1.12
+   },
+   {
+    "label": "lobby of 7 or more",
+    "multiplier": 1.064,
+    "lo": 1.03,
+    "hi": 1.094
+   },
+   {
+    "label": "each extra word in the title",
+    "multiplier": 1.01,
+    "lo": 1.002,
+    "hi": 1.019
+   }
+  ],
+  "runs_below": [
+   {
+    "label": "spends Robux or money on camera",
+    "multiplier": 0.971,
+    "lo": 0.944,
+    "hi": 0.998
+   }
+  ],
+  "catalogue": {
+   "videos": 3645,
+   "day": "2026-12-14"
+  }
+ },
+ "follow_ups": [
+  {
+   "week": "2026-12-07",
+   "section": "ssundee",
+   "idea_id": "dead-games-roulette",
+   "idea_title": "We Played Roblox Games That NOBODY Plays",
+   "match": "same game",
+   "video_id": "JqRo_ctk8j8",
+   "title": "I Spent $3,781,902,948 on Bouncy Balls in Roblox",
+   "views": 484766,
+   "published": "2026-12-08",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-12-07",
+   "section": "ssundee",
+   "idea_id": "area51-two-trucks",
+   "idea_title": "Which Truck Reaches AREA 51 First? (Roblox)",
+   "match": "same game",
+   "video_id": "uCx65hUn2KM",
+   "title": "Surviving an Alien Invasion in Road To Area 51",
+   "views": 169574,
+   "published": "2026-12-13",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.95
+  },
+  {
+   "week": "2026-12-07",
+   "section": "ssundee",
+   "idea_id": "snipe-animals",
+   "idea_title": "I Sniped The RAREST Animal in Roblox",
+   "match": "same game",
+   "video_id": "QK9igZZ5kpk",
+   "title": "Starting as a NOOB in SNIPE For ANIMALS",
+   "views": 534962,
+   "published": "2026-12-07",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-11-30",
+   "section": "ssundee",
+   "idea_id": "snipe-animals",
+   "idea_title": "I Sniped The RAREST Animal in Roblox",
+   "match": "same game",
+   "video_id": "QK9igZZ5kpk",
+   "title": "Starting as a NOOB in SNIPE For ANIMALS",
+   "views": 534962,
+   "published": "2026-12-07",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-11-30",
+   "section": "ssundee",
+   "idea_id": "dead-games-roulette",
+   "idea_title": "We Played Roblox Games That NOBODY Plays",
+   "match": "same game",
+   "video_id": "ZcFhXqUrj5A",
+   "title": "I Became The #1 Player in Roblox Volley Bomb",
+   "views": 292742,
+   "published": "2026-12-01",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-11-30",
+   "section": "ssundee",
+   "idea_id": "dead-games-roulette",
+   "idea_title": "We Played Roblox Games That NOBODY Plays",
+   "match": "same game",
+   "video_id": "4y24F_sKWhs",
+   "title": "CLIMB A MOUNTAIN in Roblox",
+   "views": 474091,
+   "published": "2026-11-30",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-11-30",
+   "section": "ssundee",
+   "idea_id": "dead-games-roulette",
+   "idea_title": "We Played Roblox Games That NOBODY Plays",
+   "match": "same game",
+   "video_id": "jx8SY-a_4Ac",
+   "title": "ROBLOX Hunt a TITAN",
+   "views": 593246,
+   "published": "2026-12-03",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-11-30",
+   "section": "ssundee",
+   "idea_id": "dead-games-roulette",
+   "idea_title": "We Played Roblox Games That NOBODY Plays",
+   "match": "same game",
+   "video_id": "Lpi-bKzqUVc",
+   "title": "Finding a 0.0001% Rock in Roblox Cut a Rock",
+   "views": 496751,
+   "published": "2026-12-02",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  },
+  {
+   "week": "2026-11-30",
+   "section": "ssundee",
+   "idea_id": "dead-games-roulette",
+   "idea_title": "We Played Roblox Games That NOBODY Plays",
+   "match": "same game",
+   "video_id": "JqRo_ctk8j8",
+   "title": "I Spent $3,781,902,948 on Bouncy Balls in Roblox",
+   "views": 484766,
+   "published": "2026-12-08",
+   "read_at": "2026-12-14",
+   "channel_key": "ssundee",
+   "level": "open",
+   "expected": 0.99
+  }
+ ],
+ "scorecard": {
+  "rows": [
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "idea_id": "dead-games-roulette",
+    "title": "We Played Roblox Games That NOBODY Plays",
+    "video_id": "4y24F_sKWhs",
+    "video_title": "CLIMB A MOUNTAIN in Roblox",
+    "views": 474091,
+    "published": "2026-11-30",
+    "read_at": "2026-12-14",
+    "days": 14,
+    "predicted": 0.95,
+    "lo": 0.66,
+    "hi": 1.35,
+    "chance": 0.403,
+    "actual": 0.85,
+    "normal_views": 559098,
+    "normal_videos": 28,
+    "in_range": true,
+    "hit": true
+   }
+  ],
+  "n": 1,
+  "hits": 1,
+  "hit_rate": 1,
+  "waiting": 4
+ },
+ "rising_words": [],
+ "falling_words": [],
+ "concepts": [
+  {
+   "id": "gta6-money",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 money glitches, heists and robbery runs",
+   "videos": 20,
+   "channels": 18,
+   "total_views": 9327000,
+   "video_ids": [
+    "YF_Wv7TRMhM",
+    "bA6ft8ob3Gk",
+    "_3GoRmPGW8A",
+    "5f6c9HkezD8",
+    "pozUFVUCahs",
+    "TgXf67OVvqE",
+    "0zkiPTVjyX0",
+    "ylggSVrjzUw"
+   ]
+  },
+  {
+   "id": "gta6-hunting",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 hunting, exploring and map details",
+   "videos": 18,
+   "channels": 15,
+   "total_views": 7892000,
+   "video_ids": [
+    "dR_QaiQUW3A",
+    "rBBlSuJwA0g",
+    "A-otAd_R6RM",
+    "e6mMNb1zCSo",
+    "X__nIjIO-ek",
+    "0ikb_l7H47Y",
+    "SPEWG_g90-k",
+    "I7mNZv36mrQ"
+   ]
+  },
+  {
+   "id": "gta6-tries",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "GTA 6",
+   "title": "GTA 6 'try everything' tests and troll videos",
+   "videos": 4,
+   "channels": 4,
+   "total_views": 7769000,
+   "video_ids": [
+    "x5tBMkJJyL4",
+    "XojHJRk0Dog",
+    "2HUwMDkQJfs",
+    "z5pdLrtQT3s"
+   ]
+  },
+  {
+   "id": "roblox",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Roblox events, guides and stunts",
+   "videos": 19,
+   "channels": 18,
+   "total_views": 7374000,
+   "video_ids": [
+    "tyTkcbu0CPs",
+    "8aps8cz-Mko",
+    "gaRCRrpoSRg",
+    "gFJjpvVdeak",
+    "ATg9dij0i_w",
+    "BJLKpqSDumY",
+    "EUQtvGp_Pg8",
+    "yk6zG5_-hJI"
+   ]
+  },
+  {
+   "id": "party-coop",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Party",
+   "title": "Party and co-op games played with friends",
+   "videos": 14,
+   "channels": 14,
+   "total_views": 5525000,
+   "video_ids": [
+    "23IpKVc59pU",
+    "9nYyT1ASooo",
+    "qcidKGb5Aik",
+    "_1EXSiRyeGQ",
+    "HlZiK6yXWZY",
+    "ImJeixznDsc",
+    "9dZMump3aLk",
+    "LHcpURPHjvw"
+   ]
+  },
+  {
+   "id": "gta6-chaos",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "GTA 6",
+   "title": "GTA 6 NPC, police and ragdoll chaos",
+   "videos": 16,
+   "channels": 15,
+   "total_views": 5393000,
+   "video_ids": [
+    "1zPmx7bfpdQ",
+    "rBBlSuJwA0g",
+    "SPEWG_g90-k",
+    "lyKctcPyPZ0",
+    "MiWiwrvpEaY",
+    "h_EI_VH3hZI",
+    "RVeCS2_e_t4",
+    "zHCPenbcrAM"
+   ]
+  },
+  {
+   "id": "gta6-playthroughs",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 full playthroughs, endings and speedruns",
+   "videos": 13,
+   "channels": 12,
+   "total_views": 5168000,
+   "video_ids": [
+    "6r62rTzESks",
+    "DrnO2AHik1E",
+    "unQFNN9Eo9I",
+    "5PrRkHzRPmc",
+    "XRamJLAgtc0",
+    "2HUwMDkQJfs",
+    "-YRgIHb7QOo",
+    "d2jzljsgL4g"
+   ]
+  },
+  {
+   "id": "fortnite",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Fortnite 2 hype",
+   "videos": 3,
+   "channels": 3,
+   "total_views": 4535000,
+   "video_ids": [
+    "IBFXy5R_gzs",
+    "ax4WsGrtCng",
+    "050lSnZ-jqI"
+   ]
+  },
+  {
+   "id": "roblox-other",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "More Roblox games, a video or two each",
+   "videos": 19,
+   "channels": 17,
+   "total_views": 4312000,
+   "video_ids": [
+    "GGhU1sUW5ek",
+    "oqaVGcuZfMA",
+    "Llyxg1ZOKAI",
+    "rJ88ZmXSryU",
+    "g3_5aR7xv2g",
+    "2jksFsvUawo",
+    "vd7E0xXtn3E",
+    "4UWQo04KuYY"
+   ]
+  },
+  {
+   "id": "mobile-esports",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Mobile esports: Free Fire, PUBG Mobile and FC Mobile",
+   "videos": 9,
+   "channels": 9,
+   "total_views": 4269000,
+   "video_ids": [
+    "NMSNIa6sS2I",
+    "Nfe3rZAYIcU",
+    "HVLDdaZz3hY",
+    "o-u5pmxuQ8g",
+    "pxfyh7H_HoQ",
+    "UhY3hY2TVag",
+    "yoEo8drw3Oc",
+    "WeVLWKjLRuI"
+   ]
+  },
+  {
+   "id": "roblox-steal",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox's 'Steal' games: Steal an Egg and Steal a Brainrot",
+   "videos": 6,
+   "channels": 5,
+   "total_views": 4108000,
+   "video_ids": [
+    "aT6bA9bKI28",
+    "tyTkcbu0CPs",
+    "tlPgq5BQyJU",
+    "bjEeCZQcrDk",
+    "Ho4YPpjrg1s",
+    "krDxmEawpdM"
+   ]
+  },
+  {
+   "id": "gta6-npcs",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 NPC and ragdoll chaos",
+   "videos": 9,
+   "channels": 8,
+   "total_views": 3846000,
+   "video_ids": [
+    "1zPmx7bfpdQ",
+    "XXOwPLGsz_4",
+    "2GQbJApXDQ8",
+    "RVeCS2_e_t4",
+    "zHCPenbcrAM",
+    "uQbAxiP9zS8",
+    "kYS-JRPFhAE",
+    "C0ieeD8GzLY"
+   ]
+  },
+  {
+   "id": "gta6-news",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 patches, sales and Rockstar drama",
+   "videos": 10,
+   "channels": 10,
+   "total_views": 3312000,
+   "video_ids": [
+    "m1HCDm85r3I",
+    "m03FFgkFe5g",
+    "zljtqsqhstg",
+    "UDLh0oeDavw",
+    "7-Nd2rN9ad0",
+    "3ErRaHPZwsw",
+    "VOJBh2dVt9A",
+    "7XeojjuEZtI"
+   ]
+  },
+  {
+   "id": "cricket",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Cricket",
+   "title": "Cricket: the Asia Cup, the India v New Zealand Test and the Australia v England T20Is",
+   "videos": 8,
+   "channels": 2,
+   "total_views": 3263000,
+   "video_ids": [
+    "W7D1-YgEluI",
+    "RqJIz8NlW_M",
+    "shFiIulW53o",
+    "MiCsWDHttpA",
+    "leWAM_s9IK0",
+    "yOCollOnwX8",
+    "RTvSgj_wbuc",
+    "JbvrlZlVUMk"
+   ]
+  },
+  {
+   "id": "chess",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Chess",
+   "title": "Chess: the world championship and the streamers",
+   "videos": 3,
+   "channels": 2,
+   "total_views": 3243000,
+   "video_ids": [
+    "o9uGG13zFVw",
+    "nfjBTGgw4dI",
+    "om0WQuivhKw"
+   ]
+  },
+  {
+   "id": "minecraft",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Minecraft",
+   "videos": 6,
+   "channels": 6,
+   "total_views": 2996000,
+   "video_ids": [
+    "OGdOlKORZoA",
+    "9S51j8BWXk4",
+    "DYL5MYc5e0M",
+    "ReyCV16L9Oc",
+    "-UrZTXqHfEQ",
+    "2jUb28lKnKM"
+   ]
+  },
+  {
+   "id": "gilla",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Gilla, the VR monster game",
+   "videos": 9,
+   "channels": 6,
+   "total_views": 2973000,
+   "video_ids": [
+    "4ORNWCFUDXk",
+    "nSIjx56mudk",
+    "NHN4hmfMyDM",
+    "b5jBbJYgCvc",
+    "UtkTSuvpxE8",
+    "R7LM_xX9WME",
+    "gVH_HsGRI8c",
+    "l5tPol71Qos"
+   ]
+  },
+  {
+   "id": "gta6-story",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 story what-ifs and secrets",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 2652000,
+   "video_ids": [
+    "k2sLmEyWcDs",
+    "ay2VOeyol5Q",
+    "QyIKFxcZ0Qk",
+    "VfL-AfCa8fc",
+    "fk_hf5nFlzA",
+    "MMCsgj0OHxc",
+    "CavHi-rD6mw"
+   ]
+  },
+  {
+   "id": "gta6-cars",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 car lists and customization",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 2574000,
+   "video_ids": [
+    "DJcwWuTUtHY",
+    "RmuvXUffzPM",
+    "NEvnTKmZYjA",
+    "TU4cbSzWh5E",
+    "T5x9qb0b0nU",
+    "tKLpvh8n8cA",
+    "jCmEW2lzQrg"
+   ]
+  },
+  {
+   "id": "survival-pvp",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "Survival",
+   "title": "Survival PvP: Rust, Ark and Tarkov",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 2051000,
+   "video_ids": [
+    "NsocpSKKg2M",
+    "nyOzKj4SRyw",
+    "8s5U6xeDDD4",
+    "_5dE5CWtmwg",
+    "n3BUnSQl5jg",
+    "micaZsHC9MQ",
+    "Bbd4nE7lxtU"
+   ]
+  },
+  {
+   "id": "wow-arpg",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "World of Warcraft: Forever and the loot-RPG patches",
+   "videos": 8,
+   "channels": 8,
+   "total_views": 2045000,
+   "video_ids": [
+    "urm1ABNjP6o",
+    "SY2UoNcVCwo",
+    "r04VIQpIbSM",
+    "w5fRVkULt7g",
+    "xXbuaMev_dk",
+    "7qPa48pyU6U",
+    "PBl_G1163Tw",
+    "u9B6vD9XNdQ"
+   ]
+  },
+  {
+   "id": "roblox-in-this-world",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox: the 'In This World' videos",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 2028000,
+   "video_ids": [
+    "y15qKwTqRWU",
+    "gFJjpvVdeak",
+    "Qt5vbb3jXyo",
+    "EGNeGkxMrVU",
+    "wtPppWYoRW8"
+   ]
+  },
+  {
+   "id": "roblox-events",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox limited-time events and item hunts",
+   "videos": 12,
+   "channels": 11,
+   "total_views": 1977000,
+   "video_ids": [
+    "KNLCj_pXCd0",
+    "yk6zG5_-hJI",
+    "ag6nYQb0Qi8",
+    "IfcuXrTr8Xw",
+    "bm_34QjJLQ4",
+    "w4Be5N31kxA",
+    "l3yC5z91vhI",
+    "zXc8X4BB_3g"
+   ]
+  },
+  {
+   "id": "nintendo",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Nintendo and retro: Ocarina of Time, Mario, N64 and Game Boy",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 1825000,
+   "video_ids": [
+    "rthiYyRsv6A",
+    "6kD47Z_WcXo",
+    "bbCXZrSgC_o",
+    "kZOYOAXCe6s",
+    "IYENdS3WiCo",
+    "qKQi8xmwHp8",
+    "I7s9UI0zQTE"
+   ]
+  },
+  {
+   "id": "gta5",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "GTA 5 and older GTA games riding the GTA 6 wave",
+   "videos": 4,
+   "channels": 4,
+   "total_views": 1772000,
+   "video_ids": [
+    "w1tLXU3tF5M",
+    "W66hbvXzObU",
+    "tQN58oWb83A",
+    "ymdXMUMqZkY"
+   ]
+  },
+  {
+   "id": "gta6-other",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "More GTA 6",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 1472000,
+   "video_ids": [
+    "4yCdrS7McrM",
+    "AVMWbj_wkM8",
+    "sMiHSQEPhag",
+    "s4PzKkEsZFI",
+    "aaGoUM6xF8I"
+   ]
+  },
+  {
+   "id": "minecraft-challenges",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Minecraft",
+   "title": "Minecraft challenges and 'Minecraft, but...' ideas",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 1416000,
+   "video_ids": [
+    "nRGtmhj_Ia8",
+    "raNJG3I-6xo",
+    "ZSN8ceK1wL4",
+    "2jUb28lKnKM",
+    "nsgzdu7mSt8"
+   ]
+  },
+  {
+   "id": "i-am-cat",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "I Am Cat: the VR cat game",
+   "videos": 3,
+   "channels": 1,
+   "total_views": 986000,
+   "video_ids": [
+    "nKnuQf4hpF8",
+    "ZqNGKqrY0OU",
+    "1HOfp7TWCSY"
+   ]
+  },
+  {
+   "id": "clash-of-clans",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Clash of Clans and Supercell games",
+   "videos": 3,
+   "channels": 1,
+   "total_views": 963000,
+   "video_ids": [
+    "aMPWFnsSMXc",
+    "WO3XAqlSSW8",
+    "enC4W0nF2gU"
+   ]
+  },
+  {
+   "id": "deckbuilders",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Deckbuilders and card games: Slay the Spire 2, Balatro, Hearthstone and Magic",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 844000,
+   "video_ids": [
+    "rKkfscH0GXs",
+    "LzZIQ04uhzM",
+    "hfdFvgxPYUM",
+    "ZEd2LOD7DMM",
+    "HK_HjXUFu6Y"
+   ]
+  },
+  {
+   "id": "kaiju",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Kaiju and Godzilla fan-made battles",
+   "videos": 3,
+   "channels": 2,
+   "total_views": 831000,
+   "video_ids": [
+    "nyOzKj4SRyw",
+    "jl3kQTxhr2Y",
+    "m00WkWmYRo0"
+   ]
+  },
+  {
+   "id": "roblox-td",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox tower defense: Toilet Tower Defense, TDS and TDX",
+   "videos": 5,
+   "channels": 4,
+   "total_views": 810000,
+   "video_ids": [
+    "3XDr3R7kCtc",
+    "UEmslPa_kVo",
+    "7sm1GNTTets",
+    "2ac7ITo19Og",
+    "1465N2PXNJQ"
+   ]
+  },
+  {
+   "id": "roblox-noob-troll",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox noob, pretend and troll formats",
+   "videos": 4,
+   "channels": 3,
+   "total_views": 795000,
+   "video_ids": [
+    "yqfyKGn-Uvc",
+    "B3C_LEgGzQk",
+    "FE2J_lOIGVY",
+    "Cmyjj-mJyec"
+   ]
+  },
+  {
+   "id": "counter-strike",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Counter-Strike major highlights",
+   "videos": 3,
+   "channels": 1,
+   "total_views": 305000,
+   "video_ids": [
+    "4G0LsWFUYz0",
+    "IV96vv75bzw",
+    "-M1KOGgBOGM"
+   ]
+  },
+  {
+   "id": "call-of-duty",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "Call of Duty",
+   "title": "Call of Duty: Modern Warfare 4 and CODM",
+   "videos": 3,
+   "channels": 3,
+   "total_views": 176000,
+   "video_ids": [
+    "Mey98SwC90A",
+    "9-xCxg2IN7o",
+    "IP3il3QGpug"
+   ]
+  }
+ ],
+ "strong_unused_outliers": [
+  {
+   "video_id": "7XeojjuEZtI",
+   "title": "I'm DELETING GTA 6… I Can't Ignore This Anymore.",
+   "channel": "mslock3dtv",
+   "views": 103000,
+   "multiple": 1300,
+   "subs": 5300,
+   "age": "4 days ago",
+   "beats_percent": 100
+  },
+  {
+   "video_id": "v1Fh5E_MMlI",
+   "title": "Wardogs (Portrait)",
+   "channel": "grndpagaming",
+   "views": 3480000,
+   "multiple": 171,
+   "subs": 1600000,
+   "age": "4 days ago",
+   "beats_percent": 99
+  },
+  {
+   "video_id": "YF_Wv7TRMhM",
+   "title": "Meet the Richest Player in GTA 6!",
+   "channel": "swagg",
+   "views": 2450000,
+   "multiple": 41.4,
+   "subs": 3300000,
+   "age": "6 days ago",
+   "beats_percent": 99
+  },
+  {
+   "video_id": "pgMtJdEIYrU",
+   "title": "Silksong: Sea of Sorrow Will Be HUGE! - Full Trailer Analysis",
+   "channel": "stizzl",
+   "views": 218000,
+   "multiple": 505,
+   "subs": 21000,
+   "age": "5 days ago",
+   "beats_percent": 98
+  },
+  {
+   "video_id": "l5tPol71Qos",
+   "title": "10 Tips YOU Missed With Gilla's NEW SPIDER MONSTER... (UPDATE)",
+   "channel": "sk0l",
+   "views": 156000,
+   "multiple": 57.4,
+   "subs": 81000,
+   "age": "4 days ago",
+   "beats_percent": 98
+  },
+  {
+   "video_id": "4WutklK2SS4",
+   "title": "GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner",
+   "channel": "icemanisaac",
+   "views": 2600000,
+   "multiple": 71.8,
+   "subs": 648000,
+   "age": "6 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "ajNRsFjiegs",
+   "title": "He Finally Said it...",
+   "channel": "kuraiyoutube",
+   "views": 469000,
+   "multiple": 109,
+   "subs": 23000,
+   "age": "5 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "9dZMump3aLk",
+   "title": "This Elden Ring randomizer race tested our friendship...",
+   "channel": "star0chris",
+   "views": 231000,
+   "multiple": 49.1,
+   "subs": 165000,
+   "age": "2 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "iMDgAeTlA-0",
+   "title": "GTA 6 HIGH LEVEL BODYBUILDER JASON | A NEW LOVE AT THE GYM",
+   "channel": "shadow-man",
+   "views": 150000,
+   "multiple": 46.6,
+   "subs": 97000,
+   "age": "6 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "JKZsxk7rDwo",
+   "title": "Gilla horror game LiveStream | Road To 30K | #live #shorts #livestream #gilla",
+   "channel": "frostylizardlives",
+   "views": 127000,
+   "multiple": 99.3,
+   "subs": 23000,
+   "age": "1 week ago",
+   "beats_percent": 96
+  },
+  {
+   "video_id": "pesPYIHWITw",
+   "title": "GTA 6 - All Lucia's Magazine Styles Locations Guide (Unlock Makeup & Hairstyles)",
+   "channel": "harryninetyfour",
+   "views": 105000,
+   "multiple": 22,
+   "subs": 813000,
+   "age": "6 days ago",
+   "beats_percent": 96
+  },
+  {
+   "video_id": "bA6ft8ob3Gk",
+   "title": "I Robbed EVERY VAULT in GTA 6 and Nobody Noticed",
+   "channel": "luckychamuu",
+   "views": 1260000,
+   "multiple": 32.4,
+   "subs": 671000,
+   "age": "6 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "10AiyWbLBxU",
+   "title": "Deep Rock Galactic: Season 07 - Narrated Trailer",
+   "channel": "ghostshipgames",
+   "views": 364000,
+   "multiple": 35,
+   "subs": 182000,
+   "age": "6 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "ncMytHpFQM8",
+   "title": "I Solo Robbed EVERY TRAP in GTA 6",
+   "channel": "bigcartiieryt",
+   "views": 295000,
+   "multiple": 38.5,
+   "subs": 148000,
+   "age": "3 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "gVH_HsGRI8c",
+   "title": "Gilla horror game LiveStream | Road To 30K | #live #shorts #livestream #gilla",
+   "channel": "frostylizardlives",
+   "views": 198000,
+   "multiple": 99.2,
+   "subs": 23000,
+   "age": "6 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "d2jzljsgL4g",
+   "title": "GTA 6 - How to complete Gellhorn's Missing Tourists (Full Quest Walkthrough) | All Locations",
+   "channel": "guidinglight",
+   "views": 181000,
+   "multiple": 52.9,
+   "subs": 250000,
+   "age": "7 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "kYS-JRPFhAE",
+   "title": "GTA 6 - Jason vs Lucia Reaction to the Illuminati Man (Unkillable Guy)",
+   "channel": "scerebropsnu",
+   "views": 140000,
+   "multiple": 51.2,
+   "subs": 576000,
+   "age": "3 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "UeROn4FTELo",
+   "title": "What If Lester Hired Niko Bellic in GTA 5?",
+   "channel": "chasetothefinish",
+   "views": 112000,
+   "multiple": 197,
+   "subs": 7300,
+   "age": "3 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "N8fDxVieUEs",
+   "title": "¿Los NPCs realmente tienen una vida en GTA 6?",
+   "channel": "jomedyxd",
+   "views": 58000,
+   "multiple": 68,
+   "subs": 30000,
+   "age": "7 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "OWIAibkix1Y",
+   "title": "SM64 - Credits Warp using Proof of Concept ACE - TAS Console Verification (rcombs reupload)",
+   "channel": "videogamesmash12",
+   "views": 31000,
+   "multiple": 240,
+   "subs": 1900,
+   "age": "4 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "0XRUHWj8f5M",
+   "title": "Steve Buscemi as Coldstone Cracked the Case for Holiday Ops | World of Tanks",
+   "channel": "worldoftanksofficialchannel",
+   "views": 2120000,
+   "multiple": 43.9,
+   "subs": 564000,
+   "age": "6 days ago",
+   "beats_percent": 94
+  },
+  {
+   "video_id": "2i6VADsUFOQ",
+   "title": "What Happened to TanqR?",
+   "channel": "hoopie",
+   "views": 360000,
+   "multiple": 40.9,
+   "subs": 286000,
+   "age": "4 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "nBzgnbRJFjE",
+   "title": "GTA VI - Leonida Highway Patrol",
+   "channel": "officialinvictus",
+   "views": 263000,
+   "multiple": 25.6,
+   "subs": 171000,
+   "age": "5 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "7MQu6Xft2xI",
+   "title": "DAY 8 - GTA 6 - WE ARE GETTING RICH",
+   "channel": "binzaidlive",
+   "views": 208000,
+   "multiple": 25.8,
+   "subs": 689000,
+   "age": "6 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "eRiR25cSphg",
+   "title": "The First Half-Life 3 Mod Has Released... is it Good?",
+   "channel": "1lucia",
+   "views": 138000,
+   "multiple": 21.5,
+   "subs": 88000,
+   "age": "3 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "x9kbYPCezxw",
+   "title": "What your Deadlock Main says about you...",
+   "channel": "gooseegg",
+   "views": 115000,
+   "multiple": 21.1,
+   "subs": 79000,
+   "age": "3 days ago",
+   "beats_percent": 92
+  },
+  {
+   "video_id": "dR_QaiQUW3A",
+   "title": "BIG CHANGES GTA 6 vs GTA 5",
+   "channel": "comedystylegames",
+   "views": 1210000,
+   "multiple": 65.8,
+   "subs": 15000,
+   "age": "4 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "KYO3_mSne68",
+   "title": "Smosh stars Angela Giarratana and Shayne Topp will find and defeat God | Shelf Quest",
+   "channel": "polygon",
+   "views": 1100000,
+   "multiple": 16.3,
+   "subs": 1400000,
+   "age": "5 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "jCmEW2lzQrg",
+   "title": "GTA 6 – How to Find & Restore Abandoned Cars (Martha's Vamos)",
+   "channel": "gameriot",
+   "views": 201000,
+   "multiple": 14.9,
+   "subs": 2000000,
+   "age": "4 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "UUZ2upQkJFk",
+   "title": "Doomsday: Unleashed | Developer Update | December 2026",
+   "channel": "marvelsnap",
+   "views": 178000,
+   "multiple": 21,
+   "subs": 179000,
+   "age": "2 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "yk6zG5_-hJI",
+   "title": "The Great Build Roblox Event FULL GUIDE - How To Get ALL ITEMS! Roblox The Great Build Event Guide!",
+   "channel": "cocajolaroblox",
+   "views": 314000,
+   "multiple": 38.3,
+   "subs": 387000,
+   "age": "7 days ago",
+   "beats_percent": 90
+  },
+  {
+   "video_id": "-i7lLRPvZZw",
+   "title": "I Played Ascendance all 14 Weapons",
+   "channel": "mikarai",
+   "views": 307000,
+   "multiple": 16.4,
+   "subs": 71000,
+   "age": "2 days ago",
+   "beats_percent": 90
+  },
+  {
+   "video_id": "IYENdS3WiCo",
+   "title": "Making a Realistic Ocarina of Time Link with Clay | The Legend of Zelda [kiArt]",
+   "channel": "kiart",
+   "views": 132000,
+   "multiple": 24.6,
+   "subs": 252000,
+   "age": "5 days ago",
+   "beats_percent": 90
+  },
+  {
+   "video_id": "DYL5MYc5e0M",
+   "title": "Minecraft Should NOT Be This SCARY... (Cursed Mikey and JJ)",
+   "channel": "jjmaizen1",
+   "views": 429000,
+   "multiple": 21.6,
+   "subs": 250000,
+   "age": "3 days ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "R7LM_xX9WME",
+   "title": "Gilla horror game LiveStream | Road To 30K | #live #shorts #livestream #gilla",
+   "channel": "frostylizardlives",
+   "views": 262000,
+   "multiple": 45.8,
+   "subs": 23000,
+   "age": "5 days ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "9XTSCMJy1HY",
+   "title": "How I Robbed 3 Bank Vaults in GTA 6 Without Stopping...",
+   "channel": "minmaxgamingyt",
+   "views": 209000,
+   "multiple": 15,
+   "subs": 70000,
+   "age": "1 week ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "zHCPenbcrAM",
+   "title": "20 Random & Funny NPC Encounters - GTA 6",
+   "channel": "zelexfps",
+   "views": 186000,
+   "multiple": 54.1,
+   "subs": 21000,
+   "age": "1 week ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "RDD_JVKCHdo",
+   "title": "Terraria, but I'm the Specialist Class",
+   "channel": "cjdeathbot",
+   "views": 145000,
+   "multiple": 18.7,
+   "subs": 166000,
+   "age": "4 days ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "5tQywRdC5to",
+   "title": "This is WHY the 49ers won!!! Seahawks vs San Francisco 49ers",
+   "channel": "bigr365",
+   "views": 142000,
+   "multiple": 21,
+   "subs": 55000,
+   "age": "3 days ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "zXc8X4BB_3g",
+   "title": "Giving ITEMS in The Great Build Roblox Event!",
+   "channel": "cleansey",
+   "views": 120000,
+   "multiple": 33.8,
+   "subs": 5500000,
+   "age": "5 days ago",
+   "beats_percent": 89
+  }
+ ],
+ "already_used": {
+  "lead_videos": [
+   "nRGtmhj_Ia8",
+   "XAl2hxfKNTU",
+   "o7NlGCZw62k",
+   "9RNbeyEEqMo",
+   "Mzf8Y7rc6xs",
+   "-bU9kp4610M",
+   "PKfRiwdG2x8",
+   "0KBiFIv94yw",
+   "686DSdaL2Xc",
+   "o8Em25sjaWQ",
+   "Dx8UfDaunyo",
+   "n9vT3S-cuRU",
+   "Lv966azdfyw",
+   "AhFvtQnNC-4",
+   "Z0leUP7IFaM",
+   "h3zzasDPpFk",
+   "_Bx5ahPA3e4",
+   "DgH4o3lDzFQ",
+   "2TwrTHYMsDU",
+   "HKfqqmpO10s",
+   "zNpRsX99Inw",
+   "NDBgltDcN1g",
+   "-o1jqL7FZw0",
+   "Ouqwhd76WT8",
+   "z-5Yl8tksyQ",
+   "TtY4eAarW-o",
+   "cdwBqVUEsKc",
+   "aR5LzJgLaXw",
+   "NDASM62hRxg",
+   "6IGENILj6Dc",
+   "1lcd5VeB_78",
+   "hKsu5WG_x24",
+   "jg_hQyNoHIA",
+   "o9uGG13zFVw",
+   "MNZTnbugFHo",
+   "fF3pKBWheJs",
+   "xYT0QvOvHNI",
+   "Re-rb8NOWvM",
+   "c8vn_cY89-E",
+   "4uQIQpvrGQ4",
+   "3XDr3R7kCtc",
+   "UEmslPa_kVo",
+   "2ac7ITo19Og",
+   "LHcpURPHjvw",
+   "Eoj_-S2E7q8",
+   "-H6jSB2uy_w",
+   "TzQSKilJgHI",
+   "mLIoQxy2TP4",
+   "55cCOFQ6pzk",
+   "rJ88ZmXSryU",
+   "1qDCbdMxU8k",
+   "UUHHttugl-U",
+   "E8f9wTgGXfA",
+   "lVTvTgyrsW4",
+   "7_VrQgaQtXY",
+   "DlZXpyrGCw4",
+   "WQR2WC3NK1k",
+   "zpftGIZ2XKw",
+   "Gge_aHMiiFs",
+   "AL034R_-cDM",
+   "8lchfUmm1lI",
+   "eIw7GQnOaOQ",
+   "OnRBXgR9J2o",
+   "QmZxdtqYKtM",
+   "23IpKVc59pU",
+   "gssBKfwD5KI",
+   "12fKRjRLCl8",
+   "iPbVz6QoElE",
+   "1ev316nb5r8",
+   "ALKIhg6G3Po",
+   "7CcCRQPw7R4",
+   "ND_c3vcjz98",
+   "BsfFDfiKQBc",
+   "HiLFYqPwXWw",
+   "6gGV6Rtsy3Y",
+   "raNJG3I-6xo",
+   "xwmEIJ_owB8",
+   "kH_Vo98Kyio",
+   "ySO6biO8co0",
+   "eaYYo7hOBII",
+   "UqjB6DtwFak",
+   "NGzhNqlw07w",
+   "4acJl68sAOs",
+   "N0edfYewR1A",
+   "3HDL-AAAiV8",
+   "nLHvygwyVMU",
+   "834VNms03Zo",
+   "Uvc9OgMPk_8",
+   "bURb9-iGYB8",
+   "0jM4eGVEJVE",
+   "HlZiK6yXWZY",
+   "j_f2m80MOO4",
+   "gzk-dV13OfA",
+   "tnHI6c7wenw",
+   "WU-MEvrcRvE",
+   "PT7_XeaBh78",
+   "gFJjpvVdeak",
+   "y15qKwTqRWU",
+   "Qt5vbb3jXyo",
+   "nN88bWgCZOA",
+   "ll09wErl1kk",
+   "bvQEBMpn4pQ",
+   "f4nQwJdfuRA",
+   "FGj550t3udk",
+   "_lDQEazfZVg",
+   "1SVsDkP65g4",
+   "8bCc5wUAgpM",
+   "Zhf1AJdSP-c",
+   "By_8fyVd7tw",
+   "ASN616teUEk",
+   "f1uXu8NsTbo",
+   "gaRCRrpoSRg",
+   "OdCFHBoPcog",
+   "g3_5aR7xv2g",
+   "4UWQo04KuYY",
+   "aT6bA9bKI28",
+   "tlPgq5BQyJU",
+   "bjEeCZQcrDk",
+   "ATg9dij0i_w",
+   "9nYyT1ASooo",
+   "qcidKGb5Aik",
+   "ImJeixznDsc",
+   "8s5U6xeDDD4",
+   "_5dE5CWtmwg",
+   "_1EXSiRyeGQ",
+   "k2sLmEyWcDs",
+   "ay2VOeyol5Q",
+   "QyIKFxcZ0Qk",
+   "FYIWE6z7Q9g",
+   "WzvBj2agFu4",
+   "lhZ6MLW7gmc",
+   "ZPcIQyu7Lf4",
+   "IBFXy5R_gzs",
+   "Hutpb0OFXEY",
+   "ax4WsGrtCng",
+   "X0TIvAE7iUU",
+   "DP8qwUoUUfM",
+   "WCipjL0xCFM",
+   "-3tTkbd3pIo",
+   "EfYC0IOlR1c",
+   "c_IpfTbk3yw",
+   "oupM4GfTGEw",
+   "aXrUzKTxGhc",
+   "KZZnHTLjReY",
+   "uKH45IPZk6U",
+   "gVE2t-LRK-s",
+   "pAnGwRiQ4-4",
+   "bv6y29pFTGk",
+   "Jye-lUA9Vw8",
+   "JovU2aj29jg",
+   "1stl92O3cQs",
+   "o_LqOvc8AFM",
+   "L6svo4VEKKE",
+   "n3qfLCu0TP0",
+   "9g3ZkJ3M63k",
+   "Vo6QTBMdUfU",
+   "XrAoDZLZZ1g",
+   "38DR0jgUwpY",
+   "zRtGL0-5rg4",
+   "A3j_3i4Ml3A",
+   "uyPJC8i6sTw",
+   "9WEQts7b8Pw",
+   "34RvFp9bONk",
+   "nGc5dIqZ52w",
+   "4OJmjUqWJ0Q",
+   "DLwiQdy-Q9g",
+   "Xfpbynkea14",
+   "-S8y8fYfuqo",
+   "_XnV8Ai8LcI",
+   "oXml5zrke7I",
+   "UsJOl9AQeBw",
+   "EkeNjAq89r8",
+   "K3N1tkW9a8c",
+   "M8wCcfnHdWU",
+   "Hy1bZ1QKYDk",
+   "4y24F_sKWhs",
+   "jx8SY-a_4Ac",
+   "gRBnWU4HD3Y",
+   "4XO6Ygg04PY",
+   "aoTnrk6GTxI",
+   "I-xnosDPZmw",
+   "qeYXkEc2BpA",
+   "hPixcczz3bc",
+   "byyrywdt9_0",
+   "e8cMW5sMMyU",
+   "G4fkV7Xd2SU",
+   "ZeHg0dfwxm0"
+  ],
+  "idea_titles": [
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Minecraft But We Can ONLY Trade With Villagers",
+    "format": "self-imposed rule race"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Played MURDER RUN For The First Time in 8 Years",
+    "format": "points table of escapes and catches"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "My Rival Opens My Lucky Blocks in Minecraft",
+    "format": "switched loot, then one fight"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "ChatGPT Picks Everything We Buy in Bed Wars",
+    "format": "AI-picked loadouts"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Minecraft But If You Say The WRONG Word You Explode",
+    "format": "secret banned words"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "4v4 Ragdoll Soccer But Nobody Can Stand Up",
+    "format": "captains' pick 4v4 match"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Have ONE HOUR To Catch a Pokemon Team, Then We BATTLE (Minecraft)",
+    "format": "timed catch, then a knockout tournament"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "One of Us is CHEATING in Minecraft Build Battle",
+    "format": "find the secret cheater"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "First To Catch a BINGO of Sea Monsters Wins (Fishermon)",
+    "format": "bingo card of catches"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "FPS Chess But ONE Lost Fight Ends The Game",
+    "format": "sudden-death chess knockout"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "4 Player Chess But Your Partner Keeps Changing",
+    "format": "rotating-partner team chess"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "TNT WARS Is Back: First Base To Blow Up LOSES",
+    "format": "cannon duel across a wall, first to three rounds"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Drafted Our Units BLIND in Toilet Tower Defense",
+    "format": "blind-draft tower defense"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "I Became The BEAST And Hunted My Friends (Roblox)",
+    "format": "take turns as the hunter"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "I Sniped The RAREST Animal in Roblox",
+    "format": "collection race"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "First Baby Animal To Grow Up WINS (Roblox FERAL)",
+    "format": "race from newborn to full-grown"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "ONE Throw Each: Whoever Throws Their Egg HIGHEST Wins (Roblox)",
+    "format": "one throw a round, highest wins"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Secretly Moved Into Each Other's Minecraft Bases",
+    "format": "live unnoticed in a rival's base"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Whoever Ruins The Most Levels LOSES in Sonic Pico Park",
+    "format": "blame vote after every failed level"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "The Card Game That Makes Everyone YELL (Flip 7)",
+    "format": "card game tournament"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "The GREEDIEST Player Wins in Roblox Stay The Night",
+    "format": "push-your-luck hauling"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We All Had To Control ONE Body in Roblox",
+    "format": "shared-body time trial"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Whoever Brings Grandpa the LEAST Water Is OUT",
+    "format": "elimination race, the slowest goes out each round"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Minecraft Hide and Seek But The World Keeps SHRINKING",
+    "format": "shrinking-map hide and seek"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Whoever Lands The Plane In ONE Piece Wins (Roblox)",
+    "format": "target landings scored on damage"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Whoever Conquers America First Becomes President (Risk)",
+    "format": "map conquest on a clock, most ground wins"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "3 Cops vs 3 Robbers in Roblox Jailbreak (Then We SWAP)",
+    "format": "two crews swap badges, most points over both halves"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "I Made My Friends Build Me a GIANT Pyramid",
+    "format": "take turns as boss, best shift wins"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Each MODDED One Tower in Bloons TD 6",
+    "format": "mod one tower each"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Drank The ENTIRE Ocean",
+    "format": "co-op completion run"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We All Started Over With NO ROBUX in Steal An Egg",
+    "format": "fresh-account race"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Last One Standing in Roblox IN THIS WORLD",
+    "format": "last one standing rounds"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "We Played Roblox Games That NOBODY Plays",
+    "format": "empty-server game roulette"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Can My Car SURVIVE The Road My Friends Built? (Roblox)",
+    "format": "build a road for your rival"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Last To Brake WINS (Roblox Crash Physics)",
+    "format": "last to brake, closest stop to the wall"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Which Crew Escapes The Jupiter Incident FIRST? (Roblox)",
+    "format": "two crews race one mission"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Winner Stays On in Roblox RIVALS (Loser Picks My Weapons)",
+    "format": "winner-stays-on duels"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "Whoever STEALS The Most Eggs Wins in Roblox",
+    "format": "steal contest"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee",
+    "title": "DOORS But If You Die, Your Friend Takes Over",
+    "format": "one-life relay"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee-plus",
+    "title": "Betting Everything On My Friends",
+    "format": "betting party game"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee-plus",
+    "title": "This Trivia Game Made Us Feel STUPID",
+    "format": "trivia versus"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee-plus",
+    "title": "This Game Ended Our Friendship",
+    "format": "board game night"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee-plus",
+    "title": "4 Idiots vs Rust Wipe Day",
+    "format": "fresh wipe survival"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee-plus",
+    "title": "Mario Kart But We're Blind, Deaf and Mute",
+    "format": "three-handicap co-op"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ssundee-plus",
+    "title": "We Each Let DIFFERENT People Into The Club in GTA 6",
+    "format": "every outcome compare"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "First To Climb Fortnite's GIANT Wall Wins Our LOOT",
+    "format": "race for loot"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "One of Us is CAPTAIN X in Fortnite Infinite",
+    "format": "murder mystery"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "First To Find EVERYTHING New in Fortnite Infinite Wins",
+    "format": "first-look bingo race"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "Reacting To Our OLD Fortnite Videos (One LAST For LOOT)",
+    "format": "look-back guessing game with a last for-LOOT round"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "Fortnite But We Can ONLY Play in First Person",
+    "format": "restricted view challenge"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "The LAST 2 Hours of Old Fortnite",
+    "format": "last-day chest race and live event"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "fortnite-infinite",
+    "title": "Fortnite Hide and Seek, But BELLS Give You Away",
+    "format": "hide and seek"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "all-out-games",
+    "title": "One Rule World",
+    "format": "one new rule every round"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "all-out-games",
+    "title": "Blink Tag",
+    "format": "look-away tag where the tagged switch sides"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "all-out-games",
+    "title": "Fling",
+    "format": "fling yourself at their tower"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "all-out-games",
+    "title": "Trap the House",
+    "format": "trap-building defence"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "all-out-games",
+    "title": "Crumple Derby",
+    "format": "demolition derby with cars that crumple"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "all-out-games",
+    "title": "Boom Ball",
+    "format": "volleyball with a bomb"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "Find the Real Player Among 1, 10 and 100 Ragdolls",
+    "format": "hide among a growing crowd"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "$1 vs $1,000,000 Ragdoll Launcher",
+    "format": "price ladder: the farthest launch on each budget"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "We Drafted Every Toy in Ragdoll Lab",
+    "format": "draft every toy, knock them out line by line"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "1 Trampoline vs 100 Trampolines: Highest Bounce Wins",
+    "format": "highest bounce on more and more trampolines"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "10 vs 100 vs 1,000 Ragdoll Tower: Tallest Wins",
+    "format": "build the tallest tower with more and more pieces"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "Last One Standing vs a Fan at 1%, 100% and 1000%",
+    "format": "last one standing against one toy turned up"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "Who Can Carry the Most Ragdolls? 1 vs 10 vs 100",
+    "format": "relay race with a bigger load each round"
+   },
+   {
+    "week": "2026-11-30",
+    "section": "ragdoll-videos",
+    "title": "Escaping 100 Layers of Frozen Ragdolls",
+    "format": "two teams race out through layers"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Minecraft But We Can ONLY Trade With Villagers",
+    "format": "self-imposed rule race"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Played MURDER RUN For The First Time in 8 Years",
+    "format": "points table of escapes and catches"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Who Builds The RICHEST Sky Island In One Hour? (SkyFactory 7)",
+    "format": "sky island wealth race"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "ChatGPT Picks Everything We Buy in Bed Wars",
+    "format": "AI-picked loadouts"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Minecraft's NEW Ice Caves: Fall Through The Ice And You're OUT",
+    "format": "tag on a floor that breaks"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Who Can Forge The STRONGEST Sword In One Hour? (Minecraft)",
+    "format": "forge then duel"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "4v4 Ragdoll Soccer But Nobody Can Stand Up",
+    "format": "captains' pick 4v4 match"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Have ONE HOUR To Catch a Pokemon Team, Then We BATTLE (Minecraft)",
+    "format": "timed catch, then a knockout tournament"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Minecraft But If You Say The WRONG Word You Explode",
+    "format": "secret banned words"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "One of Us is CHEATING in Minecraft Build Battle",
+    "format": "find the secret cheater"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Everything Is a GUN: Last One Standing Wins (Minecraft)",
+    "format": "every item a weapon"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "FPS Chess But ONE Lost Fight Ends The Game",
+    "format": "sudden-death chess knockout"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "First To Catch a BINGO of Sea Monsters Wins (Fishermon)",
+    "format": "bingo card of catches"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "TNT WARS Is Back: First Base To Blow Up LOSES",
+    "format": "cannon duel across a wall, first to three rounds"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "4 Player Chess But Your Partner Keeps Changing",
+    "format": "rotating-partner team chess"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "2 Crews, 1 City: Who Robs The MOST Before The Deadline? (Roblox)",
+    "format": "two heist crews, bigger haul by the deadline"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Drafted Our Units BLIND in Toilet Tower Defense",
+    "format": "blind-draft tower defense"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We All Had To Control ONE Body in Roblox",
+    "format": "shared-body time trial"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "First Baby Animal To Grow Up WINS (Roblox FERAL)",
+    "format": "race from newborn to full-grown"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Whoever Ruins The Most Levels LOSES in Sonic Pico Park",
+    "format": "blame vote after every failed level"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "I Became The BEAST And Hunted My Friends (Roblox)",
+    "format": "take turns as the hunter"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Whoever Brings Grandpa the LEAST Water Is OUT",
+    "format": "elimination race, the slowest goes out each round"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "The GREEDIEST Player Wins in Roblox Stay The Night",
+    "format": "push-your-luck hauling"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Whoever Lands The Plane In ONE Piece Wins (Roblox)",
+    "format": "target landings scored on damage"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Secretly Moved Into Each Other's Minecraft Bases",
+    "format": "live unnoticed in a rival's base"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "The Card Game That Makes Everyone YELL (Flip 7)",
+    "format": "card game tournament"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Minecraft Hide and Seek But The World Keeps SHRINKING",
+    "format": "shrinking-map hide and seek"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Played Roblox Games That NOBODY Plays",
+    "format": "empty-server game roulette"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "ONE Throw Each: Whoever Throws Their Egg HIGHEST Wins (Roblox)",
+    "format": "one throw a round, highest wins"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "3 Cops vs 3 Robbers in Roblox Jailbreak (Then We SWAP)",
+    "format": "two crews swap badges, most points over both halves"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Last One Standing in Roblox IN THIS WORLD",
+    "format": "last one standing rounds"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "I Made My Friends Build Me a GIANT Pyramid",
+    "format": "take turns as boss, best shift wins"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Whoever Conquers America First Becomes President (Risk)",
+    "format": "map conquest on a clock, most ground wins"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Each MODDED One Tower in Bloons TD 6",
+    "format": "mod one tower each"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We Drank The ENTIRE Ocean",
+    "format": "co-op completion run"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Which Truck Reaches AREA 51 First? (Roblox)",
+    "format": "two trucks on one road, furthest mile wins"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "We All Started Over With NO ROBUX in Steal An Egg",
+    "format": "fresh-account race"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "I Sniped The RAREST Animal in Roblox",
+    "format": "collection race"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Can My Car SURVIVE The Road My Friends Built? (Roblox)",
+    "format": "build a road for your rival"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Last To Brake WINS (Roblox Crash Physics)",
+    "format": "last to brake, closest stop to the wall"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Raft Race But The Only Engine is FARTS (Fart Together)",
+    "format": "team raft race, best of three courses"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Winner Stays On in Roblox RIVALS (Loser Picks My Weapons)",
+    "format": "winner-stays-on duels"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "Whoever STEALS The Most Eggs Wins in Roblox",
+    "format": "steal contest"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee",
+    "title": "DOORS But If You Die, Your Friend Takes Over",
+    "format": "one-life relay"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "Sky Factory 7 But We SWAP Islands Every 10 Minutes",
+    "format": "island swap"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "First To The NETHER Wins: Sky Factory 7 Race",
+    "format": "modpack milestone race"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "One of Us Is BREAKING The Reactor",
+    "format": "co-op with one hidden saboteur"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "Betting Everything On My Friends",
+    "format": "betting party game"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "Mario Kart But We're Blind, Deaf and Mute",
+    "format": "three-handicap co-op"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "This Trivia Game Made Us Feel STUPID",
+    "format": "trivia versus"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ssundee-plus",
+    "title": "We Each Let DIFFERENT People Into The Club in GTA 6",
+    "format": "every outcome compare"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "fortnite-infinite",
+    "title": "One of Us is CAPTAIN X in Fortnite Infinite",
+    "format": "murder mystery"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "fortnite-infinite",
+    "title": "First To Climb Fortnite's GIANT Wall Wins Our LOOT",
+    "format": "race for loot"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "fortnite-infinite",
+    "title": "Whoever Keeps Their INFINITE RUN Alive Longest Wins (Fortnite)",
+    "format": "longest win-streak run"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "all-out-games",
+    "title": "One Rule World",
+    "format": "one new rule every round"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "all-out-games",
+    "title": "Blink Tag",
+    "format": "look-away tag where the tagged switch sides"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "all-out-games",
+    "title": "Fling",
+    "format": "fling yourself at their tower"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "all-out-games",
+    "title": "Trap the House",
+    "format": "trap-building defence"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "all-out-games",
+    "title": "Crumple Derby",
+    "format": "demolition derby with cars that crumple"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "all-out-games",
+    "title": "Boom Ball",
+    "format": "volleyball with a bomb"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "Find the Real Player Among 1, 10 and 100 Ragdolls",
+    "format": "hide among a growing crowd"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "$1 vs $1,000,000 Ragdoll Launcher",
+    "format": "price ladder: the farthest launch on each budget"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "We Drafted Every Toy in Ragdoll Lab",
+    "format": "draft every toy, knock them out line by line"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "1 Trampoline vs 100 Trampolines: Highest Bounce Wins",
+    "format": "highest bounce on more and more trampolines"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "10 vs 100 vs 1,000 Ragdoll Tower: Tallest Wins",
+    "format": "build the tallest tower with more and more pieces"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "Who Can Carry the Most Ragdolls? 1 vs 10 vs 100",
+    "format": "relay race with a bigger load each round"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "Last One Standing vs a Fan at 1%, 100% and 1000%",
+    "format": "last one standing against one toy turned up"
+   },
+   {
+    "week": "2026-12-07",
+    "section": "ragdoll-videos",
+    "title": "Escaping 100 Layers of Frozen Ragdolls",
+    "format": "two teams race out through layers"
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "id": "snipe-animals",
+ "title": "I Sniped The RAREST Animal in Roblox",
+ "alt_titles": [
+  "Whoever Catches The Rarest Animal Wins",
+  "Snipe For Animals is Throw Food 2"
+ ],
+ "game": "Snipe For Animals",
+ "priority": "more",
+ "format": "collection race",
+ "tags": [
+  "Roblox",
+  "Collection"
+ ],
+ "when": "Play today",
+ "why_now": "His Throw Food For Animals video has {v:mLIoQxy2TP4}, the most of his last 15 uploads. Snipe For Animals is the same loop with a rifle: [made on 14 Nov, about 88,000 playing on 2 Dec and about 218,000 on 7 Dec](https://www.roblox.com/games/134649509355224).",
+ "beats": [
+  "Same server, 25 minutes on the clock.",
+  "Train range on the dummies or go hunting: each player's call.",
+  "Every five minutes everyone shows their rarest animal. Lowest hunts with the starter rifle for the next block.",
+  "No Robux until the last five minutes, then one purchase each.",
+  "Rarest animal in the pen at the buzzer wins."
+ ],
+ "thumbnail": "Before and after: a starter rifle and a chicken on the left, a giant golden rifle and a glowing mythic animal on the right.",
+ "caution": "Roblox rates it [Mild for violence](https://www.roblox.com/games/134649509355224) (cartoon shooting). Throw Food For Animals is rated Minimal. On the channels we follow, videos on the two games now run clearly under those channels' normal as a group, and the ones a search finds are about level (see the backing below), so this rests on his own video and on how fast the game is growing.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "collection-hunt",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 1,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0
+ },
+ "lead": "mLIoQxy2TP4",
+ "proof": [
+  "55cCOFQ6pzk",
+  "rJ88ZmXSryU"
+ ],
+ "trend_match": "(throw food|snipe) for animals",
+ "trend_label": "Throw Food and Snipe For Animals videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "snipe for animals roblox",
+  "throw food for animals roblox"
+ ],
+ "own": {
+  "label": "His Throw Food / Snipe For Animals videos",
+  "match": "(throw food|snipe) for animals"
+ },
+ "hooks": [
+  {
+   "label": "RAREST titles",
+   "match": "rarest|\\brare\\b"
+  },
+  {
+   "label": "Animals and pets",
+   "match": "animals?\\b|\\bpets?\\b"
+  }
+ ],
+ "players": {
+  "roblox": 134649509355224
+ },
+ "contest": "Friend against friend: the rarest animal in the pen at the buzzer wins.",
+ "detail": [
+  "It opens with a choice that splits the group: stay on the range and train, or go straight out hunting with a weak rifle. The five-minute show-and-tell is the heartbeat of the video: each one names a loser, who is back on the starter rifle while the others pull ahead.",
+  "The last five minutes are the payoff. One purchase each, saved all video, and everyone has to decide whether to spend it on range or on one long shot at something rare."
+ ],
+ "options": [
+  {
+   "name": "Biggest zoo",
+   "title": "Whoever Has The BIGGEST Zoo Wins (Roblox Snipe For Animals)",
+   "text": "Count animals instead of rarity, which rewards speed over patience. The fullest pen at the buzzer wins."
+  },
+  {
+   "name": "One shot a block",
+   "title": "We Only Get ONE Bullet in Roblox Snipe For Animals",
+   "text": "Everyone gets a single bullet in each five-minute block. The rarest animal taken with those shots wins."
+  },
+  {
+   "name": "Spotter and shooter",
+   "title": "One Spots, One SHOOTS: Rarest Animal Wins (Roblox)",
+   "text": "Pairs, one spotting and one shooting, swapping every block. The pair with the rarest animal wins."
+  },
+  {
+   "name": "Bounty list",
+   "title": "First To Catch 3 WANTED Animals Wins (Roblox)",
+   "text": "Write five named animals on a board before starting. The first friend to bring home three of them wins."
+  }
+ ],
+ "carried": "2026-11-30",
+ "shelf": "Roblox: tycoons and simulators"
+}

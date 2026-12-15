@@ -1,0 +1,505 @@
+{
+ "id": "fortnite-infinite",
+ "kind": "spotlight",
+ "name": "Fortnite Infinite",
+ "title": "Fortnite Infinite: the first week",
+ "intro": "Fortnite Infinite opened on Saturday. This tab says what is live, by outlets' launch reports, what creators have posted about it since, and what earlier relaunches showed. No video idea on it has a clear read this week: his Fortnite videos run about his normal now, murder mystery included, though it is his strongest Fortnite format against videos of the same era. So the ideas sit folded under Not backed yet at the foot of the tab, ready if his Fortnite numbers move. The first-look race is named at the bottom: our reading counts videos at least ten days old, so it cannot see a launch this young.",
+ "overview": {
+  "what": "Fortnite Infinite: Season 1 opened on Saturday 5 Dec, after the Out of Time event closed Chapter 7. It is the same game and the same account. The new island is Barrier Bay, with a giant wall along its east edge, and a win now starts an Infinite Run. What is listed below as reported comes from outlets' launch coverage: Epic's own pages would not load for us.",
+  "facts": [
+   {
+    "label": "Opened",
+    "value": "Sat 5 Dec. Servers back at about 7:54 PM ET",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/"
+   },
+   {
+    "label": "The island",
+    "value": "Barrier Bay: 14 named places and a giant wall on the east edge",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/"
+   },
+   {
+    "label": "Climbing the wall",
+    "value": "Wall Walkers: mechanical arms, weapon stays up",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/"
+   },
+   {
+    "label": "Infinite Runs",
+    "value": "Win, and you are dropped into a live match. One elimination ends the Run",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/"
+   },
+   {
+    "label": "First person",
+    "value": "Its own limited-time mode: 100 players, Zero Build",
+    "source": "https://www.shanethegamer.com/news/fortnite-infinite-is-live-a-victory-royale-now-drops-you-into-someone-elses-match/"
+   },
+   {
+    "label": "Battle Pass",
+    "value": "800 V-Bucks, eight outfits. Its screen says until 3 Mar 2027",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/"
+   },
+   {
+    "label": "Your locker",
+    "value": "Carries over",
+    "source": "https://www.vice.com/en/article/what-is-fortnite-infinite/"
+   }
+  ],
+  "whats_new": [
+   {
+    "group": "Live now",
+    "title": "A new island with a giant wall",
+    "text": "Barrier Bay has 14 named places and a wall along its east edge. Epic calls what lies beyond it a mystery, for now.",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/",
+    "confirmed": false
+   },
+   {
+    "group": "Live now",
+    "title": "Wall Walkers",
+    "text": "Mechanical arms that climb walls without lowering your weapon. This is the climbing tool from Epic's teaser.",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/",
+    "confirmed": false
+   },
+   {
+    "group": "Live now",
+    "title": "Infinite Runs",
+    "text": "Win a match and you become an Infinite: you are dropped into a match already under way, and one elimination ends the Run. An item called the Infinite Anchor protects a Run after a loss.",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/",
+    "confirmed": false
+   },
+   {
+    "group": "Live now",
+    "title": "First person, as its own mode",
+    "text": "Battle Royale First-Person is a limited-time mode for 100 players in Zero Build. The main playlists stay in third person.",
+    "source": "https://www.shanethegamer.com/news/fortnite-infinite-is-live-a-victory-royale-now-drops-you-into-someone-elses-match/",
+    "confirmed": false
+   },
+   {
+    "group": "Live now",
+    "title": "Bosses, guns and vaults",
+    "text": "Three bosses: Wall Warden Peely, Wall Warden Brite Bomber and Joey Caliente. Seven new guns, a storm that splits into separate zones, and vaults that open without keys when an Infinite drops in.",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/",
+    "confirmed": false
+   },
+   {
+    "group": "Live now",
+    "title": "A new Battle Pass",
+    "text": "It costs 800 V-Bucks and has eight outfits, led by Shakira and Doomsday Thor.",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/",
+    "confirmed": false
+   },
+   {
+    "group": "Live now",
+    "title": "Mjolnir",
+    "text": "Sealed until someone reaches a Run of 22 wins. Outlets disagree on whether that has happened yet.",
+    "source": "https://www.shanethegamer.com/news/fortnite-infinite-is-live-a-victory-royale-now-drops-you-into-someone-elses-match/",
+    "confirmed": false
+   },
+   {
+    "group": "Not seen since launch",
+    "title": "Bells that give you away",
+    "text": "They were in an Epic teaser before launch. No launch report we found mentions them, so nothing here is built on them.",
+    "source": "https://beebom.com/fortnite-infinite-season-1-roundup/",
+    "confirmed": false
+   },
+   {
+    "group": "Still to come",
+    "title": "LEGO Odyssey: DOOMED",
+    "text": "The event that opens Doctor Doom's fortress in LEGO Fortnite is reported for 18 Dec.",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/",
+    "confirmed": false
+   },
+   {
+    "group": "Still to come",
+    "title": "How long the season runs",
+    "text": "Epic has given no end date. The Battle Pass screen says it is available until 3 Mar 2027, which is a hint and not an announcement.",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/",
+    "confirmed": false
+   }
+  ],
+  "history": {
+   "pull": "ssundee-fortnite.json",
+   "note": "Fortnite built his channel, and he has hardly touched it in the past 12 months. His two Fortnite videos this year ran {m:l5ctXSWK-wk} and {m:FYIWE6z7Q9g} of his normal at the time. His relaunch videos since 2023 drew views but sat under his normal at the time: {v:zdSG0rbWadc} for I'm Coming Back To Fortnite (Nov 2023), {v:ZPcIQyu7Lf4} for a Chapter 5 murder mystery (Dec 2023) and {v:Qo2_0Z_15Bg} on the Chapter 6 launch (Dec 2024).",
+   "recent": [
+    "zdSG0rbWadc",
+    "ZPcIQyu7Lf4",
+    "lhZ6MLW7gmc",
+    "c_IpfTbk3yw",
+    "Qo2_0Z_15Bg",
+    "l5ctXSWK-wk",
+    "FYIWE6z7Q9g"
+   ]
+  },
+  "posting": {
+   "note": "Read on Monday 7 Dec, two days after the season opened.",
+   "rows": [
+    {
+     "label": "Fortnite Infinite by name: launch streams, reviews, first games",
+     "search": "fortnite infinite season 1",
+     "match": "infinite|season 1|chapter 8"
+    },
+    {
+     "label": "First-person mode",
+     "search": "fortnite first person mode",
+     "match": "first.person"
+    },
+    {
+     "label": "\"Fortnite 2\" and \"a new era\" takes",
+     "search": "fortnite 2",
+     "match": "fortnite 2\\b|new era"
+    },
+    {
+     "label": "The Out of Time live event",
+     "search": "fortnite out of time event",
+     "match": "out of time|live event|finale"
+    },
+    {
+     "label": "The new map",
+     "search": "fortnite infinite new map",
+     "match": "^(?!.*\\b(xp|afk)\\b).*(infinite|new|chapter 8|barrier bay).*\\b(map|island)\\b"
+    },
+    {
+     "label": "Win streaks and Infinite Runs",
+     "search": "fortnite infinite win streak",
+     "match": "streak|infinite run|mjolnir"
+    },
+    {
+     "label": "Wall Walkers and climbing the wall",
+     "search": "fortnite wall walkers",
+     "match": "wall walker|(scal|climb)\\w* .*wall"
+    }
+   ]
+  },
+  "timeline": [
+   {
+    "when": "Sat 5 Dec",
+    "what": "Out of Time closed Chapter 7. Servers came back at about 7:54 PM ET with Infinite: Season 1.",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/",
+    "confirmed": false
+   },
+   {
+    "when": "Sat 12 Dec",
+    "what": "The Sprites Air, Seven, Aura and Zero Point return.",
+    "source": "https://outputlag.com/guides/fortnite-infinite-guide/",
+    "confirmed": false
+   },
+   {
+    "when": "Tue 15 Dec",
+    "what": "A Pirate Shop token found before the end must be switched on by now.",
+    "source": "https://www.videogameschronicle.com/news/fortnite-pirate-shop-access-token-guide/",
+    "confirmed": true
+   },
+   {
+    "when": "Thu 17 Dec",
+    "what": "Update v44.10, the one the known-issues list points its fixes at.",
+    "source": "https://forums.unrealengine.com/t/v44-00-known-issues-and-pre-release-updates/2876693",
+    "confirmed": false
+   },
+   {
+    "when": "Fri 18 Dec",
+    "what": "LEGO Fortnite's DOOMED event opens Doctor Doom's fortress.",
+    "source": "https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/",
+    "confirmed": false
+   }
+  ],
+  "lessons": [
+   {
+    "title": "The bump is short",
+    "text": "Twitch hours for Fortnite fell 66% within three days of the Chapter 3 launch.",
+    "source": "https://streamscharts.com/news/fortnite-chapter-3-launch-results"
+   },
+   {
+    "title": "For him, Fortnite has run under his normal since 2023",
+    "text": "Against his normal at the time, his return video ran {m:zdSG0rbWadc}, his Chapter 5 murder mystery {m:ZPcIQyu7Lf4} and his Chapter 6 launch-day video {m:Qo2_0Z_15Bg}. The one above the line is this October's for-LOOT game, at {m:FYIWE6z7Q9g}.",
+    "source": "https://www.youtube.com/watch?v=FYIWE6z7Q9g"
+   },
+   {
+    "title": "His best relaunch video came a week in",
+    "text": "The murder mystery went up eight days after Chapter 5 opened and has {v:ZPcIQyu7Lf4}, more than the return video ({v:zdSG0rbWadc}) and the Chapter 6 launch-day video ({v:Qo2_0Z_15Bg}).",
+    "source": "https://www.youtube.com/watch?v=ZPcIQyu7Lf4"
+   },
+   {
+    "title": "Edited channels win with a challenge two to three weeks in",
+    "text": "LazarBeam's OG Fortnite Meme Olympics went up 18 days after that relaunch and has 12.77M views, more than any launch-week video of his.",
+    "source": "https://vidiq.com/youtube-stats/channel/@lazarbeam/videos/"
+   },
+   {
+    "title": "\"I'm back\" works once",
+    "text": "Ninja's return video this October drew 380K views. The repeat two weeks later drew 102K.",
+    "source": "https://vidiq.com/youtube-stats/channel/@ninja/videos/"
+   },
+   {
+    "title": "Event reactions win for event channels",
+    "text": "Finley Eh 30's Zero Hour reaction has 3.07M views against 1.00M for his early look at Chapter 7. His viewers come to him for events; this channel's do not.",
+    "source": "https://vidiq.com/youtube-stats/channel/@nickeh30/videos/"
+   },
+   {
+    "title": "Part of the crowd is elsewhere",
+    "text": "GTA 6 launched on 18 Nov with 7.9M peak live viewers and many Fortnite creators moved to it. The last chapter launch brought no player bump.",
+    "source": "https://streamscharts.com/news/gta-6-day1-recap"
+   }
+  ]
+ },
+ "ideas": [
+  {
+   "game": "Fortnite",
+   "trend_match": "fortnite",
+   "trend_label": "Fortnite videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "fn-wall-race",
+   "title": "First To Climb Fortnite's GIANT Wall Wins Our LOOT",
+   "alt_titles": [
+    "Racing Up The GIANT Wall For Our LOOT (Fortnite Infinite)",
+    "Last To The Wall LOSES Their Loot"
+   ],
+   "priority": "more",
+   "format": "race for loot",
+   "tags": [
+    "Fortnite",
+    "Race"
+   ],
+   "when": "This week",
+   "why_now": "For LOOT is the rule he built, and it is the one Fortnite thing that has beaten his normal lately: this October's bowling game ran {m:FYIWE6z7Q9g} of his normal at the time. It runs above same-era Fortnite videos across his history too (see the number). The new island's landmark is a giant wall, and [an Epic teaser shows a character climbing it on mechanical arms](https://beebom.com/fortnite-infinite-season-1-roundup/). The arms shipped: outlets report them live as [Wall Walkers](https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/). A race up the wall is the for-LOOT game only this map can host.",
+   "beats": [
+    "Four players, one squad. Each lands at a different corner of the island with nothing.",
+    "First to stand on top of the wall wins everyone's loot for the next game.",
+    "No vehicles. Other squads are the hazard: get knocked and your race is over.",
+    "Best of five. The winner of each race starts the next one furthest away.",
+    "If nobody finds Wall Walkers in a match, that race is to the foot of the wall."
+   ],
+   "thumbnail": "The wall from below, sheer and huge, four tiny skins climbing at different heights, one slipping. Text: FIRST UP WINS.",
+   "caution": "Outlets report the climbing arms are live as [Wall Walkers, which climb walls with your weapon still up](https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/). We have not read Epic's own notes or seen where they drop. Find them before recording, and settle whether the top of the wall can be stood on: if it cannot, race to a marked height.",
+   "history": {
+    "kind": "fortnite",
+    "key": "loot"
+   },
+   "lead": "FYIWE6z7Q9g",
+   "proof": [
+    "WzvBj2agFu4",
+    "lhZ6MLW7gmc"
+   ],
+   "search": [
+    "fortnite for loot"
+   ],
+   "own": {
+    "label": "His \"for our LOOT\" videos",
+    "match": "for (our |rare |the )?loot"
+   },
+   "hooks": [
+    {
+     "label": "\"First to\" and race titles",
+     "match": "first to\\b|\\brac(e|ing)\\b"
+    },
+    {
+     "label": "GIANT titles",
+     "match": "\\bgiant\\b"
+    }
+   ],
+   "contest": "A race, everyone against everyone: first to the top of the wall takes the loot.",
+   "detail": [
+    "Four players land at four corners of the island with nothing, and the finish line is the top of the wall. No vehicles, so it is a foot race across a live match.",
+    "Other squads are the hazard: get knocked and your race is over. It is best of five, the winner of each race starts the next from furthest away, and the prize is everyone's loot for the next game."
+   ],
+   "options": [
+    {
+     "name": "Relay",
+     "title": "RELAY Race Up Fortnite's Giant Wall",
+     "text": "Two pairs: one runs to the foot of the wall and the other climbs it. The first pair to the top wins."
+    },
+    {
+     "name": "Bring something",
+     "title": "Find This Item, Then CLIMB The Giant Wall (Fortnite)",
+     "text": "Every racer must arrive holding a named item found on the way. The first to the top with it wins."
+    },
+    {
+     "name": "One long race",
+     "title": "Racing Across The WHOLE Map To Fortnite's Giant Wall",
+     "text": "A single race from the far coast. The first to the top wins."
+    },
+    {
+     "name": "A hunter",
+     "title": "One of Us Is HUNTING The Racers On Fortnite's Giant Wall",
+     "text": "One player fights the racers instead of racing. If nobody reaches the top, the hunter wins."
+    }
+   ],
+   "carried": "2026-11-30"
+  },
+  {
+   "game": "Fortnite",
+   "trend_match": "murder",
+   "trend_label": "Murder mystery videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "id": "fn-murder-mystery",
+   "title": "One of Us is CAPTAIN X in Fortnite Infinite",
+   "alt_titles": [
+    "Fortnite Murder Mystery But Everyone is GOLD",
+    "Who is CAPTAIN X? (Fortnite Infinite)"
+   ],
+   "priority": "more",
+   "format": "murder mystery",
+   "tags": [
+    "Fortnite",
+    "Social deduction"
+   ],
+   "when": "From Thu 10 Dec, a week in",
+   "why_now": "This is the video his own record says to make a week in. His Chapter 5 murder mystery went up eight days after that relaunch and has {v:ZPcIQyu7Lf4}, more than his return video or his Chapter 6 launch-day video. Murder mystery is also his strongest Fortnite format once the era is allowed for (see the number). What the release adds is the disguise: everyone at the event is handed a Solid Gold outfit, and the masked Captain X gives the murderer a name.",
+   "beats": [
+    "Eight to ten players on a murder mystery island, a week into Infinite.",
+    "Everyone wears the Solid Gold outfit the event handed out: all gold, so a glance is not enough.",
+    "One murderer, called Captain X. One sheriff. The rest are crew.",
+    "You may only accuse someone you can see. Players who are out bet on who Captain X is.",
+    "Five rounds: a point for every correct accusation and every survival."
+   ],
+   "thumbnail": "A line-up of solid-gold skins, one holding a knife behind its back. Text: WHO IS CAPTAIN X?",
+   "caution": "Check that a murder mystery island loads in the new season before the day: we found no report either way. The gold outfits only work if the players were at Saturday's event. If they were not, any one matching outfit does the same job.",
+   "history": {
+    "kind": "fortnite",
+    "key": "murder"
+   },
+   "lead": "ZPcIQyu7Lf4",
+   "proof": [],
+   "search": [
+    "fortnite murder mystery"
+   ],
+   "own": {
+    "label": "His Fortnite murder mystery videos",
+    "match": "murder mystery"
+   },
+   "hooks": [
+    {
+     "label": "\"One of us\" titles",
+     "match": "one of us\\b"
+    },
+    {
+     "label": "WHO titles",
+     "match": "^who\\b|\\bwho is\\b|\\bwho did\\b"
+    }
+   ],
+   "contest": "Everyone against everyone over five rounds: the most points wins.",
+   "detail": [
+    "Everyone wears the same all-gold outfit, so nobody can be told apart at a glance. One player is Captain X, one is the sheriff, and the rest are crew trying to last the round.",
+    "You may only accuse someone you can see, and players who are out bet on who Captain X is, so nobody is ever just watching. Five rounds, with a point for every correct accusation and every survival."
+   ],
+   "options": [
+    {
+     "name": "Two Captains",
+     "title": "TWO of Us Are Captain X in Fortnite Infinite",
+     "text": "With a full lobby, two murderers who do not know about each other. The most points wins."
+    },
+    {
+     "name": "No sheriff",
+     "title": "Fortnite Murder Mystery But There's NO Sheriff",
+     "text": "Take the sheriff out, so the crew can only vote. The most points wins."
+    },
+    {
+     "name": "A silent round",
+     "title": "Fortnite Murder Mystery But We Can Only EMOTE",
+     "text": "One round with voice off and emotes only. The most points over the series wins."
+    },
+    {
+     "name": "Same Captain",
+     "title": "I'm Captain X For 3 Rounds In a ROW (Fortnite Infinite)",
+     "text": "One player is Captain X for three rounds running, and the crew learn their habits. The most points wins."
+    }
+   ],
+   "carried": "2026-11-30"
+  },
+  {
+   "id": "fn-infinite-run",
+   "title": "Whoever Keeps Their INFINITE RUN Alive Longest Wins (Fortnite)",
+   "alt_titles": [
+    "I Won ONE Game And Fortnite Never Let Me Leave",
+    "Our Win Streak Is ON THE LINE in Fortnite Infinite"
+   ],
+   "game": "Fortnite",
+   "priority": "more",
+   "format": "longest win-streak run",
+   "tags": [
+    "Fortnite",
+    "Streak"
+   ],
+   "when": "This week",
+   "why_now": "The new season's own idea is the streak. Outlets report that [a win makes you an Infinite, dropped straight into a match already under way, and one elimination ends the Run](https://www.vdoesports.gg/news/fortnite-infinite-season-1-win-streak-runs-barrier-bay/). It is a contest the game now keeps score of. Videos on it are small so far: the biggest streak video we hold has {v:G4fkV7Xd2SU}, against {v:ZeHg0dfwxm0} for a Battle Pass review, so nobody has made it their format yet. For him it leans on for-LOOT, the one Fortnite thing that has beaten his normal lately: {m:FYIWE6z7Q9g}.",
+   "beats": [
+    "Squads until someone wins. That win opens the first Run.",
+    "From then on the Run is the scoreboard: every match it survives is a point for the friend carrying it.",
+    "The others play bodyguard. One elimination ends the Run, so they take the fights and the carrier takes the cover.",
+    "When a Run ends, the next friend has to win a match to open theirs.",
+    "Everyone gets one Run. The friend whose Run lasted the most matches takes everyone's loot in the last game."
+   ],
+   "detail": [
+    "It opens on the win that starts it, which may take a few games and is worth showing short. The moment the first Run begins the video changes shape: one friend is now the thing everyone else protects, dropped into matches that are already under way.",
+    "It turns each time a Run ends, usually on something stupid: a fall, a stray shot, a friend's own grenade. Then the pressure moves to the next carrier, who knows the number to beat.",
+    "The last Run belongs to whoever is behind, with the leader forced to bodyguard the one player who can overtake him. It ends when that Run does."
+   ],
+   "options": [
+    {
+     "name": "One shared Run",
+     "title": "Can Our Squad Keep ONE Infinite Run Alive? (Fortnite)",
+     "text": "The whole squad carries one Run together and tries to beat a number set before recording. The squad wins if it gets there."
+    },
+    {
+     "name": "No bodyguards",
+     "title": "SOLO Infinite Runs: Longest Streak Wins (Fortnite)",
+     "text": "Each friend runs alone in solos. The longest Run wins."
+    },
+    {
+     "name": "Pay to continue",
+     "title": "Only The Infinite ANCHOR Can Save Our Run (Fortnite)",
+     "text": "A carrier who is knocked may keep the Run going only if the Infinite Anchor saves it. The longest Run wins."
+    },
+    {
+     "name": "Chase the hammer",
+     "title": "Chasing The Win Streak That Unlocks MJOLNIR (Fortnite Infinite)",
+     "text": "The target is the 22-win Run that outlets say unseals Mjolnir. The squad wins if anyone gets there, and it is fine to fail on camera."
+    }
+   ],
+   "thumbnail": "His skin wearing a glowing infinity crown with RUN: 7 above his head, three friends' skins diving in front of him as shields. Text: DON'T LET IT END.",
+   "caution": "How a Run works for a squad comes from launch reports and not from play: check whether a squad shares one Run or each player has their own, and set the scoring to match. Fortnite has run under his normal since 2023 (the lessons above), streak videos are small so far, and his own streak and longest titles, a handful of videos, ran well under his normal (see the backing below), so expect a normal video at best. A Run is only as long as the squad is good: agree a time limit so a short one still makes an ending.",
+   "history": {
+    "kind": "fortnite",
+    "key": "versus"
+   },
+   "lead": "G4fkV7Xd2SU",
+   "proof": [
+    "ZeHg0dfwxm0",
+    "FYIWE6z7Q9g"
+   ],
+   "trend_match": "win ?streak|infinite run",
+   "trend_label": "Win-streak videos",
+   "ready_to_play": true,
+   "family_friendly": true,
+   "search": [
+    "fortnite infinite win streak"
+   ],
+   "own": {
+    "label": "His streak and \"in a row\" videos",
+    "match": "streak|in a row"
+   },
+   "hooks": [
+    {
+     "label": "\"Longest\" and \"last\" titles",
+     "match": "longest|\\blast\\b"
+    }
+   ],
+   "contest": "Friend against friend: each gets one Infinite Run, and the friend whose Run lasts the most matches wins.",
+   "carried": "2026-12-07"
+  }
+ ],
+ "dropped": [
+  {
+   "id": "fn-first-look",
+   "trend": "A first look at Fortnite Infinite",
+   "game": "Fortnite",
+   "own": {
+    "label": "His Fortnite first-look videos",
+    "match": "fortnite.*\\*?new\\*?\\b|\\*?new\\*?\\b.*fortnite"
+   },
+   "search": [
+    "fortnite infinite",
+    "fortnite infinite new map"
+   ],
+   "why": "Read this one with care. The check counts videos at least ten days old and the season opened on 5 Dec, so it cannot see the launch at all: what it measures is the videos made before it, and those have thinned to under the line. A first look is also a launch-week video and the week is going, and the launch videos we screened on Monday were modest. The wall race covers the new island instead."
+  }
+ ]
+}

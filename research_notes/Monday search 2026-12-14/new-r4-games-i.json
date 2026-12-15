@@ -1,0 +1,728 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-slam-court",
+  "title": "Slam Court",
+  "format": "trampoline basketball, dunks only",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Slamball and basketball (the NBA challenge videos and the Roblox basketball games)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "SlamBall is a real league's name; basketball is nobody's",
+   "alternatives": [
+    "Basketball on a court of trampolines where the only way to score is a dunk"
+   ],
+   "seen": [
+    {
+     "text": "Basketball Duels, a Roblox basketball game made on 27 Oct, gained about 23 million visits between our read on 7 Dec and 14 Dec",
+     "source": "https://games.roblox.com/v1/games?universeIds=10773229738"
+    }
+   ],
+   "match": "slamball|basketball|\\bnba\\b",
+   "search": [
+    "slamball",
+    "roblox basketball duels"
+   ]
+  },
+  "pitch": "Basketball on a court made of trampolines. Bounce high, grab the ball in the air and slam it through the hoop. Dunks are the only way to score, and the other team can bounce up and swat you out of the sky.",
+  "video_title": "Basketball, But The Court Is ALL Trampolines",
+  "alt_titles": [
+   "Only Dunks Count",
+   "We Played Basketball On Trampolines"
+  ],
+  "contest": "Team against team on a trampoline court: only dunks score, and the first team to the target score wins the game.",
+  "why_now": "Basketball is running above normal on ViewStats right now, on more than one channel. Jeffrey Bui's NBA draft-board video has {v:woSV4y-YbtY}, {m:woSV4y-YbtY} its channel's normal on ViewStats, three days after upload, and his Slamball All-Star Weekend before it had {v:oIS6-yTrT9M}, {m:oIS6-yTrT9M} its channel's normal on ViewStats. On Roblox, wtfcetti's Practical Basketball video from two days ago has {v:72OJPKg3ZWc}, {m:72OJPKg3ZWc} its channel's normal on ViewStats. The Roblox basketball games are busy: {f:w14-r4i-duels}, and {f:w14-r4i-practical}. Why they did well: the dunk is the best moment in basketball, and Slamball puts one in every play. Strike what will not carry: Jeffrey Bui's own audience and the NBA's players, and the Roblox games' own audiences. What is left is the dunk off a bounce, which a game of ours can be built around. All Out has no basketball game.",
+  "beats": [
+   "Two teams on a court of trampolines with a hoop at each end.",
+   "Bounce to get height, catch the ball in the air and dunk it. A shot from the floor does not count.",
+   "Defenders bounce up to block, and a block in mid-air knocks the dunker back down.",
+   "Every few minutes a trampoline goes super-bouncy for a short while, and everyone fights over it.",
+   "The first team to the target score wins. Best of three."
+  ],
+  "thumbnail": "His avatar upside down in mid-air above a trampoline, slamming the ball through a hoop, a rival leaping up a moment too late with one hand out.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "woSV4y-YbtY",
+  "proof": [
+   "oIS6-yTrT9M",
+   "72OJPKg3ZWc"
+  ],
+  "trend_match": "slamball|basketball",
+  "trend_label": "Basketball and Slamball videos",
+  "search": [
+   "slamball",
+   "roblox basketball duels"
+  ],
+  "own": {
+   "label": "Basketball and Slamball videos",
+   "match": "slamball|basketball|\\bdunk"
+  },
+  "hooks": [
+   {
+    "label": "\"But\" rule titles",
+    "match": "\\bbut\\b"
+   },
+   {
+    "label": "\"Only\" titles",
+    "match": "\\bonly\\b"
+   }
+  ],
+  "players": {
+   "roblox": 134954408729617
+  },
+  "build": {
+   "size": "medium",
+   "text": "One small court of trampolines, a ball that can be caught in the air, a dunk that snaps to the rim when you are close and a block that knocks a player down. The bounce and the dunk are the game: prove them first with two against two on a half court."
+  },
+  "all_out_like": [
+   {
+    "id": "6b1b1a99f94faea3519057a5",
+    "why": "A trampoline game",
+    "differs": "By its name a trampoline playground, public only today; ours is a team ball game with a score and a winner."
+   },
+   {
+    "id": "6aee48bc5b3a2d0437940d80",
+    "why": "A team ball game",
+    "differs": "Dodgeball is thrown at players; ours is scored through a hoop, and only by dunking."
+   },
+   {
+    "id": "6807f988ad32d2ef247ae0ff",
+    "why": "A team sports game",
+    "differs": "Soccer on the ground; ours is played in the air."
+   }
+  ],
+  "on_all_out": "Ball games are played there ({ao:6aee48bc5b3a2d0437940d80}, {ao:6807f988ad32d2ef247ae0ff}), and a trampoline playground went public today ({ao:6b1b1a99f94faea3519057a5}). Nothing found by name is basketball. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Bounce for height, catch the ball in the air and dunk it.",
+   "get": "A dunk, or a block that sends the dunker crashing back down, every few seconds.",
+   "again": "Games are short, the score is always close, and losing a block makes you want the next one."
+  },
+  "case": "Basketball has outliers on two channels inside the last week, and the Roblox basketball games are gaining visits every day. All Out has no basketball game, and Slamball's one idea, a court that throws you into the air, makes every play a dunk, which is what kids clip and watch again.",
+  "holds": "Every play ends in a dunk or a block in mid-air, the games are short, and teams can be shuffled between games.",
+  "risk": "Basketball is big in the United States and smaller elsewhere, and the NBA's audience is older than his. Practical Basketball has fewer playing than at the start of the month, so the Roblox side is not all rising. Catching a ball in mid-air has to feel easy on a phone or the game becomes missed grabs.",
+  "too_close": "Nothing from SlamBall, the NBA or the Roblox games: not a name, a logo, a team or a court design. Our court and our players are our own.",
+  "outside": [
+   {
+    "label": "Basketball on YouTube",
+    "text": "Jeffrey Bui's NBA draft board ran at {m:woSV4y-YbtY} against its channel's normal, and wtfcetti's Practical Basketball video at {m:72OJPKg3ZWc}, both this week."
+   },
+   {
+    "label": "Against",
+    "text": "The Slamball video itself is a month old, and the NBA channels lean older than his audience."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: bounce twice to get high, the ball floats up off the tip-off, and the first player to grab it dunks. A shot from the floor bounces off, so everyone sees straight away that the dunk is the only way in.",
+   "The middle of a game is the fight in the air. Defenders learn to wait for the dunker's jump and swat at the top of it, and the super-bouncy trampoline lights up now and then, so both teams scramble for it.",
+   "A game ends when one team reaches the target score, and it is best of three. The games are short, so the losing side asks to swap players and go again at once."
+  ],
+  "options": [
+   {
+    "name": "One against one",
+    "text": "The smallest first version: half a court, one hoop, two players. The first to the target score wins, and it proves the bounce and the dunk."
+   },
+   {
+    "name": "King of the court",
+    "text": "Winners stay on and a new pair comes in. The team that holds the court for the longest run wins the session."
+   },
+   {
+    "name": "Moving hoop",
+    "text": "The hoop rises a little after every dunk, so the score gets harder to add to. The first team to the target still wins."
+   },
+   {
+    "name": "Snow court",
+    "text": "A winter coat for January: an outdoor court with icy trampolines that bounce less and a snowy floor. Won the same way."
+   },
+   {
+    "name": "Dunk of the week",
+    "text": "A weekly board for the highest dunk and the most blocks in one game, shown in the lobby. Games are still won on the score."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-mega-ramp",
+  "title": "Mega Ramp",
+  "format": "longest landed jump, the ramp grows each round",
+  "tags": [
+   "Race",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Mega ramps (the ramp-jump and stunt videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "match": "\\bramps?\\b|mega ?ramp|stunts?\\b",
+   "search": [
+    "mega ramp jump",
+    "every ramp gets bigger"
+   ]
+  },
+  "pitch": "Everyone lines up at the top of a giant ramp on a board, a bike or a sled. Go down, fly off the end and land it. The longest landed jump wins the round, and after every round the ramp gets bigger.",
+  "video_title": "Every Round The Ramp Gets BIGGER",
+  "alt_titles": [
+   "Longest Jump Wins, But You Have To LAND It",
+   "We Jumped Off The World's Biggest Ramp"
+  ],
+  "contest": "Every player for themselves on one giant ramp: the longest jump you land wins the round, a crash scores nothing, and the most rounds won takes the game.",
+  "why_now": "Ramp videos are running above normal on ViewStats. Sam Tabor's skateboarding video where every ramp gets bigger has {v:E7VP8Kq0GCU}, {m:E7VP8Kq0GCU} its channel's normal on ViewStats, and Hudson's Playground's video launching random cars off a huge ramp has {v:GwmPVvnafDM}, {m:GwmPVvnafDM} its channel's normal on ViewStats. Both are two to three weeks old. The newer ones are close cousins rather than ramps: hazardous's recreations of viral stunts, a week old, have {v:98Q7wt4YSvY}, {m:98Q7wt4YSvY} its channel's normal on ViewStats, and a video on the new update to the Hill Climb Racing sequel, six days old, has {v:2zc3qhBJwg0}, {m:2zc3qhBJwg0} its channel's normal on ViewStats. Why they did well: a jump that keeps getting bigger is easy to understand in one look, and every one could end in a crash. Strike what will not carry: the channels' own audiences and the games they played. What is left is the growing ramp, which nobody owns. Sam Tabor's own title is the rule of our game.",
+  "beats": [
+   "Everyone starts at the top of one ramp, each on a board, a bike or a sled.",
+   "Ride down, pick your moment to jump and fly off the end. Land on your wheels or your board and the distance counts.",
+   "Crash on landing and the jump scores nothing, so the bravest line is also the riskiest.",
+   "After every round the ramp gets bigger, so the jumps get longer and the crashes get funnier.",
+   "The player who wins the most rounds wins the game."
+  ],
+  "thumbnail": "His avatar on a skateboard high above a gigantic ramp, the landing far below, friends small at the bottom with their arms up.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "E7VP8Kq0GCU",
+  "proof": [
+   "GwmPVvnafDM",
+   "98Q7wt4YSvY",
+   "2zc3qhBJwg0"
+  ],
+  "trend_match": "\\bramps?\\b|mega ?ramp",
+  "trend_label": "Ramp-jump videos",
+  "search": [
+   "mega ramp jump",
+   "every ramp gets bigger"
+  ],
+  "own": {
+   "label": "Ramp, jump and stunt videos",
+   "match": "\\bramps?\\b|mega ?ramp|longest jump|\\bstunts?\\b"
+  },
+  "hooks": [
+   {
+    "label": "Gets bigger every round",
+    "match": "gets? (\\dx |2x )?(bigger|longer)|every (round|time)"
+   },
+   {
+    "label": "\"But\" rule titles",
+    "match": "\\bbut\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One ramp that can be scaled up between rounds, three ride types with the same controls, a landing check and a tape that measures the jump. The landing check is the part to get right: a near-miss has to look like a near-miss."
+  },
+  "all_out_like": [
+   {
+    "id": "6b131eedbcf7a47c8742ddff",
+    "why": "A flying race",
+    "differs": "By its name a race through the air; ours is one jump at a time off a ramp that grows, judged on a landing."
+   },
+   {
+    "id": "6af226edd3b5c8157baa1c9c",
+    "why": "A hill-climb game",
+    "differs": "By its name and kind a click-to-climb game; ours has rounds and a winner."
+   },
+   {
+    "id": "6b0730bf02a4506434e5a49d",
+    "why": "A jumping game",
+    "differs": "By its name a jump-per-click game; ours is one big jump with a landing to make."
+   }
+  ],
+  "on_all_out": "Jumping and flying games are here already, most of them click-to-grow games going by their names ({ao:6b131eedbcf7a47c8742ddff}, {ao:6af226edd3b5c8157baa1c9c}, {ao:6b0730bf02a4506434e5a49d}). Nothing found by name is a ramp-jump contest. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Ride down the ramp, jump at the right moment and try to land it.",
+   "get": "A distance on the board, or a huge crash everyone watches, every half minute.",
+   "again": "The ramp gets bigger every round, so the next jump is always the biggest yet."
+  },
+  "case": "Two ramp videos ran well above their channels' normal this month, and stunt and hill-climb videos are doing the same this week. A ramp that grows every round is one rule anyone gets in a look, every jump is a small bet, and the crashes are the clip.",
+  "holds": "Each round takes seconds, the ramp is bigger every time, and a crash on the last round can turn the whole game.",
+  "risk": "The two ramp outliers are two and three weeks old, and the newest backing is stunt and hill-climb videos rather than ramps, so this rests on a format that keeps coming back more than on a wave rising now. A one-jump game can feel thin unless the landings are varied.",
+  "too_close": "Nothing from Sam Tabor's video or the games it was played in: not a name or a skate park. The ramp and the rides are our own.",
+  "outside": [
+   {
+    "label": "Ramps on YouTube",
+    "text": "Sam Tabor's growing-ramp video ran at {m:E7VP8Kq0GCU} against its channel's normal, and Hudson's Playground's at {m:GwmPVvnafDM}."
+   },
+   {
+    "label": "Against",
+    "text": "Both ramp videos are older than two weeks, and the newest cousins are stunts in a different game."
+   }
+  ],
+  "detail": [
+   "A new player learns the game on the first ride: the ramp is small, everyone goes at once on their own lane, and the tape shows who flew furthest. Someone always crashes on the first landing, so everyone learns that a crash scores nothing.",
+   "The middle of a game is the ramp growing. By the third round the landing is far away and steep, and players start holding back to land safely while the leader has to go big to stay ahead.",
+   "The last round is on a ramp that is too big to be sensible, and one landing can swing the game. Rounds take seconds, so the group goes again straight away with a new ride."
+  ],
+  "options": [
+   {
+    "name": "One ramp, one ride",
+    "text": "The smallest first version: skateboards only, three rounds, three sizes of ramp. The longest landed jumps over the three rounds win."
+   },
+   {
+    "name": "Ski jump",
+    "text": "A winter coat for January: skis and a snowy ramp, with the landing judged on how cleanly you land as well as how far. The best total wins."
+   },
+   {
+    "name": "Pick your ramp",
+    "text": "Three ramps side by side, small, big and huge. A landed jump on the huge ramp scores triple, a crash scores nothing. The highest total wins."
+   },
+   {
+    "name": "Through the ring",
+    "text": "A ring hangs in the air past the end of the ramp. Fly through it and land for a bonus. The best score wins."
+   },
+   {
+    "name": "A new ramp each week",
+    "text": "A new ramp shape each week, with the longest landed jump of the week on a board in the lobby. Games are still won on rounds."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-blueprint-rush",
+  "title": "Blueprint Rush",
+  "format": "build the shown blueprint first, steal rivals' blocks",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Building games (Block Building Sandbox, Build Outdoor Houses and the city-builder videos)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "their Roblox and Steam developers (building is nobody's)",
+   "alternatives": [
+    "Teams racing to build the same blueprint from one shared pile of blocks"
+   ],
+   "seen": [
+    {
+     "text": "Block Building Sandbox was made on 13 Nov and had passed 25 million visits by 14 Dec",
+     "source": "https://games.roblox.com/v1/games?universeIds=10776404377"
+    }
+   ],
+   "match": "block building sandbox|build outdoor houses|citystate|build a primitive house|built a bloxburg city",
+   "search": [
+    "block building sandbox roblox",
+    "build outdoor houses roblox"
+   ]
+  },
+  "pitch": "A ghost outline of a building appears next to each team. Grab blocks from the pile in the middle and fill your outline first. Run short, and you can pull blocks straight out of the other team's half-built house.",
+  "video_title": "First To Finish The House Wins, But You Can STEAL Blocks",
+  "alt_titles": [
+   "We Stole Each Other's Houses Block By Block",
+   "Build It Before They Take It"
+  ],
+  "contest": "Team against team: the first team to fill its blueprint wins the round, and any block in a rival's build can be stolen until it is finished.",
+  "why_now": "Building is up on Roblox and on ViewStats this week. {f:w14-r4i-sandbox}, and {f:w14-r4i-outdoor}. On ViewStats, MelonAndSunny's \"Build a Primitive House in Roblox\" from four days ago has {v:DYpbD2GSEMI}, {m:DYpbD2GSEMI} its channel's normal on ViewStats, and Anix's video of a crowd of players building a Bloxburg city has {v:wIRapAzm0qQ}, {m:wIRapAzm0qQ} its channel's normal on ViewStats. The Steam city builder Citystate Metropolis is running high too: nivarias's first video on it, three days old, has {v:sZrBEbIlSZo}, {m:sZrBEbIlSZo} its channel's normal on ViewStats. Why they did well: watching a house or a city go up block by block is satisfying, and the Roblox building games are new. Strike what will not carry: the games' own players and the channels' audiences. What is left is the build going up. None of these games has a winner; in ours the build is a race, and the blocks can be taken.",
+  "beats": [
+   "Each team gets a ghost outline of the same house, and a pile of blocks sits in the middle.",
+   "Run blocks from the pile to your outline. A block snaps in only where the outline shows one.",
+   "When the pile runs low, steal: any block in the other team's build can be pulled out and carried home.",
+   "A finished wall is locked, so teams rush to close a wall before it gets raided.",
+   "The first team to fill its whole outline wins the round. Best of three, with a bigger blueprint each round."
+  ],
+  "thumbnail": "Two half-built houses side by side, his avatar running off with a block from the other team's wall, the rival team pointing at the hole he left.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "DYpbD2GSEMI",
+  "proof": [
+   "wIRapAzm0qQ",
+   "sZrBEbIlSZo"
+  ],
+  "trend_match": "block building sandbox|build outdoor houses|citystate",
+  "trend_label": "Building game videos",
+  "search": [
+   "block building sandbox roblox",
+   "build outdoor houses roblox"
+  ],
+  "own": {
+   "label": "Building and build-battle videos",
+   "match": "build battle|block building|built a .*(house|city)|build a .*house"
+  },
+  "hooks": [
+   {
+    "label": "Stealing",
+    "match": "\\bsteal"
+   },
+   {
+    "label": "First to finish",
+    "match": "first (to|one)\\b"
+   }
+  ],
+  "players": {
+   "roblox": 80185241599008
+  },
+  "build": {
+   "size": "medium",
+   "text": "One blueprint per round shown as a ghost outline, blocks that snap only into the outline, a pile in the middle, stealing from an unlocked wall and a lock when a wall is complete. The snapping is the part to get right, so building feels fast and never fiddly."
+  },
+  "all_out_like": [
+   {
+    "id": "6ab4777c6bd01e039f71a896",
+    "why": "A building game",
+    "differs": "By its name a build-then-sail game; ours is a race between teams to finish the same build."
+   },
+   {
+    "id": "6ab7f39a6cd21416f51d439f",
+    "why": "A building game",
+    "differs": "By its name and kind a tycoon; ours has rounds, a blueprint and a winner."
+   },
+   {
+    "id": "6af0841002cba2547e1c0b1c",
+    "why": "A building game",
+    "differs": "By its name a build-a-machine game; ours is a house race with stealing."
+   }
+  ],
+  "on_all_out": "Build-a-thing games are common there, most of them tycoons going by their names and kinds ({ao:6ab4777c6bd01e039f71a896}, {ao:6ab7f39a6cd21416f51d439f}, {ao:6af0841002cba2547e1c0b1c}). Nothing found by name is a building race between teams. These were read from their names and figures, not played. Junk Tower in this section is a building game too, but it is a tallest-tower stack; this one is a copy-the-plan race with stealing, so the two can sit side by side.",
+  "loop": {
+   "do": "Run blocks into your outline, and steal from the rival build when the pile runs low.",
+   "get": "Your house going up, and a hole in theirs, every few seconds.",
+   "again": "Rounds last a few minutes, the blueprint is new each round, and a stolen wall begs for revenge."
+  },
+  "case": "Building games are among the fastest-growing new games on Roblox this month, and three building videos on three channels are above their channels' normal on ViewStats, two of them within the week. The building games themselves have no winner; a race to the same blueprint, with stealing, turns the satisfying part into a contest.",
+  "holds": "Every round ends with one house finished and one with holes in it, the blueprints change, and stealing gives the losing team a way back.",
+  "risk": "The rising Roblox building games are calm sandboxes and their players may not want a race. The ViewStats building videos are on three different games, so the backing is for building in general rather than one thing. Placing blocks on a phone has to be quick, or the race becomes a fight with the camera.",
+  "too_close": "Nothing from Block Building Sandbox, Build Outdoor Houses, Bloxburg or Citystate: not a name, a building or a look. Our blueprints are our own.",
+  "outside": [
+   {
+    "label": "Building on YouTube",
+    "text": "MelonAndSunny's house-building video ran at {m:DYpbD2GSEMI} against its channel's normal this week, and nivarias's city builder at {m:sZrBEbIlSZo}."
+   },
+   {
+    "label": "Against",
+    "text": "The Roblox building games are sandboxes with no winner, and city builders lean older than his audience."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the outline glows, blocks only fit where the outline shows one, and the pile in the middle is shared. The first walls go up fast, and the first theft happens as soon as the pile runs thin.",
+   "The middle of a round is the raid. Teams split into builders and thieves, and the smart move is to close a wall quickly so it locks before the other team gets to it.",
+   "A round ends when one outline is full. Each round brings a bigger blueprint, and the team that lost its walls to theft always wants the next round."
+  ],
+  "options": [
+   {
+    "name": "Two players, one hut",
+    "text": "The smallest first version: one against one, a tiny blueprint, no locks. The first to finish wins, and it proves the snapping and the stealing."
+   },
+   {
+    "name": "Everyone for themselves",
+    "text": "Up to eight players, each with a small outline of their own and one pile in the middle. The first to finish wins."
+   },
+   {
+    "name": "Snow fort",
+    "text": "A winter coat: the blocks are snow and ice, and the blueprint is a fort. Ice blocks lock on their own after a short while. Won the same way."
+   },
+   {
+    "name": "Hidden blueprint",
+    "text": "Only part of the outline shows at first, and more appears as you build. The first team to finish still wins."
+   },
+   {
+    "name": "Blueprint of the week",
+    "text": "A new house each week, with the fastest team time on a board in the lobby. Rounds are still won by finishing first."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-evolve-off",
+  "title": "Evolve Off",
+  "format": "pick an evolution branch, then fight",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Evolution videos (the life-cycle and evolve-my-creature videos)",
+   "kind": "creature",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "match": "life cycle evolution|evolves? my|scary evolution",
+   "search": [
+    "life cycle evolution minecraft",
+    "artists evolve my pokemon"
+   ]
+  },
+  "pitch": "Everyone starts as the same small creature. Every round you choose how it evolves: fire, ice or storm. Then everyone fights. Fire beats ice, ice beats storm, storm beats fire, so the trick is guessing what the others picked.",
+  "video_title": "Every Round My Creature EVOLVES, Last One Standing Wins",
+  "alt_titles": [
+   "ICE vs FIRE vs STORM Evolution Battle",
+   "I Picked The WRONG Evolution"
+  ],
+  "contest": "Every player for themselves: evolve your creature one step each round, fight in the arena, and the last creature standing wins.",
+  "why_now": "Evolution videos are running above normal on ViewStats on three channels. \"ICE vs FIRE: Mikey and JJ Life Cycle Evolution\" from a week ago has {v:WKQ61iQOAKc}, {m:WKQ61iQOAKc} its channel's normal on ViewStats; a Pokemon art channel's video of artists evolving his Pokemon again and again, two days old, has {v:NCSeOYfq6Fc}, {m:NCSeOYfq6Fc} its channel's normal on ViewStats; and Sunny and Melon's video on a Roblox scary evolution game has {v:yqfyKGn-Uvc}, {m:yqfyKGn-Uvc} its channel's normal on ViewStats. Why they did well: watching a creature change step by step, and seeing two lines evolve side by side to face each other. Strike what will not carry: the Maizen characters and their audience, the Pokemon in the drawings, and the Roblox game's own players. What is left is the evolution itself, a creature that becomes something new each step. All Out's evolve games are click-to-grow ladders; in ours each step is a choice that can win or lose you the fight.",
+  "beats": [
+   "Everyone starts as the same small creature in a ring.",
+   "Before each round, pick one of three branches for your next form: fire, ice or storm. Each looks and fights differently.",
+   "Fight in the arena. Fire beats ice, ice beats storm, storm beats fire, so a good pick matters more than a big one.",
+   "Knocked out players come back next round one step behind, so nobody waits long.",
+   "After the last evolution, the final fight decides it: the last creature standing wins."
+  ],
+  "thumbnail": "Three versions of one creature side by side, one burning, one frozen, one crackling with lightning, his avatar's creature roaring in the middle.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "WKQ61iQOAKc",
+  "proof": [
+   "NCSeOYfq6Fc",
+   "yqfyKGn-Uvc"
+  ],
+  "trend_match": "life cycle evolution|scary evolution|evolves? my",
+  "trend_label": "Evolution videos",
+  "search": [
+   "life cycle evolution minecraft",
+   "artists evolve my pokemon"
+  ],
+  "own": {
+   "label": "Evolution videos",
+   "match": "evolution|evolves?\\b"
+  },
+  "hooks": [
+   {
+    "label": "\"vs\" titles",
+    "match": "\\bvs\\b"
+   },
+   {
+    "label": "Last one standing",
+    "match": "last (one|to|man|person|creature)\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One creature with three branches of four steps each, a fire, ice and storm triangle, and a small arena with short fights. The look of each step is most of the work: every evolution has to read at a glance from across the arena."
+  },
+  "all_out_like": [
+   {
+    "id": "6a7064d29d38a92cbb41011b",
+    "why": "A monster evolution game",
+    "differs": "By its name and kind an evolve-by-growing game; ours is a fight where each evolution is a choice against your rivals."
+   },
+   {
+    "id": "6ac5ad8627f3b2614a191a1b",
+    "why": "An evolve-a-creature game",
+    "differs": "By its name a survival evolve game; ours has rounds, three branches and a last creature standing."
+   },
+   {
+    "id": "6ac360096c3db5728c3cfd2a",
+    "why": "An evolution game",
+    "differs": "By its name an evolve game built on one character; ours has its own creature and a choice every round."
+   }
+  ],
+  "on_all_out": "Evolve games are everywhere there ({ao:6a7064d29d38a92cbb41011b}, {ao:6ac5ad8627f3b2614a191a1b}, {ao:6ac360096c3db5728c3cfd2a}), and going by their names and kinds they grow you up a ladder by clicking or eating. Nothing found by name makes each evolution a choice that decides a fight. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Pick your next evolution, then fight with it.",
+   "get": "A new form every round, and a win or a loss decided by your pick.",
+   "again": "A game is a handful of short rounds, and a wrong guess makes you want to read your friends better next time."
+  },
+  "case": "Three evolution videos on three channels are above their normal on ViewStats, two of them within the last week. Kids already know the evolve ladder from All Out, so the idea needs no teaching, and turning each step into a choice against your friends makes it a contest instead of a clicker.",
+  "holds": "Each round gives a new form and a new guess, the fights are short, and a knocked-out player is back next round.",
+  "risk": "All Out has many evolve games and players may lump ours in with them, so the choice and the fight have to show in the first seconds. Two of the three videos are on borrowed characters, Maizen and Pokemon, which ours cannot use. The audience lean of the Maizen video is younger than his.",
+  "too_close": "Nothing from Maizen, Pokemon or the Roblox scary evolution game: no names, no creatures, no look. Our creature and its branches are our own.",
+  "outside": [
+   {
+    "label": "Evolution on YouTube",
+    "text": "The ICE vs FIRE life-cycle video ran at {m:WKQ61iQOAKc} against its channel's normal a week ago, and a Pokemon art channel's evolve-my-creature video at {m:NCSeOYfq6Fc} two days ago."
+   },
+   {
+    "label": "Against",
+    "text": "Evolve games are common on All Out already, and two of the videos ride famous characters."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: everyone is the same small creature, three glowing doors show fire, ice and storm, and walking through one changes you. The first fight shows the triangle at once, because fire melts ice in a single hit.",
+   "The middle of a game is the guessing. Players watch who picked what last round and try to pick the form that beats them next, and a player who is losing can switch branch to catch up.",
+   "The last round is the biggest forms in the smallest arena, and one good pick can win it. A game takes a handful of rounds, so the group goes again straight away."
+  ],
+  "options": [
+   {
+    "name": "Two branches only",
+    "text": "The smallest first version: fire and ice, three steps each, one against one. The winner of the last fight wins."
+   },
+   {
+    "name": "Teams of branches",
+    "text": "Players on one branch fight as a team against the other branches. The last branch with a creature standing wins."
+   },
+   {
+    "name": "Hidden picks",
+    "text": "Nobody can see the others' forms until the fight starts, so every round is a pure guess. Same win: the last creature standing."
+   },
+   {
+    "name": "Snow branch",
+    "text": "A winter coat for January: a fourth branch, snow, that slows other creatures down. The triangle grows to a square, and the win is the same."
+   },
+   {
+    "name": "A new branch each month",
+    "text": "A new branch added each month with its own looks, and the most wins per branch shown in the lobby. Games are still won by the last creature standing."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-roll-up",
+  "title": "Roll Up",
+  "format": "roll the biggest snowball, flatten rivals",
+  "tags": [
+   "Versus",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Snow and winter (the winter updates lifting the biggest Roblox games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": null,
+   "match": "snowball|snow ?fight|snowman",
+   "search": [
+    "snowball fight roblox",
+    "roblox winter update"
+   ]
+  },
+  "pitch": "A snowy hilltop and a snowball each. Roll it through fresh snow and it grows. Bigger balls knock smaller ones flat and swallow their snow. Keep growing, stay on the hill, and be the last one rolling.",
+  "video_title": "Biggest Snowball Wins, Last One On The Hill Wins",
+  "alt_titles": [
+   "My Snowball Got TOO BIG",
+   "Roll Them Off The Mountain"
+  ],
+  "contest": "Every player for themselves on one snowy hill: grow your snowball, knock the others off the edge, and the last one still rolling wins.",
+  "why_now": "Winter is lifting the biggest games on Roblox this month: {f:w14-r4i-rivals}, and {f:w14-r4i-fisch}. Both are in their winter coats until early January. Snow keeps going past Christmas, so a snow game is not over when the presents are opened. Why the winter games are doing well: a seasonal coat on a game kids already play. Strike what will not carry: those games' own players. What is left is snow itself in the season, and a snowball that grows as it rolls is a toy every kid knows. All Out has no snowball game by name.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on a snowball or snow-fight game; the case is the winter lift in RIVALS and Fisch player counts.",
+  "beats": [
+   "Everyone starts on a snowy hilltop with a small snowball.",
+   "Roll through fresh snow and your ball grows. Packed tracks give nothing, so you have to find untouched snow.",
+   "Hit a smaller ball and it splits, your ball grows, and its owner is sent rolling down the slope.",
+   "The hilltop shrinks as the snow melts at the edges, so the big balls are pushed together.",
+   "The last player still rolling on the hill wins the round. Best of three."
+  ],
+  "thumbnail": "A huge snowball with his avatar riding on top, rolling over a tiny snowball as its owner flies off the edge of the hill.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "snowball",
+  "trend_label": "Snowball videos",
+  "search": [
+   "snowball fight roblox",
+   "roblox winter update"
+  ],
+  "own": {
+   "label": "Snowball and snow-fight videos",
+   "match": "snowball|snow ?fight"
+  },
+  "hooks": [
+   {
+    "label": "Biggest wins",
+    "match": "biggest"
+   },
+   {
+    "label": "Last one standing",
+    "match": "last (one|to|man|person)\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One hilltop of snow that is used up as players roll over it, a ball that grows with the snow it picks up, a bump that splits the smaller ball, and an edge that melts in. The growth has to look good on a phone; prove it with four players on a small hill."
+  },
+  "all_out_like": [
+   {
+    "id": "6750e3c3e905a4db3fee057a",
+    "why": "Stay on top of the hill",
+    "differs": "By its name a fight for a hilltop; ours is fought with snowballs that grow as they roll."
+   },
+   {
+    "id": "6a97f642205f448eb8325069",
+    "why": "Balls bumping each other",
+    "differs": "By its name a ball fight; ours has balls that grow from snow and a hill that melts in."
+   }
+  ],
+  "on_all_out": "Hill and ball fights are here ({ao:6750e3c3e905a4db3fee057a}, {ao:6a97f642205f448eb8325069}), and Christmas coats are on several games already. Nothing found by name is a snowball or a snow game. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Roll through fresh snow to grow, and bump smaller balls off the hill.",
+   "get": "A bigger ball, and a rival sent tumbling, inside the first minute.",
+   "again": "Rounds take a couple of minutes, the snow is fresh every round, and a small ball can still win by dodging."
+  },
+  "case": "Winter coats have lifted RIVALS and Fisch sharply since last Monday, which says the season is drawing players now. A snowball that grows as it rolls is a winter toy every child knows, it reads in one look, and it makes a short last-one-standing game that is still in season in January.",
+  "holds": "Every round has a giant ball and a last-second upset, the hill is fresh each time, and it is short enough to go again at once.",
+  "risk": "No video on a snowball game shows up above normal; the case is the season, not a viral game. The winter lift belongs to games kids already play, and a new snow game might not share it. A seasonal game also has a shelf life, so it needs a coat for after the snow.",
+  "too_close": "Nothing from RIVALS or Fisch: not a name, a map or a look. The hill and the snowballs are our own.",
+  "outside": [
+   {
+    "label": "Winter on Roblox",
+    "text": "RIVALS and Fisch, both in winter coats, had far more playing on Monday than a week before."
+   },
+   {
+    "label": "Against",
+    "text": "ViewStats shows no outlier on a snowball or snow-fight game this month."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the ball grows as it rolls through clean snow, and the first bump between two players shows that the bigger ball wins. Someone small always gets flattened early, and everyone sees how it works.",
+   "The middle of a round is the hunt for fresh snow. The used tracks give nothing, so players spread out to grow and then come back to hunt, and the edges melting in pushes the big balls together.",
+   "A round ends with two or three giant balls on a small hilltop, and one bump decides it. Rounds are short, the snow is fresh each time, and it is best of three."
+  ],
+  "options": [
+   {
+    "name": "Four players, one hill",
+    "text": "The smallest first version: a small round hill, no melting edge, four players. The last one rolling wins, and it proves the growth and the bump."
+   },
+   {
+    "name": "Teams of two",
+    "text": "Partners can roll into each other to merge into one huge ball with two riders. The last team rolling wins."
+   },
+   {
+    "name": "Downhill race",
+    "text": "The same snowballs down a long slope: the biggest ball goes fastest but steers worst. The first to the bottom wins."
+   },
+   {
+    "name": "After the snow",
+    "text": "A spring coat for February: a hill of mud and a ball that picks up leaves. Won the same way."
+   },
+   {
+    "name": "Biggest of the week",
+    "text": "The biggest ball of the week on a board in the lobby. Rounds are still won by the last one rolling."
+   }
+  ]
+ }
+]

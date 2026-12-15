@@ -1,0 +1,95 @@
+{
+ "id": "apl-wave-race",
+ "title": "Same Gems, Who Gets The FURTHEST? (Anime Pixel Legends)",
+ "alt_titles": [
+  "I Summoned My Team With My Friends' Gems in Anime Pixel Legends",
+  "Whose Anime Team Survives The MOST Waves?"
+ ],
+ "game": "Anime Pixel Legends",
+ "priority": "more",
+ "format": "equal summons, then furthest Infinite wave",
+ "tags": [
+  "Roblox",
+  "Rising game"
+ ],
+ "when": "Play today",
+ "why_now": "The biggest new Roblox game in ViewStats' sweep is Anime Pixel Legends, and every video on it is a guide. Chrisuyt's short best-guide video on it has {v:iCw4S6aCEGY}, at {m:iCw4S6aCEGY} its channel's normal on ViewStats; his THE NEW BEST GUIDE & TIER LIST has {v:1Ctnx1EDXcM}, at {m:1Ctnx1EDXcM}; and itzvexo's EVERYTHING TIERLIST has {v:PKzOnMBQ0S0}, at {m:PKzOnMBQ0S0}. Those are small channels far above their normal, which says people are searching for the game, not that a friends video on it is proven. The game was [made on 5 Nov and had about 835,000 playing on 14 Dec](https://games.roblox.com/v1/games?universeIds=10774764208). It is an auto-battler where {f:w14-r2-apl-infinite}, and {f:w14-r2-apl-summon}. That makes a clean contest: same gems, summon, and see whose team gets furthest. Rare anime summons have worked for him: his video unlocking a one-in-millions anime character in Roblox ran at {m:M6iNgLDQw10} against his normal at the time.",
+ "beats": [
+  "Four friends, fresh accounts, the same number of gems each from the starting rewards.",
+  "Summon on camera one after another, so every rare pull lands in front of the others.",
+  "Twenty minutes to set up a team: slots, gear, levels.",
+  "Then everyone starts Infinite mode at once. Waves are called out as they go.",
+  "The furthest wave reached when a team falls wins. A tie is broken on time."
+ ],
+ "detail": [
+  "The opening is the summons, which is where the laughs are: one friend pulls something rare on his first try and the rest pull duplicates. The pulls are taken in turns so the reactions are on camera.",
+  "The middle is twenty minutes of building, with everyone sure their team is the strongest and nobody able to prove it. It turns when the first team falls on an early boss wave and that player has to watch the rest.",
+  "The last ten minutes are the two teams still going, wave against wave, with the others calling out the counts. It ends on the wave that finally takes the last team down."
+ ],
+ "options": [
+  {
+   "name": "Summon for each other",
+   "title": "My Friends Summoned My Team in Anime Pixel Legends",
+   "text": "Each player does the summons for the friend on his left. Teams are what someone else pulled. The furthest wave wins."
+  },
+  {
+   "name": "Ten pulls only",
+   "title": "ONE 10-Pull Each: Whose Team Gets The Furthest?",
+   "text": "Everyone gets exactly one ten-pull and keeps whatever comes. No more summons. The furthest wave wins."
+  },
+  {
+   "name": "Worst unit forced",
+   "title": "You Have To Use Your WORST Summon in Anime Pixel Legends",
+   "text": "Every team must keep its lowest-rarity pull in a slot. The furthest wave wins."
+  },
+  {
+   "name": "Best of three",
+   "title": "3 Rounds of Summons: Who Survives The MOST Waves?",
+   "text": "Three short rounds, each from a new set of pulls if the game allows a reset. The furthest wave wins each round, and two round wins take it."
+  }
+ ],
+ "thumbnail": "Four small pixel-art anime teams side by side over a wave counter, his team still standing on a high wave and his friends' teams lying flat. Text: SAME GEMS.",
+ "caution": "Every sweep video on this game is a guide or a tier list, so nothing yet shows friends playing it. Check that new accounts get enough gems for a few pulls and whether Infinite runs can be played side by side on one server. An auto-battler can be slow to watch: keep the build short and cut to the pulls and the last waves. The Toilet Tower Defense blind draft of earlier weeks was also a team-building contest; this one is decided by a wave count, not a draft. The game spiked on 11 Dec and has eased since; games that spike this fast often drop as fast, so record this week.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "iCw4S6aCEGY",
+ "proof": [
+  "1Ctnx1EDXcM",
+  "PKzOnMBQ0S0",
+  "UPHSJ9VMjvA"
+ ],
+ "trend_match": "anime pixel legends",
+ "trend_label": "Anime Pixel Legends videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "anime pixel legends roblox"
+ ],
+ "own": {
+  "label": "Anime Pixel Legends videos",
+  "match": "anime pixel legends"
+ },
+ "hooks": [
+  {
+   "label": "Summon titles",
+   "match": "summon"
+  },
+  {
+   "label": "Furthest or most waves titles",
+   "match": "furthest|most waves"
+  }
+ ],
+ "players": {
+  "roblox": 127888232241302
+ },
+ "contest": "Everyone against everyone: the same gems to summon a team, then the team that reaches the furthest wave in Infinite mode wins.",
+ "shelf": "Roblox: tycoons and simulators"
+}

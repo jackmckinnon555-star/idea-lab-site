@@ -1,0 +1,83 @@
+{
+ "id": "acevo-sprint-series",
+ "title": "4 Friends, 4 Supercars, Open Roads: Who Wins The Sprint? (Assetto Corsa EVO)",
+ "alt_titles": [
+  "Last Place Picks The Next Car",
+  "We Raced On REAL Roads Around The Nurburgring"
+ ],
+ "game": "Assetto Corsa EVO",
+ "priority": "more",
+ "format": "open-road sprint series",
+ "tags": [
+  "Party",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "A free roam update landed five days ago and the videos on it are all running above normal. {f:w14-r3pa-acevo-roam}. AR12 Gaming's Assetto Corsa EVO Open World is Good, But has {v:0H4p-at2JOw}, {m:0H4p-at2JOw} its channel's normal on ViewStats; Project Sim Racing's Driving Like a Maniac in Assetto Corsa EVO Free Roam has {v:-Qdn_yTBwq0}, {m:-Qdn_yTBwq0} its channel's normal; Eerieissss's AC EVO's Free Roam is Absolutely Insane has {v:qhysse1fBtw}, {m:qhysse1fBtw} its channel's normal, all under a week old. They are first looks and reviews, not friends racing, so the race is ours to add. [About 4,700 were playing when we read Steam on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=3058630), one read only. The store page's reviews were mixed overall and better over the last month.",
+ "beats": [
+  "Four friends on one free roam server, each in a car the group picks for him.",
+  "A run of point-to-point sprint races on the open roads, traffic included.",
+  "Points for each finish; hitting traffic costs nothing but time.",
+  "Last place in each sprint picks the next car for the leader.",
+  "Most points after the last sprint wins."
+ ],
+ "detail": [
+  "It opens with a slow cruise to the first start line, so everyone learns that a real driving game does not forgive what an arcade game would. The first laughs come early, a supercar spun out on the first bend and a slow hatchback passing it.",
+  "It turns when last place starts picking the leader's car and the leader ends up in something heavy and slow. The last ten minutes are the final sprint with the points close, through traffic, where the safest driver of the day might win it just by staying on the road."
+ ],
+ "options": [
+  {
+   "name": "Cheapest car",
+   "title": "Cheapest Car vs Fastest Car On Open Roads",
+   "text": "One player in the slowest car, the others in the fastest, with a long head start. If the slow car finishes first, its driver wins."
+  },
+  {
+   "name": "Time attack",
+   "title": "Who Can Set The FASTEST Time On The Nordschleife Roads?",
+   "text": "Each player gets a set number of tries on the same time attack route; the fastest single run wins."
+  },
+  {
+   "name": "Swap every sprint",
+   "title": "We Swap Cars Every Race",
+   "text": "The cars rotate round the group after each sprint so everyone drives each one. Most points wins."
+  },
+  {
+   "name": "No crashes",
+   "title": "Touch ANYTHING And You're Out",
+   "text": "Any contact with traffic or a wall and that driver is out of the sprint. The last driver still racing wins each sprint; most sprint wins takes it."
+  }
+ ],
+ "thumbnail": "Four cars side by side on a narrow country road, one of them sideways into a hedge, a slow family car sneaking past. Text: OPEN ROADS.",
+ "caution": "It is a sim in Early Access: set up the server and test the sprint mode with all four before recording, and check that everyone can drive well enough on a pad, or the video is four people spinning out. This and the GTA 6 car hunt are both open-road races between friends: make one of the two.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "0H4p-at2JOw",
+ "proof": [
+  "-Qdn_yTBwq0",
+  "qhysse1fBtw",
+  "T0wcR7QrQ5g"
+ ],
+ "trend_match": "assetto corsa evo|ac evo",
+ "trend_label": "Assetto Corsa EVO videos",
+ "ready_to_play": true,
+ "search": [
+  "assetto corsa evo free roam",
+  "assetto corsa evo multiplayer"
+ ],
+ "own": {
+  "label": "His Assetto Corsa videos",
+  "match": "assetto corsa"
+ },
+ "hooks": [
+  {
+   "label": "Who-wins titles",
+   "match": "who wins|\\bvs\\b"
+  }
+ ],
+ "players": {
+  "steam": 3058630
+ },
+ "contest": "Four friends race point-to-point sprints on Assetto Corsa EVO's new open roads, last place picks the leader's next car, and the most points after the last sprint wins."
+}

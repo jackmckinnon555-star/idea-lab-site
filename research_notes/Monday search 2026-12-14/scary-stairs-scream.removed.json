@@ -1,0 +1,95 @@
+{
+ "id": "scary-stairs-scream",
+ "title": "Every Time You SCREAM, You Go Back Down (Roblox Climb Scary Stairs)",
+ "alt_titles": [
+  "First To The TOP of The Scary Stairs Wins (Roblox)",
+  "Don't SCREAM On The Scary Stairs in Roblox"
+ ],
+ "game": "Climb Scary Stairs",
+ "priority": "more",
+ "format": "climb race where a scream costs a flight",
+ "tags": [
+  "Roblox",
+  "Climb race"
+ ],
+ "when": "Play today",
+ "why_now": "Stair-climbing scare games are a steady wave on Roblox channels this month, and the one the videos name is Climb Scary Stairs: [made on 8 Nov, for up to 100 to a server, climb the stairs and reach the top while something scary lurks nearby](https://games.roblox.com/v1/games?universeIds=10775394358). Octorazone's stream on it has {v:DDA300EEtlk}, Mellomeoo's has {v:YpYOZTtP4BY}, FrostbiteGaming's has {v:G003LMQ4VgE} and DoriSuni's, where falling means game over, has {v:qqoGUEyNL10}. The wider search on scary stairs is spread across many small and mid channels, OmarG's included at {v:0xEVDbmQt0s}. Every one of them is a reaction video: a channel climbing and jumping at the scares. None of them races. A climb has a finish line built in, and the scares are what make it a contest with friends: whoever flinches loudest pays for it.",
+ "beats": [
+  "Five friends at the bottom, the same start, one rule: the first to the top wins.",
+  "Any scream that is heard on the call sends the screamer back down one flight. The others decide by a shout whether it counted.",
+  "Falling or being caught by whatever lurks there follows the game's own rules.",
+  "Nobody may wait for the others: whoever stops on a flight for more than ten seconds goes back down one.",
+  "The first to the top wins; the last one up takes the forfeit."
+ ],
+ "detail": [
+  "The start is a sprint up the first easy flights, everyone joking that nothing scary has happened yet. The first scare lands on whoever is in front, he screams, and the rule sends him back down past everybody he was beating.",
+  "From then on the leader is the one most likely to be caught out, because he meets every scare first. The middle of the video is friends deliberately hanging back to let someone else walk into the next one, and the ten-second rule stops them from hanging back too long. The arguments are over what counted as a scream.",
+  "The last flights are the hardest part of the climb with two or three friends close together and nobody wanting to lead. It ends at the top."
+ ],
+ "options": [
+  {
+   "name": "Silent climb",
+   "title": "Climb Scary Stairs But We Can't Make a SOUND",
+   "text": "Any sound at all, not only a scream, costs a flight. The first to the top wins."
+  },
+  {
+   "name": "Relay",
+   "title": "2v2 Scary Stairs Relay in Roblox",
+   "text": "Two pairs, one climber at a time. A scream hands the climb to the partner from where it stopped. The first pair to the top wins."
+  },
+  {
+   "name": "Blind leader",
+   "title": "My Friend Guides Me Up The Scary Stairs With My Eyes CLOSED",
+   "text": "One climber with his eyes closed, his partner calling the steps. The pair with the fastest climb wins."
+  },
+  {
+   "name": "Another tower",
+   "title": "We Raced Up EVERY Scary Tower in Roblox",
+   "text": "The same race on three of the scary climb games, one after another. Most climbs won wins."
+  }
+ ],
+ "thumbnail": "A tall dark staircase, his avatar halfway up screaming with a pale shape on the landing above, and the friends running past him upward. Text: DON'T SCREAM.",
+ "caution": "Mild scares only. The game itself is small next to its videos (a few hundred playing when read), so the videos are the reason, not the player count. Several stair games share the theme: check that this is the one with a clear top and that a five-friend server is easy to join. Agree before recording who decides what counts as a scream, and keep it a laugh.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 5,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "DDA300EEtlk",
+ "proof": [
+  "YpYOZTtP4BY",
+  "G003LMQ4VgE",
+  "qqoGUEyNL10"
+ ],
+ "trend_match": "scary stairs|scariest stairs|terrifying stairs|terror stairs|horror stairs",
+ "trend_label": "Scary stairs videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "roblox scary stairs"
+ ],
+ "own": {
+  "label": "Scary stairs videos",
+  "match": "scary stairs|scariest stairs|terrifying stairs|terror stairs|horror stairs"
+ },
+ "hooks": [
+  {
+   "label": "Scream titles",
+   "match": "\\bscream"
+  },
+  {
+   "label": "Climb race titles",
+   "match": "first to the top|race (up|to the top)"
+  }
+ ],
+ "players": {
+  "roblox": 134591419708043
+ },
+ "contest": "Friend against friend up the same staircase: every scream heard on the call sends you back down a flight, and the first to the top wins.",
+ "shelf": "Roblox: survive and escape"
+}

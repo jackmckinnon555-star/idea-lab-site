@@ -1,0 +1,141 @@
+{
+ "game": "All Out",
+ "priority": "first",
+ "family_friendly": true,
+ "id": "ao-two-realms",
+ "title": "Two Realms",
+ "format": "whole-lobby two-side war",
+ "tags": [
+  "Team versus",
+  "20 to 50 players"
+ ],
+ "topic": {
+  "name": "Minecraft player wars (End vs Nether, Nether vs Overworld)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": "the Minecraft creators who run them (the sides are Mojang's); a big two-side war is nobody's",
+  "alternatives": [
+   "One big lobby split into a fire side and an ice side, fighting over the bridges between them"
+  ],
+  "match": "player (minecraft )?war|nether vs|vs nether",
+  "search": [
+   "minecraft player war end vs nether",
+   "minecraft war nether vs overworld"
+  ]
+ },
+ "pitch": "The whole lobby is split into two sides, fire and ice, on two halves of one map. Hold the bridges, push into their land, and knock over their tower before they reach yours.",
+ "video_title": "50 Players, 2 Sides, 1 Winner",
+ "alt_titles": [
+  "Fire vs Ice: The Biggest War In All Out",
+  "Our Side Has To Win This War"
+ ],
+ "contest": "One side against the other: the side that knocks over the enemy tower first wins, or the side holding more bridges when the clock runs out.",
+ "why_now": "The lead is spokeishere's Minecraft player war, End vs Nether, {v:FZcTjE_PdBU} at {m:FZcTjE_PdBU} its channel's normal on ViewStats. The 2 Dec sweep had the one before it, parrotx2's player war of Nether vs Overworld, {v:-YEo4K3UcRk} at {m:-YEo4K3UcRk} its channel's normal, and flamefragsmc's server event Protecting the Tomb of the Minecraft Mafia has {v:XbNyc7Azh7A} at {m:XbNyc7Azh7A}. Why they did well: a huge crowd split into two sides, and the viewer picks one. Strike what will not carry: these are big Minecraft channels with their own audiences, running about twice their normal, and the thousands of players were their fans. What is left is the two-side war itself, which All Out can hold at a smaller size in one lobby.",
+ "beats": [
+  "Everyone joins and is sorted into fire or ice. Each side has a home half of the map and a tower at the back.",
+  "Three bridges cross the middle. Holding a bridge lets your side build a ramp further into their land.",
+  "Players fight with knockback weapons, so a fight on a bridge ends with someone in the river.",
+  "Halfway through, the river freezes or boils, and the middle opens up for a big push.",
+  "The first side to knock over the other's tower wins. If the clock runs out, the side holding more bridges wins."
+ ],
+ "thumbnail": "A long bridge over a river, a wall of red players on one side and a wall of blue on the other, his avatar in front with a giant hammer raised.",
+ "lead": "FZcTjE_PdBU",
+ "proof": [
+  "-YEo4K3UcRk",
+  "XbNyc7Azh7A"
+ ],
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 50
+ },
+ "trend_match": "player (minecraft )?war|nether vs|vs nether",
+ "trend_label": "Minecraft player war videos",
+ "trend_topic": "player (minecraft )?war|nether vs|vs nether",
+ "search": [
+  "minecraft player war end vs nether",
+  "minecraft war nether vs overworld"
+ ],
+ "own": {
+  "label": "Big player war videos",
+  "match": "player (minecraft )?war|nether vs|vs nether"
+ },
+ "hooks": [
+  {
+   "label": "\"vs\" titles",
+   "match": "\\bvs\\.?\\b"
+  },
+  {
+   "label": "Player count titles",
+   "match": "\\b[\\d,]+ players?\\b"
+  }
+ ],
+ "case": "Team wars already hold players on All Out: {ao:675ca48b432135705eb966f9} is one of its busiest games. Ours keeps the team fight and drops the small teams and the beds: one lobby, two sides, three bridges.",
+ "on_all_out": "Team base wars are there and busy ({ao:675ca48b432135705eb966f9}), with smaller ones beside it ({ao:6979d52bfe63568d505a407a}, {ao:670751a7553a37412d333787}). Nothing found by name splits a whole lobby into two sides. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "675ca48b432135705eb966f9",
+   "why": "Teams defend a base and break the others'",
+   "differs": "There, several small teams guard beds. Ours has only two sides of up to fifty, and the fight is over three bridges."
+  },
+  {
+   "id": "6979d52bfe63568d505a407a",
+   "why": "Castles attacked and defended",
+   "differs": "Ours is one big lobby on two halves of a map, not castle against castle."
+  },
+  {
+   "id": "670751a7553a37412d333787",
+   "why": "Battles over banners"
+  }
+ ],
+ "holds": "Picking a side is a reason to bring friends, and a side's win counts for everyone on it. The middle changes halfway through every match, so the last few minutes are never the same.",
+ "risk": "It needs full lobbies: a two-side war with eight players is a small skirmish. Bed Wars already gives All Out's players a team fight they know. And these Minecraft wars ran only about twice their channels' normal, so the topic is steady rather than hot.",
+ "too_close": "No End, Nether, Overworld, dragons or portals, and nothing that looks like blocks. Fire and ice are our own sides, and there are no beds.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "Two big Minecraft wars two weeks apart, each above normal: {m:FZcTjE_PdBU} and {m:-YEo4K3UcRk}."
+  },
+  {
+   "label": "Against",
+   "text": "The views are the creators' own audiences doing their usual series: the Mafia tomb event ran at {m:XbNyc7Azh7A}, about the same, and these channels post a server war every few weeks."
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "One map with two halves, three bridges, two towers, knockback weapons and a middle that changes halfway. Lobbies of up to fifty have to run smoothly on a phone."
+ },
+ "loop": {
+  "do": "Pick a side, hold a bridge, and knock players into the river.",
+  "get": "A bridge won or lost every minute, and a tower falling at the end.",
+  "again": "Matches take about ten minutes, and the losing side wants the rematch."
+ },
+ "detail": [
+  "A first match starts with the sort: fire or ice. A new player learns in the first minute that the bridges are where everything happens, and that a hit near the edge sends someone into the river.",
+  "The middle of a match is the push. A side that holds a bridge builds a ramp into the other half, and the fight moves toward a tower. Halfway through, the river freezes or boils, and the whole middle opens up.",
+  "A match ends when a tower falls or the clock runs out. The losing side is offered to swap or stay, and most stay for the rematch."
+ ],
+ "options": [
+  {
+   "name": "One bridge",
+   "text": "The first version: two sides, one bridge, one tower each. It tests whether a crowd fight is fun before the full map is built. The first tower down wins."
+  },
+  {
+   "name": "Captains",
+   "text": "Each side has a captain who can be knocked out only once. Knock out the enemy captain and their tower falls faster. The first tower down wins."
+  },
+  {
+   "name": "Snowball war",
+   "text": "A winter coat with snowballs for weapons and ice bridges that crack. Won the same way."
+  },
+  {
+   "name": "Weekly side score",
+   "text": "Every win adds to a weekly count for fire or ice, shown in the lobby. The side with more wins that week gets a banner."
+  }
+ ]
+}

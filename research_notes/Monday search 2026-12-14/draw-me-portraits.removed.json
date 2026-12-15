@@ -1,0 +1,95 @@
+{
+ "id": "draw-me-portraits",
+ "title": "We Drew Each Other And The WORST Portrait Loses (Roblox Draw Me)",
+ "alt_titles": [
+  "Drawing My Friends in Roblox Draw Me (The Vote Decides)",
+  "Whoever Draws Me The UGLIEST Loses in Roblox"
+ ],
+ "game": "Draw Me!",
+ "priority": "more",
+ "format": "portrait contest scored by the lobby vote",
+ "tags": [
+  "Roblox",
+  "Drawing"
+ ],
+ "when": "Play today",
+ "why_now": "Draw Me! is an older Roblox game that came back hard: it was [the fourth-biggest gainer on the platform in the week of 30 Nov](https://rowatcher.com/news/roblox-week-in-numbers-2026-w49), and it holds [twelve to a server, with players drawing each other and voting on the best](https://games.roblox.com/v1/games?universeIds=7628118889). The videos on it are on the channels that play it with friends: Nerealka's has {v:D1ss2ynOSkM}, MickeyMunch's stream has {v:nZf4whsmEp8} and Adventure Story's has {v:1s-EJ0HlndM}. LilyGumdrop's newest one, drawing only YouTubers, has {v:IgR8MJg6WXw}. None of those keeps a score across the video. Drawing games have been mixed for him: his Gartic Phone video ran at {m:4fLYU1hxzTg} of his normal at the time, but his Skribbl.io one ran at {m:47uEoGU9TyE}. What differs here is that the drawing is of each other, which is the joke a friend group makes best, and the game's own vote is the scoreboard.",
+ "beats": [
+  "Six friends in a private server. Each round the game hands every player someone to draw.",
+  "The game's vote scores each round, and one friend keeps a running tally of votes on screen.",
+  "Whoever is drawn worst in a round, by the group's shout, picks a rule for the next one: one colour, eyes closed for ten seconds, left hand only.",
+  "Eight rounds.",
+  "Most votes overall wins. Fewest votes has his worst portrait set as everyone's thumbnail face."
+ ],
+ "detail": [
+  "The first rounds are honest attempts, and that is where the laughs start: six people trying to draw a friend's avatar and getting it badly wrong. Every reveal is the drawn friend seeing himself.",
+  "It turns when the rules come in. The friend drawn worst gets to pick a rule for the next round, so the worst artist slowly makes everyone else as bad as him. Somewhere in the middle a friend realises flattering portraits win votes and starts drawing his subjects as heroes.",
+  "The last two rounds have no rules and the top two a few votes apart. It ends on the final reveal and the tally."
+ ],
+ "options": [
+  {
+   "name": "Draw only him",
+   "title": "Everyone Had To Draw ME in Roblox Draw Me",
+   "text": "Every round everyone draws the same friend, who picks the winner himself. Most rounds won takes it."
+  },
+  {
+   "name": "Ten seconds",
+   "title": "10 Second Portraits in Roblox Draw Me",
+   "text": "Each friend may only draw for ten seconds of the round and then must stop. Most votes wins."
+  },
+  {
+   "name": "Public server",
+   "title": "Can Our Drawings Win In a PUBLIC Server? (Roblox Draw Me)",
+   "text": "Play in public lobbies, so strangers vote. The friend who wins the most rounds against strangers wins."
+  },
+  {
+   "name": "Pairs",
+   "title": "2v2v2 Drawing Battle in Roblox Draw Me",
+   "text": "Three pairs, votes added up per pair. The pair with the most votes after eight rounds wins."
+  }
+ ],
+ "thumbnail": "His avatar next to a terrible crayon drawing of it, giant head and tiny legs, with five friends laughing behind. Text: THIS IS ME??",
+ "caution": "His drawing videos are split, some above his normal and some well under, so the bet is on the game's own rise, which was a sharp weekly jump and swings a lot by the day. The game lets players flag drawings, so keep every drawing clean. Check how the game assigns who draws whom before recording; if it is random, keep the house rules and let the vote do the scoring.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0
+ },
+ "lead": "D1ss2ynOSkM",
+ "proof": [
+  "nZf4whsmEp8",
+  "IgR8MJg6WXw",
+  "1s-EJ0HlndM"
+ ],
+ "trend_match": "draw me\\b",
+ "trend_label": "Draw Me! videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "roblox draw me"
+ ],
+ "own": {
+  "label": "Draw Me! videos",
+  "match": "draw me\\b"
+ },
+ "hooks": [
+  {
+   "label": "Drawing each other titles",
+   "match": "drew each other|draw(ing)? (each other|my friends|me)"
+  },
+  {
+   "label": "WORST and UGLIEST titles",
+   "match": "\\bworst\\b|\\bugliest\\b"
+  }
+ ],
+ "players": {
+  "roblox": 80898524797320
+ },
+ "contest": "Friend against friend over eight rounds of drawing each other: the game's vote scores every portrait, and the most votes overall wins.",
+ "shelf": "Roblox: head to head"
+}

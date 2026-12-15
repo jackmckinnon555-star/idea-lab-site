@@ -1,0 +1,126 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-straight-face",
+ "title": "Straight Face",
+ "format": "last one not laughing",
+ "tags": [
+  "Party",
+  "3 to 10 players"
+ ],
+ "topic": {
+  "name": "Try not to laugh (the challenge videos)",
+  "kind": "meme",
+  "source": "kids-youtube",
+  "owned_by": null,
+  "match": "try not to laugh",
+  "search": [
+   "try not to laugh challenge",
+   "try not to laugh with friends"
+  ]
+ },
+ "pitch": "One player is the joker with a kit of gags: a pie, a whoopee cushion, a banana peel, a honk. Everyone else stands on stage holding in a laugh. Every gag that lands near you fills your giggle bar, and holding your breath only works for so long. Burst out laughing and you are out.",
+ "video_title": "If You LAUGH, You Lose",
+ "alt_titles": [
+  "I Tried To Make My Friends Laugh",
+  "Last One With A Straight Face Wins"
+ ],
+ "contest": "Everyone against the joker: the last player still not laughing wins the round, the joker scores for everyone who cracks, and the joker rotates each round.",
+ "why_now": "Try not to laugh is running above normal on kids' gaming channels. ViewStats' sweep has garryblox's funny-animations try-not-to-laugh at {v:rPx_BjGriOM}, {m:rPx_BjGriOM} its channel's normal on ViewStats, a week after upload, and fasttoon11's Sprunki try-not-to-laugh at {v:jCEOSDJg0H4}, {m:jCEOSDJg0H4} its channel's normal, two weeks after upload. Try not to laugh is an evergreen format, not a rising one: these two beat their channels' normal, but the views on this week's try-not-to-laugh uploads are well below the weeks before. It is already played between friends inside a game: BlackCarnageX's try-not-to-laugh challenge with friends has {v:7EBH-Ou4RUY} in our searches. Why they did well: the clips are funny, and the rule gives the viewer something to lose. Strike what will not carry: the clips themselves and the creators' audiences. What is left is the rule, laugh and you lose, which is a contest by itself and needs no one's name. Nothing on All Out is built on it.",
+ "beats": [
+  "Everyone but the joker stands on a stage, each with a giggle bar over their head.",
+  "The joker has a kit of gags: a pie, a whoopee cushion, a banana peel, a squeaky hammer, a honk. Each gag that lands near a player fills their bar.",
+  "Players hold their breath to stop the bar filling, but breath runs out and has to be taken back, and the joker watches for it.",
+  "A full bar and you burst out laughing, fall over and roll on the floor: you are out for the round.",
+  "The last straight face wins the round, the joker scores for every crack, and the next player becomes the joker."
+ ],
+ "thumbnail": "His avatar on stage with puffed-out cheeks and a nearly full giggle bar, a friend in a jester hat about to throw a pie, two other friends already rolling on the floor laughing.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 10
+ },
+ "lead": "rPx_BjGriOM",
+ "proof": [
+  "jCEOSDJg0H4",
+  "7EBH-Ou4RUY"
+ ],
+ "trend_match": "try not to laugh",
+ "trend_label": "Try not to laugh videos",
+ "search": [
+  "try not to laugh challenge",
+  "try not to laugh with friends"
+ ],
+ "own": {
+  "label": "Try not to laugh videos",
+  "match": "try not to laugh|won'?t laugh|you laugh,? you lose"
+ },
+ "hooks": [
+  {
+   "label": "\"You lose\" titles",
+   "match": "you lose"
+  },
+  {
+   "label": "Last one titles",
+   "match": "last (one|to|man|person)\\b"
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One stage, a giggle bar on each player, a breath to hold that runs out, a kit of five or six gags and a laughing fall-over. The breath is the part to get right: it has to be a real choice when to hold and when to breathe."
+ },
+ "all_out_like": [],
+ "on_all_out": "Nothing found by name on All Out is a laughing contest or a gag game. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Hold your breath through the joker's gags, or be the joker and time the gags for when they breathe.",
+  "get": "A friend bursting out laughing and rolling on the floor every few seconds.",
+  "again": "A round is a minute or two, everyone gets a turn as the joker, and the joker's score is there to beat."
+ },
+ "case": "Try not to laugh videos are above their channels' normal this month, and the rule is already played between friends inside games. Laugh and you lose is a contest nobody owns, and a stage with gags, a giggle bar and a breath to hold turns it into a game where the funniest moment is someone losing.",
+ "holds": "A round is short, the joker rotates so everyone tries both sides, and the best joker of the session is as much a prize as the last straight face.",
+ "risk": "The videos did well on funny clips, which a game cannot copy; only the rule comes with us. Whether a giggle bar feels like holding in a laugh is the whole game, and it is unproven. One outlier is on Sprunki clips, which are aimed at younger viewers. Two ViewStats videos is the bare minimum.",
+ "too_close": "Nothing from any channel's clips or characters: no Sprunki, no borrowed animations. The gags and the stage are our own.",
+ "outside": [
+  {
+   "label": "Try not to laugh on YouTube",
+   "text": "garryblox's video ran at {m:rPx_BjGriOM} against its channel's normal, and fasttoon11's at {m:jCEOSDJg0H4}."
+  },
+  {
+   "label": "Against",
+   "text": "Both are clip compilations, not friends playing, and only BlackCarnageX's video in our searches ({v:7EBH-Ou4RUY}) plays the rule as a contest."
+  }
+ ],
+ "detail": [
+  "A first round teaches itself. The joker throws the first pie, the bars jump, and someone forgets to hold their breath and falls over laughing straight away. Inside a minute everyone knows the rule: watch the joker, hold your breath at the right moment, and breathe when they are busy with someone else.",
+  "The middle of a round is the joker reading the stage. A good joker fakes a throw to make players hold, waits for them to breathe, then lands the gag. Players start hiding behind each other, and a whoopee cushion dropped between two of them can take out both.",
+  "The round ends on the last straight face. Then the joker hat passes on, and by the end of the session everyone has had a turn on both sides, with the best joker and the most straight faces both on the board."
+ ],
+ "options": [
+  {
+   "name": "One gag only",
+   "text": "The smallest first version: the joker has only a pie, the players only a breath to hold. Last straight face wins."
+  },
+  {
+   "name": "Two jokers",
+   "text": "In bigger lobbies two jokers work as a team against the stage. The jokers win if everyone cracks before the timer; otherwise the last straight face wins."
+  },
+  {
+   "name": "Laugh it on",
+   "text": "A player who cracks becomes a joker too, so the stage empties faster and faster. The last one not laughing wins."
+  },
+  {
+   "name": "Winter stage",
+   "text": "A winter coat: snowballs, a slip on the ice and a snowman that falls on you. Won the same way."
+  },
+  {
+   "name": "A new gag each week",
+   "text": "One new gag added to the joker's kit every week, so the stage has to learn to hold through it. Same win: the last straight face."
+  }
+ ]
+}

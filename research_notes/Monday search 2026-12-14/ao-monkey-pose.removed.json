@@ -1,0 +1,140 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "proof": [],
+ "id": "ao-monkey-pose",
+ "title": "Monkey See",
+ "format": "match the thrown pose",
+ "tags": [
+  "Party",
+  "3 to 10 players"
+ ],
+ "topic": {
+  "name": "Copy the Monkey",
+  "kind": "meme",
+  "source": "memes-shorts",
+  "owned_by": null,
+  "match": "copy the monkey",
+  "search": [
+   "copy the monkey trend"
+  ],
+  "seen": [
+   {
+    "text": "First on NewEngen's list of this week's TikTok trends, last updated 11 December",
+    "source": "https://newengen.com/insights/tiktok-trends/"
+   }
+  ]
+ },
+ "pitch": "A giant floppy toy monkey is flung into the middle of the room and lands in a random pose. Everyone has a few seconds to strike the same pose. The worst match is out, and the last player in wins.",
+ "video_title": "Copy The Monkey Or You're OUT",
+ "alt_titles": [
+  "Whoever Copies The Monkey Worst Loses",
+  "We Played The Monkey Pose Game"
+ ],
+ "contest": "Everyone against everyone: each throw, the worst match to the monkey's pose is out, and the last player in wins.",
+ "why_now": "This one comes from a meme, not a video: {f:w14-monkey-list}, and {f:w14-monkey-elf}. There are no videos on it yet, so it is a bet on an early trend. It did well as a party game with no star creator and a funny random result, and that is the part a game can keep.",
+ "beats": [
+  "Players stand in a ring around a big stage. A giant floppy monkey is flung into the middle.",
+  "It lands in a random pose: one arm up, upside down, doing the splits.",
+  "Five seconds to match it with your own avatar's limbs. The game scores how close each player is.",
+  "The worst match is out and gets to throw the monkey next time, aiming for the hardest landing.",
+  "The last player in wins. The final round is two monkeys at once."
+ ],
+ "thumbnail": "A giant floppy monkey frozen upside down mid-landing, his avatar copying it badly with one leg in the air, friends behind him twisted into wrong poses.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 10
+ },
+ "trend_match": "copy the monkey",
+ "trend_label": "Copy the Monkey videos",
+ "trend_topic": "copy the monkey",
+ "search": [
+  "copy the monkey trend"
+ ],
+ "own": {
+  "label": "Copy the Monkey videos",
+  "match": "copy the monkey"
+ },
+ "hooks": [
+  {
+   "label": "\"Or you're out\" titles",
+   "match": "or (you|you'?re|you are) out"
+  },
+  {
+   "label": "Copy and mimic titles",
+   "match": "\\bcopy\\b|mimic|simon says"
+  }
+ ],
+ "case": "Floppy ragdoll games are drawing plays on All Out ({ao:6b0c7b8c2745d86e702bf363}; {ao:6b0e4314186e348032966052}), but they are sandboxes. This gives the ragdoll a contest and a winner, built on the trend topping this week's TikTok list.",
+ "on_all_out": "Ragdoll games are there and busy ({ao:6b0c7b8c2745d86e702bf363}; {ao:6b0e4314186e348032966052}), and a freeze game found by name is tiny ({ao:6a98913e84f45a794a6c9bcc}). Nothing found by name is pose matching. The monkey chasing game in the section's \"already\" list is a different game. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "6b0c7b8c2745d86e702bf363",
+   "why": "Floppy ragdoll play"
+  },
+  {
+   "id": "6b0e4314186e348032966052",
+   "why": "A ragdoll sandbox"
+  },
+  {
+   "id": "6a98913e84f45a794a6c9bcc",
+   "why": "Freeze in place"
+  }
+ ],
+ "holds": "Each throw lands differently, so no two rounds play the same, and the player who is out throws next, so nobody waits. The thrown toy can change with the season (an elf now, something else later) at little cost.",
+ "risk": "It rests on posing controls that are quick to learn and on a fair score for how close a pose is. If either feels random, the game is a coin toss. The trend itself is one list with no counts so far.",
+ "too_close": "The meme is nobody's, but its song is: use our own music, not \"Mambo No. 5\". Keep clear of the Elf on the Shelf name and look in a holiday coat (a generic elf toy is fine).",
+ "outside": [
+  {
+   "label": "TikTok",
+   "text": "{f:w14-monkey-list}, played by families, classrooms and offices."
+  },
+  {
+   "label": "Against",
+   "text": "The YouTube search found no videos on it in the last month: [the search, 14 Dec](https://www.youtube.com/results?search_query=copy%20the%20monkey%20trend)."
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "A floppy toy thrown with physics, a set of limb controls for players, and a score for how close two poses are. The scoring is the part to get right."
+ },
+ "loop": {
+  "do": "Twist your arms, legs and body to copy the monkey's landing pose before the timer runs out.",
+  "get": "A score for every throw, and one player out every few seconds.",
+  "again": "Every throw lands a new way, and the player who is out throws the monkey next."
+ },
+ "detail": [
+  "A first session starts with the monkey flung into the ring and the whole group scrambling to copy it. The first score shows on screen at once, so a new player learns the whole game inside a minute: copy it closely, or be the one who goes.",
+  "The middle of the game is the players who are out throwing the monkey. They aim for the hardest landing they can get, so poses get stranger as the group shrinks, and the laughs come from the gap between the monkey and everyone's attempts.",
+  "The game ends on the final round, two monkeys at once, with the last two players copying both. A whole game takes about five minutes, short enough that most groups go again straight away."
+ ],
+ "options": [
+  {
+   "name": "Five poses first",
+   "text": "The smallest version: the monkey lands in one of five set poses and players pick the matching one. The worst match each round is out, the last player in wins. It tests the fun before the physics."
+  },
+  {
+   "name": "Points, no knockouts",
+   "text": "Everyone plays every throw and scores for closeness. The highest total after ten throws wins."
+  },
+  {
+   "name": "Copy in pairs",
+   "text": "Two players share one body, one on the arms and one on the legs. The worst pair each throw is out, and the last pair in wins."
+  },
+  {
+   "name": "Elf coat for December",
+   "text": "The monkey swaps for a floppy elf toy over the holidays. Same game, won the same way."
+  },
+  {
+   "name": "Pose of the day",
+   "text": "One fixed landing a day with a board for the closest copy, so players come back to beat it."
+  }
+ ]
+}

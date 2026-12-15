@@ -1,0 +1,90 @@
+{
+ "id": "tsunami-wall",
+ "title": "Whoever's Wall LEAKS First Is OUT (Roblox Stop The Tsunami)",
+ "alt_titles": [
+  "We Each Built ONE Piece Of The Tsunami Wall",
+  "Last Wall Standing vs The BIGGEST Tsunami in Roblox"
+ ],
+ "game": "Stop The Tsunami!",
+ "priority": "more",
+ "format": "one shared wall, a stretch each: first to leak is out",
+ "tags": [
+  "Roblox",
+  "Build and survive"
+ ],
+ "when": "Play today",
+ "why_now": "Stop The Tsunami! is back on this page. It came out on 2 Dec, on a reading that the audience had gone. Read again on 7 Dec it is over the line, on the strength of the videos posted since mid-November: {v:JmK5KVkZd-s} for FoltynPlays, {v:RPRoag46iGw} for GemBlox and {v:S5M0IlPcbiA} for Techys, and two from the last few days, {v:x8efgoUUsSk} for Dagar Roblox and {v:y42E9Hl6_lM} for EmirhanCTN. [Channels of every size, in several languages, have posted it](https://www.youtube.com/results?search_query=stop+the+tsunami+roblox&sp=CAMSBAgFEAE%3D). The game is small next to its videos: it [opened on 12 Oct, had about 5,000 playing on 7 Dec and holds sixteen to a server](https://www.roblox.com/games/71586501620185). You dig sand, pile it into a wall, press start and watch the wave hit. Nearly all of those videos are the same video: build the wall, survive the wave. The one we hold that is played as a contest is Hami Gaming's, with {v:fJHrbnvFGEk}. That is the gap. Friends on a server share one wallet and one set of machines, by the game's own page, so the fair contest is inside one wall: a stretch each, and the wave shows whose stretch leaks.",
+ "beats": [
+  "One server, one beach, one shared wallet. Split the wall into a stretch each, by where each player stands when the round starts.",
+  "You build and patch your own stretch only. Helping a neighbour is banned; talking them out of the bulldozer is not.",
+  "Press start. The first stretch to let water through puts its owner out, and the players still in share that stretch between them.",
+  "The wallet is shared, so every upgrade is an argument: whoever came closest to leaking gets first say on the next purchase.",
+  "The waves grow with every stage. The last player whose stretch has never leaked wins."
+ ],
+ "detail": [
+  "It opens with toy spades, a small wave and everyone confident. The first rounds are for the rule to land: one long wall, a name on each stretch, and a camera on the join between two of them, because that is where it will go.",
+  "It turns when the first stretch leaks. That player is out of the contest but not the video: they become the inspector who calls every leak, and the others now have more wall each and one wallet to fight over. The machines arrive in the middle of the video, and one bulldozer for the whole team is a better argument than any house rule.",
+  "The end is two players, half a beach each, and a wave bigger than either wall. The video stops on the replay of the leak, slowed down, with the inspector's verdict."
+ ],
+ "options": [
+  {
+   "name": "Spade only",
+   "text": "Everyone keeps the starting spade for the whole video while the waves grow. The last stretch that has never leaked wins."
+  },
+  {
+   "name": "One round to build",
+   "text": "No rounds to warm up. Each player gets five minutes and an equal share of the coins, then one big wave decides: the driest stretch wins."
+  },
+  {
+   "name": "The Battles mode",
+   "text": "The game's name now carries the word BATTLES. If that is a mode with a wall each and one wave, play it straight as a best of three."
+  },
+  {
+   "name": "The saboteur",
+   "text": "One player is secretly paid to make the wall fail without being caught. If the town floods before the last stage they win, unless the team names them first."
+  }
+ ],
+ "thumbnail": "A giant wave about to hit a long sand wall. One section is spraying water, the avatar behind it is panicking, and the others are pointing at him. Text: WHO LEAKED?",
+ "caution": "Back in after a week out. The run of videos is real, but most of it landed in late November and the game itself is small on Roblox, so this is one to post soon or not at all. The popularity check above still reads tsunami videos as well down on January, when he posted his, so it is not a first pick. Run one test wave first: a leak has to be easy to see on camera, and it has to be clear whose stretch it was. We have not seen the Battles mode played; if it is a versus mode it may be a better contest than this house rule.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "JmK5KVkZd-s",
+ "proof": [
+  "x8efgoUUsSk",
+  "fJHrbnvFGEk"
+ ],
+ "trend_match": "tsunami",
+ "trend_label": "Tsunami videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "stop the tsunami roblox",
+  "roblox tsunami"
+ ],
+ "own": {
+  "label": "His tsunami videos",
+  "match": "tsunami"
+ },
+ "hooks": [
+  {
+   "label": "\"Whoever ... wins\" contests",
+   "match": "whoever|\\bwins\\b|winner"
+  },
+  {
+   "label": "Walls, bunkers and fortresses",
+   "match": "\\bwall\\b|bunker|fortress|barrier"
+  }
+ ],
+ "players": {
+  "roblox": 71586501620185
+ },
+ "contest": "Player against player on one wall: each owns a stretch, the first stretch to leak puts its owner out, and the last player whose stretch has never leaked wins."
+}

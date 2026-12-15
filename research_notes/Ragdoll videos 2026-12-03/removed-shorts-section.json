@@ -1,0 +1,525 @@
+{
+ "id": "ragdoll-shorts",
+ "kind": "shorts",
+ "name": "Ragdoll Shorts",
+ "title": "Ragdoll Shorts where a number climbs",
+ "intro": "Shorts for Ragdoll Lab where a number climbs: 1, then 10, then 1,000. The format is among the biggest things on Shorts outside gaming ({v:KlIHqms2IF8} on a percent ladder, {v:LgbyEFILLJI} on a price ladder), and the ragdoll Shorts YouTube listed for us almost never use it: that is the last row of the table. So each idea takes a ladder that is proven somewhere else and runs it with dummies. Crushing 1, then 10, then 1,000 is already planned, so it is not pitched again here: its evidence is the smash row. The dummies are props: they are flattened, launched and stacked, and they get back up.",
+ "format": {
+  "name": "A count that climbs",
+  "steps": [
+   {
+    "n": "1",
+    "text": "The small one, inside the first two seconds. Almost nothing happens, and that is the joke."
+   },
+   {
+    "n": "10",
+    "text": "The same shot, bigger. Two or three seconds, nothing said over it."
+   },
+   {
+    "n": "100",
+    "text": "It starts to go wrong. The count stays on screen the whole time."
+   },
+   {
+    "n": "1,000",
+    "text": "What the title promised. Held to the very end, then cut on the pay-off."
+   }
+  ],
+  "notes": [
+   {
+    "title": "Every step beats the last",
+    "text": "MrBeast's leaked production handbook calls this stair stepping: each step tops the one before and the record-size step is saved for the end. It also says two videos in one format should not run back to back, so space the ladders out.",
+    "source": "https://www.alexanderjarvis.com/memo-how-to-succeed-in-mrbeast-production/"
+   },
+   {
+    "title": "Hook in two seconds, count on screen",
+    "text": "A timed breakdown of a $1 vs $1,000,000,000 video: the hook is the first 2 seconds, the pay-off is teased straight after it, and a small label in the corner shows which step is on screen.",
+    "source": "https://threadreaderapp.com/scrolly/1668252695520595968"
+   },
+   {
+    "title": "The opening seconds are what YouTube measures",
+    "text": "YouTube's own figure for a Short is how often viewers stayed to watch past the initial seconds. Put the 1,000 in the title and the 1 on screen at once.",
+    "source": "https://support.google.com/youtube/answer/12220281?hl=en"
+   },
+   {
+    "title": "Short wins, unless the build-up is the fun",
+    "text": "In a study of 16,537 short videos, 16 to 30 seconds had the highest median views. The ladders on this page run from {s:KgOv6geQp3Q} for the tug of war to {s:KlIHqms2IF8} for the percent ladder and {s:mrSc2JO0UWY} for a smash.",
+    "source": "https://www.overseeros.com/blog/best-youtube-shorts-length"
+   },
+   {
+    "title": "Keep the dummies props",
+    "text": "YouTube's ad rules pay in full for game violence that is \"unrealistic, playful, and generally acceptable for all ages\". They list gathering non-playable characters for mass killings, and anything graphic in the thumbnail or the first seven seconds, as what loses ads. So what grows is the stunt or the obstacle, and every dummy gets back up.",
+    "source": "https://support.google.com/youtube/answer/10291745?hl=en"
+   }
+  ]
+ },
+ "shorts": [
+  {
+   "id": "rs-fan-percent",
+   "title": "1% Fan vs 1000% Fan",
+   "alt_titles": [
+    "Dummy vs a Fan at 1%, 100% and 1000%",
+    "I Turned the Fan Up to 1000%"
+   ],
+   "priority": "first",
+   "format": "a percent ladder on one tool",
+   "tags": [
+    "Power",
+    "One room, one fan"
+   ],
+   "ladder": [
+    {
+     "n": "1%",
+     "text": "The fan clicks on. The dummy does not move. I wait. Still nothing."
+    },
+    {
+     "n": "100%",
+     "text": "He slides across the floor on his back, still facing me."
+    },
+    {
+     "n": "1000%",
+     "text": "He is flat against the far wall. Then the wall goes, and the room behind it."
+    }
+   ],
+   "payoff": "The dial is still on 1000% and my own feet leave the floor. Cut.",
+   "hook": "On screen: a dummy, a fan and a dial at 1%. Said: \"This fan goes up to one thousand percent.\"",
+   "from": "The percent ladder is the biggest version of the format we found: {v:KlIHqms2IF8} on a cooking Short titled 1% vs 1000% Beef and {v:C0v-QPC3gXU} on one with fish. None of the ragdoll Shorts YouTube listed for us uses it.",
+   "lead": "KlIHqms2IF8",
+   "proof": [
+    "C0v-QPC3gXU",
+    "Q4Sr17Jcgsg"
+   ],
+   "caution": "Needs a fan whose strength can be set, or three fans of different sizes.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-tug-of-war",
+   "title": "Me vs 1 Dummy, 10 Dummies, 1,000 Dummies: Tug of War",
+   "alt_titles": [
+    "How Many Dummies Does It Take to Beat Me at Tug of War?",
+    "1 vs 1,000 Dummies: Tug of War"
+   ],
+   "priority": "first",
+   "format": "one against a growing crowd",
+   "tags": [
+    "Count",
+    "Me against them"
+   ],
+   "ladder": [
+    {
+     "n": "1",
+     "text": "Me against one dummy. I win with one hand. He lands at my feet."
+    },
+    {
+     "n": "10",
+     "text": "Ten on the rope. I have to lean back. I still win, just."
+    },
+    {
+     "n": "100",
+     "text": "My shoes start to slide. The rope hums."
+    },
+    {
+     "n": "1,000",
+     "text": "They do not pull. They all turn their heads to look at me. Then they pull."
+    }
+   ],
+   "payoff": "I leave the frame sideways, fast. The end of the rope flicks past the camera.",
+   "hook": "On screen: me on one end of a rope, one dummy on the other. Said: \"How many dummies does it take to beat me?\"",
+   "from": "{v:KgOv6geQp3Q} on a {s:KgOv6geQp3Q} Short of one man against ten children on a rope, and {v:SOQhSS6Lmco} on a strongman against a hundred. The same contest made of ants drew {v:2ef6BZSxUbk} in {s:2ef6BZSxUbk}.",
+   "lead": "KgOv6geQp3Q",
+   "proof": [
+    "SOQhSS6Lmco",
+    "2ef6BZSxUbk"
+   ],
+   "caution": "Needs a rope the player and the dummies can both hold, or a bar pushed from both sides.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-stack",
+   "title": "Stacking 1 Dummy, Then 10, Then 1,000",
+   "alt_titles": [
+    "How High Can You Stack 1,000 Dummies?",
+    "I Stacked 1,000 Dummies Into the Sky"
+   ],
+   "priority": "first",
+   "format": "a count stacked into a tower",
+   "tags": [
+    "Count",
+    "Height"
+   ],
+   "ladder": [
+    {
+     "n": "1",
+     "text": "One dummy on a crate. Stable. Boring. Good."
+    },
+    {
+     "n": "10",
+     "text": "Ten, feet on shoulders. It sways when I walk past."
+    },
+    {
+     "n": "100",
+     "text": "Taller than the lab. The top one is in the clouds."
+    },
+    {
+     "n": "1,000",
+     "text": "The camera tilts all the way up and cannot find the top. Then the bottom one's knees go."
+    }
+   ],
+   "payoff": "The whole tower leans towards the camera and comes down on me.",
+   "hook": "On screen: one dummy on a crate and a counter reading 1. Said: \"How tall is a thousand of these?\"",
+   "from": "{v:3_6KaXSWhNI} on a Roblox Short that stacks a thousand players into the sky, and it runs {s:3_6KaXSWhNI}, long for a Short. A stack of dummies has its ending built in: it falls.",
+   "lead": "3_6KaXSWhNI",
+   "caution": "Check that the game can hold 1,000 dummies at once. If it cannot, stop at the count it can hold and put that number in the title.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-price",
+   "title": "$1 Dummy vs $1,000 Dummy vs $1,000,000 Dummy",
+   "alt_titles": [
+    "$1 vs $1,000,000 Crash Test Dummy",
+    "I Tested a $1,000,000 Dummy"
+   ],
+   "priority": "more",
+   "format": "a price ladder on the same test",
+   "tags": [
+    "Price",
+    "Same test, three dummies"
+   ],
+   "ladder": [
+    {
+     "n": "$1",
+     "text": "Cardboard. The fan folds him in half."
+    },
+    {
+     "n": "$1,000",
+     "text": "Padded, with a helmet. He bounces off the trampoline twice and lands on his feet."
+    },
+    {
+     "n": "$1,000,000",
+     "text": "Solid gold. The fan does nothing. The trampoline does nothing. The cannon cannot lift him."
+    }
+   ],
+   "payoff": "The cannon fires anyway. He stays where he is and the cannon flies backwards out of the lab.",
+   "hook": "On screen: three dummies in a row with price tags. Said: \"One dollar. One thousand. One million. Same three tests.\"",
+   "from": "The price ladder is where the format lives: {v:LgbyEFILLJI} on MrBeast's $1 vs $10,000 cake Short, {v:UJngV3XWt9w} on a knife and {v:A_TI_Wct288} on a katana.",
+   "lead": "LgbyEFILLJI",
+   "proof": [
+    "UJngV3XWt9w",
+    "A_TI_Wct288",
+    "V6In4tmd-w8"
+   ],
+   "caution": "Needs three dummy looks: cardboard, padded and gold. Without them the prices mean nothing, so skip it rather than fake it.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-trampolines",
+   "title": "1 Trampoline vs 10 vs 100: How High Does He Go?",
+   "alt_titles": [
+    "How Many Trampolines Until He Leaves the Map?",
+    "I Stacked 100 Trampolines Under a Dummy"
+   ],
+   "priority": "more",
+   "format": "one tool stacked, height measured",
+   "tags": [
+    "Height",
+    "Trampoline"
+   ],
+   "ladder": [
+    {
+     "n": "1",
+     "text": "One trampoline. He bounces to head height. A height counter ticks up."
+    },
+    {
+     "n": "10",
+     "text": "Ten stacked. He clears the roof and lands back on it."
+    },
+    {
+     "n": "100",
+     "text": "A tower of them. He goes up through the clouds and the counter keeps running."
+    }
+   ],
+   "payoff": "He does not come down. A shadow on the floor starts small and keeps growing over me.",
+   "hook": "On screen: a dummy standing on one trampoline, a height counter at zero. Said: \"One trampoline. Then ten. Then a hundred.\"",
+   "from": "{v:H0WGxg69BC8} on a {s:H0WGxg69BC8} Short asking how many trampolines one person can flip across. Trampolines are one of the fullest rows in the table below.",
+   "lead": "H0WGxg69BC8",
+   "proof": [
+    "-Lpkf2vm8MA",
+    "ppfbeaIYSMg"
+   ],
+   "caution": "Needs trampolines that stack and a height read-out on screen.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-carry",
+   "title": "Can 1,000 Tiny Dummies Carry Me?",
+   "alt_titles": [
+    "How Many Tiny Dummies Does It Take to Lift Me?",
+    "1 Tiny Dummy vs 1,000 Tiny Dummies"
+   ],
+   "priority": "more",
+   "format": "many small ones move one big one",
+   "tags": [
+    "Count",
+    "They move me"
+   ],
+   "ladder": [
+    {
+     "n": "1",
+     "text": "One tiny dummy pushes my shoe. Nothing."
+    },
+    {
+     "n": "10",
+     "text": "Ten of them. My foot slides a little. I laugh."
+    },
+    {
+     "n": "100",
+     "text": "I am on my back, moving slowly across the floor."
+    },
+    {
+     "n": "1,000",
+     "text": "I am lifted. They know where they are going. I do not."
+    }
+   ],
+   "payoff": "They carry me out through the lab door and it shuts behind us.",
+   "hook": "On screen: me standing, one dummy the size of my shoe. Said: \"How many of these does it take to carry me?\"",
+   "from": "{v:SIj4DZmJuk4} on a {s:SIj4DZmJuk4} Short asking whether ants could carry a person. Here the question is answered on camera, one step at a time.",
+   "lead": "SIj4DZmJuk4",
+   "caution": "Needs small dummies and a way for them to push a player. If they cannot move a player, they carry a full-size dummy and the last shot is him looking back at me.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-walls",
+   "title": "Dummy Cannon vs 1 Wall, 10 Walls, 100 Walls",
+   "alt_titles": [
+    "How Many Walls Can a Dummy Go Through?",
+    "1 Wall vs 100 Walls"
+   ],
+   "priority": "more",
+   "format": "fired through a growing number of layers",
+   "tags": [
+    "Layers",
+    "Cannon"
+   ],
+   "ladder": [
+    {
+     "n": "1",
+     "text": "One pane of glass. He goes through it without noticing."
+    },
+    {
+     "n": "10",
+     "text": "Ten brick walls. He stops in the ninth with his legs sticking out."
+    },
+    {
+     "n": "100",
+     "text": "Full power. One dummy-shaped hole through all hundred, like a cartoon."
+    }
+   ],
+   "payoff": "The camera looks down the line of holes. He is at the far end, holding the cannon's fuse.",
+   "hook": "On screen: a cannon with a dummy's feet sticking out, and one pane of glass. Said: \"One wall is easy.\"",
+   "from": "Layers are one of the oldest count ladders on Shorts: {v:G-7gumyGYZE} on a thousand layers of paper against a hundred of rock, and {v:mUvn0PUMUN0} on a thousand-layer potato.",
+   "lead": "G-7gumyGYZE",
+   "proof": [
+    "mUvn0PUMUN0",
+    "LvA9FwkQgYs"
+   ],
+   "caution": "Needs a cannon and walls that break. The hole is the joke: he gets up after every shot.",
+   "family_friendly": true
+  },
+  {
+   "id": "rs-giant-ball",
+   "title": "Can 1,000 Dummies Stop a Giant Bowling Ball?",
+   "alt_titles": [
+    "1 to 1,000 Dummies vs a GIANT Bowling Ball",
+    "How Many Dummies Stop a Giant Ball?"
+   ],
+   "priority": "more",
+   "format": "a growing crowd against one giant thing",
+   "tags": [
+    "Count",
+    "One giant"
+   ],
+   "ladder": [
+    {
+     "n": "1",
+     "text": "One dummy at the bottom of the ramp. The ball does not even slow down."
+    },
+    {
+     "n": "10",
+     "text": "Ten set up like pins. Strike."
+    },
+    {
+     "n": "100",
+     "text": "A wall of them. The ball slows, climbs the pile and rolls over the top."
+    },
+    {
+     "n": "1,000",
+     "text": "A hill of dummies. The ball stops halfway up. Silence."
+    }
+   ],
+   "payoff": "The hill shrugs, and the ball rolls back up the ramp towards me.",
+   "hook": "On screen: a ball the size of a house at the top of a ramp, one dummy at the bottom. Said: \"How many does it take to stop it?\"",
+   "from": "A Teardown series runs this exact ladder, 1 to 10,000 small things against one giant: {v:oURd436x47Q} in {s:oURd436x47Q}, then {v:I4RJs55X2vk} and {v:9pc0zU7wrfA}. It is the only gaming ladder in our lists that keeps getting re-made.",
+   "lead": "oURd436x47Q",
+   "proof": [
+    "I4RJs55X2vk",
+    "9pc0zU7wrfA",
+    "9NcmAWF29cU"
+   ],
+   "caution": "Needs a giant ball, a ramp and room for 1,000 dummies. They scatter like pins and sit back up.",
+   "family_friendly": true
+  }
+ ],
+ "angles": {
+  "note": "Counted from the Shorts YouTube listed for each question, by what the title says. The last row is the gap: ragdoll Shorts with a count in the title.",
+  "rows": [
+   {
+    "label": "A price that climbs ($1 vs $10,000)",
+    "asks": [
+     "$1 vs $1,000,000",
+     "mrbeast 1 vs 100 vs 1000",
+     "1 vs 10 vs 100 vs 1000"
+    ],
+    "match": "\\$\\s?1\\b[^$]*\\bvs\\.?\\s*\\$"
+   },
+   {
+    "label": "A percent that climbs (1% vs 1000%)",
+    "asks": [
+     "1 vs 10 vs 100 vs 1000",
+     "mrbeast 1 vs 100 vs 1000"
+    ],
+    "match": "\\b1\\s?%.*1,?000\\s?%"
+   },
+   {
+    "label": "Done once, then 1,000 times (smash)",
+    "asks": [
+     "1 vs 1000 smash"
+    ],
+    "match": "smash"
+   },
+   {
+    "label": "Layers (100 layers, 1,000 layers)",
+    "asks": [
+     "1 layer vs 1000 layers",
+     "1 vs 100 vs 1000 layers"
+    ],
+    "match": "\\b\\d[\\d,]*\\s*layers?\\b"
+   },
+   {
+    "label": "Trampolines: how many, how big",
+    "asks": [
+     "1 trampoline vs 100 trampolines"
+    ],
+    "match": "trampoline"
+   },
+   {
+    "label": "One against a crowd (tug of war)",
+    "asks": [
+     "tug of war 1 vs 100"
+    ],
+    "match": "tug"
+   },
+   {
+    "label": "100 or 1,000 players at once",
+    "asks": [
+     "roblox 1 vs 10 vs 100 vs 1000",
+     "1 vs 100 vs 1000 people",
+     "minecraft 1 vs 100 vs 1000",
+     "1 npc vs 1000 npc"
+    ],
+    "match": "\\b1,?000?\\s+(roblox |minecraft )?(players|people|npcs?)\\b"
+   },
+   {
+    "label": "1 to 10,000 against one giant",
+    "asks": [
+     "1 to 10000 vs giant",
+     "teardown 1 vs 1000"
+    ],
+    "match": "1 to 10,?000"
+   },
+   {
+    "label": "Speed (1,000 MPH)",
+    "asks": [
+     "1 mph vs 1000 mph",
+     "beamng 1 vs 100 vs 1000"
+    ],
+    "match": "mph"
+   },
+   {
+    "label": "Ragdoll Shorts, any format",
+    "asks": [
+     "roblox ragdoll",
+     "hyper realistic ragdoll",
+     "ragdoll lab",
+     "ragdoll",
+     "ragdoll physics satisfying"
+    ],
+    "match": "ragdoll"
+   },
+   {
+    "label": "Ragdoll Shorts with a count in the title",
+    "asks": [
+     "ragdoll 1 vs 100 vs 1000",
+     "crushing ragdolls",
+     "roblox ragdoll",
+     "hyper realistic ragdoll",
+     "ragdoll lab",
+     "ragdoll",
+     "ragdoll physics satisfying",
+     "ragdoll launch distance"
+    ],
+    "match": "ragdoll.*\\b(10|100|1,?000|10,?000)\\b(?!%)|\\b(10|100|1,?000|10,?000)\\b(?!%).*ragdoll"
+   }
+  ]
+ },
+ "refs": [
+  {
+   "video": "mrSc2JO0UWY",
+   "group": "Not gaming",
+   "note": "The crush ladder, done with food: one hit against a thousand. The same channel posted four in one month, a different snack each time, so the format carries a series."
+  },
+  {
+   "video": "j3Rgge_Mqto",
+   "group": "Not gaming",
+   "note": "The whole title is the two ends of the ladder and the thing. Nothing else is needed."
+  },
+  {
+   "video": "7iBipn1q-YA",
+   "group": "Not gaming",
+   "note": "Layers: one action repeated until the result looks absurd. The count is the title."
+  },
+  {
+   "video": "a4a7vFe0E20",
+   "group": "Not gaming",
+   "note": "A crush with no count: one press, one car, over in seconds. A ladder has to earn its extra length."
+  },
+  {
+   "video": "Kx1Hkkie5qw",
+   "group": "Games",
+   "note": "A crowd count in the first two words of the title."
+  },
+  {
+   "video": "uMZQp5Lhiz0",
+   "group": "Games",
+   "note": "A ladder you can hear: something changes on every jump. A sound that climbs with the count is cheap to add to any of these."
+  },
+  {
+   "video": "o6rmJoeVD5Q",
+   "group": "Games",
+   "note": "The speed ladder, with cars. Many channels re-post the same test and none in our lists is big, so speed alone is the weakest ladder here and has no card."
+  },
+  {
+   "video": "ztORNwW1NO8",
+   "group": "Ragdoll games",
+   "note": "The biggest ragdoll Short we have read: one fall and no count. Ragdoll clips travel; the count is what the lists do not show."
+  },
+  {
+   "video": "yp0wvA-FRWU",
+   "group": "Ragdoll games",
+   "note": "Several of this month's ragdoll hits answer \"what game is this\" in the title. Put the game's name in the title or the caption."
+  },
+  {
+   "video": "iAttYMzj2m0",
+   "group": "Ragdoll games",
+   "note": "One comparison, done in seconds. Each rung of a ladder should move this fast."
+  }
+ ]
+}

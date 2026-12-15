@@ -1,0 +1,67 @@
+{
+  "day": "2026-12-14",
+  "items": [
+    {
+      "id": "dont-slip",
+      "section": "roblox",
+      "subject": "dont slip",
+      "headline": "DONT SLIP is picking up",
+      "verdict": "Build it: nothing like it on All Out yet",
+      "why": "A month-old Roblox game: edge along thin walls over a pool while anomalies come at you. Three channels beat their normal on it in five days.",
+      "action": "build",
+      "proof": [
+        "K2uS5fqdK_w",
+        "Jkhcp3Xk3W0",
+        "2gxi9jWEN84"
+      ],
+      "game": {
+        "name": "DONT SLIP",
+        "roblox": 128907779901494
+      },
+      "search": [
+        "roblox dont slip",
+        "dont slip roblox game"
+      ],
+      "onAllOut": "none",
+      "onAllOutChecked": true,
+      "pitches": [
+        {
+          "audience": "allout-game",
+          "title": "Wall Walkers",
+          "line": "Edge along thin walls over the pool while hazards come at you; the last one still up wins.",
+          "format": "survive-a-hazard"
+        }
+      ]
+    },
+    {
+      "id": "put-out-the-sun",
+      "section": "games",
+      "subject": "put out the sun",
+      "headline": "Put Out The Sun is picking up",
+      "verdict": "Video: a new co-op job game for a crew",
+      "why": "Out on Steam since 9 Dec. A crew is hired to put out the sun, and three channels beat their normal on it within days.",
+      "action": "play",
+      "proof": [
+        "B6pHBeNldr4",
+        "7GQkmbPGRbM",
+        "QV35kvWabWw"
+      ],
+      "game": {
+        "name": "Put Out The Sun",
+        "steam": 5575420
+      },
+      "search": [
+        "put out the sun game",
+        "put out the sun"
+      ],
+      "pitches": [
+        {
+          "audience": "ssundee",
+          "title": "Our Crew Has One Job: Put Out The Sun",
+          "line": "He and the crew take the job together and try to keep each other alive until it is done.",
+          "format": "survive-a-hazard"
+        }
+      ]
+    }
+  ]
+}

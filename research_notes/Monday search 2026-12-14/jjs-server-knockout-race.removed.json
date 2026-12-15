@@ -1,0 +1,95 @@
+{
+ "id": "jjs-server-knockout-race",
+ "title": "First To 25 KNOCKOUTS In a Full Server Wins (Jujutsu Shenanigans)",
+ "alt_titles": [
+  "6 Friends vs a FULL Server in Roblox Jujutsu Shenanigans",
+  "Who Can Win a PUBLIC Server First? (Roblox Jujutsu Shenanigans)"
+ ],
+ "game": "Jujutsu Shenanigans",
+ "priority": "more",
+ "format": "public-server knockout race",
+ "tags": [
+  "Roblox",
+  "Full lobby"
+ ],
+ "when": "Play today",
+ "why_now": "Jujutsu Shenanigans is one of Roblox's biggest fighting games and it is still growing: [about 103,600 playing on 14 Dec, up to 20 in a server](https://games.roblox.com/v1/games?universeIds=3508322461), and our daily log has more playing this Monday than last Monday, with more visits a day over the last three days than the four before. Its ViewStats outliers are two weeks old: swonkyneb's YOU Unlocked GROX Moveset has {v:u9fliGT3aoA}, at {m:u9fliGT3aoA} its channel's normal, and floatyzone's VR video has {v:QCi9IB9PwTE}. ViewStats shows none in the last ten days. His own battlegrounds video, Buying Overpowered Abilities in Roblox Battlegrounds, ran at {m:CYZuK1Knhw8} of his normal at the time. A server of twenty is the full lobby his best group videos use, and racing for knockouts in it, not fighting each other in a private ring, is a different shape from the duels already on this page.",
+ "beats": [
+  "Six friends join one full public server, each on a different character he picks blind from a hat.",
+  "Every knockout on a stranger is a point. A knockout on a friend is worth three, and being knocked out by a friend costs one.",
+  "The scoreboard stays on screen, and the leader has to call out his score every five knockouts, so the others know who to hunt.",
+  "First to twenty-five wins. If nobody gets there in half an hour, the highest score wins.",
+  "Second round: everyone swaps characters with the friend below him on the table."
+ ],
+ "detail": [
+  "It opens as chaos: six friends scattered through a server of strangers, every one of them farming the nearest fight. The early leader is whoever lands in the busiest corner.",
+  "It turns the first time a friend calls out a big score. Three points for a friend means the leader is suddenly the most wanted player in the server, and the strangers do not know why five players are chasing one.",
+  "The last minutes are two friends close to twenty-five, each trying to finish strangers without being found by the rest. It ends on the winning knockout and the table."
+ ],
+ "options": [
+  {
+   "name": "Friends only",
+   "title": "Only My Friends Count: Who Wins Jujutsu Shenanigans?",
+   "text": "Strangers score nothing. The friend with the most knockouts on other friends after twenty minutes wins."
+  },
+  {
+   "name": "Weakest character",
+   "title": "The LEADER Has To Play The Weakest Character (Roblox)",
+   "text": "Whoever leads after every five minutes swaps to the character the group votes weakest. The highest score at the end wins."
+  },
+  {
+   "name": "Teams of two",
+   "title": "2v2v2 In a FULL Jujutsu Shenanigans Server",
+   "text": "Three pairs sharing one score each. The first pair to forty knockouts wins."
+  },
+  {
+   "name": "King of the server",
+   "title": "Whoever Tops The Server Scoreboard WINS (Roblox)",
+   "text": "No house points at all: the friend highest on the game's own board after half an hour wins."
+  }
+ ],
+ "thumbnail": "A crowded arena of twenty fighters, five friends with arrows over their heads all charging one sixth friend who has a crown and a 24 over him. Text: GET HIM.",
+ "caution": "Not aligned with evidence from ViewStats: its outliers on this game are two weeks old and none is newer; the case is the game's players, up on the week, and his battlegrounds record. RIVALS gun game on this page is also a knockout race in a Roblox fighting game: the difference is the full public server, so record this one in a busy server and not a private one. Check how the game shows knockouts before fixing the score.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "u9fliGT3aoA",
+ "proof": [
+  "QCi9IB9PwTE",
+  "CYZuK1Knhw8"
+ ],
+ "trend_match": "jujutsu shenanigans",
+ "trend_label": "Jujutsu Shenanigans videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "jujutsu shenanigans",
+  "jujutsu shenanigans with friends"
+ ],
+ "own": {
+  "label": "Jujutsu Shenanigans videos",
+  "match": "jujutsu shenanigans"
+ },
+ "hooks": [
+  {
+   "label": "Full server titles",
+   "match": "\\b(full|public) server\\b"
+  },
+  {
+   "label": "\"First to\" titles",
+   "match": "first to\\b"
+  }
+ ],
+ "players": {
+  "roblox": 9391468976
+ },
+ "contest": "Every friend against a full public server and each other: a point for each knockout on a stranger, three for one on a friend, and the first to twenty-five wins.",
+ "shelf": "Roblox: head to head"
+}

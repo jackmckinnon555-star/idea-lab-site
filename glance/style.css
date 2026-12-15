@@ -1,0 +1,422 @@
+/* Idea Lab at a glance. The same colours and type as the main site, with the pictures made the page.
+   Getting around is the tabs in the bar (each one a page) and one card to one page: nothing opens
+   over the page. Light by default; dark by the switch in the foot. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --ink: #14171c; --muted: #5b6573; --line: #e2e6ec; --soft: #eceff4;
+  --accent: #2f5bff; --hot: #d6336c; --good: #1f8a5b; --warn: #a15c00;
+  --plus: #7a3cff; --spot: #0b7285; --games: #237a36; --gal: #c2410c;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif; --body: Inter, "Segoe UI", system-ui, sans-serif;
+  --r: 14px; --lift: 0 1px 2px rgba(20, 23, 28, .08), 0 10px 26px rgba(20, 23, 28, .08);
+  --bar: 60px;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0c0e13; --surface: #161b25; --ink: #f1f3f7; --muted: #a3adbd; --line: #2a3140; --soft: #1c2330;
+  --accent: #8ea4ff; --hot: #ff6b98; --good: #46d39a; --warn: #ffb65c;
+  --plus: #b794ff; --spot: #5fd3e6; --games: #5fd08a; --gal: #ff9a62;
+  --lift: 0 0 0 1px rgba(255, 255, 255, .06);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+/* A card reached by "back to the section" lands clear of the bar. */
+html { scroll-padding-top: calc(var(--bar) + 20px); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 var(--body); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.away { font-size: 0.9em; }
+/* Each section has its colour: on its tab, its page and its ideas' pages. */
+.g { --gc: var(--games); }
+.p { --gc: var(--plus); }
+.s { --gc: var(--spot); }
+.t { --gc: var(--gal); }
+
+/* The bar: the name, the tabs, the week. It stays at the top of every page on every screen. */
+.bar { position: sticky; top: 0; z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+.bar .in { max-width: 1320px; margin: 0 auto; padding: 0 20px; min-height: var(--bar); display: flex; align-items: center; gap: 6px 22px; }
+.logo { font: 700 20px var(--display); letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
+.logo:hover { text-decoration: none; }
+.logo span { color: var(--accent); }
+.logo em { font: 600 10.5px var(--body); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 3px 9px; margin-left: 9px; vertical-align: 3px; }
+.tabs { display: flex; align-self: stretch; gap: 2px; overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1 1 auto; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a { display: flex; align-items: center; font: 600 14.5px var(--body); color: var(--muted); padding: 0 13px; white-space: nowrap; border-bottom: 3px solid transparent; border-top: 3px solid transparent; }
+.tabs a:hover { color: var(--ink); background: var(--soft); text-decoration: none; }
+/* The tab you are on: dark words and a line under it in the section's colour. */
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--gc, var(--accent)); }
+.asof { flex: none; font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+.asof b { color: var(--ink); }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 26px 20px 80px; }
+h1 { font: 700 30px/1.12 var(--display); letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+h2 { font: 700 22px/1.15 var(--display); letter-spacing: -0.02em; margin: 0 0 14px; }
+.sub { margin: 6px 0 0; font-size: 14.5px; color: var(--muted); max-width: 78ch; }
+
+/* A card: pictures, then four short things under them. */
+.tile { display: flex; flex-direction: column; gap: 11px; min-width: 0; color: var(--ink); }
+.tile:hover { text-decoration: none; }
+.pic { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: var(--soft); box-shadow: var(--lift); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+.pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tile:hover .pic, .door:hover .pic { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(20, 23, 28, .1), 0 18px 40px rgba(20, 23, 28, .16); }
+/* The card you came back to from its idea's page. */
+.tile:target .pic { outline: 3px solid var(--gc, var(--accent)); outline-offset: 3px; }
+/* Three pictures: one large and two small. 2:1 columns of 16:9 pictures come to exactly 8:3, so nothing is cropped. */
+.pic.mosaic { aspect-ratio: 8 / 3; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); gap: 3px; background: var(--bg); }
+.pic.mosaic > img, .pic.mosaic > .gap { min-width: 0; min-height: 0; }
+.pic.mosaic > img:first-child { grid-row: 1 / span 2; }
+.gap { background: repeating-linear-gradient(135deg, var(--soft) 0 10px, transparent 10px 20px); }
+.pic.none { display: grid; place-items: center; padding: 16px; border: 1.5px dashed var(--line); box-shadow: none; background: var(--surface); }
+.pic.none.mosaic { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+.brief { font-size: 13.5px; color: var(--muted); text-align: center; max-width: 46ch; }
+.brief b { display: block; font: 700 11.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink); margin-bottom: 4px; }
+/* At most one mark on a picture's corner; thumbnails already carry their own words. */
+.flag, .fresh { font: 700 10.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; padding: 5px 9px; border-radius: 7px; color: #fff; background: #14171c; white-space: nowrap; }
+.pic .flag, .pic .fresh { position: absolute; top: 10px; left: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, .35); }
+.flag { background: var(--gc, #2f5bff); }
+:root[data-theme="dark"] .flag, :root[data-theme="dark"] .fresh, :root[data-theme="dark"] .event b { color: #0c0e13; }
+.pic .flag + .fresh { left: auto; right: 10px; }
+.fresh { background: var(--good); }
+/* Whose video it is: shown on the lead card, and on the others when pointed at. */
+.cap { position: absolute; left: 10px; bottom: 10px; max-width: calc(100% - 20px); font: 600 11.5px var(--body); color: #fff; background: rgba(10, 12, 16, .8); padding: 4px 8px; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tile .cap { opacity: 0; transition: opacity 0.15s ease; }
+.tile:hover .cap, .tile:focus-visible .cap, .tile.hero .cap { opacity: 1; }
+.txt { display: flex; flex-direction: column; gap: 4px; padding: 0 2px; min-width: 0; }
+.kick { font: 700 11.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--gc, var(--accent)); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ttl { font: 700 18px/1.22 var(--display); letter-spacing: -0.01em; text-wrap: balance; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.num { display: flex; align-items: baseline; gap: 7px; margin-top: 2px; }
+.num b { font: 700 21px/1.05 var(--display); letter-spacing: -0.01em; white-space: nowrap; }
+.num i { font-style: normal; font-size: 12.5px; line-height: 1.3; color: var(--muted); }
+.num i em { display: block; font-style: normal; font-weight: 600; color: var(--ink); }
+/* What the set marks as pointing down, said on the card. It wraps as far as it needs: a warning is never clipped. */
+.warn { font: 600 12.5px/1.35 var(--body); color: var(--warn); }
+.hero .warn { font-size: 14px; }
+/* Two quiet marks on a card: not from ViewStats (shaped like the New this week tag, in grey) and no read on its channel yet. */
+.marks { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.vs { font: 700 10.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; padding: 4px 8px; border-radius: 7px; color: var(--muted); background: var(--soft); border: 1px solid var(--line); white-space: nowrap; }
+.kick .vs { margin-right: 8px; }
+/* A lane card's shelf (14 Dec 2026): the tab is one ranked list, so the category rides on the card. */
+.kick .cat { margin-right: 8px; padding: 0 6px; border: 1px solid currentColor; border-radius: 999px; font-size: 10.5px; }
+.noread { font: 600 12.5px/1.35 var(--body); color: var(--muted); }
+p.noread { margin: 0 0 8px; }
+/* The number is only coloured when the test behind it came out clearly one way. */
+.num.up b, .num.lean b { color: var(--good); }
+.num.down b { color: var(--warn); }
+.num.hot b { color: var(--hot); }
+.line { font-size: 13.5px; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+
+/* Top picks: the ideas to do first, the build-first one largest. */
+.top .sub { margin-bottom: 18px; }
+.podium { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 22px 20px; align-items: start; }
+.podium .tile { grid-column: span 2; --gc: var(--accent); }
+.podium .tile.hero { grid-column: span 6; grid-row: span 2; gap: 14px; }
+.podium .tile:not(.hero) .ttl { font-size: 15.5px; }
+.podium .tile:not(.hero) .line { display: none; }
+.podium .tile:not(.hero) .num { flex-direction: column; gap: 1px; }
+.hero .kick { font-size: 13px; }
+.hero .ttl { font-size: clamp(24px, 2.5vw, 34px); line-height: 1.08; letter-spacing: -0.02em; }
+.hero .num b { font-size: clamp(28px, 2.8vw, 38px); }
+.hero .num i { font-size: 14px; }
+.hero .line { font-size: 15.5px; -webkit-line-clamp: 3; max-width: 70ch; }
+/* Under them, a door to each section: the same places as the tabs, as pictures. */
+.more { margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--line); }
+.top + .more h2 { color: var(--muted); font-size: 17px; letter-spacing: 0; }
+.doors { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px 16px; }
+.door { display: flex; flex-direction: column; gap: 9px; min-width: 0; color: var(--ink); }
+.door:hover { text-decoration: none; }
+.door .pic { border-radius: 10px; border-bottom: 4px solid var(--gc, var(--accent)); }
+.door .txt { gap: 1px; }
+.door b { font: 700 16px/1.2 var(--display); letter-spacing: -0.01em; }
+.door i { font-style: normal; font-size: 12.5px; color: var(--muted); }
+
+/* A section's page: its heading, then every card in it. */
+.group { --gc: var(--accent); }
+.group.g { --gc: var(--games); }
+.group.p { --gc: var(--plus); }
+.group.s { --gc: var(--spot); }
+.group.t { --gc: var(--gal); }
+/* A tab that holds two parts (the main channel's: All Out games, then other games) heads each one. */
+.part.l { --gc: var(--accent); }
+.part.g { --gc: var(--games); }
+.part.p { --gc: var(--plus); }
+.part.s { --gc: var(--spot); }
+.part.t { --gc: var(--gal); }
+.part + .part { margin-top: 56px; padding-top: 30px; border-top: 1px solid var(--line); }
+.ph { margin-bottom: 20px; padding-left: 12px; border-left: 4px solid var(--gc); }
+.ph h2 { font-size: 24px; margin: 0; }
+.ph h2 span { font: 600 12px var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-left: 8px; white-space: nowrap; }
+.gh { margin-bottom: 22px; }
+/* A tab with two parts: each part has its heading, so the tab's own is one small line. */
+.gh.slim { margin-bottom: 14px; }
+.tab { font: 700 12px var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--gc); margin: 0 0 4px; }
+.tab span { color: var(--muted); font-weight: 600; margin-left: 4px; }
+.event { margin: 10px 0 0; font-size: 14px; }
+.event b { font: 700 12.5px var(--body); color: #fff; background: var(--gc); padding: 4px 9px; border-radius: 7px; margin-right: 8px; white-space: nowrap; }
+.grid { display: grid; gap: 30px 22px; align-items: start; }
+.grid.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid.std { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid.picks { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 18px; }
+.grid.wide .ttl { font-size: 21px; }
+.grid.wide .num b { font-size: 24px; }
+.tile.pick { gap: 8px; }
+.tile.pick .pic { border-radius: 10px; }
+.tile.pick .ttl { font: 600 14px/1.3 var(--body); letter-spacing: 0; -webkit-line-clamp: 2; }
+.tile.pick .num b { font-size: 16px; }
+.tile.pick .num i { font-size: 11.5px; }
+.tile.pick .line { font-size: 13px; -webkit-line-clamp: 3; }
+.lessons { list-style: none; padding: 0; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.lessons li { display: flex; align-items: baseline; gap: 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font: 600 13.5px var(--body); }
+.lessons b { font: 700 19px var(--display); color: var(--gc); white-space: nowrap; }
+.lessons span { font-weight: 500; font-size: 12px; color: var(--muted); margin-right: 5px; white-space: nowrap; }
+.notes { margin-top: 30px; padding: 12px 16px; border: 1px dashed var(--line); border-radius: 12px; }
+.note { margin: 0; font-size: 13px; color: var(--muted); }
+.note + .note { margin-top: 4px; }
+.note b { color: var(--ink); font-weight: 600; }
+.leave { margin: 18px 0 0; font: 600 13.5px var(--body); }
+.foot { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.foot p { margin: 0 0 8px; max-width: 90ch; }
+.theme { font: 600 12.5px var(--body); border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 5px 10px; margin-left: 12px; cursor: pointer; }
+.theme:hover { background: var(--soft); }
+
+/* An idea's own page: the way back at the top, the pictures, the few lines that matter, then the ideas either side of it. */
+.idea { --gc: var(--accent); }
+.idea.g { --gc: var(--games); }
+.idea.p { --gc: var(--plus); }
+.idea.s { --gc: var(--spot); }
+.idea.t { --gc: var(--gal); }
+.crumb { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; }
+.back { display: inline-flex; align-items: center; gap: 6px; font: 600 14.5px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 14px; }
+.back:hover { background: var(--soft); text-decoration: none; }
+.pos { font-size: 13px; color: var(--muted); }
+.panel { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 4px clamp(20px, 3vw, 48px); align-items: start; }
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.shot { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: var(--r); overflow: hidden; background: var(--soft); box-shadow: var(--lift); }
+.shot.main { grid-column: 1 / -1; }
+.shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.shot:hover img { filter: brightness(1.06); }
+.shot.none { grid-column: 1 / -1; display: grid; place-items: center; border: 1.5px dashed var(--line); background: transparent; box-shadow: none; color: var(--muted); font: 700 12px var(--body); letter-spacing: 0.07em; text-transform: uppercase; }
+.fine { grid-column: 1 / -1; margin: 2px 0 0; font-size: 12.5px; color: var(--muted); }
+.say { min-width: 0; }
+.say p { margin: 0 0 13px; font-size: clamp(15px, 1.1vw, 17px); line-height: 1.5; max-width: 62ch; }
+.say .kick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; white-space: normal; font-size: 13px; margin: 0 0 8px; }
+.say h1 { font-size: clamp(26px, 2.6vw, 40px); line-height: 1.07; margin: 0 0 12px; }
+.say .alts { font-size: 13px; color: var(--muted); }
+.alts span { display: block; font-size: clamp(14px, 1.05vw, 16px); color: var(--ink); opacity: 0.86; }
+.say .big { margin: 16px 0 6px; }
+.big .num { flex-wrap: wrap; gap: 4px 12px; }
+.big .num b { font-size: clamp(40px, 4vw, 60px); }
+.big .num i { font-size: 14px; max-width: 36ch; }
+.facts { list-style: none; padding: 0; margin: 12px 0 18px; display: flex; flex-wrap: wrap; gap: 6px; }
+.facts li { font: 600 12.5px var(--body); padding: 6px 10px; border-radius: 8px; background: var(--soft); color: var(--muted); }
+.facts .up, .facts .lean { color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.facts .down { color: var(--warn); background: color-mix(in srgb, var(--warn) 13%, transparent); }
+.ours { border: 1.5px dashed var(--line); border-radius: 12px; padding: 12px 14px; margin: 0 0 13px; max-width: 62ch; background: var(--surface); }
+.ours b { display: block; font: 700 11.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--gc); margin-bottom: 4px; }
+.ours p { margin: 0; }
+.check b { color: var(--warn); }
+/* An idea where a number climbs: one row a step, the count first. */
+.climb { list-style: none; padding: 0; margin: 0 0 13px; max-width: 62ch; display: grid; gap: 6px; }
+.climb li { display: grid; grid-template-columns: minmax(3.4em, max-content) minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 9px 12px; border-radius: 10px; background: var(--soft); font-size: clamp(14.5px, 1.05vw, 16px); line-height: 1.4; }
+.climb b { font: 800 clamp(16px, 1.3vw, 19px) var(--body); color: var(--gc); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.say .go { margin: 20px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; font-size: 14px; }
+.btn { background: #2f5bff; color: #fff; font: 600 14px var(--body); padding: 11px 16px; border-radius: 10px; }
+.btn:hover { background: #4a70ff; text-decoration: none; }
+/* The idea before and the idea after, in this section. */
+.steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); }
+.step { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 13px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); }
+.step:hover { background: var(--soft); text-decoration: none; }
+.step.none { visibility: hidden; }
+.step.next { text-align: right; }
+.step span { font: 700 11.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--gc); }
+.step b { font: 600 15px/1.3 var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+@media (max-width: 1000px) {
+  .podium { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .podium .tile { grid-column: span 1; }
+  .podium .tile.hero { grid-column: 1 / -1; grid-row: auto; }
+  .grid.std { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid.picks, .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* Two rows: the name, the switch and the week, then the tabs, which scroll sideways. From 1270 px
+   down, because the switch takes room in the bar: measured 4 Dec 2026, six tabs need 742 px and had
+   582 at 1100 wide, so the last tabs were cut off with no sign. At 1280 they fit in one row. */
+@media (max-width: 1270px) {
+  :root { --bar: 96px; }
+  .bar .in { flex-wrap: wrap; padding-top: 9px; gap: 4px 14px; }
+  .logo { flex: none; }
+  .asof { margin-left: auto; }
+  .tabs { order: 3; flex: 1 0 100%; margin: 0 -8px; height: 44px; align-self: auto; }
+  .tabs a { padding: 0 11px; border-top: 0; }
+}
+@media (max-width: 900px) {
+  .panel { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .big .num b { font-size: 44px; }
+}
+@media (max-width: 760px) {
+  .grid.wide { grid-template-columns: minmax(0, 1fr); }
+  .bar .in { padding: 8px 14px 0; }
+  .wrap { padding: 18px 14px 64px; }
+  h1 { font-size: 25px; }
+}
+@media (max-width: 560px) {
+  .grid.std { grid-template-columns: minmax(0, 1fr); }
+  .grid.picks, .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .podium { gap: 22px 14px; }
+  .ttl { font-size: 19px; }
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .step.none { display: none; }
+  .step.next { text-align: left; }
+  .logo em { display: none; }
+}
+/* A phone has no pointer to hover with: say whose video it is under every lead picture. */
+@media (hover: none) { .tile .cap { opacity: 1; } .tile.pick .cap { font-size: 10.5px; left: 6px; bottom: 6px; max-width: calc(100% - 12px); padding: 3px 6px; } }
+@media (prefers-reduced-motion: reduce) {
+  .pic, .tile .cap { transition: none; }
+  .tile:hover .pic, .door:hover .pic { transform: none; }
+}
+@media print {
+  .bar, .theme, .steps, .crumb { display: none !important; }
+  .tile { break-inside: avoid; }
+}
+
+/* The switch between the two versions of a week's pages (added 4 Dec 2026). The same words in the
+   same place on every page that has both, directly after the logo: Summary, then Full. */
+.views { display: inline-flex; align-items: center; gap: 2px; flex: none; padding: 3px; background: var(--bg); border: 1px solid var(--line); border-radius: 99px; font: 600 13px var(--body); white-space: nowrap; }
+.views .lbl { color: var(--muted); font-weight: 500; padding: 0 5px 0 9px; }
+.views a, .views span[aria-current] { padding: 5px 13px; border-radius: 99px; }
+.views a { color: var(--ink); }
+.views a:hover { background: var(--surface); text-decoration: none; }
+.views span[aria-current] { background: var(--ink); color: var(--surface); }
+@media (max-width: 560px) { .views .lbl { display: none; } }
+
+/* A Short's card (added 4 Dec 2026): the pitch itself, in words and in order. It has no picture: the
+   title, the first second, each step, the last shot, then one line on what it borrows from. */
+.grid.pitches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.tile.pitch { gap: 0; background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--gc, var(--accent)); border-radius: var(--r); padding: 16px 18px 18px; box-shadow: var(--lift); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+.tile.pitch:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgba(20, 23, 28, .1), 0 18px 40px rgba(20, 23, 28, .16); }
+.tile.pitch:target { outline: 3px solid var(--gc, var(--accent)); outline-offset: 3px; }
+.tile.pitch .txt { gap: 10px; padding: 0; height: 100%; }
+.tile.pitch .kick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; white-space: normal; }
+.tile.pitch .ttl { display: block; font-size: 21px; -webkit-line-clamp: none; overflow: visible; }
+.beat { font-size: 14.5px; line-height: 1.45; }
+.beat b, .from h2 { display: block; font: 700 11px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); margin: 0 0 2px; }
+.rungs { display: grid; gap: 5px; }
+.rungs > span { display: grid; grid-template-columns: minmax(3.6em, max-content) minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 9px; background: var(--soft); font-size: 14px; line-height: 1.4; }
+.rungs b { font: 800 15.5px var(--body); color: var(--gc, var(--accent)); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tile.pitch .num { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); }
+.tile.pitch .num b { font-size: 15px; }
+/* Among the top picks a pitch takes half the row: it is read, not glanced at. */
+.podium .tile.pitch { grid-column: span 5; --gc: var(--spot); }
+.podium .tile.pitch .ttl { font-size: 19px; }
+.podium .tile.pitch .num { flex-direction: row; gap: 7px; }
+/* A Short's own page: the words lead, in one column; what it borrows from follows, small. */
+.idea.pitch .say { max-width: 780px; }
+.idea.pitch .say p, .idea.pitch .climb { max-width: 70ch; }
+.from { max-width: 780px; margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); }
+.from h2 { margin-bottom: 8px; }
+.from .big { margin: 0 0 12px; }
+.from .big .num b { font-size: 26px; }
+.from .shots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .podium .tile.pitch { grid-column: 1 / -1; } }
+@media (max-width: 760px) { .grid.pitches { grid-template-columns: minmax(0, 1fr); } .from .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media print { .tile.pitch { box-shadow: none; } }
+
+/* Opened, an idea says more than its card: the video in a paragraph or two, the session step by step, other ways to run it. */
+.more { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px clamp(22px, 3vw, 46px); align-items: start; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); }
+.more > div { min-width: 0; }
+.more h2 { font: 700 11.5px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--gc); margin: 0 0 10px; }
+.more p { margin: 0 0 12px; font-size: clamp(15px, 1.05vw, 16.5px); line-height: 1.55; max-width: 62ch; }
+.more ol { margin: 0; padding-left: 1.35em; display: grid; gap: 9px; font-size: clamp(14.5px, 1.05vw, 16px); line-height: 1.5; max-width: 62ch; }
+.more ol li::marker { color: var(--gc); font-weight: 800; }
+/* The argument for the idea leads the blocks across the full width; the three under it share a row. */
+.more .why { grid-column: 1 / -1; }
+.more .why p { max-width: 92ch; font-size: clamp(15.5px, 1.1vw, 17px); }
+.more .why a { color: inherit; text-decoration: underline; text-decoration-color: var(--gc); text-underline-offset: 3px; }
+.more .why a:hover { color: var(--gc); }
+/* A Short is one column of words, so its blocks sit under the pitch before the Short it borrows from. */
+.idea.pitch .more { margin-top: 28px; }
+/* The full-width "why" block keeps every column open, so a page with no steps block (a Short) gets two columns, not two and a gap. */
+.more:not(:has(.runs)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .more:not(:has(.runs)) { grid-template-columns: minmax(0, 1fr); } }
+.ways ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-width: 62ch; }
+.ways li { padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-size: clamp(14px, 1vw, 15.5px); line-height: 1.45; }
+.ways li b { display: block; font: 700 14.5px var(--body); color: var(--ink); margin-bottom: 3px; }
+.ways li span { color: var(--muted); }
+/* An angle is named by its title; the kind of angle it is leads its line. */
+.ways li span i { font-style: normal; font-weight: 600; color: var(--ink); }
+@media (max-width: 760px) { .more { margin-top: 28px; padding-top: 20px; gap: 24px; } }
+
+/* Shelves: a long part's cards under category headings, with links to each. */
+nav.shelves { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+nav.shelves a { font: 600 13px var(--body); padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink); text-decoration: none; }
+nav.shelves a b { font-weight: 600; color: var(--muted); margin-left: 3px; }
+nav.shelves a:hover { border-color: var(--gc, var(--accent)); }
+h3.shelf { font: 700 20px/1.2 var(--display); letter-spacing: -0.01em; margin: 46px 0 16px; padding-left: 12px; border-left: 4px solid var(--gc, var(--accent)); scroll-margin-top: 8px; }
+h3.shelf span { font: 600 12px var(--body); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-left: 8px; white-space: nowrap; }
+nav.shelves + h3.shelf { margin-top: 26px; }
+/* The Past weeks button beside the week in the top bar (owner, 7 Dec 2026). */
+.asof a.old { display: inline-block; margin-left: 8px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); color: var(--ink); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.asof a.old:hover { border-color: var(--accent); color: var(--accent); }
+/* The In-depth link under every summary card and at the top of every idea page (owner, 7 Dec 2026). */
+.tw { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.deep { align-self: flex-start; font: 600 12.5px var(--body); color: var(--muted); padding: 3px 11px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); white-space: nowrap; }
+.deep:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+.crumb .deep { margin-left: 10px; }
+.podium > .tw { grid-column: span 2; }
+.podium > .tw.hero { grid-column: span 6; grid-row: span 2; }
+.podium > .tw.pitch { grid-column: span 5; }
+@media (max-width: 1000px) { .podium > .tw { grid-column: span 1; } .podium > .tw.hero, .podium > .tw.pitch { grid-column: 1 / -1; grid-row: auto; } }
+/* Not backed yet: what did not clear the bar, folded at the foot of its tab (owner, 7 Dec 2026). */
+details.held { margin: 48px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+details.held > summary { cursor: pointer; font: 700 18px/1.2 var(--display); color: var(--muted); }
+details.held > summary span { font: 600 12px var(--body); letter-spacing: 0.08em; text-transform: uppercase; margin-left: 8px; }
+details.held[open] > summary { color: var(--ink); margin-bottom: 14px; }
+details.held .grid { margin-top: 14px; }
+.why-held { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.part > p.none { font-weight: 600; color: var(--muted); }
+
+/* A Short's format read on its pitch card: the same chip as an idea page's facts. */
+.tile .fact { font: 600 12.5px var(--body); padding: 6px 10px; border-radius: 8px; background: var(--soft); color: var(--muted); margin-top: 8px; }
+.tile .fact.up, .tile .fact.lean { color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.tile .fact.down { color: var(--warn); background: color-mix(in srgb, var(--warn) 13%, transparent); }
+/* A video idea's place in its tab and its projection (lib/rank.mjs). */
+.rank { display: block; margin-top: 3px; font-size: 12.5px; line-height: 1.35; color: var(--muted); }
+.rank b { margin-right: 3px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+.rank i { font-style: normal; }
+p.ranked { margin: 0 0 8px; }
+
+/* The All Out games, easier to read (owner, 14 Dec 2026: "As-is you get overloaded by the all-out stuff").
+   Four cards open, one picture each; the rest wait in one closed fold. A game's page puts the essentials
+   at the top and the rest in named sections that start closed. */
+.grid.games { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 18px; }
+.grid.games .ttl { font-size: 17px; }
+.grid.games .num { flex-direction: column; gap: 1px; }
+.grid.games .num b { font-size: 21px; }
+details.moregames { margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+details.moregames > summary { cursor: pointer; font: 700 18px/1.2 var(--display); color: var(--gc, var(--accent)); }
+details.moregames > summary span { font: 600 14px var(--body); color: var(--muted); margin-left: 4px; }
+details.moregames[open] > summary { margin-bottom: 16px; }
+details.moregames details.held { margin-top: 32px; }
+details.moregames .notes { margin-top: 22px; }
+@media (max-width: 1000px) { .grid.games { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .grid.games { grid-template-columns: minmax(0, 1fr); } }
+.shots.n1 { grid-template-columns: minmax(0, 1fr); }
+.gloop { margin: 2px 0 14px; padding: 10px 14px; border-radius: 12px; background: var(--soft); display: grid; gap: 7px; max-width: 62ch; }
+.gloop div { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 12px; align-items: baseline; }
+.gloop dt { font: 700 11px var(--body); letter-spacing: 0.07em; text-transform: uppercase; color: var(--gc); }
+.gloop dd { margin: 0; font-size: 15px; line-height: 1.45; }
+@media (max-width: 560px) { .gloop div { grid-template-columns: minmax(0, 1fr); gap: 1px; } }
+.folds { margin-top: 30px; border-top: 1px solid var(--line); max-width: 1040px; }
+details.gfold { border-bottom: 1px solid var(--line); }
+details.gfold > summary { cursor: pointer; padding: 15px 2px; font: 700 17px/1.25 var(--display); }
+details.gfold > summary:hover, details.gfold[open] > summary { color: var(--gc); }
+.fb { padding: 0 2px 20px; }
+.fb p, .fb li { font-size: 15.5px; line-height: 1.55; max-width: 72ch; }
+.fb p { margin: 0 0 12px; }
+.fb ol { padding-left: 1.35em; display: grid; gap: 6px; margin: 0 0 12px; }
+.fb ol li::marker { color: var(--gc); font-weight: 800; }
+.fb .list { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 9px; }
+.fb .list b { margin-right: 6px; }
+.fb .list small { font-size: 12.5px; color: var(--muted); margin-right: 6px; }
+.fb a { color: inherit; text-decoration: underline; text-decoration-color: var(--gc); text-underline-offset: 3px; }
+.fb .shots { max-width: 640px; margin-bottom: 16px; }
+.fb .facts { margin: 0 0 14px; }
+.fb .fine { margin-bottom: 12px; }

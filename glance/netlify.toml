@@ -1,0 +1,9 @@
+# Idea Lab at a glance: its own Netlify site, independent of the main Idea Lab site.
+#
+# Deployed only by tools/forward-summarized.mjs, which runs the Netlify tool from THIS folder with
+# --site, --dir (the three forwarding files, dist-forward/) and --no-build.
+#
+# This file is here on purpose and is meant to stay empty of settings: with a netlify.toml in this
+# folder the Netlify tool reads this one and never walks up to the main site's netlify.toml (its
+# build command, its publish folder). The "do not list this site" and "send no referrer" headers
+# travel inside the built folder itself (_headers, written by tools/forward-summarized.mjs).

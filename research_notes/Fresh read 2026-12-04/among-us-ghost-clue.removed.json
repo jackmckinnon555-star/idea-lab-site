@@ -1,0 +1,67 @@
+{
+ "id": "among-us-ghost-clue",
+ "title": "Among Us But GHOSTS Can Send ONE Clue",
+ "alt_titles": [
+  "Dead Players Can Still Snitch in Among Us",
+  "One Word From Beyond The Grave (Among Us)"
+ ],
+ "game": "Among Us",
+ "priority": "more",
+ "format": "house-rule social deduction",
+ "tags": [
+  "Among Us",
+  "Social deduction"
+ ],
+ "when": "Play today",
+ "why_now": "Goofy Gang's ghost-hints lobby has {v:NL_xTij6A-4}, above that channel's normal, and Biffle's everyone-hides lobby has {v:2p4lyMnsI8c}. Among Us is the best-backed platform on his own channel (see the backing below), and his last one went up [in August](https://www.youtube.com/watch?v=EQBSLKlhi8k). This version is a house rule, not a mod: a dead player may type a single word into a chat everyone can see, once.",
+ "beats": [
+  "A full lobby. His videos with a big lobby have run above his normal.",
+  "Plain Among Us with the default roles. Nothing to install.",
+  "The rule: when you die you may type a single word in the group chat. No names, no colours, no room names.",
+  "Dead impostors get a word too, so a ghost can lie.",
+  "Best of three games. After each one, read the clues back and vote for the best and the worst."
+ ],
+ "thumbnail": "A see-through crewmate ghost holding up a sign with a single scribbled word, the living crew staring at it, one of them sweating. Text: ONE WORD.",
+ "caution": "Among Us has lost about half of its players and audience since his last one (the popularity check above), so it is no longer a first pick. His own record on it is strong, which is why it stays in the set at all. Other channels' Among Us videos are few right now and running about level.",
+ "attrs": {
+  "platform": "Among Us",
+  "format": "social-deduction",
+  "session": "one-sitting",
+  "group_size": 9,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "NL_xTij6A-4",
+ "proof": [
+  "2p4lyMnsI8c"
+ ],
+ "trend_match": "among us",
+ "trend_label": "Among Us videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "among us but",
+  "among us with friends"
+ ],
+ "own": {
+  "label": "His Among Us videos",
+  "match": "among us"
+ },
+ "hooks": [
+  {
+   "label": "\"But\" rule titles",
+   "match": "\\bbut\\b"
+  },
+  {
+   "label": "Ghost and dead-player twists",
+   "match": "ghost|\\bdead\\b|haunt"
+  }
+ ],
+ "players": {
+  "steam": 945360,
+  "note": "Steam only. Most Among Us players are on phones and consoles, which Steam does not count, so read this as the direction, not the size."
+ },
+ "contest": "Crew against impostors, best of three: the crew wins a round by voting the impostors out, the impostors by outlasting the vote."
+}

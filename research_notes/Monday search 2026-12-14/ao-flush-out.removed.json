@@ -1,0 +1,141 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-flush-out",
+ "title": "Flush Out",
+ "format": "pop-up heads against a plunger team",
+ "tags": [
+  "Versus",
+  "4 to 12 players"
+ ],
+ "topic": {
+  "name": "Skibidi Toilet (the web series)",
+  "kind": "character",
+  "source": "kids-youtube",
+  "owned_by": "DaFuq!?Boom!, its creator",
+  "alternatives": [
+   "Singing heads that pop out of a town's toilets and drains, against a team with plungers, under our own name and with our own characters"
+  ],
+  "match": "skibidi",
+  "search": [
+   "skibidi toilet",
+   "skibidi toilet new episode"
+  ]
+ },
+ "pitch": "One team hides in a town full of toilets and pops up to sing. The other team runs around with plungers to flush them. Every second a head stays up and singing is a point, so the heads keep popping up where nobody is looking.",
+ "video_title": "Flush Them Before They SING",
+ "alt_titles": [
+  "My Friends Hid In Every Toilet In Town",
+  "Toilets vs Plungers: Last Song Wins"
+ ],
+ "contest": "Team against team, then sides swap: the team whose heads sang longest in total before being flushed wins the match.",
+ "why_now": "Skibidi Toilet is still landing new episodes, and gaming channels riding it are running above their normal. ViewStats' sweep has autumnreact's reaction to the newest episode at {v:uj6BskLcJ_k}, {m:uj6BskLcJ_k} its channel's normal on ViewStats, a week after upload; digitizedpixels' look at a Roblox game built on its giant characters at {v:p-koHvzyGrQ}, {m:p-koHvzyGrQ} its channel's normal, six days after upload; and iulitm's fan-made episodes at {v:kGjS4clA1tA}, {m:kGjS4clA1tA}, and {v:DbDH6xMEACU}, {m:DbDH6xMEACU}. The two newest run higher against their channels' normal than the two older ones, so the wave is holding, not falling. Why they did well: kids follow the toilets-against-cameras war episode by episode. Strike what will not carry: the series' own audience, and its characters, which we cannot use. What is left is the war itself, a silly head popping out of a toilet against someone trying to flush it, which plays as whack-a-mole between two teams. All Out's games on it are tower defence ({ao:6a9c6f11e0108d602ac09668}, {ao:6b02334571ca70969b02750d}); none is played as a versus between players.",
+ "beats": [
+  "Two teams on a town block with dozens of toilets, drains and bathtubs. One team are the heads, the other the plungers.",
+  "Heads hide inside any toilet and travel through the pipes to any toilet connected to it. Pop up to sing: every second singing is a point.",
+  "Plungers run the streets. Reach a head that is up and slam the plunger to flush it; it comes back in a random toilet after a few seconds.",
+  "Every minute the team behind gets a giant for a short while: a huge head that knocks plungers flat, or a huge plunger that flushes a whole street.",
+  "After three minutes the sides swap. The team whose heads sang longest wins."
+ ],
+ "thumbnail": "His avatar's head popping out of a toilet mid-song with a huge open mouth, a friend diving at him with a giant plunger, more heads poking out of drains behind them.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "lead": "uj6BskLcJ_k",
+ "proof": [
+  "p-koHvzyGrQ",
+  "kGjS4clA1tA",
+  "DbDH6xMEACU"
+ ],
+ "trend_match": "skibidi",
+ "trend_label": "Skibidi Toilet videos",
+ "search": [
+  "skibidi toilet",
+  "skibidi toilet new episode"
+ ],
+ "own": {
+  "label": "Skibidi Toilet videos",
+  "match": "skibidi|toilet tower defense|cameraman tower defense"
+ },
+ "hooks": [
+  {
+   "label": "\"vs\" titles",
+   "match": "\\bvs\\b"
+  },
+  {
+   "label": "Hide titles",
+   "match": "\\bhid(e|ing)?\\b"
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One town block dotted with toilets and drains, pipes that join them, a pop-up and a sing, a plunger slam and a timed giant for the side behind. The pipe travel is the part to get right: heads must be able to vanish and come up somewhere nobody expects."
+ },
+ "all_out_like": [
+  {
+   "id": "6a9c6f11e0108d602ac09668",
+   "why": "A tower defence on the same toilets",
+   "differs": "By its name a tower defence against waves; ours is players against players, popping up and flushing."
+  },
+  {
+   "id": "6b02334571ca70969b02750d",
+   "why": "A camera defence game with a Christmas event",
+   "differs": "By its name a defence tycoon; ours is one short versus with a winner every six minutes."
+  }
+ ],
+ "on_all_out": "Two defence games on the same war are on All Out ({ao:6a9c6f11e0108d602ac09668}, {ao:6b02334571ca70969b02750d}). Nothing found by name is a versus between players. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Pop up and sing, or chase down a head and flush it.",
+  "get": "Points every second you sing, a flush every time a plunger lands, and a giant when your team falls behind.",
+  "again": "A half is three minutes, sides swap, and the giant means no lead is safe."
+ },
+ "case": "Skibidi Toilet's gaming videos are above their channels' normal this week, the newest highest, and its audience is the young end of his. Every All Out game on it is a defence game. A versus where one team hides in toilets and the other flushes them is the war kids watch, played between friends, and nothing on All Out offers it.",
+ "holds": "A half is three minutes, the pipes make every round different, and the giant for the side behind keeps the score close to the end.",
+ "risk": "The series belongs to its creator, so the look must be ours and the pull of its characters does not come with it. Its audience is young, and it has run for years, so it rises and falls with each new episode. Two of the four outliers are fan-made episodes, not friends playing. Hide-and-pop games live or die on the pipes: if heads cannot surprise the plungers, the plungers always win.",
+ "too_close": "Nothing from Skibidi Toilet: not its name, its song, its toilet characters, its camera, speaker or TV heads, or its giants. Our heads and plungers are our own.",
+ "outside": [
+  {
+   "label": "Skibidi on YouTube",
+   "text": "autumnreact's reaction to the newest episode ran at {m:uj6BskLcJ_k} against its channel's normal, and digitizedpixels' video on a Roblox game built on it at {m:p-koHvzyGrQ}."
+  },
+  {
+   "label": "Against",
+   "text": "iulitm's fan-made episodes ran at {m:DbDH6xMEACU} and {m:kGjS4clA1tA}, lower than the newest videos, and none of the four is friends playing against each other."
+  }
+ ],
+ "detail": [
+  "A new player learns the game on their first side. As a head they drop into a toilet, see the pipe map, pick where to come up and sing until a plunger arrives. As a plunger they run toward the sound of singing and slam. Inside a minute both jobs make sense.",
+  "The middle of a half is the pipes. Good heads pop up in pairs at opposite ends of the street so one plunger cannot reach both, and good plungers learn to stand on a junction and wait. When one team falls behind, its giant arrives and the whole street turns.",
+  "At the end of the second half the two singing totals go up side by side and the winner is shown. A match is about six minutes, and the losing team always wants the heads first next time."
+ ],
+ "options": [
+  {
+   "name": "One street, no giants",
+   "text": "The smallest first version: one street, ten toilets, no pipes and no giants. Heads simply pop up where they are. The longest total singing still wins."
+  },
+  {
+   "name": "Everyone for himself",
+   "text": "No teams: every player is a head, and each one flushed becomes a plunger. The last head still singing wins."
+  },
+  {
+   "name": "Song on the board",
+   "text": "A shared song plays, and singing on the beat scores double. Heads gamble on staying up for the chorus. The highest total still wins."
+  },
+  {
+   "name": "A frozen town",
+   "text": "A winter coat: the town is snowed in, the drains are ice holes and plungers slide on the streets. Won the same way."
+  },
+  {
+   "name": "A new town each month",
+   "text": "A new place every month, a school and then a shopping centre, each with its own pipe map. Same win: the longest singing."
+  }
+ ]
+}

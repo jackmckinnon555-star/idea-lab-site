@@ -1,0 +1,82 @@
+{
+ "id": "volleyball-king-court",
+ "title": "Everyone Partners With Everyone: Who's The REAL Best Volleyball Player?",
+ "alt_titles": [
+  "King Of The Court With My Friends (just volleyball)",
+  "2v2 Volleyball But Partners Change Every Game"
+ ],
+ "game": "just volleyball",
+ "priority": "more",
+ "format": "rotating-partner 2v2",
+ "tags": [
+  "Party",
+  "PC game"
+ ],
+ "when": "Play today",
+ "why_now": "just volleyball is the sports party game of the month on Steam: {f:w14-r4c-volley}. In today's saved YouTube search it is still being posted every day by different channels: Thầy Giáo Ba's amateur team video, a day old, has {v:TTGVWHaa4G4}, ABEN's second part, two against two, has {v:rsXd3a1fEYg}, a six-a-side stream against O2H has {v:8JGSvaCXe6Y}, and xQc's ranked video has {v:jjV836grmKs}. Only one of these, xQc's I'm Going Pro in This Game, is in the ViewStats sweep, at {m:pdun2xNrW_c} its channel's normal, so it falls short of two. Steam had [about 4,900 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5037200), against [about 4,600 at an earlier read the same day](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5037200): level or a little up, four weeks after release. Teams hide who is actually good. Rotating partners so everyone plays with and against everyone, and counting each player's own wins, finds out.",
+ "beats": [
+  "Four friends, three short 2v2 games so every pair plays together once.",
+  "Then three more, so every pair also plays against every other pair.",
+  "Each player gets a point for every game his side wins.",
+  "A board on screen after every game.",
+  "Most points wins; a tie goes to a 1v1 to three points."
+ ],
+ "detail": [
+  "The first game decides nothing, but it shows who can serve. After that the talk is all about who carried whom: a player on a winning streak gets a weaker partner next and has to prove it was him.",
+  "It turns halfway, when the player who has won every game is paired with the friend who has lost every game. The last ten minutes are the final rotation with the board close and partners blaming each other out loud."
+ ],
+ "options": [
+  {
+   "name": "Six friends",
+   "title": "3v3 Volleyball But Captains Pick Teams Every Game",
+   "text": "With six, the two players with the most points so far captain and pick teams before each game. Most points at the end wins."
+  },
+  {
+   "name": "Worst carry",
+   "title": "Volleyball But The Best Player Gets The WORST Partner",
+   "text": "After every game the leader is paired with whoever is last. Most points at the end wins."
+  },
+  {
+   "name": "Ranked",
+   "title": "We All Played Ranked Volleyball For 1 Hour: Who Got Highest?",
+   "text": "Everyone plays ranked on his own for an hour. The highest rank at the end wins."
+  }
+ ],
+ "thumbnail": "Him spiking over the net while his own partner lies face down behind him, a points board in the corner with his name on top. Text: WHO'S ACTUALLY GOOD?",
+ "caution": "Not aligned with evidence from ViewStats: only one outlier on this game; the case is our YouTube searches of 14 Dec and its Steam player count. Earlier today a main-channel idea on this game came out for that reason; this one is for SSundee Plus with a different format. Every friend needs a copy, and check in a private game that teams can be set by hand.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "rsXd3a1fEYg",
+ "proof": [
+  "TTGVWHaa4G4",
+  "8JGSvaCXe6Y",
+  "pdun2xNrW_c"
+ ],
+ "trend_match": "just volleyball",
+ "trend_label": "just volleyball videos",
+ "ready_to_play": true,
+ "search": [
+  "just volleyball game"
+ ],
+ "own": {
+  "label": "just volleyball videos",
+  "match": "just volleyball"
+ },
+ "hooks": [
+  {
+   "label": "\"Best player\" titles",
+   "match": "best (volleyball )?player|who'?s (the )?(real )?best"
+  },
+  {
+   "label": "2v2 titles",
+   "match": "\\b2 ?v ?2\\b|partners?"
+  }
+ ],
+ "players": {
+  "steam": 5037200
+ },
+ "contest": "Four friends play 2v2 with partners rotated so everyone plays with and against everyone: each player scores for every game his side wins, and the most points wins.",
+ "shelf": "Party and card games"
+}

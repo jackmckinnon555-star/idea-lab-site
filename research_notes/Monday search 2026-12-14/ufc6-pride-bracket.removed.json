@@ -1,0 +1,77 @@
+{
+ "id": "ufc6-pride-bracket",
+ "title": "I Hosted A PRIDE Tournament For My Friends (UFC 6)",
+ "alt_titles": [
+  "One Loss And You're OUT: UFC 6 PRIDE Bracket",
+  "Last Fighter Standing in UFC 6's PRIDE Expansion"
+ ],
+ "game": "EA Sports UFC 6",
+ "priority": "more",
+ "format": "knockout fight bracket",
+ "tags": [
+  "Sports",
+  "Console"
+ ],
+ "when": "Play today: PRIDE expansion out since 11 Dec",
+ "why_now": "UFC 6 got its PRIDE expansion this week: {f:w14-r3b-ufc6-pride}. Two videos on it in the ViewStats sweep are three and four days old: Nebality playing the PRIDE mode early has {v:LoWt9djltPk}, {m:LoWt9djltPk} his channel's normal on ViewStats, and nazufc's PRIDE mode stream has {v:l1TmnAYHifU}, {m:l1TmnAYHifU} his channel's normal on ViewStats. Both are one player trying the new mode against the computer. The mode itself is a tournament, so the same bracket played between friends is the obvious contest, and nobody in the sweep has made it. UFC 6 is on consoles only, so there is no public player count and its direction is not known; this rests on the two videos and the release date.",
+ "beats": [
+  "Four friends draft fighters in turn from the PRIDE roster, no repeats.",
+  "A drawn bracket: two semi-finals, then the final.",
+  "Every fight under PRIDE rules in the four-cornered ring.",
+  "One loss and you are out.",
+  "The last fighter unbeaten wins the belt."
+ ],
+ "detail": [
+  "It opens on the draft, and that is half the video: four people who know nothing about PRIDE picking fighters by how they look, and one friend who looked them up and takes the best one first. The semi-finals are the first time anyone learns the new rules, mostly by losing to them.",
+  "It turns in the final, when the two left know each other's habits from watching the semis. The losers sit in as commentators for the final, so the last ten minutes have the whole group shouting over one fight."
+ ],
+ "options": [
+  {
+   "name": "Round robin",
+   "title": "Everyone Fights Everyone: UFC 6 PRIDE League",
+   "text": "Each friend fights each of the others once. Most wins takes it, with a final fight to break a tie."
+  },
+  {
+   "name": "Random fighters",
+   "title": "UFC 6 Tournament But Our Fighters Are RANDOM",
+   "text": "Fighters picked at random for each fight in place of a draft. The last one unbeaten wins."
+  },
+  {
+   "name": "Winner stays",
+   "title": "Winner Stays On: How Long Can I Last in UFC 6?",
+   "text": "The winner keeps fighting the next friend in line. The longest run of wins in the session takes it."
+  },
+  {
+   "name": "Mismatch",
+   "title": "Smallest Fighter vs Biggest: UFC 6 Openweight Bracket",
+   "text": "The bracket runs on openweight matchups, so the draft has to weigh size against skill. The last one unbeaten wins."
+  }
+ ],
+ "thumbnail": "Him in the four-cornered ring with the belt held up, three friends' fighters slumped against the ropes behind him. Text: ONE LOSS = OUT.",
+ "caution": "The expansion is paid on the standard edition and runs on PS5 and Xbox only. Fights show cuts on faces: keep the thumbnail on the belt and the ring, not on a fighter's face after a fight. Fighting games are new to this channel, so there is no record of his on it either way.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "LoWt9djltPk",
+ "proof": [
+  "l1TmnAYHifU"
+ ],
+ "trend_match": "\\bufc ?6\\b",
+ "trend_label": "UFC 6 videos",
+ "ready_to_play": true,
+ "search": [
+  "ufc 6 pride"
+ ],
+ "own": {
+  "label": "His UFC 6 videos",
+  "match": "\\bufc ?6\\b"
+ },
+ "hooks": [
+  {
+   "label": "Tournament titles",
+   "match": "\\btournament\\b|\\bbracket\\b"
+  }
+ ],
+ "contest": "Four friends in a one-loss-and-out bracket of PRIDE fights: the last one unbeaten wins."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "idea-lab-site",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Weekly video-idea sets for SSundee and SSundee Plus, with the research they are built from. Static site on Netlify.",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "model": "node tools/fit-model.mjs",
+    "research:import": "node tools/import-research.mjs",
+    "week:start": "node tools/run.mjs start",
+    "week:done": "node tools/run.mjs done",
+    "week:carry": "node tools/carry.mjs",
+    "week:gather": "node tools/gather.mjs",
+    "week:radar": "node tools/radar.mjs",
+    "week:risers": "node tools/risers.mjs",
+    "week:idea-lab": "node tools/import-idea-lab.mjs",
+    "week:evidence": "node tools/evidence.mjs",
+    "week:check": "node tools/week.mjs check",
+    "week:publish": "node tools/week.mjs publish",
+    "week:confirm": "node tools/confirm.mjs",
+    "week:status": "node tools/confirm.mjs --status",
+    "day:candidates": "node tools/daily.mjs candidates",
+    "day:searches": "node tools/daily.mjs searches",
+    "day:check": "node tools/daily.mjs check",
+    "day:publish": "node tools/daily.mjs publish",
+    "day:replay": "node tools/daily.mjs replay",
+    "deploy": "node tools/deploy.mjs",
+    "summary:forward": "node tools/forward-summarized.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "marked": "^14.1.4"
+  }
+}

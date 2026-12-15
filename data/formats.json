@@ -1,0 +1,142 @@
+[
+  {
+    "id": "survive-a-hazard",
+    "pattern": "Survive [a hazard] in [game]",
+    "kind": "game",
+    "proof": [
+      {
+        "id": "EQyS3xaCKdc",
+        "channel": "mrchanoman",
+        "multiple": 7.3,
+        "source": "https://www.youtube.com/watch?v=EQyS3xaCKdc",
+        "sweep": "2026-12-14-month"
+      },
+      {
+        "id": "zbwa650CyGQ",
+        "channel": "jjmaizen1",
+        "multiple": 11.6,
+        "source": "https://www.youtube.com/watch?v=zbwa650CyGQ",
+        "sweep": "2026-12-14-month"
+      }
+    ]
+  },
+  {
+    "id": "prank-the-runner",
+    "pattern": "Pranking [a runner] until they [fail]",
+    "kind": "video",
+    "proof": [
+      {
+        "id": "2OLv0SV8LQc",
+        "channel": "lewisfulham",
+        "multiple": 3.7,
+        "source": "https://www.youtube.com/watch?v=2OLv0SV8LQc",
+        "sweep": "2026-12-14-month"
+      },
+      {
+        "id": "VJlfhQnfGYk",
+        "channel": "neotasticgaming",
+        "multiple": 3.4,
+        "source": "https://www.youtube.com/watch?v=VJlfhQnfGYk",
+        "sweep": "2026-12-14-month"
+      }
+    ]
+  },
+  {
+    "id": "spend-big-in-game",
+    "pattern": "Spending [a huge amount] in [game]",
+    "kind": "video",
+    "proof": [
+      {
+        "id": "_0BbXc_gmE8",
+        "channel": "orangeisshort",
+        "multiple": 19.2,
+        "source": "https://www.youtube.com/watch?v=_0BbXc_gmE8",
+        "sweep": "2026-12-14-daily"
+      },
+      {
+        "id": "aT6bA9bKI28",
+        "channel": "foltynplays",
+        "multiple": 3.5,
+        "source": "https://www.youtube.com/watch?v=aT6bA9bKI28",
+        "sweep": "2026-12-02-ssundee"
+      },
+      {
+        "id": "Uf42WawPq-Q",
+        "channel": "projectsupreme4",
+        "multiple": 3,
+        "source": "https://www.youtube.com/watch?v=Uf42WawPq-Q",
+        "sweep": "2026-12-14-daily"
+      },
+      {
+        "id": "nSIjx56mudk",
+        "channel": "zkriptgt",
+        "multiple": 3.5,
+        "source": "https://www.youtube.com/watch?v=nSIjx56mudk",
+        "sweep": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "id": "troll-as-character",
+    "pattern": "Trolling [someone] as [a character] in [game]",
+    "kind": "video",
+    "proof": [
+      {
+        "id": "QzNZdITQTPA",
+        "channel": "valekis",
+        "multiple": 5.6,
+        "source": "https://www.youtube.com/watch?v=QzNZdITQTPA",
+        "sweep": "2026-12-14-daily"
+      },
+      {
+        "id": "J5PiAxqbAfY",
+        "channel": "ghoulzgaming",
+        "multiple": 2.9,
+        "source": "https://www.youtube.com/watch?v=J5PiAxqbAfY",
+        "sweep": "2026-12-14-daily"
+      },
+      {
+        "id": "mzQsYzqN8iQ",
+        "channel": "mikeyspikey9606",
+        "multiple": 4.3,
+        "source": "https://www.youtube.com/watch?v=mzQsYzqN8iQ",
+        "sweep": "2026-12-14-month"
+      }
+    ]
+  },
+  {
+    "id": "hide-and-seek-but",
+    "pattern": "Hide and Seek but [a twist]",
+    "kind": "game",
+    "proof": [
+      {
+        "id": "raNJG3I-6xo",
+        "channel": "cheappickle",
+        "multiple": 5,
+        "source": "https://www.youtube.com/watch?v=raNJG3I-6xo",
+        "sweep": "2026-12-02-ssundee"
+      },
+      {
+        "id": "9SHTLfs6eZU",
+        "channel": "daukey",
+        "multiple": 3.6,
+        "source": "https://www.youtube.com/watch?v=9SHTLfs6eZU",
+        "sweep": "2026-12-14-month"
+      },
+      {
+        "id": "zpftGIZ2XKw",
+        "channel": "overstrand",
+        "multiple": 3.4,
+        "source": "https://www.youtube.com/watch?v=zpftGIZ2XKw",
+        "sweep": "2026-12-14-month"
+      },
+      {
+        "id": "0nXl3Lk18os",
+        "channel": "scrapman",
+        "multiple": 2.9,
+        "source": "https://www.youtube.com/watch?v=0nXl3Lk18os",
+        "sweep": "2026-12-14-month"
+      }
+    ]
+  }
+]

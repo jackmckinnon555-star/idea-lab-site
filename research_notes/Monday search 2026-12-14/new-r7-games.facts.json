@@ -1,0 +1,18 @@
+{
+  "w14-r7-btd6-players": {
+    "text": "Bloons TD 6 had 11,234 playing on Steam when we read it on 14 Dec",
+    "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=960090"
+  },
+  "w14-r7-btd6-update": {
+    "text": "the newest Bloons TD 6 update, out on 2 Dec, added an official mod editor that changes how towers, heroes and bloons work",
+    "source": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566560"
+  },
+  "w14-r7-pyramids-players": {
+    "text": "How They Built the Pyramids, a building game for one to eight players out on Steam since 13 Nov, had 4,341 playing when we read it on 14 Dec",
+    "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5458210"
+  },
+  "w14-r7-pico-players": {
+    "text": "Sonic Pico Park had 77 playing on Steam when we read it on 14 Dec, though most of its players are on PlayStation, Xbox and Switch, which no public counter shows",
+    "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4304060"
+  }
+}

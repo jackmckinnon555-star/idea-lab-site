@@ -1,0 +1,8 @@
+[
+  { "kind": "shortsref", "query": "1 vs 100 vs 1000", "filter": "year", "id": "ragdoll-shorts" },
+  { "kind": "shortsref", "query": "$1 vs $1,000,000", "filter": "year", "id": "ragdoll-shorts" },
+  { "kind": "shortsref", "query": "ragdoll 1000", "filter": "year", "id": "ragdoll-shorts" },
+  { "kind": "shortsref", "query": "crushing 1000", "filter": "year", "id": "ragdoll-shorts" },
+  { "kind": "shortsref", "query": "how many does it take to stop", "filter": "year", "id": "ragdoll-shorts" },
+  { "kind": "shortsref", "query": "level 1 to level 100", "filter": "year", "id": "ragdoll-shorts" }
+]

@@ -1,0 +1,671 @@
+[
+ {
+  "id": "hob-last-hidden",
+  "title": "Last One The Hob Finds WINS (Roblox)",
+  "alt_titles": [
+   "Who Can Hide From The Hob The LONGEST?",
+   "I Called Which Friend The Hob Would Catch FIRST"
+  ],
+  "game": "The Hob",
+  "priority": "more",
+  "format": "last one found, with a call on who goes first",
+  "tags": [
+   "Roblox",
+   "Rising game"
+  ],
+  "when": "Play today",
+  "why_now": "Two channels in ViewStats' sweep played the same new horror game this week. Karutaclan's NAH THIS ROBLOX GAME MADE MY SOUL ASCEND | The Hobb sleepover has {v:c_t5LBdpnHM}, at {m:c_t5LBdpnHM} its channel's normal on ViewStats, and quimic's The HOB FUNNY MOMENTS has {v:7qloe5S3tkU}, at {m:7qloe5S3tkU} its channel's normal on ViewStats. Both are friends playing it together, not guides. The game is The Hob: {f:w14-r2-hob-page}. It was [made on 23 Nov and had about 2,600 playing on 14 Dec, up to 15 to a server](https://games.roblox.com/v1/games?universeIds=10778709503), so it is small and new, and the pull is the videos, not the player count. Neither video turns it into a contest. Hiding from a monster with friends is a format he knows: his Trying To Survive Roblox Skinwalkers ran at {m:_v43S6XDdhE} against his normal at the time.",
+  "beats": [
+   "Five friends, one server, three nights.",
+   "Before each night everyone says out loud who they think the creature catches first.",
+   "Then everyone hides alone. Nobody may hide in the same room as a friend.",
+   "The last one still free when the night ends, or the last one caught, wins the night.",
+   "A right call on who goes first is worth a bonus point. Most points after three nights wins."
+  ],
+  "detail": [
+   "The first night is everyone learning the house at once, with the creature already loose. The jokes come from the calls: everyone names the friend they think is worst at hiding, and that friend spends the night trying to prove them wrong.",
+   "It turns on the second night, when the group knows the hiding spots and starts racing each other to the good ones. Two friends heading for the same cupboard is the tension, because one of them has to leave.",
+   "The third night decides it. The leader is the one everyone calls to go first, and the last ten minutes are whoever is still hidden whispering on voice while the creature walks past."
+  ],
+  "options": [
+   {
+    "name": "Snitch rule",
+    "title": "If I Get Caught, I Tell The Hob Where You Are",
+    "text": "A caught player may call out one friend's hiding place on voice. The last one hidden still wins the night, and the most nights wins."
+   },
+   {
+    "name": "Pairs",
+    "title": "2v2v2 Hide From The Hob: Last Pair Standing Wins",
+    "text": "Teams of two hide together. A pair is out when both are caught, and the last pair free wins the night."
+   },
+   {
+    "name": "Never stop moving",
+    "title": "We Can't Stay Hidden For More Than 30 Seconds From The Hob",
+    "text": "No camping: every player has to change hiding spot when a friend counts to thirty. The last one free wins."
+   },
+   {
+    "name": "Loser keeps watch",
+    "title": "The First One Caught Has To Find Everyone Else",
+    "text": "The first player caught each night joins in as a spotter who calls out friends on voice. The last one hidden wins the night."
+   }
+  ],
+  "thumbnail": "A dark bedroom at a sleepover, his avatar squeezed under a bed with wide eyes while a tall shadow stands in the doorway and two friends peek out of a wardrobe. Text: LAST ONE WINS.",
+  "caution": "The Hob is a horror game made by one developer, rated 9+: play it once first and check the scares stay mild, that friends can hide separately on one server, and what ends a night. The page's line about friends turning on each other may mean a traitor mechanic: if there is one, use it as the snitch option, not on top of the call. His only video in the sweep's horror lane is this one: the Skinwalkers video is the nearest record.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "hide-and-seek",
+   "session": "one-sitting",
+   "group_size": 5,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "c_t5LBdpnHM",
+  "proof": [
+   "7qloe5S3tkU",
+   "_v43S6XDdhE"
+  ],
+  "trend_match": "\\bthe hobb?\\b|\\bhobb? sleepover",
+  "trend_label": "The Hob videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "the hob roblox",
+   "the hob sleepover roblox"
+  ],
+  "own": {
+   "label": "The Hob videos",
+   "match": "\\bthe hobb?\\b"
+  },
+  "hooks": [
+   {
+    "label": "Last one wins titles",
+    "match": "last (one|to)|\\bwins\\b"
+  },
+   {
+    "label": "Hide titles",
+    "match": "\\bhid(e|ing)\\b"
+   }
+  ],
+  "players": {
+   "roblox": 117715242418080
+  },
+  "contest": "Everyone against everyone over three nights: the last one the creature finds wins the night, a right call on who gets caught first is a bonus point, and the most points wins.",
+  "shelf": "Roblox: survive and escape"
+ },
+ {
+  "id": "apl-wave-race",
+  "title": "Same Gems, Who Gets The FURTHEST? (Anime Pixel Legends)",
+  "alt_titles": [
+   "I Summoned My Team With My Friends' Gems in Anime Pixel Legends",
+   "Whose Anime Team Survives The MOST Waves?"
+  ],
+  "game": "Anime Pixel Legends",
+  "priority": "more",
+  "format": "equal summons, then furthest Infinite wave",
+  "tags": [
+   "Roblox",
+   "Rising game"
+  ],
+  "when": "Play today",
+  "why_now": "The biggest new Roblox game in ViewStats' sweep is Anime Pixel Legends, and every video on it is a guide. Chrisuyt's short best-guide video on it has {v:iCw4S6aCEGY}, at {m:iCw4S6aCEGY} its channel's normal on ViewStats; his THE NEW BEST GUIDE & TIER LIST has {v:1Ctnx1EDXcM}, at {m:1Ctnx1EDXcM}; and itzvexo's EVERYTHING TIERLIST has {v:PKzOnMBQ0S0}, at {m:PKzOnMBQ0S0}. Those are small channels far above their normal, which says people are searching for the game, not that a friends video on it is proven. The game was [made on 5 Nov and had about 835,000 playing on 14 Dec](https://games.roblox.com/v1/games?universeIds=10774764208). It is an auto-battler where {f:w14-r2-apl-infinite}, and {f:w14-r2-apl-summon}. That makes a clean contest: same gems, summon, and see whose team gets furthest. Rare anime summons have worked for him: his video unlocking a one-in-millions anime character in Roblox ran at {m:M6iNgLDQw10} against his normal at the time.",
+  "beats": [
+   "Four friends, fresh accounts, the same number of gems each from the starting rewards.",
+   "Summon on camera one after another, so every rare pull lands in front of the others.",
+   "Twenty minutes to set up a team: slots, gear, levels.",
+   "Then everyone starts Infinite mode at once. Waves are called out as they go.",
+   "The furthest wave reached when a team falls wins. A tie is broken on time."
+  ],
+  "detail": [
+   "The opening is the summons, which is where the laughs are: one friend pulls something rare on his first try and the rest pull duplicates. The pulls are taken in turns so the reactions are on camera.",
+   "The middle is twenty minutes of building, with everyone sure their team is the strongest and nobody able to prove it. It turns when the first team falls on an early boss wave and that player has to watch the rest.",
+   "The last ten minutes are the two teams still going, wave against wave, with the others calling out the counts. It ends on the wave that finally takes the last team down."
+  ],
+  "options": [
+   {
+    "name": "Summon for each other",
+    "title": "My Friends Summoned My Team in Anime Pixel Legends",
+    "text": "Each player does the summons for the friend on his left. Teams are what someone else pulled. The furthest wave wins."
+   },
+   {
+    "name": "Ten pulls only",
+    "title": "ONE 10-Pull Each: Whose Team Gets The Furthest?",
+    "text": "Everyone gets exactly one ten-pull and keeps whatever comes. No more summons. The furthest wave wins."
+   },
+   {
+    "name": "Worst unit forced",
+    "title": "You Have To Use Your WORST Summon in Anime Pixel Legends",
+    "text": "Every team must keep its lowest-rarity pull in a slot. The furthest wave wins."
+   },
+   {
+    "name": "Best of three",
+    "title": "3 Rounds of Summons: Who Survives The MOST Waves?",
+    "text": "Three short rounds, each from a new set of pulls if the game allows a reset. The furthest wave wins each round, and two round wins take it."
+   }
+  ],
+  "thumbnail": "Four small pixel-art anime teams side by side over a wave counter, his team still standing on a high wave and his friends' teams lying flat. Text: SAME GEMS.",
+  "caution": "Every sweep video on this game is a guide or a tier list, so nothing yet shows friends playing it. Check that new accounts get enough gems for a few pulls and whether Infinite runs can be played side by side on one server. An auto-battler can be slow to watch: keep the build short and cut to the pulls and the last waves. The Toilet Tower Defense blind draft of earlier weeks was also a team-building contest; this one is decided by a wave count, not a draft.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "iCw4S6aCEGY",
+  "proof": [
+   "1Ctnx1EDXcM",
+   "PKzOnMBQ0S0",
+   "UPHSJ9VMjvA"
+  ],
+  "trend_match": "anime pixel legends",
+  "trend_label": "Anime Pixel Legends videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "anime pixel legends roblox"
+  ],
+  "own": {
+   "label": "Anime Pixel Legends videos",
+   "match": "anime pixel legends"
+  },
+  "hooks": [
+   {
+    "label": "Summon titles",
+    "match": "summon"
+   },
+   {
+    "label": "Furthest or most waves titles",
+    "match": "furthest|most waves"
+   }
+  ],
+  "players": {
+   "roblox": 127888232241302
+  },
+  "contest": "Everyone against everyone: the same gems to summon a team, then the team that reaches the furthest wave in Infinite mode wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ },
+ {
+  "id": "blox-gacha-brawl",
+  "title": "Random Fruit Every Round: Last One Standing WINS (Blox Fruits)",
+  "alt_titles": [
+   "We Can Only Use The Fruit The Gacha Gives Us",
+   "Blox Fruits But Every Round Is a NEW Random Fruit"
+  ],
+  "game": "Blox Fruits",
+  "priority": "more",
+  "format": "gacha fruit each round, free-for-all",
+  "tags": [
+   "Roblox",
+   "Big game"
+  ],
+  "when": "Play today",
+  "why_now": "Blox Fruits had three videos in ViewStats' sweep this week, all news. Meenyu's Blox Fruits Just Did WHAT? has {v:HAsJfupFBYs}, at {m:HAsJfupFBYs} its channel's normal on ViewStats; kittgaming's Blox Fruits NEW ISLANDS!! has {v:-MvzjmHhjs4}, at {m:-MvzjmHhjs4}; and wenloco's Every Blox Fruit Is Getting a SKILL TREE has {v:VVc2pg_YhfA}, at {m:VVc2pg_YhfA}. We found no official patch notes for the new islands or the skill tree, so treat the update as talk until it lands. What is not talk is the audience: it had [about 278,000 playing on 14 Dec, up to 12 to a server](https://games.roblox.com/v1/games?universeIds=994732206). None of the three is friends fighting each other. A random fruit is a hook he has used: I Got The Most OVERPOWERED Fruit in Roblox Anime Fruit ran at {m:JVEqtKbjecw} against his normal at the time, on a different fruit game.",
+  "beats": [
+   "Four friends on one server, each with a character high enough to fight.",
+   "Every round starts at the fruit gacha: each player rolls once and has to eat what comes out.",
+   "Two minutes to learn the moves, then a free-for-all in one agreed spot.",
+   "The last one standing wins the round.",
+   "Five rounds, five new fruits. The most round wins takes it."
+  ],
+  "detail": [
+   "The opening is the first roll: four fruits nobody chose, and four players reading the moves out loud to each other. Whoever rolls a strong fruit starts as the favourite and everyone turns on him.",
+   "It turns in the middle rounds, when a weak fruit wins a round on its own trick and the leader gets a bad roll. The laughs are in the two minutes of practice, everyone trying moves on rocks before the fight.",
+   "The last round is played for the win, with the leader praying for a good roll. It ends on one last fight between whoever is left."
+  ],
+  "options": [
+   {
+    "name": "Swap fruits",
+    "title": "I Have To Use My Friend's Fruit in Blox Fruits",
+    "text": "After rolling, everyone hands their fruit to the player on their left before the fight, if the game lets fruits be dropped. Last one standing wins each round."
+   },
+   {
+    "name": "Loser rerolls",
+    "title": "Only The LOSER Gets a New Fruit in Blox Fruits",
+    "text": "Only the player knocked out first in a round rolls again. Winners keep their fruit. The most round wins takes it."
+   },
+   {
+    "name": "1v1 bracket",
+    "title": "Random Fruit Tournament in Blox Fruits",
+    "text": "A knockout bracket of one-on-one fights, a new roll before every match. The last one unbeaten wins."
+   },
+   {
+    "name": "New island",
+    "title": "Random Fruit Fight on Blox Fruits' NEW Island",
+    "text": "If the new islands land, fight every round on them. Last one standing wins each round."
+   }
+  ],
+  "thumbnail": "Four avatars on a beach, each holding a different glowing fruit, his one a tiny weak-looking fruit while his friend holds a huge flaming one. Text: RANDOM FRUIT.",
+  "caution": "The sweep's videos are news, and the update they talk about is not confirmed: if it has not landed, the idea works on the current map. PvP and the gacha both need levels and money, so check the group's accounts first; if one is far ahead, use fresh accounts and fight once all are past the level where PvP opens. The gacha may have a cooldown between rolls: if so, buy random fruits from the dealer instead, or play fewer rounds.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "HAsJfupFBYs",
+  "proof": [
+   "-MvzjmHhjs4",
+   "VVc2pg_YhfA"
+  ],
+  "trend_match": "blox fruits?",
+  "trend_label": "Blox Fruits videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "blox fruits",
+   "blox fruits random fruit with friends"
+  ],
+  "own": {
+   "label": "Blox Fruits videos",
+   "match": "blox fruits?"
+  },
+  "hooks": [
+   {
+    "label": "Random titles",
+    "match": "random"
+   },
+   {
+    "label": "Last one standing titles",
+    "match": "last one|standing"
+   }
+  ],
+  "players": {
+   "roblox": 2753915549
+  },
+  "contest": "Everyone against everyone: each round every player eats a random fruit from the gacha and fights a free-for-all, the last one standing wins the round, and the most rounds won wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "ps99-secret-santa",
+  "title": "Secret Santa But The WORST Gift Loses (Pet Simulator 99)",
+  "alt_titles": [
+   "I Hatched a Christmas Gift For My Friend in Pet Simulator 99",
+   "Whoever Gives The RAREST Pet Wins Secret Santa"
+  ],
+  "game": "Pet Simulator 99",
+  "priority": "more",
+  "format": "secret santa pet swap",
+  "tags": [
+   "Roblox",
+   "Christmas"
+  ],
+  "when": "Play today",
+  "why_now": "Pet Simulator 99's Christmas update is in ViewStats' sweep. Expellez's NEW EASY Christmas RNG Huges, Titanic & GARGANTUAN Chance in Pet Simulator 99! has {v:6bw-K0u9LFc}, at {m:6bw-K0u9LFc} its channel's normal on ViewStats, and mayrushart's I HATCHED NEW GARGANTUAN GLITTER ANGELUS In Pet Simulator 99 Roblox! has {v:bs0WPolpzbU}, at {m:bs0WPolpzbU}. The first is a guide and the second is one player hatching; neither is friends. The game was [renamed for an RNG Christmas event and updated on 14 Dec, with about 68,000 playing that day](https://games.roblox.com/v1/games?universeIds=3317771874). Christmas gives the contest its shape: a Secret Santa, where you hatch for a friend and the gifts are opened together. He has a record on the game: Buying EVERYTHING in Roblox Pet Simulator 99 ran at {m:YkPmG0Dbu7o} against his normal at the time, and his video unlocking a one-in-millions pet in Pet Simulator at {m:msCokjsWBqU}.",
+  "beats": [
+   "Five friends draw names: each is Secret Santa to one other, and nobody says who.",
+   "One hour to play the Christmas event and hatch the best pet they can for their friend.",
+   "When the hour ends, each sends one pet to the friend they drew, through the mailbox.",
+   "The gifts are opened one at a time on camera, and the friend guesses who sent it.",
+   "The giver of the rarest gift wins. The giver of the worst gift loses and wears a Christmas jumper avatar next video."
+  ],
+  "detail": [
+   "The opening is the draw, done in private messages, and then everyone pretends not to care who they got. The hour of hatching is everyone working for someone else, so a great pull gets an argument about whether it is too good to give away.",
+   "It turns when someone hatches something rare and has to decide whether to send it. Holding a better pet back is allowed, and that is where the trash talk comes from.",
+   "The last ten minutes are the opening. One mailbox at a time, each friend opens a gift, guesses the sender and reacts. The rarest gift wins it for its giver, and the worst gift is opened last."
+  ],
+  "options": [
+   {
+    "name": "Everyone knows",
+    "title": "I Have To Hatch a Gift For My Worst Enemy",
+    "text": "No secret: the draw is open, so the friend knows who is hatching for them and can beg on voice. The rarest gift wins."
+   },
+   {
+    "name": "Swap at the end",
+    "title": "Secret Santa But You Can STEAL a Gift",
+    "text": "After the gifts are opened, each player may swap their gift for someone else's once, in turn. Whoever holds the rarest pet at the end wins."
+   },
+   {
+    "name": "Tiny budget",
+    "title": "Secret Santa With ONLY 10 Minutes in Pet Simulator 99",
+    "text": "Ten minutes of hatching, not an hour. The rarest gift wins its giver the round, and three rounds decide it."
+   },
+   {
+    "name": "Worst gift wins",
+    "title": "Whoever Gives The WORST Pet Wins Secret Santa",
+    "text": "Turned around: the giver of the worst pet wins, but a gift has to be something hatched in the event, not an old pet."
+   }
+  ],
+  "thumbnail": "A wrapped Christmas present bursting open with a glowing huge pet inside, his avatar's shocked face beside it, a friend behind holding a tiny grey cat in a box. Text: WHO SENT THIS?",
+  "caution": "Both sweep videos are one player on his own: a guide and a hatching video. Check how the event's pets are hatched, that pets can be mailed between friends and what the mailbox costs, and agree how rarity is ranked before the hour starts (the game's own rarity name, then the hatch chance). The Fischmas biggest-catch idea on this page is also a one-hour Christmas event contest: this one is decided by gifts given, not by your own best.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "collection-hunt",
+   "session": "one-sitting",
+   "group_size": 5,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "6bw-K0u9LFc",
+  "proof": [
+   "bs0WPolpzbU",
+   "YkPmG0Dbu7o",
+   "msCokjsWBqU"
+  ],
+  "trend_match": "pet sim(ulator)? 99|\\bps99\\b",
+  "trend_label": "Pet Simulator 99 videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "pet simulator 99 christmas",
+   "pet simulator 99"
+  ],
+  "own": {
+   "label": "Pet Simulator videos",
+   "match": "pet sim(ulator)?"
+  },
+  "hooks": [
+   {
+    "label": "Secret Santa and gift titles",
+    "match": "secret santa|\\bgifts?\\b"
+   },
+   {
+    "label": "Christmas titles",
+    "match": "christmas"
+   }
+  ],
+  "players": {
+   "roblox": 8737899170
+  },
+  "contest": "Everyone against everyone in a Secret Santa: each player hatches a pet in one hour for a friend they drew, and the giver of the rarest gift wins while the giver of the worst gift loses.",
+  "shelf": "Roblox: tycoons and simulators"
+ },
+ {
+  "id": "rivals-gun-game",
+  "title": "Every Kill Changes My Weapon: First To The Last One WINS (Roblox Rivals)",
+  "alt_titles": [
+   "Gun Game in Roblox Rivals' Christmas Update",
+   "I Have To Win With EVERY Weapon in Rivals"
+  ],
+  "game": "RIVALS",
+  "priority": "more",
+  "format": "gun game weapon ladder",
+  "tags": [
+   "Roblox",
+   "New update"
+  ],
+  "when": "Play today: the festive event opened on 11 Dec",
+  "why_now": "RIVALS' Christmas update filled one of ViewStats' groups this week, all of it news and unlock videos. Mudplayz's The BIGGEST FREE UPDATE... (Roblox Rivals News) has {v:vXt01Zz2Al8}, at {m:vXt01Zz2Al8} its channel's normal on ViewStats; techy-plays' Unlocking Everything In Rivals Christmas Update... has {v:Y9JQoqWdNEU}, at {m:Y9JQoqWdNEU}; and tinydudeyt's How To UNLOCK EVERY SKIN for FREE has {v:XMzh5X9ir5w}, at {m:XMzh5X9ir5w}. {f:w14-r2-rivals-festive}. The game had [about 183,000 playing on 14 Dec](https://games.roblox.com/v1/games?universeIds=6035872082). He has a strong record on it: I Trolled My Friends With OP Weapons in Roblox Rivals ran at {m:8tkWbhCqIo0} against his normal at the time. Earlier weeks put up a winner-stays-on ladder; this is a different shape, where everyone fights at once and climbs a list of weapons.",
+  "beats": [
+   "Four friends agree one list of weapons, from the strongest to the silliest, with the new Christmas ones in the middle.",
+   "Everyone starts on the first weapon. Each elimination moves you one weapon down the list.",
+   "Falling behind is loud: the leader is already on a weak weapon while the last player still has the strong one.",
+   "The first to get an elimination with the last weapon on the list wins.",
+   "Best of three, with a new order of weapons each time."
+  ],
+  "detail": [
+   "The opening is the list, argued over on camera: who gets to put the worst weapon last. Then the first fights are fast, everyone still holding something strong.",
+   "It turns halfway, when the leader reaches the weak end of the list and starts losing to friends who are still near the top. The comebacks are the laughs.",
+   "The last ten minutes are everyone stuck on the last two weapons, needing one lucky elimination each. It ends on one hit with the silliest weapon in the game."
+  ],
+  "options": [
+   {
+    "name": "Christmas only",
+    "title": "Gun Game With ONLY The New Christmas Weapons in Rivals",
+    "text": "The list is only the event's new weapons and skins, if there are enough. The first through the list wins."
+   },
+   {
+    "name": "Go back down",
+    "title": "If You Die, You Go BACK a Weapon in Rivals",
+    "text": "Being eliminated moves you one weapon back up the list. The first to finish the list wins."
+   },
+   {
+    "name": "Friends pick the list",
+    "title": "My Friends Picked My Gun Game List in Rivals",
+    "text": "Each player's list is written by the player on their left. The first through their own list wins."
+   },
+   {
+    "name": "Teams of two",
+    "title": "2v2 Gun Game in Roblox Rivals",
+    "text": "Pairs share one list, and either partner's elimination moves both. The first pair through the list wins."
+   }
+  ],
+  "thumbnail": "His avatar holding a tiny festive weapon in the Christmas lobby with a ladder of weapons drawn behind him, the top ones crossed out, two friends aiming big guns at him. Text: LAST WEAPON.",
+  "caution": "The event's dates come from a preview site, not the developer, and the sweep's videos are news and unlock guides, not friends fighting. Check how friends can play together in a private match and whether a free-for-all is possible: if only duels are, run it as rotating one-on-ones where a win moves you down the list. The weapon changes are an honour rule kept by the players, so call out each switch on camera.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "vXt01Zz2Al8",
+  "proof": [
+   "Y9JQoqWdNEU",
+   "XMzh5X9ir5w",
+   "8tkWbhCqIo0"
+  ],
+  "trend_match": "\\brivals\\b.*(christmas|festive)|(christmas|festive).*\\brivals\\b",
+  "trend_label": "RIVALS Christmas update videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox rivals",
+   "rivals christmas update"
+  ],
+  "own": {
+   "label": "His RIVALS videos",
+   "match": "roblox rivals|\\brivals\\b"
+  },
+  "hooks": [
+   {
+    "label": "Gun game and every weapon titles",
+    "match": "gun game|every weapon"
+   },
+   {
+    "label": "First to titles",
+    "match": "first to"
+   }
+  ],
+  "players": {
+   "roblox": 17625359962
+  },
+  "contest": "Everyone against everyone: each elimination moves you one weapon down an agreed list, and the first to get an elimination with the last weapon wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "one-idea-triathlon",
+  "title": "3 WEIRD Roblox Games, 1 Winner",
+  "alt_titles": [
+   "I Beat My Friends at Roblox's 3 Strangest New Games",
+   "Logo, Cookies, Sheldon: Who Wins The MOST Roblox Games?"
+  ],
+  "game": "Roblox",
+  "priority": "more",
+  "format": "three one-idea games, a point each",
+  "tags": [
+   "Roblox",
+   "Rising game"
+  ],
+  "when": "Play today",
+  "why_now": "ViewStats' sweep grouped a run of one-idea Roblox games, each with one strong video and none with a second. Nicoblox's Roblox MAKE THE LOGO.. has {v:xfSdNDobeYU}, at {m:xfSdNDobeYU} its channel's normal on ViewStats; jayingee's ROBLOX DON'T LET SHELDON BE LATE has {v:_ujzmFGaKlU}, at {m:_ujzmFGaKlU}; and FoltynPlays' ROBLOX EAT ONE MILLION COOKIES.. has {v:B8fyo9fiCeE}, at {m:B8fyo9fiCeE}. One video each is too thin for a whole video on any one of them, so this puts three in one contest. In Make The Logo! {f:w14-r2-logo-page}. Don't Let Sheldon Be Late is {f:w14-r2-sheldon}. In Eat 1 Million Cookies {f:w14-r2-cookies}. All three are small and new: [about 950, 900 and 4,500 playing on 14 Dec](https://games.roblox.com/v1/games?universeIds=10768891670,10774789440,10775760200). His own eating games did well: Get FAT and SPLASH in Roblox ran at {m:djomKjuRxZ0} against his normal at the time, and FAT Simulator in Roblox at {m:9zkGauo6inI}.",
+  "beats": [
+   "Four friends, three games, one point for winning each.",
+   "Make The Logo: a knockout bracket of two-player rounds, the closest match goes through.",
+   "Don't Let Sheldon Be Late: everyone drives the same route, the fewest tries to get him to school wins.",
+   "Eat 1 Million Cookies: fifteen minutes each, the biggest player at the end wins.",
+   "Most points wins. A tie is settled by one more logo round."
+  ],
+  "detail": [
+   "The opening is Make The Logo, which is quick and loud: everyone sure they remember a logo, then building something that looks nothing like it. The bracket puts two friends head to head and everyone else watches the reveal.",
+   "The middle is the drive. The route is the same for everyone but the random events are not, so a friend who was winning gets thrown off the road while the worst driver gets through on his first try.",
+   "The last ten minutes are the cookies: everyone eating as fast as they can with the scores close, and the final point decided by size on screen."
+  ],
+  "options": [
+   {
+    "name": "Five games",
+    "title": "5 WEIRD Roblox Games, 1 Winner",
+    "text": "Add two more one-idea games the group picks blind. One point each, the most points wins."
+   },
+   {
+    "name": "Loser picks",
+    "title": "The Loser Picks The Next Roblox Game",
+    "text": "No fixed list: the last-placed player picks each next game from the sweep's list. The first to three wins takes it."
+   },
+   {
+    "name": "Cookie vault race",
+    "title": "First To The Cookie VAULT Wins",
+    "text": "Swap the size contest for a race to open the vault at the bottom of the cookie game. The first there scores the point."
+   },
+   {
+    "name": "Logo league",
+    "title": "Every Friend vs Every Friend in Make The Logo",
+    "text": "Make The Logo played as a full league: everyone plays everyone once, and the most wins takes the point."
+   }
+  ],
+  "thumbnail": "Three panels side by side: a half-built logo, a car flying off the road with a boy in the back seat, and a giant round avatar surrounded by cookies, with a gold trophy over his avatar in the middle. Text: 3 GAMES 1 WINNER.",
+  "caution": "This idea rests on one video per game: the three together are one format in the sweep, not three proven games. Play each first: check Make The Logo can be played by friends against each other, that Sheldon's route is the same for everyone and how tries are counted, and that cookie size shows on screen. Swap a game for another one-idea game if one does not work with friends. Earlier weeks' empty-server game roulette was a tour of quiet games; this is three busy new ones, scored.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "xfSdNDobeYU",
+  "proof": [
+   "_ujzmFGaKlU",
+   "B8fyo9fiCeE",
+   "djomKjuRxZ0"
+  ],
+  "trend_match": "make the logo|sheldon be late|(one|1) million cookies",
+  "trend_label": "Make The Logo, Sheldon and Cookies videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox make the logo",
+   "roblox dont let sheldon be late",
+   "roblox eat one million cookies"
+  ],
+  "own": {
+   "label": "Make The Logo, Sheldon and Cookies videos",
+   "match": "make the logo|sheldon be late|(one|1) million cookies"
+  },
+  "hooks": [
+   {
+    "label": "Number of games titles",
+    "match": "\\b\\d+ (weird |roblox |different )*games\\b"
+   },
+   {
+    "label": "Weird titles",
+    "match": "weird|strangest"
+   }
+  ],
+  "players": {
+   "roblox": 112232726743887
+  },
+  "contest": "Everyone against everyone across three one-idea Roblox games: a point for winning each (closest logo, fewest tries to get Sheldon to school, biggest after the cookies), and the most points wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "egg-defend-base",
+  "title": "Everyone Steals From MY Base: Who Keeps The Most Eggs? (Steal An Egg)",
+  "alt_titles": [
+   "3 Friends vs 1 Base in Steal An Egg",
+   "Can I Protect My Eggs From ALL My Friends?"
+  ],
+  "game": "Steal An Egg",
+  "priority": "more",
+  "format": "one defender, everyone raids, rotate",
+  "tags": [
+   "Roblox",
+   "Big game"
+  ],
+  "when": "Play today",
+  "why_now": "Steal An Egg filled one of ViewStats' biggest Roblox groups this week. Its two largest are silverblox_'s scripted Bacon series, not friends playing: Bacon Became a NINJA to Get MARRIED in Steal an Egg has {v:q9V2pLxm1Nw}, at {m:q9V2pLxm1Nw} its channel's normal on ViewStats. The rest are codes and one-player gameplay; the one closest to this idea is rockindiangamer's I Joined The LUCKIEST Christmas World Admin Abuse In Steal An Egg!, with {v:6FcnA7fHyaM}, at {m:6FcnA7fHyaM}, and his I Got The BIGGEST Divine AURORA Egg Ever, with {v:xBQ9L17_gbQ}, at {m:xBQ9L17_gbQ}. The game had [about 705,000 playing on 14 Dec, up to 7 to a server](https://games.roblox.com/v1/games?universeIds=10563114921), so a server of friends is nearly the whole server. He has already posted STEAL AN EGG in Roblox, at {m:CkfoXn-81SY} against his normal at the time; this is a new shape on it, a siege where one friend defends and the rest raid.",
+  "beats": [
+   "Four friends. Each takes a turn as the defender while the other three raid his base.",
+   "Before each turn the defender's eggs are counted on camera.",
+   "Ten minutes of raiding: the defender stops what he can, the raiders steal what they can.",
+   "When the time runs out the defender counts again. What he still has is his score.",
+   "After four turns, whoever kept the most eggs wins. The best raider gets the last word."
+  ],
+  "detail": [
+   "The opening turn is the funniest, because nobody knows yet how hard defending is: the defender boasts, the raiders split up, and within a minute his base is open on three sides.",
+   "It turns on the second or third turn, when the next defender has watched and learned. He sets traps and blocks the routes, and the raiders have to work together to get anything out.",
+   "The last ten minutes are the final defender knowing the exact number he has to keep to win, and the raiders knowing the same. Every egg carried out is called on voice."
+  ],
+  "options": [
+   {
+    "name": "Two raiders only",
+    "title": "1 vs 2: Can I Keep My Eggs in Steal An Egg?",
+    "text": "Three friends: one defends, two raid, then rotate. Most eggs kept wins."
+   },
+   {
+    "name": "Raiders score",
+    "title": "Who Can Steal The MOST From One Base?",
+    "text": "Scored the other way: each raider counts what he carried out, and the raider with the most over all the turns wins."
+   },
+   {
+    "name": "Divine only",
+    "title": "We Only Steal The RAREST Egg in Steal An Egg",
+    "text": "The defender's base holds one rare egg and some common ones. Only the rare one counts: the defender who keeps it longest wins."
+   },
+   {
+    "name": "Christmas World",
+    "title": "Defend Your Base in Steal An Egg's Christmas World",
+    "text": "Each defender's base is stocked only with eggs from the new Christmas world. Most eggs kept wins."
+   }
+  ],
+  "thumbnail": "His base packed with glowing eggs, his avatar standing in the doorway with arms out while three friends run off over the walls carrying eggs. Text: KEEP THEM ALL.",
+  "caution": "This is a third Steal An Egg idea after the steal contest and the fresh start of earlier weeks, now out of the set: it is a different shape, but check the team wants another Steal An Egg video so soon after his own. Its biggest sweep videos are a scripted series and codes guides, so the group's size does not show that friends playing it beats normal. Check that eggs in one base can be counted, how the game protects a base, and that friends can share a server. The Christmas update's theme and name include a folk monster; keep it out of the title and thumbnail.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "6FcnA7fHyaM",
+  "proof": [
+   "q9V2pLxm1Nw",
+   "xBQ9L17_gbQ",
+   "CkfoXn-81SY"
+  ],
+  "trend_match": "steal an egg",
+  "trend_label": "Steal An Egg videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "steal an egg roblox"
+  ],
+  "own": {
+   "label": "Steal An Egg videos",
+   "match": "steal an egg"
+  },
+  "hooks": [
+   {
+    "label": "Defend and protect titles",
+    "match": "defend|protect|keeps?"
+   },
+   {
+    "label": "Versus my friends titles",
+    "match": "\\bvs\\b|my friends"
+   }
+  ],
+  "players": {
+   "roblox": 107778070777162
+  },
+  "contest": "Everyone takes a turn defending his base while the rest raid it for ten minutes, and whoever keeps the most eggs on his turn wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ }
+]

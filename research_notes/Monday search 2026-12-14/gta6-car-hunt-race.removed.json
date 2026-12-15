@@ -1,0 +1,79 @@
+{
+ "id": "gta6-car-hunt-race",
+ "title": "10 Minutes To Find The FASTEST Car, Then We Race Across GTA 6",
+ "alt_titles": [
+  "Whoever Finds The Best Car Wins (GTA 6)",
+  "We Raced Across The ENTIRE GTA 6 Map"
+ ],
+ "game": "GTA 6",
+ "priority": "more",
+ "format": "car hunt, then a cross-map race",
+ "tags": [
+  "GTA 6",
+  "Racing"
+ ],
+ "when": "Play today",
+ "why_now": "Car videos are one GTA 6 format still running above normal while the game's wider wave falls, a month after launch. mrroflwaffles' 42 MORE Secret Vehicle Mechanics has {v:eIwEkz-vkj4}, {m:eIwEkz-vkj4} its channel's normal on ViewStats, four days old. That is further above his normal than his first part from the week before, 37 ADVANCED Secret Vehicle Mechanics, at {v:TQ1b4aw-HoM}, {m:TQ1b4aw-HoM} its channel's normal, though it has fewer views so far. mogimc's GTA 6 Cross Map Speedrun World Record has {v:FZICRg_8eYg}, {m:FZICRg_8eYg} its channel's normal, five days old, and Broughy's The Fastest Cars In GTA 6 has {v:1MH6Mv911AM}, {m:1MH6Mv911AM} its channel's normal, three days old. All of them are one player; a race between friends is ours to add. His own GTA 6 videos on this channel are the record to check.",
+ "beats": [
+  "Everyone starts at the same spot on their own save, on one call, with a shared clock.",
+  "Ten minutes to find, buy or take the best car each can get hold of.",
+  "Everyone shows their car, then the race starts on the count.",
+  "The route runs from one corner of the map to the far one, the finish called out at the start.",
+  "First to stop at the finish and say so on the call wins."
+ ],
+ "detail": [
+  "It opens on the hunt, four people talking over each other about where the fast cars are, one going for a supercar and one taking whatever is parked outside. The reveal of the four cars is the first laugh.",
+  "It turns when the police and the traffic start costing people the lead, and the slow car with the smart route catches up. The last ten minutes are the run across the bridges into the far corner, with everyone shouting their position on the call."
+ ],
+ "options": [
+  {
+   "name": "Cheapest car",
+   "title": "Cheapest Car In GTA 6 vs The Fastest",
+   "text": "One friend is stuck with the first car he finds and gets a head start. If he reaches the finish first, he wins."
+  },
+  {
+   "name": "Off road",
+   "title": "Fastest Car Across GTA 6, But NO Roads",
+   "text": "Same hunt, but the route goes through swamp and beach. The first to the finish wins."
+  },
+  {
+   "name": "Any vehicle",
+   "title": "Car vs Boat vs Plane: Race Across GTA 6",
+   "text": "Ten minutes to find anything that moves, boats and planes included. The first to the finish wins."
+  },
+  {
+   "name": "Three legs",
+   "title": "We Raced Across GTA 6 Three Times",
+   "text": "Three races to three corners, a new car hunt before each. Most wins takes it."
+  }
+ ],
+ "thumbnail": "Four very different cars side by side on a Vice City street, a supercar, a pickup, a taxi and a golf cart, with the map behind and a finish flag on its far corner. Text: FIND IT, RACE IT.",
+ "caution": "Each friend plays on his own save, so set the clock and the finish point before recording and keep everyone on one call. Stay away from the six-star chase and the money glitch, which are already on the channel: this one is won on the road. GTA 6 videos overall are falling a month after launch. This and the AC EVO sprint series are both open-road races between friends: make one of the two.",
+ "history": {
+  "kind": "plus",
+  "key": "GTA 6"
+ },
+ "lead": "eIwEkz-vkj4",
+ "proof": [
+  "TQ1b4aw-HoM",
+  "FZICRg_8eYg",
+  "1MH6Mv911AM"
+ ],
+ "trend_match": "gta ?(6|vi)\\b.*\\b(cars?|vehicles?|speedrun|race)\\b|\\b(cars?|vehicles?|speedrun|race)\\b.*gta ?(6|vi)\\b",
+ "trend_label": "GTA 6 car videos",
+ "ready_to_play": true,
+ "search": [
+  "gta 6 gameplay"
+ ],
+ "own": {
+  "label": "His GTA 6 car videos",
+  "match": "gta ?(6|vi)\\b.*\\b(cars?|race)\\b|\\b(cars?|race)\\b.*gta ?(6|vi)\\b"
+ },
+ "hooks": [
+  {
+   "label": "Fastest titles",
+   "match": "\\bfastest\\b"
+  }
+ ],
+ "contest": "Every friend gets ten minutes to find the fastest car he can, then all race from one corner of the GTA 6 map to the other: first to the finish wins."
+}

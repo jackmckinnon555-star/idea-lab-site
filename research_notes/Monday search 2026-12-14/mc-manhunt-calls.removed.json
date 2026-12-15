@@ -1,0 +1,93 @@
+{
+ "id": "mc-manhunt-calls",
+ "title": "Can I Beat Minecraft While My Friends HUNT Me?",
+ "alt_titles": [
+  "Speedrunner vs 4 Hunters, But They Only Know Where I Am Every 5 Minutes",
+  "1 Speedrunner vs 4 Hunters in Minecraft"
+ ],
+ "game": "Minecraft",
+ "priority": "more",
+ "format": "speedrunner vs hunters, location called out",
+ "tags": [
+  "Minecraft",
+  "One against four"
+ ],
+ "when": "Play today",
+ "why_now": "omz's speedrunner-against-hunters video is in ViewStats' sweep this week with {v:O2q-xkkCNN4}, at {m:O2q-xkkCNN4} against its channel's normal. Manhunt is past its peak of the last year, when Karl's 1000 Player Manhunt got {v:LXgJ4r_NZN4} and Mr. Rishi's duplicate-cheat manhunt got {v:bd2qYQpz9K4}, and fewer manhunts are being posted now. He has not made one in years. The nearest in his catalogue is SPEED RUNNERS vs IMPOSTER, an Among Us crossover from long ago, at {m:G86-5N5n_Kk} against his normal at the time, and nothing on his channel is titled manhunt. The new rule keeps it plain Minecraft: no tracking compass and no plugin. The speedrunner reads his coordinates out every five minutes, so the hunters close in in jumps and he has five minutes between calls to lose them. Recent manhunts with friends still beat their channels' normal on ViewStats: {v:clnIQeS0Sw0}, {m:clnIQeS0Sw0} its channel's normal, beside omz's at {m:O2q-xkkCNN4}.",
+ "beats": [
+  "Him as the speedrunner, four friends as hunters, a fresh survival world and a one-minute head start.",
+  "No tracker. Every five minutes, on a timer, he reads his coordinates out loud.",
+  "The hunters respawn. He has one life.",
+  "He wins by killing the Ender Dragon. They win the moment he dies.",
+  "Win or lose, the hunters pick his handicap for the rematch."
+ ],
+ "detail": [
+  "The opening is the head start and the first call. He has a minute to get out of sight, and then a set of coordinates goes out and four friends sprint at a spot he has already left. The first half hour is him gathering iron and food while trying to guess where they will come from.",
+  "It turns at the Nether. The calls get more dangerous there, because the hunters can follow through his portal and the space is small, and he starts using the gaps between calls: blocking portals, and laying traps where the next call will send them.",
+  "The last ten minutes are the End. A call goes out as he steps through, the hunters come after him, and it is the dragon or him."
+ ],
+ "options": [
+  {
+   "name": "Calls get faster",
+   "title": "Speedrunner vs Hunters But The Calls Get FASTER",
+   "text": "The first call comes after ten minutes, then every five, then every two once he is in the Nether. Same win: the dragon or his death."
+  },
+  {
+   "name": "Two speedrunners",
+   "title": "2 Speedrunners vs 3 Hunters in Minecraft",
+   "text": "Two runners who both call out, and the hunters must decide whom to chase. The runners win if either kills the dragon."
+  },
+  {
+   "name": "Three lives",
+   "title": "Speedrunner With 3 LIVES vs 4 Hunters",
+   "text": "He has three lives and a fresh head start after each death. The hunters win by taking all three before the dragon falls."
+  },
+  {
+   "name": "Hunters without armour",
+   "title": "Speedrunner vs Hunters But The Hunters Can't Wear ARMOUR",
+   "text": "The hunters may not wear armour, so they have to come in numbers. The dragon or his death decides it."
+  }
+ ],
+ "thumbnail": "His avatar sprinting across a Nether bridge with a lava fall behind, four hunters with swords closing in, and a big chat bubble of coordinates over his head. Text: THEY KNOW.",
+ "caution": "He has made speedrunners-against-one before (the Among Us crossover), so the title has to sell the hunters chasing him, not the speedrun. A full dragon kill takes a long session: if it runs long, cut to the calls and the chases. Read the coordinates from the screen in one go so the call is fair, and keep the timer on screen. The format is falling slowly; this rests on the recent outliers.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 5,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "O2q-xkkCNN4",
+ "proof": [
+  "LXgJ4r_NZN4",
+  "bd2qYQpz9K4",
+  "G86-5N5n_Kk"
+ ],
+ "trend_match": "manhunt|speed ?runners? vs|vs \\d* ?hunters",
+ "trend_label": "Minecraft manhunt videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "minecraft manhunt",
+  "speedrunner vs hunters minecraft"
+ ],
+ "own": {
+  "label": "Speedrunner-against-hunters videos",
+  "match": "manhunt|speed ?runners? vs|vs \\d* ?hunters"
+ },
+ "hooks": [
+  {
+   "label": "Hunted and hunt titles",
+   "match": "\\bhunt(ed|ing|s)?\\b"
+  },
+  {
+   "label": "Can I titles",
+   "match": "^can i\\b"
+  }
+ ],
+ "contest": "One speedrunner against four hunters: he wins by killing the Ender Dragon, and they win the moment he dies.",
+ "shelf": "Minecraft"
+}

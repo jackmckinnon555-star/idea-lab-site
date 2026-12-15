@@ -1,0 +1,263 @@
+{
+  "what": "Games looked at for the main channel's page and turned down. The riser list (tools/risers.mjs) and the Idea Lab import (tools/import-idea-lab.mjs) leave a game out for 30 days after its \"on\" date, then it may be looked at again. Add a row whenever a game is looked at and left out: its name as the chart or the store shows it, its Roblox place id when it has one, the day, and the reason in a sentence. A game dropped from a set does not need a row: the set's own dropped list is read as well. A row with \"for_good\": true never comes back: use it only for a game a standing rule in WEEKLY.md rules out, never for one the numbers leaned against this week.",
+  "games": [
+    {
+      "name": "The Strongest Battlegrounds",
+      "place": 10449761463,
+      "on": "2026-12-04",
+      "why": "Under a tenth of the audience for new videos on it is left, and the lift its videos had was update news, which does not carry over."
+    },
+    {
+      "name": "Clean The Ballpit!",
+      "place": 126221718321318,
+      "on": "2026-12-04",
+      "why": "Cleaning-game videos run clearly under their channels' normal and so do his own; the lifts on this game are on small channels."
+    },
+    {
+      "name": "obby but you get tinier every stage",
+      "place": 80263474558659,
+      "on": "2026-12-04",
+      "why": "One source video, and it ran at its channel's normal."
+    },
+    {
+      "name": "Murder Mystery 2",
+      "place": 142823291,
+      "on": "2026-12-04",
+      "why": "Videos on it run under their channels' normal, Roblox labels it moderate, and two murder-mystery ideas were already in the week."
+    },
+    {
+      "name": "Mimic",
+      "on": "2026-12-04",
+      "why": "The wave was two months ago and mostly in other languages; last month's videos on it run at their channels' normal."
+    },
+    {
+      "name": "ROUNDS",
+      "on": "2026-12-04",
+      "why": "His videos on it ran only a little above his normal, nobody else is posting it, and it sits too close to the RIVALS idea on the page."
+    },
+    {
+      "name": "Fake Sick!",
+      "place": 116365602177114,
+      "on": "2026-12-04",
+      "for_good": true,
+      "why": "Not his kind of video: a standing rule in WEEKLY.md names this game."
+    },
+    {
+      "name": "Cheat During The Test",
+      "place": 105124493334322,
+      "on": "2026-12-04",
+      "for_good": true,
+      "why": "A classroom game, and not his kind of video: a standing rule in WEEKLY.md."
+    },
+    {
+      "name": "Finals Week",
+      "on": "2026-12-04",
+      "for_good": true,
+      "why": "A classroom game, and not his kind of video: a standing rule in WEEKLY.md."
+    },
+    {
+      "name": "Moon Sweepers",
+      "on": "2026-12-04",
+      "why": "A cleaning game: cleaning-game videos run under their channels' normal, and his own video cleaning the moon in Roblox ran about his normal."
+    },
+    {
+      "name": "Lifeguard Sim",
+      "place": 87976997054785,
+      "on": "2026-12-04",
+      "why": "No video on it anywhere yet, and his job videos as a group run under his normal."
+    },
+    {
+      "name": "Backseat Offroad",
+      "place": 92623405941973,
+      "on": "2026-12-04",
+      "why": "The saved hook (a blind driver and a navigator) is not in the game: its page describes an off-road sandbox with no timer and no race. Three vehicle ideas are already in the week."
+    },
+    {
+      "name": "Steal with Spider Arms",
+      "place": 120413462077800,
+      "on": "2026-12-04",
+      "why": "The steal format is crowded and two steal ideas are already in the week."
+    },
+    {
+      "name": "Can You Pass A Driving Test?",
+      "place": 91652462379782,
+      "on": "2026-12-04",
+      "why": "One very small video on it, and the saved pitch is a roleplay, not a contest."
+    },
+    {
+      "name": "Moo Who?",
+      "on": "2026-12-04",
+      "why": "Its one large video is from early September and almost nobody was playing at the start of December."
+    },
+    {
+      "name": "Baby Kings",
+      "on": "2026-12-04",
+      "why": "The one large video on it ran under its channel's normal."
+    },
+    {
+      "name": "Who's Cheating?",
+      "on": "2026-12-04",
+      "why": "A gambling theme, which does not fit a family channel."
+    },
+    {
+      "name": "Barber Empire",
+      "place": 129516203408961,
+      "on": "2026-12-04",
+      "why": "Videos on it run under their channels' normal."
+    },
+    {
+      "name": "Throw a Friend for Monsters",
+      "place": 135753683017288,
+      "on": "2026-12-04",
+      "why": "The same family as Throw An Egg Into Space, which is in the week: one is enough."
+    },
+    {
+      "name": "100 Miles Down the River",
+      "place": 95105291546154,
+      "on": "2026-12-04",
+      "why": "Crowded and under normal: many channels have posted it and their videos run clearly under those channels' normal."
+    },
+    {
+      "name": "Dummy Lab",
+      "place": 73517220164735,
+      "on": "2026-12-04",
+      "why": "A ragdoll sandbox, and the ragdoll tab is already full for the week."
+    },
+    {
+      "name": "Realistic Ragdoll MMA",
+      "place": 124780003623150,
+      "on": "2026-12-04",
+      "why": "The videos on it are cheat showcases and small channels running under their normal."
+    },
+    {
+      "name": "Realistic Ragdoll Traps",
+      "place": 91173480534811,
+      "on": "2026-12-07",
+      "why": "Videos on it climbed this week, but its Roblox page was unavailable when read on 7 Dec (no title, nobody playing), so there was no game to check."
+    },
+    {
+      "name": "Flood a House",
+      "place": 137903283126131,
+      "on": "2026-12-07",
+      "why": "Busy on Roblox (about 15,000 playing) but co-op with no clear contest in it, and the only videos are code lists with almost no views. Look again if a group channel posts it."
+    },
+    {
+      "name": "Draw My Avatar",
+      "place": 140124868611082,
+      "on": "2026-12-07",
+      "why": "A drawing game the lobby votes on, small (about 6,000 playing) and with no videos of any size. Nothing of his to rest it on either."
+    },
+    {
+      "name": "DON'T BRAKE",
+      "place": 139648921332261,
+      "on": "2026-12-07",
+      "why": "A driver-and-shooter duo game with a Christmas event to 25 Dec, but small (under 9,000 playing) and no videos of any size. Worth another look if it climbs."
+    },
+    {
+      "name": "Realistic Bike Crashes",
+      "place": 86643068378208,
+      "on": "2026-12-07",
+      "why": "The crash-physics family already has three ideas on the page, and videos on this one have almost no views."
+    },
+    {
+      "name": "Hideout",
+      "place": 126585979330205,
+      "on": "2026-12-07",
+      "why": "Co-op survival with no contest of its own, and no videos on it that our search could find."
+    },
+    {
+      "name": "Grow Wings!",
+      "place": 135213262003668,
+      "on": "2026-12-07",
+      "why": "A grow-and-collect loop with no contest between friends. The videos on it are guides and script showcases on small channels."
+    },
+    {
+      "name": "Build an AI",
+      "place": 125668991074299,
+      "on": "2026-12-07",
+      "why": "A solo tycoon with a leaderboard. Two videos in the month, both tiny."
+    },
+    {
+      "name": "Voxel Wars",
+      "place": 78884249003161,
+      "on": "2026-12-07",
+      "why": "Many small channels have posted it and none has a video past 10,000 views in the month."
+    },
+    {
+      "name": "Feed a Black hole",
+      "place": 106989765434880,
+      "on": "2026-12-07",
+      "why": "Too new to read: two videos, both tiny."
+    },
+    {
+      "name": "Half Punch",
+      "place": 73547227876007,
+      "on": "2026-12-07",
+      "why": "Read again on 7 Dec: still one channel with a video past 10,000 views in the month. The held-out idea stays held out."
+    },
+    {
+      "name": "Anime Pixel Legends",
+      "place": 127888232241302,
+      "on": "2026-12-07",
+      "why": "A hero collector: big on Roblox, but a solo grind with no contest and not his kind of video."
+    },
+    {
+      "name": "100% MURDERER",
+      "place": 107048881548426,
+      "on": "2026-12-07",
+      "why": "A murder game, and the page already has a murder-mystery idea in two places."
+    },
+    {
+      "name": "NIGHT WITH OPAH",
+      "place": 91246277860636,
+      "on": "2026-12-07",
+      "why": "An escape horror game with no contest between friends; not screened further."
+    },
+    {
+      "name": "Clean a Pool!",
+      "place": 105806886567421,
+      "on": "2026-12-14",
+      "why": "A cleaning game: cleaning-game videos run under their channels' normal, and the format is a chore, not a contest."
+    },
+    {
+      "name": "Hide & Block",
+      "place": 79899177267858,
+      "on": "2026-12-14",
+      "why": "No video past 10,000 views on it in the screen of 14 Dec."
+    },
+    {
+      "name": "Bed Brawl",
+      "place": 88731063470782,
+      "on": "2026-12-14",
+      "why": "The only videos the screen of 14 Dec found are script and cheat uploads."
+    },
+    {
+      "name": "Burn Every Pixel",
+      "place": 80334177393114,
+      "on": "2026-12-14",
+      "why": "No video past 10,000 views on it in the screen of 14 Dec; the rest are codes and scripts."
+    },
+    {
+      "name": "Kick for Footballers",
+      "on": "2026-12-14",
+      "why": "No video past 10,000 views on it in the screen of 14 Dec; the rest are codes pages."
+    },
+    {
+      "name": "Bro Vs Bro",
+      "on": "2026-12-14",
+      "why": "No video past 10,000 views on it in the screen of 14 Dec."
+    },
+    {
+      "name": "Survive the Liminal Train",
+      "place": 111362636621019,
+      "on": "2026-12-14",
+      "why": "Its videos are small and mostly streams in other languages (screens of 10 and 14 Dec)."
+    },
+    {
+      "name": "Grow Wings!",
+      "place": 135213262003668,
+      "on": "2026-12-14",
+      "why": "Its videos are guides and scripts; one channel past 10,000 views (screen of 10 Dec)."
+    }
+  ]
+}

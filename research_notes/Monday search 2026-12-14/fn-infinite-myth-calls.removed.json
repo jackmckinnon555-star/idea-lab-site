@@ -1,0 +1,93 @@
+{
+ "id": "fn-infinite-myth-calls",
+ "title": "TRUE or FALSE: We Tested Every Fortnite Infinite Myth",
+ "alt_titles": [
+  "Whoever Calls The Most Fortnite MYTHS Right Wins",
+  "2v2 Myth Race in Fortnite Infinite"
+ ],
+ "game": "Fortnite",
+ "priority": "more",
+ "format": "myth-calling race, points for right calls",
+ "tags": [
+  "Fortnite",
+  "Myths"
+ ],
+ "when": "Play today",
+ "why_now": "{f:w14-fn-infinite}, and the myth and secret videos on it are running above their channels' normal on ViewStats: Tomato's I Busted EVERY MYTH in Fortnite Infinite has {v:Y-gNmGnEAZY}, {m:Y-gNmGnEAZY} its channel's normal, RelishhTV's I BROKE Every Fortnite Secret! has {v:BttcX7HqTL4}, {m:BttcX7HqTL4}, and Macmacs' I Tested Clickbait Fortnite Infinite Shorts! has {v:hSkCdTCmx24}, {m:hSkCdTCmx24}. All three are one creator testing myths alone; his version makes it a contest, two teams calling each myth true or false before testing it. Myth busting is one of his own formats that beat his normal: his Skeld myths video in Among Us ran at {m:WqzDj1YcIbQ} against his normal at the time. His Fortnite videos as a whole run about his normal now (see the number), so this rests on the myth format more than on the game.",
+ "beats": [
+  "Two teams of two, the same list of ten myths about the new island, collected from the myth videos.",
+  "Before each test, both teams lock in a call: true or false.",
+  "Then both teams race to test it in the same match. The first team to show it on camera wins a bonus point.",
+  "A right call is a point, a wrong one costs a point.",
+  "Most points after ten myths wins, and the winners choose the losers' loadout for one last match."
+ ],
+ "detail": [
+  "The opening is the list and the first calls, with each side sure the other has no idea. The early myths are quick ones they can test near the drop, so the score moves at once.",
+  "It turns at the big myths, the ones about the wall on the east edge and the new mechanics, which take a whole match to reach and where a team can lose the race by being eliminated on the way.",
+  "The last ten minutes are the final myth, worth double, and then the forfeit match with whatever loadout the winners chose."
+ ],
+ "options": [
+  {
+   "name": "Liar round",
+   "title": "One of These Fortnite Myths Is FAKE",
+   "text": "Each player slips one myth he made up into the list. A point for every friend who falls for yours, and the most points wins."
+  },
+  {
+   "name": "Myths for loot",
+   "title": "Every Myth I Get Right, I Steal Your LOOT (Fortnite)",
+   "text": "In one match, each right call lets that player take an item from a rival. The last player standing wins."
+  },
+  {
+   "name": "Free for all",
+   "title": "Every Man For Himself: Fortnite Infinite Myths",
+   "text": "No teams: everyone calls every myth alone. Most right calls wins."
+  },
+  {
+   "name": "First person only",
+   "title": "Testing Fortnite Myths in FIRST PERSON Only",
+   "text": "The same race played in the first-person mode. Most points after ten myths wins."
+  }
+ ],
+ "thumbnail": "Him and a friend standing in front of the giant wall of Barrier Bay, a big green TRUE and red FALSE floating over each of them. Text: TRUE?",
+ "caution": "All three sweep videos are one creator testing myths alone, and Fortnite as a whole reads about his normal now, so this leans on the myth format, not the game. Check every myth on the list still works on the current version before recording, or a dead myth wastes a match.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "Y-gNmGnEAZY",
+ "proof": [
+  "BttcX7HqTL4",
+  "hSkCdTCmx24",
+  "WqzDj1YcIbQ"
+ ],
+ "trend_match": "fortnite.*\\b(myths?|secrets?)\\b|\\b(myths?|secrets?)\\b.*fortnite",
+ "trend_label": "Fortnite myth and secret videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "fortnite infinite myths",
+  "fortnite myth busting"
+ ],
+ "own": {
+  "label": "Fortnite myth and secret videos",
+  "match": "fortnite.*\\b(myths?|secrets?)\\b|\\b(myths?|secrets?)\\b.*fortnite"
+ },
+ "hooks": [
+  {
+   "label": "True or false titles",
+   "match": "true or false"
+  },
+  {
+   "label": "Myth titles",
+   "match": "\\bmyths?\\b"
+  }
+ ],
+ "contest": "Two teams call each Fortnite Infinite myth true or false, then race to test it: most right calls after ten myths wins, and the winners pick the losers' loadout.",
+ "shelf": "PC, browser and card games"
+}

@@ -1,0 +1,95 @@
+{
+ "id": "hob-last-hidden",
+ "title": "Last One The Hob Finds WINS (Roblox)",
+ "alt_titles": [
+  "Who Can Hide From The Hob The LONGEST?",
+  "I Called Which Friend The Hob Would Catch FIRST"
+ ],
+ "game": "The Hob",
+ "priority": "more",
+ "format": "last one found, with a call on who goes first",
+ "tags": [
+  "Roblox",
+  "Rising game"
+ ],
+ "when": "Play today",
+ "why_now": "Two channels in ViewStats' sweep played the same new horror game this week. Karutaclan's NAH THIS ROBLOX GAME MADE MY SOUL ASCEND | The Hobb sleepover has {v:c_t5LBdpnHM}, at {m:c_t5LBdpnHM} its channel's normal on ViewStats, and quimic's The HOB FUNNY MOMENTS has {v:7qloe5S3tkU}, at {m:7qloe5S3tkU} its channel's normal on ViewStats. Both are friends playing it together, not guides. The game is The Hob: {f:w14-r2-hob-page}. It was [made on 23 Nov and had about 2,600 playing on 14 Dec, up to 15 to a server](https://games.roblox.com/v1/games?universeIds=10778709503), so it is small and new, and the pull is the videos, not the player count. Neither video turns it into a contest. Hiding from a monster with friends is a format he knows: his Trying To Survive Roblox Skinwalkers ran at {m:_v43S6XDdhE} against his normal at the time.",
+ "beats": [
+  "Five friends, one server, three nights.",
+  "Before each night everyone says out loud who they think the creature catches first.",
+  "Then everyone hides alone. Nobody may hide in the same room as a friend.",
+  "The last one still free when the night ends, or the last one caught, wins the night.",
+  "A right call on who goes first is worth a bonus point. Most points after three nights wins."
+ ],
+ "detail": [
+  "The first night is everyone learning the house at once, with the creature already loose. The jokes come from the calls: everyone names the friend they think is worst at hiding, and that friend spends the night trying to prove them wrong.",
+  "It turns on the second night, when the group knows the hiding spots and starts racing each other to the good ones. Two friends heading for the same cupboard is the tension, because one of them has to leave.",
+  "The third night decides it. The leader is the one everyone calls to go first, and the last ten minutes are whoever is still hidden whispering on voice while the creature walks past."
+ ],
+ "options": [
+  {
+   "name": "Snitch rule",
+   "title": "If I Get Caught, I Tell The Hob Where You Are",
+   "text": "A caught player may call out one friend's hiding place on voice. The last one hidden still wins the night, and the most nights wins."
+  },
+  {
+   "name": "Pairs",
+   "title": "2v2v2 Hide From The Hob: Last Pair Standing Wins",
+   "text": "Teams of two hide together. A pair is out when both are caught, and the last pair free wins the night."
+  },
+  {
+   "name": "Never stop moving",
+   "title": "We Can't Stay Hidden For More Than 30 Seconds From The Hob",
+   "text": "No camping: every player has to change hiding spot when a friend counts to thirty. The last one free wins."
+  },
+  {
+   "name": "Loser keeps watch",
+   "title": "The First One Caught Has To Find Everyone Else",
+   "text": "The first player caught each night joins in as a spotter who calls out friends on voice. The last one hidden wins the night."
+  }
+ ],
+ "thumbnail": "A dark bedroom at a sleepover, his avatar squeezed under a bed with wide eyes while a tall shadow stands in the doorway and two friends peek out of a wardrobe. Text: LAST ONE WINS.",
+ "caution": "The Hob is a horror game made by one developer, rated 9+: play it once first and check the scares stay mild, that friends can hide separately on one server, and what ends a night. The page's line about friends turning on each other may mean a traitor mechanic: if there is one, use it as the snitch option, not on top of the call. His only video in the sweep's horror lane is this one: the Skinwalkers video is the nearest record.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "hide-and-seek",
+  "session": "one-sitting",
+  "group_size": 5,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "c_t5LBdpnHM",
+ "proof": [
+  "7qloe5S3tkU",
+  "_v43S6XDdhE"
+ ],
+ "trend_match": "\\bthe hobb?\\b|\\bhobb? sleepover",
+ "trend_label": "The Hob videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "the hob roblox",
+  "the hob sleepover roblox"
+ ],
+ "own": {
+  "label": "The Hob videos",
+  "match": "\\bthe hobb?\\b"
+ },
+ "hooks": [
+  {
+   "label": "Last one wins titles",
+   "match": "last (one|to)|\\bwins\\b"
+  },
+  {
+   "label": "Hide titles",
+   "match": "\\bhid(e|ing)\\b"
+  }
+ ],
+ "players": {
+  "roblox": 117715242418080
+ },
+ "contest": "Everyone against everyone over three nights: the last one the creature finds wins the night, a right call on who gets caught first is a bonus point, and the most points wins.",
+ "shelf": "Roblox: survive and escape"
+}

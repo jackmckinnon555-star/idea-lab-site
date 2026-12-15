@@ -1,0 +1,140 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-real-exit",
+ "title": "The Real Exit",
+ "format": "race for the one real door",
+ "tags": [
+  "Race",
+  "2 to 10 players"
+ ],
+ "topic": {
+  "name": "The Amazing Digital Circus (the web series, and its new Sideshow episode)",
+  "kind": "film-show-toy",
+  "source": "kids-youtube",
+  "owned_by": "Glitch Productions",
+  "alternatives": [
+   "A bright toy funhouse with one real exit and a hundred fake doors, under our own name and with our own characters"
+  ],
+  "match": "amazing digital circus|digital circus",
+  "search": [
+   "amazing digital circus sideshow",
+   "amazing digital circus"
+  ]
+ },
+ "pitch": "A toy funhouse full of doors, and only one of them is the real exit. The fake ones drop you in a ball pit, a pie or back at the start. First through the real exit wins, and anyone who falls for too many fakes glitches and starts hunting the others.",
+ "video_title": "Only ONE Of These Doors Gets You Out",
+ "alt_titles": [
+  "Find The Exit Or GLITCH",
+  "A Hundred Doors, One Way Out"
+ ],
+ "contest": "Everyone against everyone: the first player through the real exit wins the round, and the most rounds won out of five takes the match.",
+ "why_now": "The Amazing Digital Circus ended its main series with {f:w14-r4f-tadc-finale}, and this week reaction channels are posting a new episode called Sideshow. ViewStats' sweep has stanleymovlive's reaction to it at {v:sRmO--PwTXA}, {m:sRmO--PwTXA} its channel's normal on ViewStats, two days after upload, and DAGames' music video on the show at {v:LnVzqpfGFU4}, {m:LnVzqpfGFU4} its channel's normal; forevernenaa's reaction to the same new episode, three days old, has {v:o-bEtJBdHRM}, {m:o-bEtJBdHRM}. The newest videos are days old, so this is a fresh burst, not a fading one. Why they did well: fans who waited months for more. Strike what will not carry: the show's audience and its characters, which we cannot use. What is left is the show's one idea, a bright toy world nobody can leave, where finding the exit is the only goal and anyone who cracks turns into a glitch. A race through a funhouse of fake doors for the one real exit is that idea as a game, and nothing on All Out is it.",
+ "beats": [
+  "Everyone starts in the middle of a bright toy funhouse with doors on every wall, floor and ceiling.",
+  "One door is the real exit. Every few seconds the funhouse gives a clue: a colour, a sound, a shape on the door.",
+  "Fake doors throw you somewhere silly: a ball pit, a giant pie, a room that spins, or back to the start.",
+  "Fall for three fakes and you glitch: you jitter and flicker, and anyone you touch is sent back to the start.",
+  "First through the real exit wins the round. The funhouse reshuffles; best of five."
+ ],
+ "thumbnail": "His avatar yanking open a bright door to find a giant pie flying at his face, a friend behind him flickering and glitching, and one glowing EXIT door far away.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 10
+ },
+ "lead": "sRmO--PwTXA",
+ "proof": [
+  "LnVzqpfGFU4",
+  "o-bEtJBdHRM"
+ ],
+ "trend_match": "amazing digital circus|digital circus",
+ "trend_label": "Amazing Digital Circus videos",
+ "search": [
+  "amazing digital circus sideshow",
+  "amazing digital circus"
+ ],
+ "own": {
+  "label": "Amazing Digital Circus videos",
+  "match": "amazing digital circus|digital circus|\\bpomni\\b"
+ },
+ "hooks": [
+  {
+   "label": "\"Only one\" titles",
+   "match": "\\bonly (one|1)\\b"
+  },
+  {
+   "label": "Escape titles",
+   "match": "\\b(escape|exit|way out)\\b"
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "One funhouse of rooms that can reshuffle, doors that lead to a handful of silly fake rooms, a clue every few seconds and a glitch state for players who fall for too many fakes. The clues are the part to get right: a sharp player should beat a lucky one most rounds."
+ },
+ "all_out_like": [
+  {
+   "id": "6a90d2677aa7071e0f363c24",
+   "why": "A game about doors",
+   "differs": "By its name a spot-the-odd-visitor game; ours is a race to open the right door first."
+  },
+  {
+   "id": "6ab5004ca16ac0f9ace876cc",
+   "why": "An escape game",
+   "differs": "By its name escaping a chaser; ours is a race between players where the chasers are the ones who guessed wrong."
+  }
+ ],
+ "on_all_out": "Door and escape games are on All Out ({ao:6a90d2677aa7071e0f363c24}, {ao:6ab5004ca16ac0f9ace876cc}). Nothing found by name is a race for one real exit. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Read the clue, pick a door, and open it before anyone else.",
+  "get": "A silly fake room or the exit, a glitch to hunt with if you guessed wrong too often, and a round won.",
+  "again": "A round is a minute or two, the funhouse reshuffles every time, and a glitch can send the leader back to the start."
+ },
+ "case": "The Amazing Digital Circus is back in front of kids this week with a new episode, and the gaming channels reacting to it are well above their normal. Its idea, a toy world where the only goal is the exit, is a race in itself, and a funhouse of fake doors is ours to build without its name or characters.",
+ "holds": "The funhouse reshuffles every round, the fake rooms are short and funny, and the players who guessed wrong become the hunters, so the last stretch of every round is chaos.",
+ "risk": "We could not confirm Sideshow on Glitch's own pages; it is known here from the reaction videos' titles, two of them days old. The show skews to the older end of his audience and has darker moments; the game keeps only the bright funhouse. Door-guessing is luck unless the clues are good. The DAGames video is a music video, not a reaction to the new episode.",
+ "too_close": "Nothing from the show: not its name, its circus tent, its ringmaster, its characters, its cellar or the word it uses for cracking. Our funhouse, our doors and our glitch are our own.",
+ "outside": [
+  {
+   "label": "The show on YouTube",
+   "text": "stanleymovlive's reaction to the new episode ran at {m:sRmO--PwTXA} against its channel's normal, and DAGames' music video at {m:LnVzqpfGFU4}."
+  },
+  {
+   "label": "Against",
+   "text": "forevernenaa's reaction to the same episode ran at {m:o-bEtJBdHRM}, close to its channel's normal, and none of these is a game played between friends."
+  }
+ ],
+ "detail": [
+  "A first round teaches the game: the funhouse lights up, the first clue shows a colour, and everyone runs for doors. The first wrong door drops a new player in a ball pit and back out, so they learn that fakes cost time, not the game.",
+  "The middle of a round is the clues stacking up. By the third clue the sharp players have it down to a few doors, while the unlucky ones are close to glitching. Once a player glitches the race changes: the glitch wants the leader, and the leader has to choose between the exit and running away.",
+  "A round ends the moment someone walks through the real exit. Best of five keeps a match short, and the reshuffle means nobody can learn the door, only the clues."
+ ],
+ "options": [
+  {
+   "name": "One room, ten doors",
+   "text": "The smallest first version: one room, ten doors, three clues, no glitch. First through the real exit wins."
+  },
+  {
+   "name": "Hide the exit",
+   "text": "Players take turns as the funhouse owner, who picks the real door and the clues. Everyone else races. The owner scores for each wrong door opened; the first one out scores most."
+  },
+  {
+   "name": "Glitch from the start",
+   "text": "One player starts as the glitch and everyone else races for the exit. The first player out wins, unless the glitch catches them all."
+  },
+  {
+   "name": "Snow funhouse",
+   "text": "A winter coat: the doors are in an ice palace, and the fake rooms are a snow drift, a frozen pond and a snowball storm. Won the same way."
+  },
+  {
+   "name": "A new funhouse each month",
+   "text": "A new place every month, a toy shop and then a space station, with new fake rooms. Same win: first through the real exit."
+  }
+ ]
+}

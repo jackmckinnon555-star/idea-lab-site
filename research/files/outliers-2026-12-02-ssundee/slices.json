@@ -1,0 +1,1063 @@
+{
+ "day": "2026-12-02",
+ "filter": {
+  "range": "7d",
+  "views": 20000,
+  "score": 2,
+  "subs": 0,
+  "duration": 279,
+  "niches": [
+   "Gaming"
+  ],
+  "keywords": [
+   "roblox",
+   "minecraft",
+   "fortnite",
+   "among us",
+   "lucky block",
+   "gta 6",
+   "rust",
+   "call of duty",
+   "five nights at freddy's",
+   "phasmophobia",
+   "lethal company",
+   "garry's mod",
+   "marvel rivals",
+   "party game with friends",
+   "horror game"
+  ]
+ },
+ "videos": 703,
+ "searches": 91,
+ "complete": 34,
+ "splitIntoNarrower": 57,
+ "unresolved": [],
+ "allSearch": null,
+ "onlyInAllSearch": 0,
+ "keywords": [
+  {
+   "q": "roblox",
+   "videos": 31,
+   "notInSweep": 3,
+   "unrelated": 0,
+   "complete": true
+  },
+  {
+   "q": "minecraft",
+   "videos": 20,
+   "notInSweep": 3,
+   "unrelated": 0,
+   "complete": true
+  },
+  {
+   "q": "fortnite",
+   "videos": 6,
+   "notInSweep": 1,
+   "unrelated": 0,
+   "complete": true
+  },
+  {
+   "q": "among us",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 90,
+   "complete": false
+  },
+  {
+   "q": "lucky block",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 69,
+   "complete": false
+  },
+  {
+   "q": "gta 6",
+   "videos": 78,
+   "notInSweep": 10,
+   "unrelated": 2,
+   "complete": false
+  },
+  {
+   "q": "rust",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 0,
+   "complete": true
+  },
+  {
+   "q": "call of duty",
+   "videos": 1,
+   "notInSweep": 0,
+   "unrelated": 79,
+   "complete": false
+  },
+  {
+   "q": "five nights at freddy's",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 81,
+   "complete": false
+  },
+  {
+   "q": "phasmophobia",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 0,
+   "complete": true
+  },
+  {
+   "q": "lethal company",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 80,
+   "complete": false
+  },
+  {
+   "q": "garry's mod",
+   "videos": 1,
+   "notInSweep": 0,
+   "unrelated": 79,
+   "complete": false
+  },
+  {
+   "q": "marvel rivals",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 80,
+   "complete": false
+  },
+  {
+   "q": "party game with friends",
+   "videos": 0,
+   "notInSweep": 0,
+   "unrelated": 80,
+   "complete": false
+  },
+  {
+   "q": "horror game",
+   "videos": 6,
+   "notInSweep": 0,
+   "unrelated": 76,
+   "complete": false
+  }
+ ],
+ "unrelatedSetAside": 224,
+ "pageLoads": 36,
+ "crawlState": "keywords-stopped",
+ "pending": {
+  "niche": 0,
+  "keyword": 39
+ },
+ "list": [
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K, score 2-5.5",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K, score 5.5+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+, score 2-5.5",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+, score 5.5+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=130000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=20000&viewCountMax=130000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K, score 5.5+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 37,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=20000&viewCountMax=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-130K, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=130000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 10,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=130000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+, score 5.5+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 16,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K+, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=40000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 38,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=40000&viewCountMax=130000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 28,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 17,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 38,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 450K+, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 34,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 450K+, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 16,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 25,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 450K+, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 35,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=450000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 450K+, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 21,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-3.2, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-3.2, subs 3M+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 3,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-3.2, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-3.2, subs 3M+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 20,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 3.2-5.5, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 38,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 3.2-5.5, subs 3M+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 6,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 2-3.2, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 2-3.2, subs 3M+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 16,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 3.2-5.5, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 34,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=3000000&minDuration=279&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 3.2-5.5, subs 3M+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 6,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&maxDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-3.2, subs 100K-3M, length 5m-18m",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 34,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=20000&viewCountMax=40000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-40K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&maxDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-3.2, subs 100K-3M, length 5m-18m",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=130000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-130K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&maxDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 2-3.2, subs 100K-3M, length 5m-18m",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 18,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=130000&viewCountMax=450000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 130K-450K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 33,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=20000&viewCountMax=30000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 20K-30K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 26,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=30000&viewCountMax=40000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 30K-40K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 22,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=65000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&maxDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-65K, score 2-3.2, subs 100K-3M, length 5m-18m",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 26,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=65000&viewCountMax=130000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&maxDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 65K-130K, score 2-3.2, subs 100K-3M, length 5m-18m",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 24,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=40000&viewCountMax=65000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 40K-65K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 26,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=65000&viewCountMax=130000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=1080&relativeTimeRange=7d",
+   "label": "Gaming, views 65K-130K, score 2-3.2, subs 100K-3M, length 18m+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 39,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"roblox\"",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 31,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"minecraft\"",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 20,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=fortnite&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"fortnite\"",
+   "niche": "q:fortnite",
+   "cat": null,
+   "q": "fortnite",
+   "n": 6,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=among+us&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"among us\"",
+   "niche": "q:among us",
+   "cat": null,
+   "q": "among us",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=lucky+block&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"lucky block\"",
+   "niche": "q:lucky block",
+   "cat": null,
+   "q": "lucky block",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=gta+6&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"gta 6\"",
+   "niche": "q:gta 6",
+   "cat": null,
+   "q": "gta 6",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=rust&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"rust\"",
+   "niche": "q:rust",
+   "cat": null,
+   "q": "rust",
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=call+of+duty&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"call of duty\"",
+   "niche": "q:call of duty",
+   "cat": null,
+   "q": "call of duty",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=five+nights+at+freddy%27s&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"five nights at freddy's\"",
+   "niche": "q:five nights at freddy's",
+   "cat": null,
+   "q": "five nights at freddy's",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=phasmophobia&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"phasmophobia\"",
+   "niche": "q:phasmophobia",
+   "cat": null,
+   "q": "phasmophobia",
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=lethal+company&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"lethal company\"",
+   "niche": "q:lethal company",
+   "cat": null,
+   "q": "lethal company",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=garry%27s+mod&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"garry's mod\"",
+   "niche": "q:garry's mod",
+   "cat": null,
+   "q": "garry's mod",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=marvel+rivals&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"marvel rivals\"",
+   "niche": "q:marvel rivals",
+   "cat": null,
+   "q": "marvel rivals",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=party+game+with+friends&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"party game with friends\"",
+   "niche": "q:party game with friends",
+   "cat": null,
+   "q": "party game with friends",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=horror+game&isShort=false&outlierScoreMin=2&viewCountMin=20000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"horror game\"",
+   "niche": "q:horror game",
+   "cat": null,
+   "q": "horror game",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=among+us&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"among us\", views 20K-130K",
+   "niche": "q:among us",
+   "cat": null,
+   "q": "among us",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=among+us&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"among us\", views 130K+",
+   "niche": "q:among us",
+   "cat": null,
+   "q": "among us",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=lucky+block&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"lucky block\", views 20K-130K",
+   "niche": "q:lucky block",
+   "cat": null,
+   "q": "lucky block",
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=lucky+block&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"lucky block\", views 130K+",
+   "niche": "q:lucky block",
+   "cat": null,
+   "q": "lucky block",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=gta+6&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"gta 6\", views 20K-130K",
+   "niche": "q:gta 6",
+   "cat": null,
+   "q": "gta 6",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=gta+6&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"gta 6\", views 130K+",
+   "niche": "q:gta 6",
+   "cat": null,
+   "q": "gta 6",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=call+of+duty&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"call of duty\", views 20K-130K",
+   "niche": "q:call of duty",
+   "cat": null,
+   "q": "call of duty",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=call+of+duty&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"call of duty\", views 130K+",
+   "niche": "q:call of duty",
+   "cat": null,
+   "q": "call of duty",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=five+nights+at+freddy%27s&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"five nights at freddy's\", views 20K-130K",
+   "niche": "q:five nights at freddy's",
+   "cat": null,
+   "q": "five nights at freddy's",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=five+nights+at+freddy%27s&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"five nights at freddy's\", views 130K+",
+   "niche": "q:five nights at freddy's",
+   "cat": null,
+   "q": "five nights at freddy's",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=lethal+company&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"lethal company\", views 20K-130K",
+   "niche": "q:lethal company",
+   "cat": null,
+   "q": "lethal company",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=lethal+company&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"lethal company\", views 130K+",
+   "niche": "q:lethal company",
+   "cat": null,
+   "q": "lethal company",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=garry%27s+mod&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"garry's mod\", views 20K-130K",
+   "niche": "q:garry's mod",
+   "cat": null,
+   "q": "garry's mod",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=garry%27s+mod&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"garry's mod\", views 130K+",
+   "niche": "q:garry's mod",
+   "cat": null,
+   "q": "garry's mod",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=marvel+rivals&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"marvel rivals\", views 20K-130K",
+   "niche": "q:marvel rivals",
+   "cat": null,
+   "q": "marvel rivals",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=marvel+rivals&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"marvel rivals\", views 130K+",
+   "niche": "q:marvel rivals",
+   "cat": null,
+   "q": "marvel rivals",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=party+game+with+friends&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"party game with friends\", views 20K-130K",
+   "niche": "q:party game with friends",
+   "cat": null,
+   "q": "party game with friends",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=party+game+with+friends&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"party game with friends\", views 130K+",
+   "niche": "q:party game with friends",
+   "cat": null,
+   "q": "party game with friends",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=horror+game&isShort=false&outlierScoreMin=2&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"horror game\", views 20K-130K",
+   "niche": "q:horror game",
+   "cat": null,
+   "q": "horror game",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=horror+game&isShort=false&outlierScoreMin=2&viewCountMin=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"horror game\", views 130K+",
+   "niche": "q:horror game",
+   "cat": null,
+   "q": "horror game",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=among+us&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=20000&viewCountMax=130000&minDuration=279&relativeTimeRange=7d",
+   "label": "keyword \"among us\", views 20K-130K, score 2-5.5",
+   "niche": "q:among us",
+   "cat": null,
+   "q": "among us",
+   "n": 40,
+   "ended": false,
+   "split": true
+  }
+ ]
+}

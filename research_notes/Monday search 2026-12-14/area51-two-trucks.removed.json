@@ -1,0 +1,94 @@
+{
+ "id": "area51-two-trucks",
+ "title": "Which Truck Reaches AREA 51 First? (Roblox)",
+ "alt_titles": [
+  "We Drove 51 Miles Through An ALIEN Invasion in Roblox",
+  "Last Truck Standing on The Road To Area 51"
+ ],
+ "game": "Road to Area 51",
+ "priority": "more",
+ "format": "two trucks on one road, furthest mile wins",
+ "tags": [
+  "Roblox",
+  "Road trip"
+ ],
+ "when": "Play today",
+ "why_now": "Road to Area 51 is a new Roblox game on the way up: it [opened on 15 Nov and had about 23,000 playing on 7 Dec](https://www.roblox.com/games/115862955981341). A crew of up to four piles onto a flatbed truck and drives 51 miles through an alien invasion, searching houses for fuel and gear on the way, and its own page says no crew has reached the end yet. Nothing on YouTube backs it: the videos on it are days old and tiny. So this rests on the game's own numbers and on his week. He has been posting exactly this kind of game, small and new: {v:4y24F_sKWhs} on Climb a Mountain, and {v:jx8SY-a_4Ac} on Hunt a Titan. Both are days old, so there is no reading yet on how they did against his normal. A server holds fifty and a truck holds four, so two trucks can run the same road at once, and that is the contest.",
+ "beats": [
+  "Two crews, two trucks, one server. Both leave the first town on a count of three.",
+  "Every stop is a choice: search the houses for fuel and gear, or drive past and take the lead.",
+  "No helping the other truck. Leading the aliens that are chasing you into the other crew is fair play.",
+  "A crew that is wiped out is finished, and the last mile marker it passed is its score.",
+  "The first truck into Area 51 wins outright. If neither makes it, the furthest mile wins."
+ ],
+ "detail": [
+  "It opens in the first farm town with both crews arguing over who drives. The early miles are quiet, so the video spends them on the first split: one truck stops to search houses, the other drives straight through with half a tank.",
+  "It turns in the desert, where the aliens get bigger and fuel runs short. A crew that skipped the towns is ahead and nearly empty; a crew that stopped is behind and well armed. Whenever the trucks meet, each tries to hand its pursuers to the other.",
+  "Nobody has finished the road, by the game's own page, so the ending is whichever comes first: one truck breaking into Area 51, or the second wipe. Either way the last minutes are one crew watching the other's final stand from further down the road."
+ ],
+ "options": [
+  {
+   "name": "One truck, four jobs",
+   "title": "4 Jobs, 1 Truck: Who Sells The MOST On The Road To Area 51?",
+   "text": "Everyone on one truck, scored alone: whoever has sold the most loot when the run ends wins."
+  },
+  {
+   "name": "Blind class draft",
+   "title": "We Drafted Our Classes BLIND Before Racing To Area 51",
+   "text": "The game has classes with their own kit. Each crew drafts its classes without seeing the other's picks, then races. The furthest mile wins."
+  },
+  {
+   "name": "One stop only",
+   "title": "We Can Only Stop ONCE On The Road To Area 51",
+   "text": "Each truck may stop in one town for the whole drive. The furthest mile wins."
+  },
+  {
+   "name": "Swap the driver",
+   "title": "The Driver Changes At EVERY Town (Road To Area 51)",
+   "text": "The driver changes at every town. The driver who covered the most miles wins."
+  }
+ ],
+ "thumbnail": "Two battered flatbed trucks side by side on a desert road, a giant alien rising over the hills behind them, and a road sign reading AREA 51.",
+ "caution": "Nothing backs this on YouTube yet. It is a bet on a game that is busy on Roblox before the videos arrive, the same bet as his own uploads last week. Its page says no crew has finished, so plan the video around the furthest mile and not the ending. Roblox labels it mild, for the alien fights: play a stretch before choosing it. Check that two trucks can share one server and the same road.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "4y24F_sKWhs",
+ "proof": [
+  "jx8SY-a_4Ac"
+ ],
+ "trend_match": "road to area 51",
+ "trend_label": "Road to Area 51 videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "road to area 51 roblox"
+ ],
+ "own": {
+  "label": "Road to Area 51 videos",
+  "match": "road to area 51"
+ },
+ "hooks": [
+  {
+   "label": "\"Which ... first\" and \"first to\" titles",
+   "match": "which .* first|first to\\b"
+  },
+  {
+   "label": "Road-trip survival games (Dead Rails, 100 Miles)",
+   "match": "dead rails|100 miles|road trip"
+  }
+ ],
+ "players": {
+  "roblox": 115862955981341
+ },
+ "contest": "Truck against truck: the first crew into Area 51 wins, and if neither gets there the crew that got furthest down the 51 miles wins.",
+ "shelf": "Roblox: cars, planes and crashes",
+ "carried": "2026-12-07"
+}

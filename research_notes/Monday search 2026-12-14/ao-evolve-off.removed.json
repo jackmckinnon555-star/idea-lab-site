@@ -1,0 +1,142 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-evolve-off",
+ "title": "Evolve Off",
+ "format": "pick an evolution branch, then fight",
+ "tags": [
+  "Versus",
+  "2 to 8 players"
+ ],
+ "topic": {
+  "name": "Evolution videos (the life-cycle and evolve-my-creature videos)",
+  "kind": "creature",
+  "source": "kids-youtube",
+  "owned_by": null,
+  "match": "life cycle evolution|evolves? my|scary evolution",
+  "search": [
+   "life cycle evolution minecraft",
+   "artists evolve my pokemon"
+  ]
+ },
+ "pitch": "Everyone starts as the same small creature. Every round you choose how it evolves: fire, ice or storm. Then everyone fights. Fire beats ice, ice beats storm, storm beats fire, so the trick is guessing what the others picked.",
+ "video_title": "Every Round My Creature EVOLVES, Last One Standing Wins",
+ "alt_titles": [
+  "ICE vs FIRE vs STORM Evolution Battle",
+  "I Picked The WRONG Evolution"
+ ],
+ "contest": "Every player for themselves: evolve your creature one step each round, fight in the arena, and the last creature standing wins.",
+ "why_now": "Evolution videos are running above normal on ViewStats on three channels. \"ICE vs FIRE: Mikey and JJ Life Cycle Evolution\" from a week ago has {v:WKQ61iQOAKc}, {m:WKQ61iQOAKc} its channel's normal on ViewStats; a Pokemon art channel's video of artists evolving his Pokemon again and again, two days old, has {v:NCSeOYfq6Fc}, {m:NCSeOYfq6Fc} its channel's normal on ViewStats; and Sunny and Melon's video on a Roblox scary evolution game has {v:yqfyKGn-Uvc}, {m:yqfyKGn-Uvc} its channel's normal on ViewStats. Why they did well: watching a creature change step by step, and seeing two lines evolve side by side to face each other. Strike what will not carry: the Maizen characters and their audience, the Pokemon in the drawings, and the Roblox game's own players. What is left is the evolution itself, a creature that becomes something new each step. All Out's evolve games are click-to-grow ladders; in ours each step is a choice that can win or lose you the fight.",
+ "beats": [
+  "Everyone starts as the same small creature in a ring.",
+  "Before each round, pick one of three branches for your next form: fire, ice or storm. Each looks and fights differently.",
+  "Fight in the arena. Fire beats ice, ice beats storm, storm beats fire, so a good pick matters more than a big one.",
+  "Knocked out players come back next round one step behind, so nobody waits long.",
+  "After the last evolution, the final fight decides it: the last creature standing wins."
+ ],
+ "thumbnail": "Three versions of one creature side by side, one burning, one frozen, one crackling with lightning, his avatar's creature roaring in the middle.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0,
+  "group_size": 8
+ },
+ "lead": "WKQ61iQOAKc",
+ "proof": [
+  "NCSeOYfq6Fc",
+  "yqfyKGn-Uvc"
+ ],
+ "trend_match": "life cycle evolution|scary evolution|evolves? my",
+ "trend_label": "Evolution videos",
+ "search": [
+  "life cycle evolution minecraft",
+  "artists evolve my pokemon"
+ ],
+ "own": {
+  "label": "Evolution videos",
+  "match": "evolution|evolves?\\b"
+ },
+ "hooks": [
+  {
+   "label": "\"vs\" titles",
+   "match": "\\bvs\\b"
+  },
+  {
+   "label": "Last one standing",
+   "match": "last (one|to|man|person|creature)\\b"
+  }
+ ],
+ "build": {
+  "size": "medium",
+  "text": "One creature with three branches of four steps each, a fire, ice and storm triangle, and a small arena with short fights. The look of each step is most of the work: every evolution has to read at a glance from across the arena."
+ },
+ "all_out_like": [
+  {
+   "id": "6a7064d29d38a92cbb41011b",
+   "why": "A monster evolution game",
+   "differs": "By its name and kind an evolve-by-growing game; ours is a fight where each evolution is a choice against your rivals."
+  },
+  {
+   "id": "6ac5ad8627f3b2614a191a1b",
+   "why": "An evolve-a-creature game",
+   "differs": "By its name a survival evolve game; ours has rounds, three branches and a last creature standing."
+  },
+  {
+   "id": "6ac360096c3db5728c3cfd2a",
+   "why": "An evolution game",
+   "differs": "By its name an evolve game built on one character; ours has its own creature and a choice every round."
+  }
+ ],
+ "on_all_out": "Evolve games are everywhere there ({ao:6a7064d29d38a92cbb41011b}, {ao:6ac5ad8627f3b2614a191a1b}, {ao:6ac360096c3db5728c3cfd2a}), and going by their names and kinds they grow you up a ladder by clicking or eating. Nothing found by name makes each evolution a choice that decides a fight. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Pick your next evolution, then fight with it.",
+  "get": "A new form every round, and a win or a loss decided by your pick.",
+  "again": "A game is a handful of short rounds, and a wrong guess makes you want to read your friends better next time."
+ },
+ "case": "Three evolution videos on three channels are above their normal on ViewStats, two of them within the last week. Kids already know the evolve ladder from All Out, so the idea needs no teaching, and turning each step into a choice against your friends makes it a contest instead of a clicker.",
+ "holds": "Each round gives a new form and a new guess, the fights are short, and a knocked-out player is back next round.",
+ "risk": "All Out has many evolve games and players may lump ours in with them, so the choice and the fight have to show in the first seconds. Two of the three videos are on borrowed characters, Maizen and Pokemon, which ours cannot use. The audience lean of the Maizen video is younger than his.",
+ "too_close": "Nothing from Maizen, Pokemon or the Roblox scary evolution game: no names, no creatures, no look. Our creature and its branches are our own.",
+ "outside": [
+  {
+   "label": "Evolution on YouTube",
+   "text": "The ICE vs FIRE life-cycle video ran at {m:WKQ61iQOAKc} against its channel's normal a week ago, and a Pokemon art channel's evolve-my-creature video at {m:NCSeOYfq6Fc} two days ago."
+  },
+  {
+   "label": "Against",
+   "text": "Evolve games are common on All Out already, and two of the videos ride famous characters."
+  }
+ ],
+ "detail": [
+  "A new player learns the game in the first minute: everyone is the same small creature, three glowing doors show fire, ice and storm, and walking through one changes you. The first fight shows the triangle at once, because fire melts ice in a single hit.",
+  "The middle of a game is the guessing. Players watch who picked what last round and try to pick the form that beats them next, and a player who is losing can switch branch to catch up.",
+  "The last round is the biggest forms in the smallest arena, and one good pick can win it. A game takes a handful of rounds, so the group goes again straight away."
+ ],
+ "options": [
+  {
+   "name": "Two branches only",
+   "text": "The smallest first version: fire and ice, three steps each, one against one. The winner of the last fight wins."
+  },
+  {
+   "name": "Teams of branches",
+   "text": "Players on one branch fight as a team against the other branches. The last branch with a creature standing wins."
+  },
+  {
+   "name": "Hidden picks",
+   "text": "Nobody can see the others' forms until the fight starts, so every round is a pure guess. Same win: the last creature standing."
+  },
+  {
+   "name": "Snow branch",
+   "text": "A winter coat for January: a fourth branch, snow, that slows other creatures down. The triangle grows to a square, and the win is the same."
+  },
+  {
+   "name": "A new branch each month",
+   "text": "A new branch added each month with its own looks, and the most wins per branch shown in the lobby. Games are still won by the last creature standing."
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+[
+ {
+  "id": "sun-two-crews",
+  "title": "2 Crews, 1 Job: Who Puts Out The SUN First? (Put Out The Sun)",
+  "alt_titles": [
+   "First Team To Put Out The Sun Wins",
+   "We Raced To Put Out The Sun"
+  ],
+  "game": "Put Out The Sun",
+  "priority": "more",
+  "format": "two crews, first to finish the job",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Put Out The Sun is a new co-op job game: {f:w14-r4c-sun}. Three channels played it in the last week and all ran above their normal on ViewStats: BeckBroPlays's We Got Hired to Put Out the Sun has {v:B6pHBeNldr4}, {m:B6pHBeNldr4} its channel's normal on ViewStats; Blitz's I was hired to extinguish the sun has {v:QV35kvWabWw}, {m:QV35kvWabWw} its channel's normal on ViewStats; and graystillplays's i literally put out the sun has {v:7GQkmbPGRbM}, {m:7GQkmbPGRbM} its channel's normal on ViewStats, posted the day before the sweep. The newest of the three is the most recent, so the wave is still going. All three are one crew working together. Split the group into two crews in two games and the same job becomes a race with a winner. Steam had [about 1,500 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5575420); that is one read, so the direction of its players is not known.",
+  "beats": [
+   "Four friends split into two crews of two, each crew in its own fresh game.",
+   "Both crews start at the same moment, with both screens shown side by side.",
+   "No rules beyond the game's own: spit, spray, mine ice, build the lines.",
+   "A call-out on screen each time a crew darkens a new part of its sun.",
+   "The first crew to put its sun out wins."
+  ],
+  "detail": [
+   "It opens with both crews landing on a burning sun with nothing, and the first ten minutes are two pairs working out what the job even is. Whoever builds the first ice line pulls ahead, and the other crew can see it on the split screen.",
+   "It turns when one crew automates and the other is still spraying by hand. The last ten minutes are the trailing crew trying a risky shortcut to catch up while the leaders' sun flickers down to its last patch."
+  ],
+  "options": [
+   {
+    "name": "Solo suns",
+    "title": "Everyone Gets Their OWN Sun: First To Put It Out Wins",
+    "text": "Four separate games, one player each. The first to put out his sun alone wins."
+   },
+   {
+    "name": "One hour",
+    "title": "Who Can Make The Sun DARKEST In 1 Hour?",
+    "text": "No finish line: after one hour, whichever crew's sun is darker wins, judged by the game's own meter."
+   },
+   {
+    "name": "Hand only",
+    "title": "Put Out The Sun But One Crew Can't Build Machines",
+    "text": "One crew may only spit and spray by hand; the other gets the whole game. If the hand crew still wins, they take double."
+   },
+   {
+    "name": "Swap",
+    "title": "We SWAP Crews Halfway Through Putting Out The Sun",
+    "text": "At the halfway call, one player from each crew moves to the other game. The crew that finishes first wins."
+   }
+  ],
+  "thumbnail": "Two suns side by side, one nearly black with his crew cheering on top of it, the other still blazing with two friends spraying at it. Text: OUR SUN vs THEIR SUN.",
+  "caution": "Check in one short test that two separate games can run at once with two players each, and that the game shows how much of the sun is left, so the race has a scoreboard. Earlier today the All Out games tab left this game out because it could not be named and its loop looked like a chore; as a played video the job is the joke, but keep the cuts tight.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "B6pHBeNldr4",
+  "proof": [
+   "QV35kvWabWw",
+   "7GQkmbPGRbM"
+  ],
+  "trend_match": "put out the sun|extinguish the sun",
+  "trend_label": "Put Out The Sun videos",
+  "ready_to_play": true,
+  "search": [
+   "put out the sun game",
+   "hired to put out the sun"
+  ],
+  "own": {
+   "label": "Put Out The Sun videos",
+   "match": "put out the sun|extinguish the sun"
+  },
+  "hooks": [
+   {
+    "label": "\"First to\" titles",
+    "match": "\\bfirst (team|crew|to)\\b"
+   },
+   {
+    "label": "Team against team titles",
+    "match": "\\bvs\\b|\\b2 crews\\b|\\bteams?\\b"
+   }
+  ],
+  "players": {
+   "steam": 5575420
+  },
+  "contest": "Two crews of two in two games at once: the first crew to put its sun out wins."
+ },
+ {
+  "id": "rayman-lum-count",
+  "title": "We Play Rayman Together, But Whoever Grabs The Most LUMS Wins",
+  "alt_titles": [
+   "Rayman Legends Retold But We're Secretly Competing",
+   "4 Friends, 1 Rayman Level: Most Lums Wins"
+  ],
+  "game": "Rayman Legends Retold",
+  "priority": "more",
+  "format": "co-op levels, own score counted",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Rayman Legends Retold is the remake of the four-player platformer: {f:w14-r4c-rayman}. Its first fortnight shows up in the ViewStats sweep several times: sirloin1's Final Boss & Extra Level has {v:f6ExuvSC0Ig}, {m:f6ExuvSC0Ig} its channel's normal on ViewStats, NintenU's All Music Levels has {v:29ARKTg02R4}, {m:29ARKTg02R4} its channel's normal on ViewStats, and Bengun's All Bosses has {v:FWv8BfCxjRQ}, {m:FWv8BfCxjRQ} its channel's normal on ViewStats. All of them are one player going through the game, and none is friends playing it. The game already counts each player's Lums at the end of a level, so four friends playing together are also scored against each other. Steam had [about 1,100 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4084710), lower than a read earlier the same day at an unrecorded time, so the players may already be past the launch week; the newest video in the sweep is also smaller than the first ones, though on a smaller channel.",
+  "beats": [
+   "Four friends, one world of levels, played together.",
+   "The game's own end-of-level count shows each player's Lums.",
+   "Points for first, second and third on every level, kept on a board on screen.",
+   "Slapping each other off ledges is allowed, as the game allows it.",
+   "The most points after the last level wins, and the last place picks the next game."
+  ],
+  "detail": [
+   "On paper it is a co-op game, so the first level is four friends being polite. That ends the first time the count comes up and someone realises the friend beside him has been taking every Lum on purpose.",
+   "From then on every level is a scramble: people slapping each other off ledges for a Teensy, and racing for the bonus Lums at the end. The last ten minutes are the final level with the board close, and one player trying to steal the lead off the friend who has carried the group."
+  ],
+  "options": [
+   {
+    "name": "Kung Foot",
+    "title": "Rayman Kung Foot Tournament With My Friends",
+    "text": "The game's football mode, a bracket of one against one, then the final. The last one unbeaten wins."
+   },
+   {
+    "name": "Music levels",
+    "title": "Who Gets The Most Lums On Every Rayman MUSIC Level?",
+    "text": "Only the music levels, one run each. Most Lums across all of them wins."
+   },
+   {
+    "name": "Teensies",
+    "title": "First To Save 50 Teensies Wins (Rayman Legends Retold)",
+    "text": "Count Teensies saved instead of Lums. The first player to the target wins."
+   },
+   {
+    "name": "No slapping",
+    "title": "Rayman But If You Slap A Friend You LOSE Your Lums",
+    "text": "Any slap on a friend costs the slapper his Lums for that level. Most Lums at the end wins."
+   }
+  ],
+  "thumbnail": "Four Rayman characters on one ledge, his one holding a pile of Lums and slapping a friend off the edge. Text: MOST LUMS WINS.",
+  "caution": "The game is up to four on one screen, so a remote group needs Steam's Remote Play Together: test the lag with all four before recording. The page also needs a Ubisoft account and has a limit on machine activations.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "f6ExuvSC0Ig",
+  "proof": [
+   "29ARKTg02R4",
+   "FWv8BfCxjRQ"
+  ],
+  "trend_match": "rayman",
+  "trend_label": "Rayman videos",
+  "ready_to_play": true,
+  "search": [
+   "rayman legends retold",
+   "rayman legends retold co op"
+  ],
+  "own": {
+   "label": "Rayman videos",
+   "match": "rayman"
+  },
+  "hooks": [
+   {
+    "label": "\"Most\" titles",
+    "match": "\\bmost\\b"
+   },
+   {
+    "label": "Secretly competing titles",
+    "match": "secretly|competing|\\bwins\\b"
+   }
+  ],
+  "players": {
+   "steam": 4084710
+  },
+  "contest": "Four friends play the same levels together, but each player's Lums are counted: the most points over the world wins."
+ },
+ {
+  "id": "brawlhalla-random-legend",
+  "title": "Brawlhalla But Our Fighter Is RANDOM Every Round: First To 5 Wins",
+  "alt_titles": [
+   "8 Friends, 1 Brawlhalla Room, Random Legends",
+   "Who Is The Best At Brawlhalla When Nobody Picks?"
+  ],
+  "game": "Brawlhalla",
+  "priority": "more",
+  "format": "random-fighter free-for-all",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Brawlhalla is a free platform fighter: {f:w14-r4c-brawlhalla}. It is running above normal for the channels that play it: Pavelski's Pavelski VS Sandstorm, two days old in the sweep, has {v:8y0eYHgvz_Q}, {m:8y0eYHgvz_Q} its channel's normal on ViewStats, only a little above; geometrydashsandstorm's I Came Back to Brawlhalla Ranked With Mordex has {v:jfFGo4Dzg3Q}, {m:jfFGo4Dzg3Q} its channel's normal on ViewStats; and the World Championship grand final on the game's own channel has {v:JA92D7Q8Mms}, {m:JA92D7Q8Mms} its channel's normal on ViewStats. These are skilled players and a tournament, not friends. Steam had [about 11,800 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=291550), one read, and [recent reviews on its store page are Mixed](https://store.steampowered.com/app/291550/), so this is an old game holding level, not a rising one. The draw for a friend group is that it is free, so nobody has to buy anything to join.",
+  "beats": [
+   "Up to eight friends in one private room.",
+   "Every round, every fighter is random.",
+   "Free-for-all, stocks on, items on.",
+   "A round win is a point on a board on screen.",
+   "The first to five round wins takes it."
+  ],
+  "detail": [
+   "Random fighters level the room: the friend who plays this game every night gets a hammer he has never used, and the one who has never played gets something that suits button-mashing. The first rounds are chaos and anyone can win them.",
+   "It turns when one player reaches four and the whole room turns on him. The last ten minutes are every round being seven against one until someone finally takes the fifth."
+  ],
+  "options": [
+   {
+    "name": "Teams",
+    "title": "4v4 Brawlhalla With My Friends, Losers Pick Our Fighters",
+    "text": "Two teams of four. The losing team picks the winners' fighters for the next round. Best of seven wins."
+   },
+   {
+    "name": "One stock",
+    "title": "Brawlhalla But You Only Get ONE Life",
+    "text": "One stock each, eight in the room. The last one standing takes the round; most rounds wins."
+   },
+   {
+    "name": "Volleybrawl",
+    "title": "We Played Brawlhalla's VOLLEYBALL Mode",
+    "text": "The game's Volleybrawl mode in pairs, a bracket to one winning pair."
+   },
+   {
+    "name": "Winner stays",
+    "title": "Winner Stays On: How Long Can I Last In Brawlhalla?",
+    "text": "One against one; the winner keeps fighting the next friend. The longest run of wins takes it."
+   }
+  ],
+  "thumbnail": "Eight fighters on one stage, his in the middle with a crown and seven arrows pointing at him. Text: 7 vs ME.",
+  "caution": "It runs kernel-level anti-cheat, so check every friend's machine installs it before the day. Recent reviews on Steam are Mixed and the game is old: the case is the outliers and the fact that it costs nothing, not a rising player count.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "8y0eYHgvz_Q",
+  "proof": [
+   "jfFGo4Dzg3Q",
+   "JA92D7Q8Mms"
+  ],
+  "trend_match": "brawlhalla",
+  "trend_label": "Brawlhalla videos",
+  "ready_to_play": true,
+  "search": [
+   "brawlhalla with friends",
+   "brawlhalla"
+  ],
+  "own": {
+   "label": "Brawlhalla videos",
+   "match": "brawlhalla"
+  },
+  "hooks": [
+   {
+    "label": "Random titles",
+    "match": "\\brandom\\b"
+   },
+   {
+    "label": "\"First to\" titles",
+    "match": "first to \\d+"
+   }
+  ],
+  "players": {
+   "steam": 291550
+  },
+  "contest": "Up to eight friends, a random fighter for everyone every round: the first to five round wins takes it."
+ },
+ {
+  "id": "dumpster-pair-heist",
+  "title": "2 Raccoons vs 2 Raccoons: Fastest Heist Wins (Dumpster Gang)",
+  "alt_titles": [
+   "Which Raccoon Team Can Rob The House FASTEST?",
+   "We Timed Our Raccoon Heists Against Each Other"
+  ],
+  "game": "Dumpster Gang",
+  "priority": "more",
+  "format": "pair against pair heist time trial",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Dumpster Gang is the new raccoon co-op game: {f:w14-r4c-dumpster}. In today's saved YouTube search, many channels posted it in the last ten days: Fargan's has {v:qOkKNaA2PNU}, BasicallyIDoWrk's THE FUNNIEST GAME WE'VE HAD IN YEARS has {v:hAGLNSJoxhA}, Obit's third part has {v:DB6fBDlCxeg} and Tango Tek's with his friends has {v:jpB7UufDDLo}. The biggest videos on it came a month ago, around the demo (Silvio Gamer's has {v:d27ESZy1dEE}), but new ones from different channels are still going up every day, so interest is holding since release. Steam had [about 2,500 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2870790), against [about 5,000 at an earlier, unrecorded time the same day](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2870790); two reads at different hours cannot show a direction. All these videos are one gang playing together. Two pairs racing the same house against the clock turns it into a contest.",
+  "beats": [
+   "Two pairs, the same house and the same shopping list of things to steal.",
+   "Pair one plays while pair two watches and talks over it; then they swap.",
+   "The clock runs from the first step on the lawn to the last item in the dumpster.",
+   "Getting jailed by the Exterminator adds a penalty to the time.",
+   "The faster pair wins; the slower pair takes out the real trash for a week."
+  ],
+  "detail": [
+   "The first heist is the pair who have never played, so it is slow and loud, and the other pair heckle every dropped item. The second pair go in thinking it will be easy, and the Exterminator gets one of them in the first minute.",
+   "It turns on a rerun: each pair gets one more go after watching the other. The last ten minutes are the trailing pair trying the risky route the leaders were too scared to try."
+  ],
+  "options": [
+   {
+    "name": "Rob each other",
+    "title": "Raccoons vs Raccoons: Steal From The Other Team's Dumpster",
+    "text": "Both pairs in one game, each with its own dumpster. Whatever is in your dumpster at the end counts; stealing from theirs is allowed."
+   },
+   {
+    "name": "Exterminator",
+    "title": "Last Raccoon Not CAUGHT Wins (Dumpster Gang)",
+    "text": "Four raccoons, one house, no goal but staying free. The last one the Exterminator has not jailed wins."
+   },
+   {
+    "name": "Biggest item",
+    "title": "Who Can Steal The BIGGEST Thing In The House?",
+    "text": "Each raccoon gets one trip. The biggest single item dragged out wins."
+   }
+  ],
+  "thumbnail": "Two raccoons sprinting out of a house with a TV, a stopwatch over them, two other raccoons in a dumpster pointing and laughing. Text: FASTEST HEIST.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is our YouTube searches of 14 Dec and the game's Steam player count. Earlier today a main-channel idea on this game came out for that reason; this one is for SSundee Plus and a different format. Check in one test whether the game has a fixed list of items per house; if not, write the list before recording.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "hAGLNSJoxhA",
+  "proof": [
+   "qOkKNaA2PNU",
+   "DB6fBDlCxeg",
+   "jpB7UufDDLo"
+  ],
+  "trend_match": "dumpster gang",
+  "trend_label": "Dumpster Gang videos",
+  "ready_to_play": true,
+  "search": [
+   "dumpster gang game"
+  ],
+  "own": {
+   "label": "Dumpster Gang videos",
+   "match": "dumpster gang"
+  },
+  "hooks": [
+   {
+    "label": "\"Fastest\" titles",
+    "match": "fastest|speedrun|timed"
+   },
+   {
+    "label": "Team against team titles",
+    "match": "\\bvs\\b"
+   }
+  ],
+  "players": {
+   "steam": 2870790
+  },
+  "contest": "Two pairs rob the same house one after the other against the clock: the faster pair wins, with time added for every raccoon jailed."
+ },
+ {
+  "id": "volleyball-king-court",
+  "title": "Everyone Partners With Everyone: Who's The REAL Best Volleyball Player?",
+  "alt_titles": [
+   "King Of The Court With My Friends (just volleyball)",
+   "2v2 Volleyball But Partners Change Every Game"
+  ],
+  "game": "just volleyball",
+  "priority": "more",
+  "format": "rotating-partner 2v2",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "just volleyball is the sports party game of the month on Steam: {f:w14-r4c-volley}. In today's saved YouTube search it is still being posted every day by different channels: Thầy Giáo Ba's amateur team video, a day old, has {v:TTGVWHaa4G4}, ABEN's second part, two against two, has {v:rsXd3a1fEYg}, a six-a-side stream against O2H has {v:8JGSvaCXe6Y}, and xQc's ranked video has {v:jjV836grmKs}. Only one of these, xQc's I'm Going Pro in This Game, is in the ViewStats sweep, at {m:pdun2xNrW_c} its channel's normal, so it falls short of two. Steam had [about 4,900 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5037200), against [about 4,600 at an earlier read the same day](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5037200): level or a little up, four weeks after release. Teams hide who is actually good. Rotating partners so everyone plays with and against everyone, and counting each player's own wins, finds out.",
+  "beats": [
+   "Four friends, three short 2v2 games so every pair plays together once.",
+   "Then three more, so every pair also plays against every other pair.",
+   "Each player gets a point for every game his side wins.",
+   "A board on screen after every game.",
+   "Most points wins; a tie goes to a 1v1 to three points."
+  ],
+  "detail": [
+   "The first game decides nothing, but it shows who can serve. After that the talk is all about who carried whom: a player on a winning streak gets a weaker partner next and has to prove it was him.",
+   "It turns halfway, when the player who has won every game is paired with the friend who has lost every game. The last ten minutes are the final rotation with the board close and partners blaming each other out loud."
+  ],
+  "options": [
+   {
+    "name": "Six friends",
+    "title": "3v3 Volleyball But Captains Pick Teams Every Game",
+    "text": "With six, the two players with the most points so far captain and pick teams before each game. Most points at the end wins."
+   },
+   {
+    "name": "Worst carry",
+    "title": "Volleyball But The Best Player Gets The WORST Partner",
+    "text": "After every game the leader is paired with whoever is last. Most points at the end wins."
+   },
+   {
+    "name": "Ranked",
+    "title": "We All Played Ranked Volleyball For 1 Hour: Who Got Highest?",
+    "text": "Everyone plays ranked on his own for an hour. The highest rank at the end wins."
+   }
+  ],
+  "thumbnail": "Him spiking over the net while his own partner lies face down behind him, a points board in the corner with his name on top. Text: WHO'S ACTUALLY GOOD?",
+  "caution": "Not aligned with evidence from ViewStats: only one outlier on this game; the case is our YouTube searches of 14 Dec and its Steam player count. Earlier today a main-channel idea on this game came out for that reason; this one is for SSundee Plus with a different format. Every friend needs a copy, and check in a private game that teams can be set by hand.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "rsXd3a1fEYg",
+  "proof": [
+   "TTGVWHaa4G4",
+   "8JGSvaCXe6Y",
+   "pdun2xNrW_c"
+  ],
+  "trend_match": "just volleyball",
+  "trend_label": "just volleyball videos",
+  "ready_to_play": true,
+  "search": [
+   "just volleyball game"
+  ],
+  "own": {
+   "label": "just volleyball videos",
+   "match": "just volleyball"
+  },
+  "hooks": [
+   {
+    "label": "\"Best player\" titles",
+    "match": "best (volleyball )?player|who'?s (the )?(real )?best"
+   },
+   {
+    "label": "2v2 titles",
+    "match": "\\b2 ?v ?2\\b|partners?"
+   }
+  ],
+  "players": {
+   "steam": 5037200
+  },
+  "contest": "Four friends play 2v2 with partners rotated so everyone plays with and against everyone: each player scores for every game his side wins, and the most points wins."
+ },
+ {
+  "id": "quickdrive-last-car",
+  "title": "Touch ANY Car And You're Out: Last Driver Alive Wins (Quickdrive)",
+  "alt_titles": [
+   "1 Crash = Eliminated: Racing My Friends Through Traffic",
+   "The Losers Ride Along And Try To Make Me Crash"
+  ],
+  "game": "Quickdrive",
+  "priority": "more",
+  "format": "last driver alive, the out heckle",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Quickdrive is a new party driving game: {f:w14-r4c-quickdrive}. In today's saved YouTube search it is being posted by many small channels in the last few days, from Oakley Knight's Going for gold! ({v:gGtreEXKNMM}) to DONSWORLD's I RACED THE BULLET TRAIN IN QUICKDRIVE ({v:EYYrpJS7VNI}) and BIG BOSS JACK's first part ({v:usXyHP-lMX0}), but none is from a big channel yet. Steam had [about 530 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5643690), against [about 370 at an earlier read the same day](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5643690), four days after release. This is an early bet: the knocked-out players heckling the leader from inside his car is built into the game, and no bigger creator has played it with friends yet.",
+  "beats": [
+   "Four to eight friends in one private lobby.",
+   "Everyone drives the same road through traffic.",
+   "Touch any car and you are out.",
+   "The knocked-out ride along in a leader's car, honking, flashing lights and spraying washer fluid.",
+   "The last driver alive takes the round; most rounds over five wins."
+  ],
+  "detail": [
+   "The first round ends fast for someone, and then that friend is in the leader's car with the horn. Every round after that gets harder for whoever is still driving, because the people trying to make him crash are the ones he just beat.",
+   "It turns when the best driver is down to the last two and everyone else is spraying his windscreen. The last ten minutes are the final round, one car left and a whole lobby trying to put it into a bus."
+  ],
+  "options": [
+   {
+    "name": "One life",
+    "title": "Quickdrive But You Only Get ONE Run All Night",
+    "text": "No rounds: one long road, one life each. The last one still driving wins."
+   },
+   {
+    "name": "Time trial",
+    "title": "Who Gets The FASTEST Time Through Traffic?",
+    "text": "Everyone runs the same route on his own. The fastest clean run wins."
+   },
+   {
+    "name": "Leader handicap",
+    "title": "Whoever Wins Has To Drive With The Lights OFF",
+    "text": "The round winner starts the next round with every ride-along in his car. Most rounds wins."
+   }
+  ],
+  "thumbnail": "His car squeezing between two trucks, three friends hanging out of its windows spraying the windscreen. Text: DON'T TOUCH ANYTHING.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is many small uploads in our YouTube search of 14 Dec and its Steam player count, both small. Its store page says it was made with AI help. Check that a private lobby can be set to friends only before recording.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "gGtreEXKNMM",
+  "proof": [
+   "EYYrpJS7VNI",
+   "usXyHP-lMX0"
+  ],
+  "trend_match": "quick ?drive",
+  "trend_label": "Quickdrive videos",
+  "ready_to_play": true,
+  "search": [
+   "quickdrive game"
+  ],
+  "own": {
+   "label": "Quickdrive videos",
+   "match": "quick ?drive"
+  },
+  "hooks": [
+   {
+    "label": "Last one alive titles",
+    "match": "last (driver|one|car)|alive|eliminated"
+   },
+   {
+    "label": "\"Touch\" titles",
+    "match": "\\btouch\\b|crash"
+   }
+  ],
+  "players": {
+   "steam": 5643690
+  },
+  "contest": "Everyone drives the same road through traffic and one touch puts you out, while the knocked-out ride along trying to make the leaders crash: last driver alive takes the round, most rounds wins."
+ }
+]

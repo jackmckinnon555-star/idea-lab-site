@@ -1,0 +1,27 @@
+{
+  "note": "Where the site reads from. These folders are inputs only: nothing here ever writes to them.",
+  "sources": {
+    "ideaLab": "../ssundee-idea-lab",
+    "outlierTrends": "../outlier-trends",
+    "reports": "../reports",
+    "researchNotes": "../research_notes",
+    "alloutGenres": "../allout-genres"
+  },
+  "channels": {
+    "ssundee": { "name": "SSundee", "handle": "@SSundee", "url": "https://www.youtube.com/@SSundee" },
+    "ssundee-plus": { "name": "SSundee Plus", "handle": "@SSundeePlus", "url": "https://www.youtube.com/@SSundeePlus" },
+    "allout": { "name": "All Out", "handle": "@playallout", "url": "https://www.youtube.com/@playallout" }
+  },
+  "catalog": {
+    "note": "Broad questions put to his channel's own search to read his back catalogue with views. Add words until coverage stops rising.",
+    "queries": ["discord", "roblox", "minecraft", "among us", "fortnite", "gta", "mod", "mods", "modded", "lucky block", "crazy craft", "sky factory", "troll", "trolling", "challenge", "hide and seek", "murder", "prison", "noob", "pro", "vs", "funny", "new", "update", "crainer", "sigils", "biffle", "zud", "frankie", "lookumz", "garry", "henwy", "pat", "russell", "minigame", "skywars", "factions", "jailbreak", "terraria", "pixelmon", "pokemon", "battle", "survival", "island", "tycoon", "simulator", "impostor", "role", "raft", "subnautica", "ark", "war", "world", "house", "boss", "money", "win", "secret", "funny moments", "livestream", "black ops", "zombies", "dungeon", "ultimate", "random", "lava", "cops", "camp", "school", "hacker", "dragon", "titan", "god", "1v1", "speedrun", "build", "escape", "death run", "super", "rich", "poor", "rainbow", "infinite", "upgrade", "every", "last", "first", "day", "100", "1000", "$"]
+  },
+  "site": {
+    "title": "Idea Lab",
+    "port": 5195,
+    "name": "the-idealab",
+    "locked": false,
+    "summary": true,
+    "summary_first": true
+  }
+}

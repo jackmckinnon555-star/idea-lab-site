@@ -1,0 +1,653 @@
+[
+ {
+  "id": "mc-nether-overworld-war",
+  "title": "NETHER Team vs OVERWORLD Team: Last Team Standing Wins (Minecraft)",
+  "alt_titles": [
+   "My Team Can ONLY Use The Nether vs My Friends' Overworld Team",
+   "Minecraft War: NETHER vs OVERWORLD With My Friends"
+  ],
+  "game": "Minecraft",
+  "priority": "more",
+  "format": "dimension-locked teams, then one war",
+  "tags": [
+   "Minecraft",
+   "Team war"
+  ],
+  "when": "Play today",
+  "why_now": "The two biggest Minecraft videos in ViewStats' sweeps are both dimension wars on a big server. Spokeishere's END vs NETHER player war has {v:FZcTjE_PdBU}, {m:FZcTjE_PdBU} its channel's normal on ViewStats, and two weeks earlier Parrot's Nether VS Overworld player war had {v:-YEo4K3UcRk}, {m:-YEo4K3UcRk} its channel's normal. Both are server events with thousands of players, not friends at home, but the hook is the same twice: pick a side by dimension, then fight. Shrunk to his group it needs no server and no mod, only a rule on where each team may gather. His team Minecraft videos with a clear side against side still read well: Sea Monster Bed Wars ran at {m:c5xx86vvXdc} against his normal at the time.",
+  "beats": [
+   "Two teams on one fresh survival world. Team Nether gets a portal at spawn and may only gather and craft from what the Nether gives.",
+   "Team Overworld may never step through a portal.",
+   "An hour and a half to gear up. Each team may raid the other's side once it is ready, at its own risk.",
+   "When the timer ends, both teams meet in an arena at spawn.",
+   "Last team with a player standing wins. Best of three fights in the arena if the first is close."
+  ],
+  "detail": [
+  "It opens with the split: the Nether team goes through the portal with nothing and has to find food and gear in the hardest place in the game, while the Overworld team has trees, iron and villages but no blaze rods, no netherite and no potions. Each side spends the first half hour sure it got the worse deal.",
+  "It turns when one team raids. The Overworld team can wait by the portal for anyone coming back, and the Nether team can come out to steal iron, so the middle of the game is short ambushes and arguments about whether it is worth the risk.",
+  "The last ten minutes are the war in the arena: netherite and fire resistance against enchanted iron, bows and golden apples, and the last player standing takes it for his side."
+  ],
+  "options": [
+   {
+    "name": "End team too",
+    "title": "NETHER vs OVERWORLD vs THE END in Minecraft",
+    "text": "Three teams of two. The End team starts with the eyes it needs and may only gather there once it arrives. Last team standing wins."
+   },
+   {
+    "name": "Swap sides",
+    "title": "We SWAPPED Dimensions And Fought Again (Minecraft)",
+    "text": "Play the war twice with the teams swapping dimensions. The team that wins more fights over both halves wins."
+   },
+   {
+    "name": "Captain only",
+    "title": "Protect Your CAPTAIN: Nether vs Overworld in Minecraft",
+    "text": "Each team names a captain. The war is won by the team whose captain is still alive at the end."
+   },
+   {
+    "name": "One against all",
+    "title": "I Got The Whole NETHER To Myself vs 4 Friends",
+    "text": "He takes the Nether alone and the others share the Overworld. He wins if he is the last one standing in the arena; they win if he falls."
+   }
+  ],
+  "thumbnail": "The screen split down the middle, red Nether on one side and green Overworld on the other, his team in netherite facing his friends in iron across the line. Text: PICK A SIDE.",
+  "caution": "The sweep's two war videos are server events with thousands of players, so the scale in their titles is not something a group of friends can show: sell the side against side, not the size. Give the Nether team a portal and a little food at the start, or the first half hour is only survival. Put the timer on screen.",
+  "attrs": {
+   "platform": "Minecraft",
+   "format": "modded-or-custom-rules",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "FZcTjE_PdBU",
+  "proof": [
+   "-YEo4K3UcRk",
+   "c5xx86vvXdc"
+  ],
+  "trend_match": "nether vs\\.? (overworld|end)|(overworld|end) vs\\.? nether",
+  "trend_label": "Minecraft dimension war videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "minecraft nether vs overworld",
+   "minecraft end vs nether war"
+  ],
+  "own": {
+   "label": "Nether against Overworld or End videos",
+   "match": "nether vs\\.? (overworld|end)|(overworld|end) vs\\.? nether"
+  },
+  "hooks": [
+   {
+    "label": "Team against team titles",
+   "match": "\\bteam\\b.*\\bvs\\b|\\bvs\\b.*\\bteam\\b"
+   },
+   {
+    "label": "Last one standing titles",
+    "match": "last (team|one|player) standing"
+   }
+  ],
+  "contest": "Team Nether against Team Overworld, each geared only from its own dimension: the last team with a player standing in the final arena fight wins.",
+  "shelf": "Minecraft"
+ },
+ {
+  "id": "mc-trap-tomb-raid",
+  "title": "I Built a TRAPPED Tomb: Can My Friends Steal The Treasure? (Minecraft)",
+  "alt_titles": [
+   "Whoever Cracks My Tomb FASTEST Wins (Minecraft)",
+   "Protect The Treasure From My Friends in Minecraft"
+  ],
+  "game": "Minecraft",
+  "priority": "more",
+  "format": "build a trapped tomb, rivals race to crack it",
+  "tags": [
+   "Minecraft",
+   "Build and raid"
+  ],
+  "when": "Play today",
+  "why_now": "Two Minecraft server videos in ViewStats' sweep this week are built around a treasure someone has to guard or find. Flamefrags' Protecting the Tomb of the Minecraft Mafia has {v:XbNyc7Azh7A}, {m:XbNyc7Azh7A} its channel's normal on ViewStats, and How I Found the WORLD'S BIGGEST TREASURE in my OWN Server has {v:J5tAmL2K60M}, {m:J5tAmL2K60M} its channel's normal. Both are events on big servers rather than a group of friends, so what carries over is the hook: one treasure, a build around it, and people trying to get in. In his group it becomes a round each: build a tomb full of traps, then time how fast the others break in. His heist titles in Minecraft read above his normal: Using SUPERPOWERS to Steal from a vault ran at {m:4rg0IEvMTs8} against his normal at the time.",
+  "beats": [
+   "Everyone gets the same creative-mode budget of half an hour to build a tomb around one diamond block.",
+   "Traps are allowed: pistons, pressure plates, hidden lava, fake walls, dead ends. No unbreakable blocks.",
+   "Then survival mode: the others raid one tomb at a time with the same starting kit, on a stopwatch.",
+   "The builder watches and may not touch anything. The raid ends when someone mines the diamond block.",
+   "The tomb that held out longest wins its builder the game."
+  ],
+  "detail": [
+   "The opening is the build, with each player hiding what he is making. The fun is the walk-through before the raid starts, where each builder promises his tomb is impossible.",
+   "It turns on the first raid. Whoever goes first meets every trap blind, and the others learn from watching him fall through a floor, so the later tombs have to be cleverer than the first one.",
+   "The last ten minutes are the hardest tomb, saved for last, with the clock against the best time so far and the builder narrating every trap that nearly worked."
+  ],
+  "options": [
+   {
+    "name": "One raider",
+    "title": "Can ONE Friend Survive Every Tomb We Built?",
+    "text": "One raider runs every tomb in a row with one life each. He wins if he clears more than half; the builders win if he fails."
+   },
+   {
+    "name": "Team tombs",
+    "title": "2v2: Build a Tomb, Raid Theirs (Minecraft)",
+    "text": "Two teams build at once, then raid each other's at the same time. The first team to take the other's diamond wins."
+   },
+   {
+    "name": "Traps only",
+    "title": "No Walls, ONLY Traps: Guard The Treasure in Minecraft",
+    "text": "No walls or doors allowed, only traps in an open room. The tomb whose traps catch the raider most times wins."
+   },
+   {
+    "name": "Defend it live",
+    "title": "Defend My Tomb While My Friends Break In (Minecraft)",
+    "text": "The builder is inside with a sword and must stop the raiders himself. He wins if the diamond is still there after ten minutes."
+   }
+  ],
+  "thumbnail": "A sandstone tomb cut open to show traps inside, a friend falling through a trapdoor toward lava, a single diamond block glowing at the centre and him on top with arms crossed. Text: GOOD LUCK.",
+  "caution": "Both sweep videos are big-server events, so neither shows friends raiding each other's builds: this one stands on the hook and on his own heist record. Agree the trap rules before building (no bedrock, no unbreakable blocks), or one tomb ends the video.",
+  "attrs": {
+   "platform": "Minecraft",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "XbNyc7Azh7A",
+  "proof": [
+   "J5tAmL2K60M",
+   "4rg0IEvMTs8"
+  ],
+  "trend_match": "minecraft.*\\b(tomb|treasure)\\b|\\b(tomb|treasure)\\b.*minecraft",
+  "trend_label": "Minecraft tomb and treasure videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "minecraft protect the tomb",
+   "minecraft trap base raid"
+  ],
+  "own": {
+   "label": "Minecraft tomb and treasure videos",
+   "match": "minecraft.*\\b(tomb|treasure)\\b|\\b(tomb|treasure)\\b.*minecraft"
+  },
+  "hooks": [
+   {
+    "label": "Trap titles",
+    "match": "\\btrap(s|ped)?\\b"
+   },
+   {
+    "label": "Can my friends titles",
+    "match": "can (my )?friends"
+   }
+  ],
+  "contest": "Everyone builds a trapped tomb around one diamond block, then raids the others' on a stopwatch: the builder whose tomb held out longest wins.",
+  "shelf": "Minecraft"
+ },
+ {
+  "id": "mc-giant-mob-island",
+  "title": "Last One Alive on GIANT MONSTER Island Wins (Minecraft)",
+  "alt_titles": [
+   "A NEW Giant Monster Every 5 Minutes: Last One Alive Wins",
+   "We Survived an Island Full of MUTANT Mobs (Minecraft)"
+  ],
+  "game": "Minecraft",
+  "priority": "more",
+  "format": "survive rising giant-mob waves, last alive",
+  "tags": [
+   "Minecraft",
+   "Modded"
+  ],
+  "when": "Play today",
+  "why_now": "Maizen's ISLAND with Every Giant Horror Mod has {v:rgZvlNc1umc}, {m:rgZvlNc1umc} its channel's normal on ViewStats, the biggest Minecraft mod video in this week's sweep, and Swayle's King Ghidorah in Minecraft is TERRIFYING has {v:-z5iuKqj6lI}, {m:-z5iuKqj6lI} its channel's normal. Both are giant monsters dropped into ordinary Minecraft, and both are a creator against the mobs rather than friends against each other. The contest is simple to add: everyone on one island, a bigger monster every few minutes, last alive wins. Public mods already do the monsters: {f:w14-mutant-monsters}. His own modded mob videos beat his normal: Creating the Most Dangerous Mob in Minecraft ran at {m:W5FI7_7nGU8} against his normal at the time.",
+  "beats": [
+   "Everyone spawns on a small island with a few minutes to grab wood and stone.",
+   "Every five minutes the next giant mob is spawned on the island, each one bigger than the last.",
+   "No respawns. Players may build, hide, help or leave each other to the monsters.",
+   "The last player alive wins. If two are left when the last monster falls, they duel.",
+   "The loser of the round picks the first monster next round."
+  ],
+  "detail": [
+   "The first wave is a laugh: a mutant zombie that everyone outruns while trying to build a shelter. The jokes stop when the mutant creeper arrives and the shelters start coming apart.",
+   "It turns when players realise the island is too small to hide on together. Someone always builds a tower that the others want into, and someone always leads a monster past a friend on purpose.",
+   "The last ten minutes are the final two players and the biggest monster on the island, with no shelter left and nothing to do but run and fight."
+  ],
+  "options": [
+   {
+    "name": "Pick their monster",
+    "title": "I Picked The MONSTER My Friends Had To Survive",
+    "text": "Each round one player chooses which giant mob the others face, and he scores a point for each friend it takes out. Most points after everyone has picked wins."
+   },
+   {
+    "name": "Island each",
+    "title": "Whose Island Survives The GIANT Mobs Longest?",
+    "text": "Everyone on his own small island, the same monster sent to each in turn. The island that lasts the longest wins."
+   },
+   {
+    "name": "Tame one",
+    "title": "First To TAME a Giant Monster Wins (Minecraft)",
+    "text": "The race is to tame or befriend a giant mob first, where the mod allows it, and use it on the others. Last alive wins."
+   },
+   {
+    "name": "Build to survive",
+    "title": "Build a Bunker Before The GIANT Mobs Arrive",
+    "text": "Ten minutes to build alone, then the monsters come. The last bunker with its builder alive wins."
+   }
+  ],
+  "thumbnail": "A tiny island at night, a mutant creeper the size of a house rising out of the water behind four players on a shaky wooden tower. Text: TOO BIG.",
+  "caution": "The sweep's monster videos are single creators against the mods, not a group contest, so nothing yet shows the group version working. Install the same mod list on every player's game and test the spawn command before recording. Keep the monsters in the mild-scare range for the main channel: big and loud is the point, nothing gory.",
+  "attrs": {
+   "platform": "Minecraft",
+   "format": "modded-or-custom-rules",
+   "session": "one-sitting",
+   "group_size": 5,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "rgZvlNc1umc",
+  "proof": [
+   "-z5iuKqj6lI",
+   "W5FI7_7nGU8"
+  ],
+  "trend_match": "giant (horror )?mods?|mutant (zombie|creeper|skeleton|enderman)",
+  "trend_label": "Giant monster mod videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "minecraft every giant horror mod",
+   "minecraft mutant monsters"
+  ],
+  "own": {
+   "label": "Giant and mutant mob videos",
+   "match": "giant (horror )?mods?|mutant (zombie|creeper|skeleton|enderman)"
+  },
+  "hooks": [
+   {
+    "label": "Last one alive titles",
+    "match": "last (one|player|man) (alive|standing)"
+   },
+   {
+    "label": "Giant monster titles",
+    "match": "\\bgiant\\b.*\\b(monsters?|mobs?)\\b"
+   }
+  ],
+  "contest": "Everyone against everyone on one island while a bigger giant mob arrives every few minutes: the last player alive wins.",
+  "shelf": "Minecraft"
+ },
+ {
+  "id": "fn-infinite-myth-calls",
+  "title": "TRUE or FALSE: We Tested Every Fortnite Infinite Myth",
+  "alt_titles": [
+   "Whoever Calls The Most Fortnite MYTHS Right Wins",
+   "2v2 Myth Race in Fortnite Infinite"
+  ],
+  "game": "Fortnite",
+  "priority": "more",
+  "format": "myth-calling race, points for right calls",
+  "tags": [
+   "Fortnite",
+   "Myths"
+  ],
+  "when": "Play today",
+  "why_now": "{f:w14-fn-infinite}, and the myth and secret videos on it are running above their channels' normal on ViewStats: Tomato's I Busted EVERY MYTH in Fortnite Infinite has {v:Y-gNmGnEAZY}, {m:Y-gNmGnEAZY} its channel's normal, RelishhTV's I BROKE Every Fortnite Secret! has {v:BttcX7HqTL4}, {m:BttcX7HqTL4}, and Macmacs' I Tested Clickbait Fortnite Infinite Shorts! has {v:hSkCdTCmx24}, {m:hSkCdTCmx24}. All three are one creator testing myths alone; his version makes it a contest, two teams calling each myth true or false before testing it. Myth busting is one of his own formats that beat his normal: his Skeld myths video in Among Us ran at {m:WqzDj1YcIbQ} against his normal at the time. His Fortnite videos as a whole run about his normal now (see the number), so this rests on the myth format more than on the game.",
+  "beats": [
+   "Two teams of two, the same list of ten myths about the new island, collected from the myth videos.",
+   "Before each test, both teams lock in a call: true or false.",
+   "Then both teams race to test it in the same match. The first team to show it on camera wins a bonus point.",
+   "A right call is a point, a wrong one costs a point.",
+   "Most points after ten myths wins, and the winners choose the losers' loadout for one last match."
+  ],
+  "detail": [
+   "The opening is the list and the first calls, with each side sure the other has no idea. The early myths are quick ones they can test near the drop, so the score moves at once.",
+   "It turns at the big myths, the ones about the wall on the east edge and the new mechanics, which take a whole match to reach and where a team can lose the race by being eliminated on the way.",
+   "The last ten minutes are the final myth, worth double, and then the forfeit match with whatever loadout the winners chose."
+  ],
+  "options": [
+   {
+    "name": "Liar round",
+    "title": "One of These Fortnite Myths Is FAKE",
+    "text": "Each player slips one myth he made up into the list. A point for every friend who falls for yours, and the most points wins."
+   },
+   {
+    "name": "Myths for loot",
+    "title": "Every Myth I Get Right, I Steal Your LOOT (Fortnite)",
+    "text": "In one match, each right call lets that player take an item from a rival. The last player standing wins."
+   },
+   {
+    "name": "Free for all",
+    "title": "Every Man For Himself: Fortnite Infinite Myths",
+    "text": "No teams: everyone calls every myth alone. Most right calls wins."
+   },
+   {
+    "name": "First person only",
+    "title": "Testing Fortnite Myths in FIRST PERSON Only",
+    "text": "The same race played in the first-person mode. Most points after ten myths wins."
+   }
+  ],
+  "thumbnail": "Him and a friend standing in front of the giant wall of Barrier Bay, a big green TRUE and red FALSE floating over each of them. Text: TRUE?",
+  "caution": "All three sweep videos are one creator testing myths alone, and Fortnite as a whole reads about his normal now, so this leans on the myth format, not the game. Check every myth on the list still works on the current version before recording, or a dead myth wastes a match.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "Y-gNmGnEAZY",
+  "proof": [
+   "BttcX7HqTL4",
+   "hSkCdTCmx24",
+   "WqzDj1YcIbQ"
+  ],
+  "trend_match": "fortnite.*\\b(myths?|secrets?)\\b|\\b(myths?|secrets?)\\b.*fortnite",
+  "trend_label": "Fortnite myth and secret videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "fortnite infinite myths",
+   "fortnite myth busting"
+  ],
+  "own": {
+   "label": "Fortnite myth and secret videos",
+   "match": "fortnite.*\\b(myths?|secrets?)\\b|\\b(myths?|secrets?)\\b.*fortnite"
+  },
+  "hooks": [
+   {
+    "label": "True or false titles",
+    "match": "true or false"
+   },
+   {
+    "label": "Myth titles",
+    "match": "\\bmyths?\\b"
+   }
+  ],
+  "contest": "Two teams call each Fortnite Infinite myth true or false, then race to test it: most right calls after ten myths wins, and the winners pick the losers' loadout.",
+  "shelf": "PC, browser and card games"
+ },
+ {
+  "id": "cobblemon-eyes-starter",
+  "title": "We Picked Our Starter Pokemon From ONLY Its Eyes, Then Raced To Evolve It",
+  "alt_titles": [
+   "First To FULLY EVOLVE a Starter Picked From Its Eyes Wins",
+   "Choose Your Starter By Its EYES (Cobblemon)"
+  ],
+  "game": "Minecraft (Cobblemon)",
+  "priority": "more",
+  "format": "eyes-only starter pick, first to fully evolve",
+  "tags": [
+   "Minecraft",
+   "Pokemon"
+  ],
+  "when": "Play today",
+  "why_now": "Choose-your-starter videos with a blind rule are a run of outliers on ViewStats. Vintendo's Choose Your Starter Pokemon By Only Seeing Its Eyes has {v:zEZDMTyoE8E}, {m:zEZDMTyoE8E} its channel's normal, RaidAway's Choose Your Starter Pokemon From Their Location Theme! has {v:exDiErv3Bp0}, {m:exDiErv3Bp0}, and two weeks earlier Vintendo's choose-your-starter video with a hidden extra starter had {v:Nl_UqyHFNRA}, {m:Nl_UqyHFNRA}. These are picking-and-reacting videos, not friends playing, so the race is ours: pick by the eyes, then be the first to fully evolve what you got. Cobblemon makes it play-today in Minecraft: {f:w14-cobblemon}. His Pokemon-in-Minecraft videos beat his normal: I GIVE IN! I'LL PLAY PIXELMON! ran at {m:O0nyiSASzpY} against his normal at the time.",
+  "beats": [
+   "Each player is shown a sheet of starter eyes, cropped so only the eyes show, and picks one without knowing what it is.",
+   "Everyone gets the starter he picked, in a fresh Cobblemon world.",
+   "Then a race: the first player whose starter reaches its final form wins.",
+   "Battles between players are allowed once, at the halfway point, and the winner takes a rare candy from the loser.",
+   "If nobody has finished by the time limit, the highest level starter wins."
+  ],
+  "detail": [
+   "The opening is the reveal: everyone picks from a row of eyes, then sees what he actually chose, and somebody always ends up with the starter he least wanted.",
+   "It turns at the halfway battle. The leader is the target, the player behind gets one chance to slow him down, and the rare candy changes the race.",
+   "The last ten minutes are the grind to the last evolution, everyone fighting wild Pokemon as fast as he can, with the evolution animation as the finish line."
+  ],
+  "options": [
+   {
+    "name": "By location",
+    "title": "Pick Your Starter From Its LOCATION, Then We Battle",
+    "text": "Picks are made from a picture of where each starter lives, not its face. First to fully evolve wins."
+   },
+   {
+    "name": "Friends choose",
+    "title": "My Friends Picked My Starter (Cobblemon Race)",
+    "text": "Each player picks the eyes for the player on his left. First to fully evolve wins."
+   },
+   {
+    "name": "Tournament end",
+    "title": "Eyes-Only Starters, Then a 1v1 TOURNAMENT",
+    "text": "One hour of training, then a knockout of starter against starter. The last one unbeaten wins."
+   },
+   {
+    "name": "Silhouette only",
+    "title": "Pick Your Starter From Its SHADOW in Minecraft",
+    "text": "The same race, with each starter shown only as a black shape. First to fully evolve wins."
+   }
+  ],
+  "thumbnail": "A row of four close-cropped pairs of Pokemon eyes on a black strip, with his shocked face over the one he picked and the real starter revealed beside it. Text: WAIT WHAT.",
+  "caution": "The three sweep videos are picking-and-reacting videos, not a group playing, so nothing shows the race version yet. The earlier Pixelmon idea of one hour of catching then a tournament was taken out this week: this is a different race (one starter, first to evolve), but do not make both. Set up the eye sheets before recording and check the starter screen in Cobblemon lets each player take the one he picked.",
+  "attrs": {
+   "platform": "Minecraft",
+   "format": "modded-or-custom-rules",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 1
+  },
+  "lead": "zEZDMTyoE8E",
+  "proof": [
+   "exDiErv3Bp0",
+   "Nl_UqyHFNRA",
+   "O0nyiSASzpY"
+  ],
+  "trend_match": "choose your starter|cobblemon",
+  "trend_label": "Choose-your-starter and Cobblemon videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "cobblemon with friends",
+   "choose your starter pokemon"
+  ],
+  "own": {
+   "label": "Choose-your-starter and Cobblemon videos",
+   "match": "choose your starter|cobblemon"
+  },
+  "hooks": [
+   {
+    "label": "Only-its-eyes titles",
+    "match": "\\beyes\\b"
+   },
+   {
+    "label": "Evolve race titles",
+    "match": "\\bevolv(e|es|ed|ing)\\b"
+   }
+  ],
+  "contest": "Everyone picks a starter Pokemon from only its eyes, then races in Cobblemon: the first whose starter reaches its final form wins.",
+  "shelf": "Minecraft"
+ },
+ {
+  "id": "golden-pixel-race",
+  "title": "First To Find The ONE Golden Pixel Wins (10 Million Pixels)",
+  "alt_titles": [
+   "1 Golden Pixel Hidden in 10 MILLION: Who Finds It First?",
+   "Racing My Friends To The Golden Pixel"
+  ],
+  "game": "10 Million Pixels",
+  "priority": "more",
+  "format": "side-by-side race to one hidden pixel",
+  "tags": [
+   "Other games",
+   "New game"
+  ],
+  "when": "Play today: it came out on 10 Dec",
+  "why_now": "{f:w14-pixels-release}. Three channels in ViewStats' sweep played it in its first days: IdleCub's hunt for the Golden One has {v:F-GqsKw4Aw4}, {m:F-GqsKw4Aw4} its channel's normal, Skoottie's full clear of the game has {v:alILSJDlpAQ}, {m:alILSJDlpAQ}, and IdleCub's Galactic God Ball video has {v:Bp13ewJhP7U}, {m:Bp13ewJhP7U}. All three are one player alone, and the multiples are modest. The game is single-player, but the goal is a finish line: everyone on his own copy, cameras side by side, first to the golden pixel wins. His find-the-rare-one titles read above his normal: his rare-ore find in Minecraft ran at {m:RDdUg79wsoE} against his normal at the time.",
+  "beats": [
+   "Everyone buys the game the same day and starts a fresh save at the same moment, on a call.",
+   "Each player's screen is shown side by side.",
+   "Silver pixels give clues to the golden one; a player may read his clue out loud to bluff, or keep it quiet.",
+   "The first player to break the golden pixel wins.",
+   "Second place is decided by who has broken the most pixels when the winner finds it."
+  ],
+  "detail": [
+   "The opening is everyone shooting his first ball at the same moment and the first arguments about upgrades: spend on more balls now, or save for the fast ones.",
+   "It turns at the first silver pixel, when the clues start pointing somewhere and a player who was behind can jump ahead by reading his clue well. Bluffing about where your clue points is half the fun.",
+   "The last ten minutes are everyone closing in on a corner of the map, the screens filling with chain lightning, until one of them hits gold."
+  ],
+  "options": [
+   {
+    "name": "Same upgrades",
+    "title": "Same Upgrades, Only LUCK: Find The Golden Pixel",
+    "text": "Everyone must buy the same upgrades in the same order, so it comes down to where they aim. First to the golden pixel wins."
+   },
+   {
+    "name": "Loser rules",
+    "title": "Last Place Picks My Upgrades in 10 Million Pixels",
+    "text": "Every ten minutes the player in last place bans one upgrade for the leader. First to the golden pixel wins."
+   },
+   {
+    "name": "Demo race",
+    "title": "Who Can Find The Golden Pixel in The DEMO Fastest?",
+    "text": "A short race on the free demo, best of three. Most demo wins takes it."
+   },
+   {
+    "name": "Hundred percent",
+    "title": "First To Break EVERY Pixel Wins",
+    "text": "Ignore the golden pixel: the first player to clear the whole map wins. A long one, for a stream or a two-part video."
+   }
+  ],
+  "thumbnail": "Four screens side by side, each a storm of coloured pixels, one with a tiny glowing golden pixel circled in red and his face screaming beside it. Text: FOUND IT?",
+  "caution": "The game is single-player and new, so the race is four copies side by side and has not been shown by anyone yet. The three sweep videos are one player each and the multiples are low. One of his idle-game videos, Idle Gears, ran below his normal, so sell the race and the golden pixel, not the idle game. A reviewer took hours to clear the whole map, so cap the session or race on the demo first.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "F-GqsKw4Aw4",
+  "proof": [
+   "alILSJDlpAQ",
+   "Bp13ewJhP7U",
+   "RDdUg79wsoE"
+  ],
+  "trend_match": "10 million pixels|golden pixel",
+  "trend_label": "10 Million Pixels videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "10 million pixels",
+   "golden pixel game"
+  ],
+  "own": {
+   "label": "10 Million Pixels videos",
+   "match": "10 million pixels|golden pixel"
+  },
+  "hooks": [
+   {
+    "label": "First to find titles",
+    "match": "first to (find|break|get)"
+   },
+   {
+    "label": "One in many titles",
+    "match": "\\b(1|one) (in|golden)\\b"
+   }
+  ],
+  "players": {
+   "steam": 4738100
+  },
+  "contest": "Everyone on his own copy, started together and shown side by side: the first player to break the one golden pixel wins.",
+  "shelf": "PC, browser and card games"
+ },
+ {
+  "id": "clash-2v2-barbarian-king",
+  "title": "2v2 Clash Royale But We MUST Use The New Barbarian King",
+  "alt_titles": [
+   "Silly Decks Only: 2v2 Clash Royale With My Friends",
+   "The NEW Barbarian King Decides Who Wins (Clash Royale)"
+  ],
+  "game": "Clash Royale",
+  "priority": "more",
+  "format": "2v2 silly-deck ladder with a forced card",
+  "tags": [
+   "Mobile",
+   "Clash Royale"
+  ],
+  "when": "Play today",
+  "why_now": "{f:w14-barbarian-king}, and the Clash Royale videos about him are in ViewStats' sweep this week: RyleyCR's Supercell Made the Barbarian King BROKEN!! has {v:QyzGcd_grkk}, {m:QyzGcd_grkk} its channel's normal, Orange Juice's Barbarian King is Pretty Average... has {v:NRcOlcFsngw}, {m:NRcOlcFsngw}, and BEST Barbarian King Deck in Clash Royale!! has {v:1lxhbXIeQR8}, {m:1lxhbXIeQR8}. These are deck guides and reviews from Clash channels, not friends playing, and the multiples are modest. What makes it his is his own record: friends' two-against-two Clash Royale with silly decks was one of his best runs on the game, his HUSBAND vs WIFE Clash Royale video with silly decks, at {m:ejrdWlj2R50} against his normal at the time, though that was years ago.",
+  "beats": [
+   "Teams of two, friendly 2v2 battles. Every deck must include the new Barbarian King.",
+   "Before each match the other team picks one silly rule for your deck: only spells, only buildings, only cards that cost one elixir besides the King.",
+   "Win a match and your team climbs a rung of the ladder.",
+   "Losing team swaps one card with the winners before the next match.",
+   "First team to the top of the ladder wins; the losers play the last match with a deck chosen by the winners."
+  ],
+  "detail": [
+   "The opening is the deck building, with every rule written to make the other team's King useless, and the first match where nobody knows how strong he really is.",
+   "It turns when the card swaps start: the losing team hands over its worst card and takes the winners' best, so a team that pulls ahead keeps getting weaker and every match is close.",
+   "The last ten minutes are the top rung, both teams on their silliest decks, and the forfeit match with a deck the winners chose."
+  ],
+  "options": [
+   {
+    "name": "King mirror",
+    "title": "Barbarian King vs Barbarian King: 1v1 Bracket",
+    "text": "Everyone plays the same deck around the King in a knockout bracket. The last player unbeaten wins."
+   },
+   {
+    "name": "Random decks",
+    "title": "Random Decks, NEW King: 2v2 Clash Royale",
+    "text": "Decks are drawn at random except the King. Best of five matches wins."
+   },
+   {
+    "name": "One elixir",
+    "title": "Barbarian King + The CHEAPEST Cards Only",
+    "text": "Every deck is the King plus the cheapest cards in the game. Most wins across the session takes it."
+   },
+   {
+    "name": "Pass unlocked",
+    "title": "Who Unlocks The Barbarian King FIRST For Free?",
+    "text": "A race on fresh accounts to earn him from his free reward track. The first to play him in a match wins."
+   }
+  ],
+  "thumbnail": "The Barbarian King roaring in the middle of a 2v2 arena, his team's towers on one side and his friends' on the other, each half of the arena with a big silly card stamped over it. Text: SILLY DECKS.",
+  "caution": "The three sweep videos are deck guides and reviews from Clash channels, and his strong 2v2 Clash Royale videos are years old: this is the thinnest of the seven, worth making only if he wants a mobile episode. Every player needs the King unlocked before recording, through his reward track or the pass.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "QyzGcd_grkk",
+  "proof": [
+   "NRcOlcFsngw",
+   "1lxhbXIeQR8",
+   "ejrdWlj2R50"
+  ],
+  "trend_match": "barbarian king",
+  "trend_label": "Barbarian King videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "clash royale barbarian king",
+   "clash royale 2v2 with friends"
+  ],
+  "own": {
+   "label": "His Clash Royale videos",
+   "match": "clash royale"
+  },
+  "hooks": [
+   {
+    "label": "2v2 titles",
+    "match": "\\b2v2\\b"
+   },
+   {
+    "label": "Silly deck titles",
+    "match": "silly decks?"
+   }
+  ],
+  "contest": "Two teams of two climb a ladder of friendly 2v2 Clash Royale matches, every deck built around the new Barbarian King with a silly rule the other team picks: first team to the top wins.",
+  "shelf": "PC, browser and card games"
+ }
+]

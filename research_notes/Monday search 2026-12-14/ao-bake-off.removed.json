@@ -1,0 +1,131 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-bake-off",
+ "title": "Bake Off",
+ "format": "timed bake-off on orders, most stars wins",
+ "tags": [
+  "Free for all",
+  "2 to 8 players"
+ ],
+ "topic": {
+  "name": "Build a Bakery (the Roblox bakery game)",
+  "kind": "game-trend",
+  "source": "roblox",
+  "owned_by": "its Roblox developers (baking is nobody's)",
+  "alternatives": [
+   "A kitchen race where everyone bakes the same orders by hand"
+  ],
+  "roblox": [
+   113450637321433
+  ],
+  "seen": [
+   {
+    "text": "Build a Bakery had 37,187 playing on 14 Dec, against 22,516 in our log on 2 Dec",
+    "source": "https://games.roblox.com/v1/games?universeIds=9469309118"
+   }
+  ],
+  "match": "build a bakery",
+  "search": [
+   "build a bakery roblox"
+  ]
+ },
+ "pitch": "Everyone gets a kitchen and the same order board. Mix the dough, bake it to the right colour, decorate it and get it on the counter before the customer walks out. Burn it, drop it or get the topping wrong and the stars go to someone else.",
+ "video_title": "Whoever Bakes The BEST Cake Wins",
+ "alt_titles": [
+  "We Ran A Bakery Race",
+  "Don't Burn The Cake"
+ ],
+ "contest": "Everyone against everyone on the same orders: each finished bake earns up to three stars for speed and getting it right, and the most stars when the shop closes wins.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on it; the case is Roblox's player count for Build a Bakery.",
+ "why_now": "ViewStats shows no outlier on bakery games yet. The case is Roblox's own numbers: {f:w14-r5-bakery}. The direction is up, on players and on visits. Why it did well: making food with your hands and watching it come out of the oven, with a shop that grows. Strike what will not carry: the game's own players, and the shop-running, which has no winner. What is left is baking by hand to a clock, which we can make a contest: everyone gets the same orders and the best baker wins. All Out has no bakery or kitchen game by name, only one small game whose name mentions cooking.",
+ "beats": [
+  "Everyone has a kitchen in a row facing the same order board.",
+  "An order comes in: a cake with pink icing and three cherries.",
+  "Mix, pour, bake. The oven has a colour bar; take it out in the gold zone.",
+  "Decorate to match the picture and slide it onto the counter.",
+  "Stars for speed and getting it right. Most stars at closing time wins."
+ ],
+ "thumbnail": "A row of kitchens, his cake piled high and perfect, the friend next to him pulling a black, smoking cake out of the oven.",
+ "trend_match": "build a bakery",
+ "trend_label": "Build a Bakery videos",
+ "search": [
+  "build a bakery roblox"
+ ],
+ "own": {
+  "label": "Bakery and baking game videos",
+  "match": "build a bakery|bakery|bake ?off|baking"
+ },
+ "hooks": [
+  {
+   "label": "\"Best\" titles",
+   "match": "\\bbest\\b"
+  },
+  {
+   "label": "\"Whoever\" titles",
+   "match": "\\bwhoever\\b"
+  }
+ ],
+ "players": {
+  "roblox": 113450637321433
+ },
+ "build": {
+  "size": "medium",
+  "text": "A row of kitchens, an order board, a mixer, an oven with a timing bar and a decorating step that is checked against a picture. The oven timing is the skill; it has to be readable at a glance. Prove it with one recipe and two kitchens."
+ },
+ "all_out_like": [
+  {
+   "id": "6aff7e5081fc4571535c1880",
+   "why": "Cooking, by its name",
+   "differs": "We cannot tell from the name what it is; ours is a timed bake-off on shared orders with a winner."
+  }
+ ],
+ "on_all_out": "One small game mentions cooking in its name ({ao:6aff7e5081fc4571535c1880}). Nothing found is a bakery or a kitchen race. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Mix, bake to the gold zone and decorate to match the order.",
+  "get": "A star rating on every bake, and a burnt cake next door to laugh at.",
+  "again": "A shop day is five minutes, orders get harder, and the scoreboard is always close."
+ },
+ "case": "Build a Bakery is gaining players fast on Roblox, so baking games have an audience now. Ours turns a shop with no winner into a bake-off with one.",
+ "holds": "Every order is a small race, the oven timing is a skill that improves, and the orders get harder through the day.",
+ "risk": "No videos back it yet, and the Roblox game's players may come for the calm shop, not a race. Baking is a softer theme than his usual games, so the burnt-cake moments carry the video.",
+ "too_close": "Nothing from Build a Bakery: no recipes, animal helpers, layout or name. Our kitchens, our recipes.",
+ "outside": [
+  {
+   "label": "Build a Bakery on Roblox",
+   "text": "{f:w14-r5-bakery}."
+  },
+  {
+   "label": "Against",
+   "text": "ViewStats shows no bakery video above normal, so the audience for a video is unproven."
+  }
+ ],
+ "detail": [
+  "A new player learns the game in the first minute: the shop opens, the first order is a plain loaf, and the kitchen shows mixer, oven and counter in a line. The oven bar slides through pale, gold and burnt, and the first loaf usually comes out a bit dark, which is the lesson.",
+  "The middle of the day brings harder orders: two layers, icing colours, toppings in a pattern. Players start to work two bakes at once, and that is when things burn. Rush hour doubles the orders for a minute near the end.",
+  "The shop closes, the stars are added up and the best baker is crowned. Five minutes a day, and the one who burnt the last cake always wants another day."
+ ],
+ "options": [
+  {
+   "name": "One recipe, two bakers",
+   "text": "The smallest first version: two kitchens, one cake recipe, ten orders. Most stars wins, and it proves the oven."
+  },
+  {
+   "name": "Steal the counter",
+   "text": "Finished bakes sit on a shared counter for a moment, and a quick rival can sell yours as theirs. Most stars still wins."
+  },
+  {
+   "name": "Kitchen pairs",
+   "text": "Two players share one kitchen, one mixing and one decorating. The pair with the most stars wins."
+  },
+  {
+   "name": "Gingerbread week",
+   "text": "A winter coat for January: gingerbread and frosting orders and a snowy shop front. Won the same way."
+  },
+  {
+   "name": "Recipe of the week",
+   "text": "A new hard recipe each week with a board for the fastest perfect bake. Days are still won on stars."
+  }
+ ]
+}

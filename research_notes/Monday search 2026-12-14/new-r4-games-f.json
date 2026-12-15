@@ -1,0 +1,554 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-flush-out",
+  "title": "Flush Out",
+  "format": "pop-up heads against a plunger team",
+  "tags": [
+   "Versus",
+   "4 to 12 players"
+  ],
+  "topic": {
+   "name": "Skibidi Toilet (the web series)",
+   "kind": "character",
+   "source": "kids-youtube",
+   "owned_by": "DaFuq!?Boom!, its creator",
+   "alternatives": [
+    "Singing heads that pop out of a town's toilets and drains, against a team with plungers, under our own name and with our own characters"
+   ],
+   "match": "skibidi",
+   "search": [
+    "skibidi toilet",
+    "skibidi toilet new episode"
+   ]
+  },
+  "pitch": "One team hides in a town full of toilets and pops up to sing. The other team runs around with plungers to flush them. Every second a head stays up and singing is a point, so the heads keep popping up where nobody is looking.",
+  "video_title": "Flush Them Before They SING",
+  "alt_titles": [
+   "My Friends Hid In Every Toilet In Town",
+   "Toilets vs Plungers: Last Song Wins"
+  ],
+  "contest": "Team against team, then sides swap: the team whose heads sang longest in total before being flushed wins the match.",
+  "why_now": "Skibidi Toilet is still landing new episodes, and gaming channels riding it are running above their normal. ViewStats' sweep has autumnreact's reaction to the newest episode at {v:uj6BskLcJ_k}, {m:uj6BskLcJ_k} its channel's normal on ViewStats, a week after upload; digitizedpixels' look at a Roblox game built on its giant characters at {v:p-koHvzyGrQ}, {m:p-koHvzyGrQ} its channel's normal, six days after upload; and iulitm's fan-made episodes at {v:kGjS4clA1tA}, {m:kGjS4clA1tA}, and {v:DbDH6xMEACU}, {m:DbDH6xMEACU}. The two newest run higher against their channels' normal than the two older ones, so the wave is holding, not falling. Why they did well: kids follow the toilets-against-cameras war episode by episode. Strike what will not carry: the series' own audience, and its characters, which we cannot use. What is left is the war itself, a silly head popping out of a toilet against someone trying to flush it, which plays as whack-a-mole between two teams. All Out's games on it are tower defence ({ao:6a9c6f11e0108d602ac09668}, {ao:6b02334571ca70969b02750d}); none is played as a versus between players.",
+  "beats": [
+   "Two teams on a town block with dozens of toilets, drains and bathtubs. One team are the heads, the other the plungers.",
+   "Heads hide inside any toilet and travel through the pipes to any toilet connected to it. Pop up to sing: every second singing is a point.",
+   "Plungers run the streets. Reach a head that is up and slam the plunger to flush it; it comes back in a random toilet after a few seconds.",
+   "Every minute the team behind gets a giant for a short while: a huge head that knocks plungers flat, or a huge plunger that flushes a whole street.",
+   "After three minutes the sides swap. The team whose heads sang longest wins."
+  ],
+  "thumbnail": "His avatar's head popping out of a toilet mid-song with a huge open mouth, a friend diving at him with a giant plunger, more heads poking out of drains behind them.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "uj6BskLcJ_k",
+  "proof": [
+   "p-koHvzyGrQ",
+   "kGjS4clA1tA",
+   "DbDH6xMEACU"
+  ],
+  "trend_match": "skibidi",
+  "trend_label": "Skibidi Toilet videos",
+  "search": [
+   "skibidi toilet",
+   "skibidi toilet new episode"
+  ],
+  "own": {
+   "label": "Skibidi Toilet videos",
+   "match": "skibidi|toilet tower defense|cameraman tower defense"
+  },
+  "hooks": [
+   {
+    "label": "\"vs\" titles",
+    "match": "\\bvs\\b"
+   },
+   {
+    "label": "Hide titles",
+    "match": "\\bhid(e|ing)?\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One town block dotted with toilets and drains, pipes that join them, a pop-up and a sing, a plunger slam and a timed giant for the side behind. The pipe travel is the part to get right: heads must be able to vanish and come up somewhere nobody expects."
+  },
+  "all_out_like": [
+   {
+    "id": "6a9c6f11e0108d602ac09668",
+    "why": "A tower defence on the same toilets",
+    "differs": "By its name a tower defence against waves; ours is players against players, popping up and flushing."
+   },
+   {
+    "id": "6b02334571ca70969b02750d",
+    "why": "A camera defence game with a Christmas event",
+    "differs": "By its name a defence tycoon; ours is one short versus with a winner every six minutes."
+   }
+  ],
+  "on_all_out": "Two defence games on the same war are on All Out ({ao:6a9c6f11e0108d602ac09668}, {ao:6b02334571ca70969b02750d}). Nothing found by name is a versus between players. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Pop up and sing, or chase down a head and flush it.",
+   "get": "Points every second you sing, a flush every time a plunger lands, and a giant when your team falls behind.",
+   "again": "A half is three minutes, sides swap, and the giant means no lead is safe."
+  },
+  "case": "Skibidi Toilet's gaming videos are above their channels' normal this week, the newest highest, and its audience is the young end of his. Every All Out game on it is a defence game. A versus where one team hides in toilets and the other flushes them is the war kids watch, played between friends, and nothing on All Out offers it.",
+  "holds": "A half is three minutes, the pipes make every round different, and the giant for the side behind keeps the score close to the end.",
+  "risk": "The series belongs to its creator, so the look must be ours and the pull of its characters does not come with it. Its audience is young, and it has run for years, so it rises and falls with each new episode. Two of the four outliers are fan-made episodes, not friends playing. Hide-and-pop games live or die on the pipes: if heads cannot surprise the plungers, the plungers always win.",
+  "too_close": "Nothing from Skibidi Toilet: not its name, its song, its toilet characters, its camera, speaker or TV heads, or its giants. Our heads and plungers are our own.",
+  "outside": [
+   {
+    "label": "Skibidi on YouTube",
+    "text": "autumnreact's reaction to the newest episode ran at {m:uj6BskLcJ_k} against its channel's normal, and digitizedpixels' video on a Roblox game built on it at {m:p-koHvzyGrQ}."
+   },
+   {
+    "label": "Against",
+    "text": "iulitm's fan-made episodes ran at {m:DbDH6xMEACU} and {m:kGjS4clA1tA}, lower than the newest videos, and none of the four is friends playing against each other."
+   }
+  ],
+  "detail": [
+   "A new player learns the game on their first side. As a head they drop into a toilet, see the pipe map, pick where to come up and sing until a plunger arrives. As a plunger they run toward the sound of singing and slam. Inside a minute both jobs make sense.",
+   "The middle of a half is the pipes. Good heads pop up in pairs at opposite ends of the street so one plunger cannot reach both, and good plungers learn to stand on a junction and wait. When one team falls behind, its giant arrives and the whole street turns.",
+   "At the end of the second half the two singing totals go up side by side and the winner is shown. A match is about six minutes, and the losing team always wants the heads first next time."
+  ],
+  "options": [
+   {
+    "name": "One street, no giants",
+    "text": "The smallest first version: one street, ten toilets, no pipes and no giants. Heads simply pop up where they are. The longest total singing still wins."
+   },
+   {
+    "name": "Everyone for himself",
+    "text": "No teams: every player is a head, and each one flushed becomes a plunger. The last head still singing wins."
+   },
+   {
+    "name": "Song on the board",
+    "text": "A shared song plays, and singing on the beat scores double. Heads gamble on staying up for the chorus. The highest total still wins."
+   },
+   {
+    "name": "A frozen town",
+    "text": "A winter coat: the town is snowed in, the drains are ice holes and plungers slide on the streets. Won the same way."
+   },
+   {
+    "name": "A new town each month",
+    "text": "A new place every month, a school and then a shopping centre, each with its own pipe map. Same win: the longest singing."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-real-exit",
+  "title": "The Real Exit",
+  "format": "race for the one real door",
+  "tags": [
+   "Race",
+   "2 to 10 players"
+  ],
+  "topic": {
+   "name": "The Amazing Digital Circus (the web series, and its new Sideshow episode)",
+   "kind": "film-show-toy",
+   "source": "kids-youtube",
+   "owned_by": "Glitch Productions",
+   "alternatives": [
+    "A bright toy funhouse with one real exit and a hundred fake doors, under our own name and with our own characters"
+   ],
+   "match": "amazing digital circus|digital circus",
+   "search": [
+    "amazing digital circus sideshow",
+    "amazing digital circus"
+   ]
+  },
+  "pitch": "A toy funhouse full of doors, and only one of them is the real exit. The fake ones drop you in a ball pit, a pie or back at the start. First through the real exit wins, and anyone who falls for too many fakes glitches and starts hunting the others.",
+  "video_title": "Only ONE Of These Doors Gets You Out",
+  "alt_titles": [
+   "Find The Exit Or GLITCH",
+   "A Hundred Doors, One Way Out"
+  ],
+  "contest": "Everyone against everyone: the first player through the real exit wins the round, and the most rounds won out of five takes the match.",
+  "why_now": "The Amazing Digital Circus ended its main series with {f:w14-r4f-tadc-finale}, and this week reaction channels are posting a new episode called Sideshow. ViewStats' sweep has stanleymovlive's reaction to it at {v:sRmO--PwTXA}, {m:sRmO--PwTXA} its channel's normal on ViewStats, two days after upload, and DAGames' music video on the show at {v:LnVzqpfGFU4}, {m:LnVzqpfGFU4} its channel's normal; forevernenaa's reaction to the same new episode, three days old, has {v:o-bEtJBdHRM}, {m:o-bEtJBdHRM}. The newest videos are days old, so this is a fresh burst, not a fading one. Why they did well: fans who waited months for more. Strike what will not carry: the show's audience and its characters, which we cannot use. What is left is the show's one idea, a bright toy world nobody can leave, where finding the exit is the only goal and anyone who cracks turns into a glitch. A race through a funhouse of fake doors for the one real exit is that idea as a game, and nothing on All Out is it.",
+  "beats": [
+   "Everyone starts in the middle of a bright toy funhouse with doors on every wall, floor and ceiling.",
+   "One door is the real exit. Every few seconds the funhouse gives a clue: a colour, a sound, a shape on the door.",
+   "Fake doors throw you somewhere silly: a ball pit, a giant pie, a room that spins, or back to the start.",
+   "Fall for three fakes and you glitch: you jitter and flicker, and anyone you touch is sent back to the start.",
+   "First through the real exit wins the round. The funhouse reshuffles; best of five."
+  ],
+  "thumbnail": "His avatar yanking open a bright door to find a giant pie flying at his face, a friend behind him flickering and glitching, and one glowing EXIT door far away.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 10
+  },
+  "lead": "sRmO--PwTXA",
+  "proof": [
+   "LnVzqpfGFU4",
+   "o-bEtJBdHRM"
+  ],
+  "trend_match": "amazing digital circus|digital circus",
+  "trend_label": "Amazing Digital Circus videos",
+  "search": [
+   "amazing digital circus sideshow",
+   "amazing digital circus"
+  ],
+  "own": {
+   "label": "Amazing Digital Circus videos",
+   "match": "amazing digital circus|digital circus|\\bpomni\\b"
+  },
+  "hooks": [
+   {
+    "label": "\"Only one\" titles",
+    "match": "\\bonly (one|1)\\b"
+   },
+   {
+    "label": "Escape titles",
+    "match": "\\b(escape|exit|way out)\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One funhouse of rooms that can reshuffle, doors that lead to a handful of silly fake rooms, a clue every few seconds and a glitch state for players who fall for too many fakes. The clues are the part to get right: a sharp player should beat a lucky one most rounds."
+  },
+  "all_out_like": [
+   {
+    "id": "6a90d2677aa7071e0f363c24",
+    "why": "A game about doors",
+    "differs": "By its name a spot-the-odd-visitor game; ours is a race to open the right door first."
+   },
+   {
+    "id": "6ab5004ca16ac0f9ace876cc",
+    "why": "An escape game",
+    "differs": "By its name escaping a chaser; ours is a race between players where the chasers are the ones who guessed wrong."
+   }
+  ],
+  "on_all_out": "Door and escape games are on All Out ({ao:6a90d2677aa7071e0f363c24}, {ao:6ab5004ca16ac0f9ace876cc}). Nothing found by name is a race for one real exit. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Read the clue, pick a door, and open it before anyone else.",
+   "get": "A silly fake room or the exit, a glitch to hunt with if you guessed wrong too often, and a round won.",
+   "again": "A round is a minute or two, the funhouse reshuffles every time, and a glitch can send the leader back to the start."
+  },
+  "case": "The Amazing Digital Circus is back in front of kids this week with a new episode, and the gaming channels reacting to it are well above their normal. Its idea, a toy world where the only goal is the exit, is a race in itself, and a funhouse of fake doors is ours to build without its name or characters.",
+  "holds": "The funhouse reshuffles every round, the fake rooms are short and funny, and the players who guessed wrong become the hunters, so the last stretch of every round is chaos.",
+  "risk": "We could not confirm Sideshow on Glitch's own pages; it is known here from the reaction videos' titles, two of them days old. The show skews to the older end of his audience and has darker moments; the game keeps only the bright funhouse. Door-guessing is luck unless the clues are good. The DAGames video is a music video, not a reaction to the new episode.",
+  "too_close": "Nothing from the show: not its name, its circus tent, its ringmaster, its characters, its cellar or the word it uses for cracking. Our funhouse, our doors and our glitch are our own.",
+  "outside": [
+   {
+    "label": "The show on YouTube",
+    "text": "stanleymovlive's reaction to the new episode ran at {m:sRmO--PwTXA} against its channel's normal, and DAGames' music video at {m:LnVzqpfGFU4}."
+   },
+   {
+    "label": "Against",
+    "text": "forevernenaa's reaction to the same episode ran at {m:o-bEtJBdHRM}, close to its channel's normal, and none of these is a game played between friends."
+   }
+  ],
+  "detail": [
+   "A first round teaches the game: the funhouse lights up, the first clue shows a colour, and everyone runs for doors. The first wrong door drops a new player in a ball pit and back out, so they learn that fakes cost time, not the game.",
+   "The middle of a round is the clues stacking up. By the third clue the sharp players have it down to a few doors, while the unlucky ones are close to glitching. Once a player glitches the race changes: the glitch wants the leader, and the leader has to choose between the exit and running away.",
+   "A round ends the moment someone walks through the real exit. Best of five keeps a match short, and the reshuffle means nobody can learn the door, only the clues."
+  ],
+  "options": [
+   {
+    "name": "One room, ten doors",
+    "text": "The smallest first version: one room, ten doors, three clues, no glitch. First through the real exit wins."
+   },
+   {
+    "name": "Hide the exit",
+    "text": "Players take turns as the funhouse owner, who picks the real door and the clues. Everyone else races. The owner scores for each wrong door opened; the first one out scores most."
+   },
+   {
+    "name": "Glitch from the start",
+    "text": "One player starts as the glitch and everyone else races for the exit. The first player out wins, unless the glitch catches them all."
+   },
+   {
+    "name": "Snow funhouse",
+    "text": "A winter coat: the doors are in an ice palace, and the fake rooms are a snow drift, a frozen pond and a snowball storm. Won the same way."
+   },
+   {
+    "name": "A new funhouse each month",
+    "text": "A new place every month, a toy shop and then a space station, with new fake rooms. Same win: first through the real exit."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-roll-out",
+  "title": "Roll Out",
+  "format": "dice race that unleashes hazards behind you",
+  "tags": [
+   "Party",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Jumanji: Open World (the film)",
+   "kind": "film-show-toy",
+   "source": "films-shows-toys",
+   "owned_by": "Sony Pictures",
+   "alternatives": [
+    "A board laid through a town, where every square you land on lets something loose on the players behind you, under our own name"
+   ],
+   "match": "jumanji",
+   "search": [
+    "jumanji open world"
+   ],
+   "date": {
+    "on": "2026-12-25",
+    "what": "Jumanji: Open World opens in US cinemas",
+    "source": "https://www.boxofficemojo.com/calendar/2026-12-01"
+   }
+  },
+  "pitch": "A giant board laid through a whole town. Everyone rolls at once and runs to their square, and the square you land on lets loose its hazard on everyone behind you: a stampede, a flood, vines, quicksand. First to the last square wins.",
+  "video_title": "Every Roll Releases A DISASTER On My Friends",
+  "alt_titles": [
+   "The Board Game Came To Life",
+   "Don't Land Behind Me"
+  ],
+  "contest": "Everyone against everyone on one board: the first player to reach the last square wins, best of three boards.",
+  "why_now": "Jumanji: Open World {f:w14-r4f-jumanji-date}, so it lands in the days a game built now would open, and stays in cinemas into January. Our YouTube search for it this month finds several channels posting it, most of them the film's own: Sony's vignette for Ireland at {v:Zl2fTEc7LyY}, the Spanish trailer at {v:8VqFfM_olR4} and the Italian one at {v:gHsledQeKwU}, both under a week old, Rotten Tomatoes' featurette at {v:aXis-KNdilo}, and a creator meeting the cast at {v:Q_phyz0Qm70}. The newest are the most recent days, so interest is building toward the release. ViewStats shows no outlier on it yet. Why they did well: a big family film's advertising. Strike what will not carry: the film's audience, its name and its stars. What is left is the Jumanji idea everyone already knows: roll the dice, and what you roll comes out into the world. A dice race through a town where each square sets something loose on the players behind is a party game that stands without the film, and nothing on All Out plays like it.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on the film; the case is our YouTube searches (trailers and clips from several channels this month, mostly the studio's own) and the film's date.",
+  "beats": [
+   "Everyone starts on the first square of a giant board painted through the streets of a small town.",
+   "Each turn everyone rolls at once: stop a spinning die with good timing for a better number, then run to your square before the timer.",
+   "The square you land on lets loose its hazard on everyone behind you: a stampede down the street, a flood, grabbing vines, quicksand.",
+   "Get caught by a hazard and you lose one of three lives; lose all three and you go back a stretch of the board.",
+   "First to the last square wins the board. Best of three boards."
+  ],
+  "thumbnail": "A stampede of cartoon rhinos charging down a street painted with board squares, his avatar on a square ahead holding a giant die, his friends behind diving out of the way.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "Zl2fTEc7LyY",
+  "proof": [
+   "8VqFfM_olR4",
+   "gHsledQeKwU",
+   "aXis-KNdilo"
+  ],
+  "trend_match": "jumanji",
+  "trend_label": "Jumanji videos",
+  "search": [
+   "jumanji open world"
+  ],
+  "own": {
+   "label": "Jumanji and board-game-comes-alive videos",
+   "match": "jumanji|board game (comes? )?(to life|alive)"
+  },
+  "hooks": [
+   {
+    "label": "\"Every\" titles",
+    "match": "\\bevery\\b"
+   },
+   {
+    "label": "Came to life titles",
+    "match": "came to life|comes to life"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One town with a board path through it, a timed dice roll, four or five hazards that sweep a stretch of the path behind a square, and three lives. The hazards are the part to get right: each needs a short warning and a fair way to dodge it."
+  },
+  "all_out_like": [
+   {
+    "id": "6a3e120b5bc0815a6597a50d",
+    "why": "Board games",
+    "differs": "By its name a table of board games; ours is a board you run along, where the squares let loose things you have to dodge."
+   },
+   {
+    "id": "6acaf3a4b7bbc57d5a9bc29c",
+    "why": "A party of small games",
+    "differs": "By its name a set of minigames; ours is one race on one board."
+   }
+  ],
+  "on_all_out": "A board-game table and a minigame party are on All Out ({ao:6a3e120b5bc0815a6597a50d}, {ao:6acaf3a4b7bbc57d5a9bc29c}), both small. Nothing found by name is a dice race with hazards. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Time the die, run to your square, and dodge what the players ahead let loose.",
+   "get": "A hazard to send at everyone behind you every turn, and the leader in sight.",
+   "again": "A board is a few minutes, the hazards land differently every time, and last place gets the most chances to sabotage."
+  },
+  "case": "A big family film about a game that comes alive opens the week a game built now would. Its own audience will not follow it to All Out, but its idea needs no name: a board you run along, where your roll sets something loose on your friends, is a party race nothing on All Out offers.",
+  "holds": "A board is a few minutes, each roll changes who is hit, and the player in last always has the most players ahead to aim at, which keeps every board close.",
+  "risk": "ViewStats shows no outlier on it, and the videos found are the studio's own trailers, so the interest measured is the film's, not a game's. A film's buzz fades a few weeks after release. Dice races can feel slow if a turn waits on the slowest player; the timer must keep it moving.",
+  "too_close": "Nothing from Jumanji: not its name, its board, its drums, its jungle animals' designs, its avatars or its characters. Our town, board and hazards are our own.",
+  "outside": [
+   {
+    "label": "The film on YouTube",
+    "text": "Sony's vignette has {v:Zl2fTEc7LyY} and its Spanish trailer {v:8VqFfM_olR4}, both this month."
+   },
+   {
+    "label": "Against",
+    "text": "ViewStats shows no outlier on the film, and the biggest videos are the studio's own advertising."
+   }
+  ],
+  "detail": [
+   "A first board teaches the game in two turns: everyone stops the spinning die, runs to their square, and the first hazard comes roaring down the street at whoever is behind. New players learn straight away that being ahead is safe and being behind is busy.",
+   "The middle of a board is the lead changing. A good roll puts a player in front, where every square they land on hits everyone else, but a lost life sends them back into the danger. Players start rolling short on purpose to land just ahead of a rival.",
+   "The board ends when someone steps on the last square. Best of three keeps a match short, and the player who was trampled twice in the last stretch always wants the next board."
+  ],
+  "options": [
+   {
+    "name": "One street, three hazards",
+    "text": "The smallest first version: one straight street, a short board and three hazards. First to the end wins."
+   },
+   {
+    "name": "Pairs on one die",
+    "text": "Two players share a piece and take turns rolling, and both have to survive the hazards. The first pair to the end wins."
+   },
+   {
+    "name": "Pick your hazard",
+    "text": "Landing on a square gives you a hazard card to play when you like, so players save the stampede for the leader. First to the end still wins."
+   },
+   {
+    "name": "Snowed-in town",
+    "text": "A winter coat: the hazards are an avalanche, a frozen street, a blizzard and a snowball barrage. Won the same way."
+   },
+   {
+    "name": "A new board each month",
+    "text": "A new place every month, a beach town and then a city, with one new hazard. Same win: first to the last square."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-straight-face",
+  "title": "Straight Face",
+  "format": "last one not laughing",
+  "tags": [
+   "Party",
+   "3 to 10 players"
+  ],
+  "topic": {
+   "name": "Try not to laugh (the challenge videos)",
+   "kind": "meme",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "match": "try not to laugh",
+   "search": [
+    "try not to laugh challenge",
+    "try not to laugh with friends"
+   ]
+  },
+  "pitch": "One player is the joker with a kit of gags: a pie, a whoopee cushion, a banana peel, a honk. Everyone else stands on stage holding in a laugh. Every gag that lands near you fills your giggle bar, and holding your breath only works for so long. Burst out laughing and you are out.",
+  "video_title": "If You LAUGH, You Lose",
+  "alt_titles": [
+   "I Tried To Make My Friends Laugh",
+   "Last One With A Straight Face Wins"
+  ],
+  "contest": "Everyone against the joker: the last player still not laughing wins the round, the joker scores for everyone who cracks, and the joker rotates each round.",
+  "why_now": "Try not to laugh is running above normal on kids' gaming channels. ViewStats' sweep has garryblox's funny-animations try-not-to-laugh at {v:rPx_BjGriOM}, {m:rPx_BjGriOM} its channel's normal on ViewStats, a week after upload, and fasttoon11's Sprunki try-not-to-laugh at {v:jCEOSDJg0H4}, {m:jCEOSDJg0H4} its channel's normal, two weeks after upload. The newer one runs higher, so the format is holding. It is already played between friends inside a game: BlackCarnageX's try-not-to-laugh challenge with friends has {v:7EBH-Ou4RUY} in our searches. Why they did well: the clips are funny, and the rule gives the viewer something to lose. Strike what will not carry: the clips themselves and the creators' audiences. What is left is the rule, laugh and you lose, which is a contest by itself and needs no one's name. Nothing on All Out is built on it.",
+  "beats": [
+   "Everyone but the joker stands on a stage, each with a giggle bar over their head.",
+   "The joker has a kit of gags: a pie, a whoopee cushion, a banana peel, a squeaky hammer, a honk. Each gag that lands near a player fills their bar.",
+   "Players hold their breath to stop the bar filling, but breath runs out and has to be taken back, and the joker watches for it.",
+   "A full bar and you burst out laughing, fall over and roll on the floor: you are out for the round.",
+   "The last straight face wins the round, the joker scores for every crack, and the next player becomes the joker."
+  ],
+  "thumbnail": "His avatar on stage with puffed-out cheeks and a nearly full giggle bar, a friend in a jester hat about to throw a pie, two other friends already rolling on the floor laughing.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 10
+  },
+  "lead": "rPx_BjGriOM",
+  "proof": [
+   "jCEOSDJg0H4",
+   "7EBH-Ou4RUY"
+  ],
+  "trend_match": "try not to laugh",
+  "trend_label": "Try not to laugh videos",
+  "search": [
+   "try not to laugh challenge",
+   "try not to laugh with friends"
+  ],
+  "own": {
+   "label": "Try not to laugh videos",
+   "match": "try not to laugh|won'?t laugh|you laugh,? you lose"
+  },
+  "hooks": [
+   {
+    "label": "\"You lose\" titles",
+    "match": "you lose"
+   },
+   {
+    "label": "Last one titles",
+    "match": "last (one|to|man|person)\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One stage, a giggle bar on each player, a breath to hold that runs out, a kit of five or six gags and a laughing fall-over. The breath is the part to get right: it has to be a real choice when to hold and when to breathe."
+  },
+  "all_out_like": [],
+  "on_all_out": "Nothing found by name on All Out is a laughing contest or a gag game. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Hold your breath through the joker's gags, or be the joker and time the gags for when they breathe.",
+   "get": "A friend bursting out laughing and rolling on the floor every few seconds.",
+   "again": "A round is a minute or two, everyone gets a turn as the joker, and the joker's score is there to beat."
+  },
+  "case": "Try not to laugh videos are above their channels' normal this month, and the rule is already played between friends inside games. Laugh and you lose is a contest nobody owns, and a stage with gags, a giggle bar and a breath to hold turns it into a game where the funniest moment is someone losing.",
+  "holds": "A round is short, the joker rotates so everyone tries both sides, and the best joker of the session is as much a prize as the last straight face.",
+  "risk": "The videos did well on funny clips, which a game cannot copy; only the rule comes with us. Whether a giggle bar feels like holding in a laugh is the whole game, and it is unproven. One outlier is on Sprunki clips, which are aimed at younger viewers. Two ViewStats videos is the bare minimum.",
+  "too_close": "Nothing from any channel's clips or characters: no Sprunki, no borrowed animations. The gags and the stage are our own.",
+  "outside": [
+   {
+    "label": "Try not to laugh on YouTube",
+    "text": "garryblox's video ran at {m:rPx_BjGriOM} against its channel's normal, and fasttoon11's at {m:jCEOSDJg0H4}."
+   },
+   {
+    "label": "Against",
+    "text": "Both are clip compilations, not friends playing, and only BlackCarnageX's video in our searches ({v:7EBH-Ou4RUY}) plays the rule as a contest."
+   }
+  ],
+  "detail": [
+   "A first round teaches itself. The joker throws the first pie, the bars jump, and someone forgets to hold their breath and falls over laughing straight away. Inside a minute everyone knows the rule: watch the joker, hold your breath at the right moment, and breathe when they are busy with someone else.",
+   "The middle of a round is the joker reading the stage. A good joker fakes a throw to make players hold, waits for them to breathe, then lands the gag. Players start hiding behind each other, and a whoopee cushion dropped between two of them can take out both.",
+   "The round ends on the last straight face. Then the joker hat passes on, and by the end of the session everyone has had a turn on both sides, with the best joker and the most straight faces both on the board."
+  ],
+  "options": [
+   {
+    "name": "One gag only",
+    "text": "The smallest first version: the joker has only a pie, the players only a breath to hold. Last straight face wins."
+   },
+   {
+    "name": "Two jokers",
+    "text": "In bigger lobbies two jokers work as a team against the stage. The jokers win if everyone cracks before the timer; otherwise the last straight face wins."
+   },
+   {
+    "name": "Laugh it on",
+    "text": "A player who cracks becomes a joker too, so the stage empties faster and faster. The last one not laughing wins."
+   },
+   {
+    "name": "Winter stage",
+    "text": "A winter coat: snowballs, a slip on the ice and a snowman that falls on you. Won the same way."
+   },
+   {
+    "name": "A new gag each week",
+    "text": "One new gag added to the joker's kit every week, so the stage has to learn to hold through it. Same win: the last straight face."
+   }
+  ]
+ }
+]

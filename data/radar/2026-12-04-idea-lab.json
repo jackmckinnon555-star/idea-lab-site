@@ -1,0 +1,2114 @@
+{
+ "what": "The Idea Lab's saved lists, each row marked with where its game stands for the main channel's page. A working list for whoever writes the set: nothing here is checked for fit or for being playable today, and none of it is shown on the site.",
+ "read_at": "2026-12-04",
+ "week": "2026-11-30",
+ "as_of": {
+  "games": "2026-12-01",
+  "pitches": "2026-12-01",
+  "signals": "2026-12-02",
+  "formats": "2026-12-01"
+ },
+ "days_old": {
+  "games": 3,
+  "pitches": 3,
+  "signals": 2,
+  "formats": 3
+ },
+ "stale": [],
+ "missing": [],
+ "counts": {
+  "games": {
+   "open": 9,
+   "posted": 6,
+   "in_the_set": 3,
+   "passed": 7,
+   "not_one_game": 11,
+   "unsuitable": 4,
+   "theme": 0
+  },
+  "pitches": {
+   "open": 6,
+   "posted": 3,
+   "in_the_set": 11,
+   "passed": 11,
+   "not_one_game": 6,
+   "not_built": 13,
+   "story": 0,
+   "theme": 0,
+   "not_this_page": 122
+  },
+  "signals": {
+   "open": 20,
+   "posted": 0,
+   "in_the_set": 4,
+   "passed": 5,
+   "label": 4,
+   "theme": 0,
+   "falling": 1,
+   "outliers": 8,
+   "not_this_page": 53
+  }
+ },
+ "games": [
+  {
+   "name": "Meltdown Crew (pre-release)",
+   "status": "open",
+   "why": "open",
+   "fit": "high",
+   "family": "with care",
+   "players": "up to 6",
+   "released": "Releases 2026-12-10 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Keep a barely stable nuclear reactor running with friends using physical controls and phones",
+   "why_watchable": "Rising panic, role split, big failure state",
+   "evidence": "SMii7Y 5.49M (2026-11-07); GrayStillPlays 216K",
+   "sources": [
+    "https://store.steampowered.com/app/4824220/",
+    "https://www.youtube.com/watch?v=byyrywdt9_0"
+   ],
+   "his": null
+  },
+  {
+   "name": "How to Fish",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "with care",
+   "players": "1–4",
+   "released": "2026-08-20, $7.99 (new, fading)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Stranded on an island, learn to fish with physics tools to earn your way home",
+   "why_watchable": "Physics chaos, upgrades, silly ways to catch fish",
+   "evidence": "Peak 373,887 (Aug 2026); Nov 2026 average 5,305; 3,605 live; SMii7Y 6.31M; ItsFunneh 1M and 655K",
+   "sources": [
+    "https://store.steampowered.com/app/4001890/",
+    "https://steamcharts.com/app/4001890",
+    "https://www.youtube.com/watch?v=7yj_WVQIB4I"
+   ],
+   "his": null
+  },
+  {
+   "name": "Cheater's Table",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "with care",
+   "players": "2–4",
+   "released": "2026-11-05, $6.99 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Play a card game where hiding cards up your sleeve is legal until someone catches you",
+   "why_watchable": "Catching a friend mid-cheat; quick hands",
+   "evidence": "All-time peak 106; SMii7Y 4.97M (2026-10-28); \"I Caught SSundee Cheating...\" on MrCrainer 56K (Nov 2026)",
+   "sources": [
+    "https://store.steampowered.com/app/3951810/",
+    "https://steamcharts.com/app/3951810",
+    "https://www.youtube.com/watch?v=RNeNdrH40WE"
+   ],
+   "his": null
+  },
+  {
+   "name": "Gamble With Your Friends",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "with care",
+   "players": "1–6",
+   "released": "2026-05-01, $7.99 (resurgent: peak in Sep 2026)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Share one bank account and one debt, and gamble up a casino tower to hit a quota in 5 minutes",
+   "why_watchable": "One friend can lose everyone's money; timer; escalating floors",
+   "evidence": "Peak 24,666 (Sep 2026); Nov average 2,330; SSundee 724K (2026-05-12); Sigils (2026-11-02)",
+   "sources": [
+    "https://store.steampowered.com/app/3892270/",
+    "https://steamcharts.com/app/3892270",
+    "https://www.youtube.com/watch?v=6_490m14Be4"
+   ],
+   "his": null
+  },
+  {
+   "name": "Quack Hunters (demo)",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "with care",
+   "players": "1–4",
+   "released": "Coming soon (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Hunt irradiated forest animals with physics guns to rescue grandpa's goat",
+   "why_watchable": "Physics comedy and friendly fire",
+   "evidence": "SMii7Y 3.04M (2026-11-26)",
+   "sources": [
+    "https://store.steampowered.com/app/4252280/",
+    "https://www.youtube.com/watch?v=hXZR2EI4Df0"
+   ],
+   "his": null
+  },
+  {
+   "name": "Monkey Bizniz",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "yes",
+   "players": "up to 4",
+   "released": "2026-10-12, $8.99 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Fill a cart with bananas and push it to the summit for the Monkey King",
+   "why_watchable": "Shared cart that anyone can tip over; climb with a clear end",
+   "evidence": "1 live; SMii7Y 3.23M (2026-11-03)",
+   "sources": [
+    "https://store.steampowered.com/app/4425550/",
+    "https://www.youtube.com/watch?v=5cS8Rw9cWZU"
+   ],
+   "his": null
+  },
+  {
+   "name": "Figure Me Out",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "yes",
+   "players": "up to 20",
+   "released": "2026-11-02, $5.99 (new)",
+   "platforms": "PC (Steam, Workshop)",
+   "what_you_do": "Eliminate players by typing the number on their forehead before they type yours",
+   "why_watchable": "Hide-and-seek plus typing races; simple to follow",
+   "evidence": "4 live; Slogo 197K (2026-11-06)",
+   "sources": [
+    "https://store.steampowered.com/app/5313470/",
+    "https://www.youtube.com/watch?v=iQWTu7w5I08"
+   ],
+   "his": null
+  },
+  {
+   "name": "The Trivia Show",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "with care",
+   "players": "up to 8",
+   "released": "2026-11-16, $6.99 (new)",
+   "platforms": "PC, Mac, Linux (Steam, Early Access, Workshop)",
+   "what_you_do": "Answer trivia in a TV studio where wrong answers trigger traps",
+   "why_watchable": "Quiz with punishments; custom question packs through Workshop",
+   "evidence": "1 live; Sigils 20.6K (2026-11-19)",
+   "sources": [
+    "https://store.steampowered.com/app/4857350/",
+    "https://www.youtube.com/watch?v=2NXT4Z2Xm5E"
+   ],
+   "his": null
+  },
+  {
+   "name": "R.E.P.O.",
+   "status": "open",
+   "why": "open",
+   "fit": "medium",
+   "family": "with care",
+   "players": "up to 6",
+   "released": "2025-02-26, $9.99 (resurgent)",
+   "platforms": "PC (Steam, Early Access)",
+   "what_you_do": "Carry fragile valuables out of monster-filled buildings without breaking them",
+   "why_watchable": "Physics slapstick and proximity-chat screams",
+   "evidence": "Nov 2026 average 27,987 (+59.6%); 30-day peak 72,483; all-time peak 266,908",
+   "sources": [
+    "https://store.steampowered.com/app/3241660/",
+    "https://steamcharts.com/app/3241660"
+   ],
+   "his": null
+  },
+  {
+   "name": "Among Us with official new roles",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "high",
+   "family": "yes",
+   "players": "4–15",
+   "released": "2018; Judge role Aug 2026, Influencer role Sep 2026 (evergreen)",
+   "platforms": "PC, consoles, mobile",
+   "what_you_do": "Crewmates finish tasks while impostors sabotage and everyone votes",
+   "why_watchable": "Lying to friends; new roles refresh the meta",
+   "evidence": "Steam Nov 2026 average 4,813 (PC only); MoreSidemen 6.7M and 5.6M (Nov 2026)",
+   "sources": [
+    "https://store.steampowered.com/app/945360/",
+    "https://steamcharts.com/app/945360",
+    "https://nintendoeverything.com/among-us-19-0-0-update-out-now-patch-notes-new-ghost-influencer-role-and-more/"
+   ],
+   "his": null
+  },
+  {
+   "name": "Among Us custom modes (\"game X in Among Us\", role mods)",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "high",
+   "family": "yes",
+   "players": "4–15",
+   "released": "Mods ongoing; Town of Us: Mira 1.7.0 in 2026 (evergreen format)",
+   "platforms": "PC (mods), private lobbies",
+   "what_you_do": "Play Among Us with a custom rule, role set or imported minigame",
+   "why_watchable": "Reuses a trending game inside a format the audience knows",
+   "evidence": "SSundee ran at least four \"Meccha Chameleon in Among Us\" videos (mid-2026); Biffle \"Among Us but EVERYONE is HIDING\" (Nov 2026)",
+   "sources": [
+    "https://www.youtube.com/@SSundee/videos",
+    "https://wikiwiki.jp/amongusmods/AmongUs/Mod/TownOfUs-Mira",
+    "https://www.curseforge.com/among-us/all-mods/bean-mod-manager"
+   ],
+   "his": null
+  },
+  {
+   "name": "Minecraft \"But...\" single-rule mods",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "high",
+   "family": "yes",
+   "players": "3–6",
+   "released": "Ongoing (evergreen format, current twists)",
+   "platforms": "PC (custom mods)",
+   "what_you_do": "Race or fight in Minecraft under one strange rule",
+   "why_watchable": "Rule is the title; odds and penalties create swings and trolling",
+   "evidence": "SSundee Equip Anything 613K (Nov 2026), 0.01% Upgrading 781K, Map Gets Smaller 547K; Preston Equip Anything 2.2M; Zud Falling Enchants 466K",
+   "sources": [
+    "https://www.youtube.com/@SSundee/videos",
+    "https://www.youtube.com/@PrestonPlayz/videos",
+    "https://www.youtube.com/@Zud/videos"
+   ],
+   "his": null
+  },
+  {
+   "name": "Minecraft custom hide-and-seek and heist maps",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "high",
+   "family": "yes",
+   "players": "3–6",
+   "released": "Ongoing (evergreen format)",
+   "platforms": "PC (custom maps)",
+   "what_you_do": "Hide, seek or rob in a purpose-built map with powers",
+   "why_watchable": "Repeatable rounds; powers (infection, gravity, camo) vary each video",
+   "evidence": "Sigils: five hide-and-seek uploads in Nov 2026 (20K–28K each), museum heist map three times; Slogo friend-test maps 181K–234K",
+   "sources": [
+    "https://www.youtube.com/@Sigils/videos",
+    "https://www.youtube.com/watch?v=apQLoamVo-Q",
+    "https://www.youtube.com/@Slogo/videos"
+   ],
+   "his": null
+  },
+  {
+   "name": "Minecraft modpack series (SkyFactory 7, Lucky Blocks, modded Bed Wars)",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "high",
+   "family": "yes",
+   "players": "2–6",
+   "released": "2026 series (resurgent)",
+   "platforms": "PC (modpacks)",
+   "what_you_do": "Progress through a modpack or fight with random loot over a series",
+   "why_watchable": "Returning series with visible long-term progress",
+   "evidence": "On SSundee's upload list in 2026; view counts not captured",
+   "sources": [
+    "https://www.youtube.com/@SSundee/videos"
+   ],
+   "his": null
+  },
+  {
+   "name": "All Out (allout.game): Chess Shooter, Fishermon, Random Roles, Bed Wars",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "high",
+   "family": "yes",
+   "players": "varies by game",
+   "released": "Platform live by May 2026 (launch date not established); SSundee-made games May to Sep 2026",
+   "platforms": "Web, iOS, Android",
+   "what_you_do": "Play or build small multiplayer games on a Roblox-style platform",
+   "why_watchable": "\"I made this game\" ownership angle; viewers can join the same game",
+   "evidence": "1,247 online platform-wide (owner's collector, 2026-12-01); Fishermon 581; App Store 4.7 from 17K ratings; SSundee videos 0.47M–1.10M",
+   "sources": [
+    "https://allout.game/",
+    "https://apps.apple.com/app/id6462538718",
+    "https://www.crazygames.com/game/all-out-nju",
+    "https://www.youtube.com/watch?v=hKsu5WG_x24"
+   ],
+   "his": null
+  },
+  {
+   "name": "Fortnite: Steal the Brainrot and brainrot islands (Go Up For Brainrots, Grow the Brainrot)",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "medium",
+   "family": "with care",
+   "players": "lobby",
+   "released": "Late 2025 onward (resurgent)",
+   "platforms": "Fortnite (PC, console, mobile)",
+   "what_you_do": "Buy, grow or steal meme creatures that earn in-game money",
+   "why_watchable": "Stealing from friends' bases; rare pulls",
+   "evidence": "Steal the Brainrot 30,267 live, all-time peak 1,087,974; Go Up For Brainrots 17,391 (peak 362,337); Grow the Brainrot 6,461",
+   "sources": [
+    "https://fortnite.gg/creative",
+    "https://kotaku.com/fortnite-steal-the-brainrot-gambling-vbucks-2000658885",
+    "https://www.pcgamesn.com/fortnite/creative-steal-the-brainrot-roblox-clone-1-million-players"
+   ],
+   "his": null
+  },
+  {
+   "name": "Fortnite: Pillars (and Super / Duo / Infinite variants)",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "medium",
+   "family": "yes",
+   "players": "lobby",
+   "released": "2025–2026 (current)",
+   "platforms": "Fortnite",
+   "what_you_do": "Start on a pillar with random items and be the last one standing",
+   "why_watchable": "Random loot each round, fast eliminations, short rounds",
+   "evidence": "PILLARS 24,621 live (all-time peak 73,330); several variants in the top 50",
+   "sources": [
+    "https://fortnite.gg/creative"
+   ],
+   "his": null
+  },
+  {
+   "name": "Fortnite: party islands (Mega Red vs Blue, Bed Wars, Murder Mystery, Prop Hunt, Only Up)",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "medium",
+   "family": "yes",
+   "players": "lobby",
+   "released": "Ongoing (evergreen)",
+   "platforms": "Fortnite",
+   "what_you_do": "Team fights, hidden-role rounds, prop hide-and-seek or a climb",
+   "why_watchable": "Familiar party rules with private island codes",
+   "evidence": "Mega Red vs Blue 13,509 live; Bed Wars 4,526; Murder Mystery 3,041; Only Up 2,171; Grinch Prop Hunt 621 (new this week)",
+   "sources": [
+    "https://fortnite.gg/creative",
+    "https://fortnite.gg/creative?release=week"
+   ],
+   "his": null
+  },
+  {
+   "name": "Fortnite: Roblox-port sims (Steal An Egg, Throw Food For Animals, Star Wars Droid Tycoon) and custom loot modes",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "medium",
+   "family": "yes",
+   "players": "lobby",
+   "released": "2026 (new ports)",
+   "platforms": "Fortnite",
+   "what_you_do": "Grind a tycoon or sim loop, or play a custom loot minigame",
+   "why_watchable": "Noob-to-max progression; Roblox-vs-Fortnite comparison angle",
+   "evidence": "Steal An Egg 3,842 live (peak 73,770); Throw Food For Animals 1,521 (peak 18,054); Droid Tycoon 6,846 (peak 124,592); SSundee \"BOWLING For RARE LOOT in Fortnite\" 878K (2026-10-01)",
+   "sources": [
+    "https://fortnite.gg/creative?page=2",
+    "https://www.youtube.com/watch?v=FYIWE6z7Q9g"
+   ],
+   "his": null
+  },
+  {
+   "name": "Garry's Mod: Prop Hunt",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "fit": "medium",
+   "family": "with care",
+   "players": "lobby",
+   "released": "2006 (evergreen)",
+   "platforms": "PC (Steam, Workshop)",
+   "what_you_do": "Hide as an object while hunters search",
+   "why_watchable": "Hide-and-seek with topical custom maps",
+   "evidence": "Nov 2026 average 21,974; Vanoss \"Prop Hunt - The GTA6 Map!\" 2.4M (Oct 2026)",
+   "sources": [
+    "https://store.steampowered.com/app/4000/",
+    "https://steamcharts.com/app/4000",
+    "https://www.youtube.com/@VanossGaming/videos"
+   ],
+   "his": null
+  },
+  {
+   "name": "How They Built the Pyramids",
+   "status": "in the set",
+   "why": "in the set: pyramid-pharaoh-shifts",
+   "fit": "high",
+   "family": "yes",
+   "players": "1–8",
+   "released": "2026-11-13, $5.99 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Make bricks and haul them up to build a giant pyramid, then automate the line",
+   "why_watchable": "Giant shared build with a finish line; \"forced my friends to build\" framing",
+   "evidence": "4,374 live; Sigils 127K (about 2026-11-21), his best recent video; Floydsonson 1.07M",
+   "sources": [
+    "https://store.steampowered.com/app/5458210/",
+    "https://www.youtube.com/@Sigils/videos"
+   ],
+   "his": null
+  },
+  {
+   "name": "SONIC PICO PARK (and PICO PARK 2)",
+   "status": "in the set",
+   "why": "in the set: sonic-pico-blame",
+   "fit": "high",
+   "family": "yes",
+   "players": "2–8",
+   "released": "2026-11-12, $9.99 (new); PICO PARK 2 2024-09-12 (evergreen)",
+   "platforms": "PC, PS5, Xbox Series, Switch 2, Switch",
+   "what_you_do": "Clear co-op puzzle levels where every player must act together, now with Sonic's spin dash",
+   "why_watchable": "Known brand, pure cooperation with easy griefing, level-by-level structure",
+   "evidence": "35 live on Steam (consoles not counted); ItsFunneh 743K (2026-11-15); MixiGaming 1.0M",
+   "sources": [
+    "https://store.steampowered.com/app/4304060/",
+    "https://www.gematsu.com/2026/09/sonic-pico-park-launches-november-12-for-ps5-xbox-series-switch-2-switch-and-pc",
+    "https://www.youtube.com/watch?v=QmZxdtqYKtM"
+   ],
+   "his": null
+  },
+  {
+   "name": "WE'RE ALL IN!",
+   "status": "in the set",
+   "why": "in the set: all-in",
+   "fit": "high",
+   "family": "with care",
+   "players": "1–8",
+   "released": "2026-11-20, $4.95 (new)",
+   "platforms": "PC, Mac (Steam)",
+   "what_you_do": "Play dozens of quick minigames and win by betting on which friend will win",
+   "why_watchable": "Betting against your friends creates grudges; fast minigame rotation",
+   "evidence": "90 live; Sigils 15.6K after 17 hours (2026-11-30)",
+   "sources": [
+    "https://store.steampowered.com/app/4183130/",
+    "https://www.youtube.com/watch?v=EZtzNtCwoEo"
+   ],
+   "his": null
+  },
+  {
+   "name": "Moon Sweepers",
+   "status": "passed",
+   "why": "passed on 2026-12-04: A cleaning game: cleaning-game videos run under their channels' normal, and his own video cleaning the moon in Roblox ran about his normal.",
+   "fit": "high",
+   "family": "yes",
+   "players": "1–16",
+   "released": "2026-10-23, $8.99 (new)",
+   "platforms": "PC (Steam; Epic listing exists)",
+   "what_you_do": "Clean the whole Moon starting with a toothbrush, sell dust, buy better tools and vehicles",
+   "why_watchable": "Absurd goal, constant visible upgrades, big lobby where friends can slack or sabotage",
+   "evidence": "11,241 live; SteamSpy 1–2M owners; top videos this month 4.2M–5.6M; Slogo 220K (2026-11-02)",
+   "sources": [
+    "https://store.steampowered.com/app/5335510/",
+    "https://steamspy.com/api.php?request=appdetails&appid=5335510",
+    "https://www.youtube.com/watch?v=NcGOsMObDKM"
+   ],
+   "his": null
+  },
+  {
+   "name": "Meccha Chameleon",
+   "status": "passed",
+   "why": "dropped from the set: He ran well on it all summer, and that record is why it was in the set. The players and the audience for new videos have both gone since, so a new one would be posted to almost nobody looking for it.",
+   "fit": "high",
+   "family": "yes",
+   "players": "2–10 recommended",
+   "released": "2026-06-09, $5.99 (resurgent via mods and clones)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Paint your white body to match the map and hide from seekers",
+   "why_watchable": "The reveal when a seeker walks past; art skill gap between friends; Workshop maps",
+   "evidence": "20M sales by Aug 2026; peak about 340K (Jun 2026, approximate); 1,664 live; SSundee 1.26M (2026-06-22) plus four Among Us versions; ItsFunneh 777K (Nov 2026)",
+   "sources": [
+    "https://store.steampowered.com/app/4704690/",
+    "https://respawn.outlookindia.com/gaming/gaming-news/meccha-chameleon-hits-20m-sales-with-22k-daily-players",
+    "https://www.youtube.com/watch?v=xW0-Ko1nra4"
+   ],
+   "his": null
+  },
+  {
+   "name": "Finals Week",
+   "status": "passed",
+   "why": "passed for good on 2026-12-04: A classroom game, and not his kind of video: a standing rule in WEEKLY.md.",
+   "fit": "high",
+   "family": "with care",
+   "players": "1–4",
+   "released": "2026-10-29, $7.99 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Cheat through exam week by stealing answers without the teacher catching you",
+   "why_watchable": "Stealth plus friends copying bad answers from each other; clear pass or fail",
+   "evidence": "239 live; SMii7Y 3.80M (2026-11-23); Slogo 207K (2026-11-03); Sigils 41K",
+   "sources": [
+    "https://store.steampowered.com/app/4715160/",
+    "https://www.youtube.com/watch?v=KB97gc8GqwU",
+    "https://www.youtube.com/watch?v=j4JKCL-GgxY"
+   ],
+   "his": null
+  },
+  {
+   "name": "Moo Who?",
+   "status": "passed",
+   "why": "passed on 2026-12-04: Its one large video is from early September and almost nobody was playing at the start of December.",
+   "fit": "high",
+   "family": "yes",
+   "players": "2–8",
+   "released": "2026-08-21, $6.99 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Hide among NPC animals and make animal noises into your mic before hunters spot the fake",
+   "why_watchable": "Friends making animal sounds; instant accusations; very short rounds",
+   "evidence": "22 live; SMii7Y 6.87M (2026-09-02), his top video of the period",
+   "sources": [
+    "https://store.steampowered.com/app/4948000/",
+    "https://www.youtube.com/watch?v=Z22O7JjLZYY"
+   ],
+   "his": null
+  },
+  {
+   "name": "Baby Kings",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The one large video on it ran under its channel's normal.",
+   "fit": "high",
+   "family": "yes",
+   "players": "2–8",
+   "released": "2026-08-13, $6.99 (new)",
+   "platforms": "PC, Mac, Linux (Steam; online and split-screen)",
+   "what_you_do": "Escape a trap-filled dungeon as royal babies by solving co-op puzzles",
+   "why_watchable": "Pico Park style: everyone must cooperate and one person can ruin it",
+   "evidence": "9 live; Vanoss 968K (Oct 2026) and 609K (2026-11-30)",
+   "sources": [
+    "https://store.steampowered.com/app/3670180/",
+    "https://www.youtube.com/@VanossGaming/videos"
+   ],
+   "his": null
+  },
+  {
+   "name": "Who's Cheating?",
+   "status": "passed",
+   "why": "passed on 2026-12-04: A gambling theme, which does not fit a family channel.",
+   "fit": "high",
+   "family": "with care",
+   "players": "3–8",
+   "released": "2026-10-16, $7.79 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Everyone gambles, one secret Cheater sees the winning bets, and a Guard decides who to punish",
+   "why_watchable": "Social deduction with a visible \"tell\"; proximity-chat lying",
+   "evidence": "1 live; SMii7Y 5.74M (2026-10-21) and 4.06M (2026-11-13); Sigils 47K",
+   "sources": [
+    "https://store.steampowered.com/app/5127370/",
+    "https://www.youtube.com/watch?v=l5Q3alU1g_c"
+   ],
+   "his": null
+  },
+  {
+   "name": "PEAK",
+   "status": "passed",
+   "why": "dropped from the set: Most of its players have left since the summer and new videos are getting about a third of what they did at its best.",
+   "fit": "medium",
+   "family": "with care",
+   "players": "solo or group (size not stated on store page)",
+   "released": "2025-06-16, $7.99 (resurgent: Final Ascent 2026-08-11)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Climb a mountain as lost scouts where one slip can end the run",
+   "why_watchable": "Falls, rescues and betrayals on a clear route to the summit",
+   "evidence": "All-time peak 169,910; Aug 2026 average 41,949 (+212%); Nov 2026 average 12,950; SMii7Y \"The Final PEAK\" 5.9M",
+   "sources": [
+    "https://store.steampowered.com/app/3527290/",
+    "https://steamcharts.com/app/3527290",
+    "https://www.dlcompare.com/gaming-news/peaks-final-ascent-sends-player-numbers-soaring-again"
+   ],
+   "his": null
+  },
+  {
+   "name": "BOMBANANA!",
+   "status": "posted",
+   "why": "2 of his titles name it",
+   "fit": "high",
+   "family": "yes",
+   "players": "exactly 3",
+   "released": "2026-09-02, $7.99 (new)",
+   "platforms": "PC, Mac (Steam)",
+   "what_you_do": "Three monkeys, one blind, one deaf, one mute, defuse a bomb with partial information",
+   "why_watchable": "Forced miscommunication, countdown, explosion on failure, short rounds",
+   "evidence": "Peak about 22.8K (Sep 2026); 1,477 live; SSundee 518K (2026-09-22) and a second video; Vanoss 1.7M",
+   "sources": [
+    "https://store.steampowered.com/app/4656000/",
+    "https://raijin.gg/app/4656000/BOMBANANA",
+    "https://www.youtube.com/watch?v=N_oaALH4iek"
+   ],
+   "his": {
+    "titles": 2,
+    "best": {
+     "id": "haRpt5RjCfI",
+     "title": "We are BLIND, DEAF and MUTE in Bombanana",
+     "views": 1037151
+    }
+   }
+  },
+  {
+   "name": "Dumb Ways to Build",
+   "status": "posted",
+   "why": "1 of his titles name it",
+   "fit": "high",
+   "family": "yes",
+   "players": "1–8",
+   "released": "2026-09-10, $7.99 (new)",
+   "platforms": "PC (Steam, cross-platform multiplayer)",
+   "what_you_do": "Assemble a clumsy crew and finish dangerous construction jobs with physics tools",
+   "why_watchable": "Slapstick deaths and easy trolling of whoever is carrying the beam",
+   "evidence": "73 live; SSundee 687K (2026-10-07)",
+   "sources": [
+    "https://store.steampowered.com/app/4412320/",
+    "https://www.youtube.com/watch?v=iq84gM2RFUA"
+   ],
+   "his": {
+    "titles": 1,
+    "best": {
+     "id": "iq84gM2RFUA",
+     "title": "DUMB Ways To Build",
+     "views": 689357
+    }
+   }
+  },
+  {
+   "name": "Keep It Up! (demo)",
+   "status": "posted",
+   "why": "1 of his titles name it",
+   "fit": "high",
+   "family": "yes",
+   "players": "up to 4",
+   "released": "Demo 2026; full release Q1 2027 (new)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Slap a balloon through an obstacle course without letting it touch the ground",
+   "why_watchable": "One rule, instant fail state, blame lands on one person",
+   "evidence": "SSundee 604K (2026-09-30)",
+   "sources": [
+    "https://store.steampowered.com/app/4374530/",
+    "https://www.youtube.com/watch?v=fptYB36b5K8"
+   ],
+   "his": {
+    "titles": 1,
+    "best": {
+     "id": "fptYB36b5K8",
+     "title": "DON'T Let The Balloon Touch The Ground (Keep It Up!)",
+     "views": 606219
+    }
+   }
+  },
+  {
+   "name": "FPS Chess",
+   "status": "posted",
+   "why": "5 of his titles name it",
+   "fit": "high",
+   "family": "yes",
+   "players": "1v1",
+   "released": "2022-07-16; updated 2026 (resurgent)",
+   "platforms": "PC, Linux (Steam, free)",
+   "what_you_do": "Play chess where every capture is settled by a first-person duel",
+   "why_watchable": "Bracket-friendly 1v1 with instant stakes",
+   "evidence": "SSundee 1.04M (2026-07-30); Nov 2026 average 187 players",
+   "sources": [
+    "https://store.steampowered.com/app/2021910/",
+    "https://www.youtube.com/watch?v=6IGENILj6Dc"
+   ],
+   "his": {
+    "titles": 5,
+    "best": {
+     "id": "1lcd5VeB_78",
+     "title": "Becoming a Grand Master Using GUNS in FPS Chess",
+     "views": 15076578
+    }
+   }
+  },
+  {
+   "name": "RV There Yet?",
+   "status": "posted",
+   "why": "2 of his titles name it",
+   "fit": "medium",
+   "family": "yes",
+   "players": "co-op group (size not verified)",
+   "released": "2025-10-21, $7.99 (resurgent: Sep 2026 +159%)",
+   "platforms": "PC (Steam)",
+   "what_you_do": "Drive a camper van home across rough terrain as a team",
+   "why_watchable": "One shared vehicle everyone can wreck",
+   "evidence": "Nov 2026 average 3,048; all-time peak 56,960",
+   "sources": [
+    "https://store.steampowered.com/app/3949040/",
+    "https://steamcharts.com/app/3949040"
+   ],
+   "his": {
+    "titles": 2,
+    "best": {
+     "id": "_qAfYss5e2k",
+     "title": "MY NEW FAVORITE GAME! (RV There Yet)",
+     "views": 1169429
+    }
+   }
+  },
+  {
+   "name": "Human Fall Flat (Workshop levels)",
+   "status": "posted",
+   "why": "1 of his titles name it",
+   "fit": "medium",
+   "family": "yes",
+   "players": "up to 8 online",
+   "released": "2016 (evergreen)",
+   "platforms": "PC, consoles",
+   "what_you_do": "Wobble through physics puzzle levels, including fan-made ones",
+   "why_watchable": "Floppy characters, grabbing friends, endless custom levels",
+   "evidence": "Nov 2026 average 1,727; ItsFunneh \"Escape Barry's Prison Run\" 953K (Oct 2026)",
+   "sources": [
+    "https://store.steampowered.com/app/477160/",
+    "https://steamcharts.com/app/477160",
+    "https://www.youtube.com/@ItsFunneh/videos"
+   ],
+   "his": {
+    "titles": 1,
+    "best": {
+     "id": "4j6bOvMZBfg",
+     "title": "HANG ON To FINISH THE PUZZLE (Human: Fall Flat)",
+     "views": 4342014
+    }
+   }
+  }
+ ],
+ "pitches": [
+  {
+   "id": "c-002",
+   "name": "Shoot Arrows For Animals: three free players against one wallet",
+   "platform": "Roblox",
+   "game": "Shoot Arrows For Animals!",
+   "url": "https://www.roblox.com/games/128749725449995",
+   "format": "launch-to-collect",
+   "titles": [
+    "3 NOOBS vs 1 ROBUX Spender in Shoot Arrows For Animals",
+    "Can ROBUX Beat Teamwork in Shoot Arrows For Animals?"
+   ],
+   "pitch": "Crainer may spend Robux on anything he likes. SSundee, Lookumz and Pat spend nothing and work as one team. First side to bring home an animal from the last zone wins. The game is a few weeks old, the scout channels only reached it at the end of November, and SSundee has not played it.",
+   "status": "open",
+   "why": "open",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-008",
+   "name": "Half Punch: winner stays on",
+   "platform": "Roblox",
+   "game": "Half Punch",
+   "url": "https://www.roblox.com/games/73547227876007",
+   "format": "ragdoll",
+   "titles": [
+    "Winner Stays On in Half Punch",
+    "Every WIN Makes Me WORSE in Half Punch"
+   ],
+   "pitch": "A winner-stays-on tournament in the new physics fighter, where every swing and stumble is simulated. After each bout the loser sets one handicap for the winner: one arm only, no blocking, walking backwards. The champion gets worse every round until somebody knocks him off. The game is about a month old, still climbing, and labelled Minimal.",
+   "status": "open",
+   "why": "open",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-018",
+   "name": "Turbo Soccer: Team SSundee against Team Crainer",
+   "platform": "Roblox",
+   "game": "Turbo Soccer",
+   "url": "https://www.roblox.com/games/101880234193261",
+   "format": "sports",
+   "titles": [
+    "TEAM SSUNDEE vs TEAM CRAINER in Turbo Soccer",
+    "I Drafted The Wrong Friends (Turbo Soccer)"
+   ],
+   "pitch": "SSundee and Crainer captain two teams and draft from a pool of friends on camera, last pick included. Best of three matches of car soccer, and after each match the losing captain has to trade away his best player. Crew-against-crew videos were the standout format on a smaller friend-group channel this autumn, and this version needs no outside channel.",
+   "status": "open",
+   "why": "open",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-020",
+   "name": "Animal Hospital: one of us is lying on the night shift",
+   "platform": "Roblox",
+   "game": "Animal Hospital (Anomaly)",
+   "url": "https://www.roblox.com/games/78515283254292",
+   "format": "horror",
+   "titles": [
+    "One of Us Is LYING on The Night Shift",
+    "This Animal Hospital Patient Is NOT Normal"
+   ],
+   "pitch": "SSundee has never covered this game, and the videos that beat normal on it were about hidden things, not the shift itself. Each friend takes one ward and reports its patients over voice, but one friend has been told to lie about exactly one patient. The crew has to find the real anomalies and the liar before the shift ends. The game has faded since the summer, so it only earns a slot with this premise.",
+   "status": "open",
+   "why": "open",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-022",
+   "name": "Brookhaven: the old Cops and Robbers rules",
+   "platform": "Roblox",
+   "game": "Brookhaven RP",
+   "url": "https://www.roblox.com/games/4924922222",
+   "format": "roleplay",
+   "titles": [
+    "We Brought COPS and ROBBERS Back in Brookhaven",
+    "CRAINER Is The Only Cop in Brookhaven"
+   ],
+   "pitch": "Brookhaven has no goal, so bring one: the Cops and Robbers rules from SSundee's early Minecraft days, played in Roblox's busiest town. One friend is the warden at the police station. The rest are inmates who have to break out, reach a house and change outfit before he finds them. It ties a nostalgia hook to a game his audience knows and he has never covered.",
+   "status": "open",
+   "why": "open",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-108",
+   "name": "Meltdown Crew on release week, with one saboteur",
+   "platform": "Steam",
+   "game": "Meltdown Crew (pre-release)",
+   "url": "https://store.steampowered.com/app/4824220/",
+   "format": "coop-communication",
+   "titles": [
+    "Don't Let The REACTOR Melt Down",
+    "One of Us Is BREAKING The Reactor"
+   ],
+   "pitch": "The game releases on 10 December and another channel's pre-release video was among the biggest of the autumn, so this is a rare chance to be on time. Six seats, a reactor that needs every station staffed, and one house rule: a friend drawn in secret must set off exactly one alarm without being identified.",
+   "status": "open",
+   "why": "open",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-101",
+   "name": "Troll Craft comes back",
+   "platform": "Minecraft",
+   "game": "Minecraft modpack series (SkyFactory 7, Lucky Blocks, modded Bed Wars)",
+   "url": null,
+   "format": null,
+   "titles": [
+    "TROLL CRAFT Returns (Crainer Has No Idea)",
+    "I Restarted TROLL CRAFT Without Telling Crainer"
+   ],
+   "pitch": "Lucky Blocks and SkyFactory came back this autumn and were the only videos of his that clearly beat normal. The next old series to reopen is Troll Craft: SSundee and Crainer in one modded world where the whole point is setting traps for each other. Plan three episodes, each built around one trap and its payback, so the first stands alone.",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-102",
+   "name": "Minecraft, but one friend holds the remote",
+   "platform": "Minecraft",
+   "game": "Minecraft \"But...\" single-rule mods",
+   "url": null,
+   "format": null,
+   "titles": [
+    "One of Us Secretly CONTROLS This Minecraft World",
+    "Minecraft But CRAINER Has a Remote Control"
+   ],
+   "pitch": "A single-rule mod with a hidden role. One friend secretly holds a remote with three buttons on a cooldown: swap two players' inventories, drop a mob on someone, or flip gravity for five seconds. Everyone races to the same short goal, and at the end they vote on who had the remote. The rule fits in the title and a named friend carries it.",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-103",
+   "name": "Hide and seek inside the old series worlds",
+   "platform": "Minecraft",
+   "game": "Minecraft custom hide-and-seek and heist maps",
+   "url": null,
+   "format": null,
+   "titles": [
+    "Hide and Seek in My OLD Minecraft Worlds",
+    "They Rebuilt My Old Bases For Hide and Seek"
+   ],
+   "pitch": "A custom hide-and-seek map built as a walk-through of SSundee's old series: the SkyFactory platform, the Crazy Craft house and the Troll Craft base. Hiders disguise themselves as blocks and items from each series, and the seeker has to remember what belonged where. It joins the format other group channels repeat most with the nostalgia behind his own best videos.",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-104",
+   "name": "Who's Cheating, rebuilt inside Among Us",
+   "platform": "Among Us",
+   "game": "Among Us custom modes (\"game X in Among Us\", role mods)",
+   "url": null,
+   "format": "social-deduction",
+   "titles": [
+    "One of Us Can See The ANSWERS in Among Us",
+    "The CHEATER Role in Among Us"
+   ],
+   "pitch": "Take the hidden-role rule from the Steam game Who's Cheating? and move it into Among Us, so the casino setting stays out. Each round the crew answers a quick quiz at a task. One secret Cheater can see the answers, and one Guard chooses who to eject. SSundee has run this game-inside-Among-Us trick several times with Meccha Chameleon, and this gives it a new rule.",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-105",
+   "name": "Back to normal Among Us",
+   "platform": "Among Us",
+   "game": "Among Us with official new roles",
+   "url": null,
+   "format": "social-deduction",
+   "titles": [
+    "We Went Back To NORMAL Among Us",
+    "No Mods. Just Among Us."
+   ],
+   "pitch": "After years of custom mods, play the real game. The official Judge and Influencer roles arrived in the second half of this year and no video in his catalogue is built on them. The premise is the return itself, sharpened by one house rule: anyone voted out wrongly picks a forfeit for the friend who accused him.",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-112",
+   "name": "Roblox against Fortnite: the same game on both",
+   "platform": "Fortnite",
+   "game": "Fortnite: Roblox-port sims (Steal An Egg, Throw Food For Animals, Star Wars Droid Tycoon) and custom loot modes",
+   "url": null,
+   "format": "launch-to-collect",
+   "titles": [
+    "ROBLOX vs FORTNITE: Same Game, Who Wins?",
+    "They Copied Throw Food For Animals Into FORTNITE"
+   ],
+   "pitch": "The same game now exists on both platforms, so race them. SSundee and Lookumz play Throw Food For Animals on Roblox while Crainer and Pat play the Fortnite copy, both from zero and against the same clock. They compare zoos live and argue over which version is the real one. A comparison is the one angle that makes the Fortnite ports worth a video.",
+   "status": "not one game",
+   "why": "a kind of video, not one game: check it by hand",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-001",
+   "name": "Snipe For Animals: the owner's admin, kept secret",
+   "platform": "Roblox",
+   "game": "Snipe For Animals",
+   "url": "https://www.roblox.com/games/134649509355224",
+   "format": "launch-to-collect",
+   "titles": [
+    "The OWNER Gave Me ADMIN in Snipe For Animals",
+    "I Secretly Had ADMIN in Snipe For Animals"
+   ],
+   "pitch": "Ask the owner for admin on SSundee's account only, then start a fair race with the friends while he quietly drops rare animals into his own pen. The game is only weeks old and already leads Roblox's newcomer chart, so the owner has every reason to say yes and SSundee would be early for once.",
+   "status": "in the set",
+   "why": "in the set: snipe-animals",
+   "check": "leans on the game's owner or an admin panel: against the play-today rule unless it can be done without",
+   "his": null
+  },
+  {
+   "id": "c-005",
+   "name": "Crash Engine: last car driving",
+   "platform": "Roblox",
+   "game": "Crash Engine",
+   "url": "https://www.roblox.com/games/81268852194868",
+   "format": "ragdoll",
+   "titles": [
+    "Last Car DRIVING Wins in Crash Engine",
+    "I Let CRAINER Pick My Car in Crash Engine"
+   ],
+   "pitch": "A crash derby with a score sheet. Each friend picks a car, they meet head on in rounds, and a car is out when it can no longer drive itself over the finish line. The winner of each round picks the loser's next car. Crash Engine is two weeks old and high on the trending chart, and unlike the bigger ragdoll games it is labelled Minimal and holds a full lobby.",
+   "status": "in the set",
+   "why": "in the set: crash-gauntlet",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-006",
+   "name": "BloxNG: protect the supercar",
+   "platform": "Roblox",
+   "game": "BloxNG",
+   "url": "https://www.roblox.com/games/83784149502814",
+   "format": "ragdoll",
+   "titles": [
+    "Don't Let Them SCRATCH My Car in BloxNG",
+    "My Friends Have ONE Job: Wreck My Car"
+   ],
+   "pitch": "One friend is the delivery driver and has to get an expensive car across the map without a dent. The other three are wreckers in cheap cars. The damage model shows every hit, so the group walks round the car at the end and the driver is paid or fined per panel. Roles rotate each round. BloxNG is the other new crash-physics game on the chart and is also labelled Minimal.",
+   "status": "in the set",
+   "why": "in the set: bloxng-last-to-brake",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-010",
+   "name": "In This World: the first one out gets cursed",
+   "platform": "Roblox",
+   "game": "In This World",
+   "url": "https://www.roblox.com/games/98272441761103",
+   "format": "coop-survival",
+   "titles": [
+    "First One OUT Gets CURSED (In This World)",
+    "Every Round a NEW Disaster Tries To Get Us"
+   ],
+   "pitch": "Every round is a random disaster or minigame, so the group runs a ten-round league on its own scoreboard. The first friend eliminated each round carries a curse into the next one, chosen by that round's winner: no jumping, camera zoomed right in, or must stay next to the leader. The game is new this month and on the trending chart.",
+   "status": "in the set",
+   "why": "in the set: in-this-world",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-011",
+   "name": "FERAL Animal Survival: one wolf, three deer",
+   "platform": "Roblox",
+   "game": "FERAL Animal Survival",
+   "url": "https://www.roblox.com/games/108901361810209",
+   "format": "coop-survival",
+   "titles": [
+    "I'm The WOLF and My Friends Are DEER",
+    "Hunting My Friends as a WOLF in Roblox"
+   ],
+   "pitch": "The game lets you be born as a wolf or a deer, so SSundee is the lone wolf pup and his friends are fawns in the same valley. The fawns win if they all grow up. He wins if he finds two of them first. It becomes a hide-and-hunt video with named roles, not a survival tutorial, in a game that is new this autumn.",
+   "status": "in the set",
+   "why": "in the set: feral-grow-up-race",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-017",
+   "name": "Volley Bomb: king of the court",
+   "platform": "Roblox",
+   "game": "Volley Bomb",
+   "url": "https://www.roblox.com/games/98979169190595",
+   "format": "sports",
+   "titles": [
+    "The Ball EXPLODES if It Touches The Ground",
+    "Volley Bomb vs My Friends"
+   ],
+   "pitch": "The ball explodes when it lands, so run king of the court. The winner holds the middle square and takes challengers one at a time, then two at once, until he is blown up. Whoever holds the court longest across the session wins. Volley Bomb is a month old, labelled Minimal, and part of the arcade sports group that is growing on the chart.",
+   "status": "in the set",
+   "why": "in the set: ao-boom-ball",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-021",
+   "name": "DOORS: back for the hidden floor",
+   "platform": "Roblox",
+   "game": "DOORS",
+   "url": "https://www.roblox.com/games/6516141723",
+   "format": "horror",
+   "titles": [
+    "We Went Back To DOORS For The SECRET Floor",
+    "There's a HIDDEN Floor in Roblox Doors"
+   ],
+   "pitch": "A return to a game SSundee has played before, with one target: the hidden subfloor in the Mines that gave another creator his best videos of the autumn. The group takes the normal route as far as the Mines and then splits up to search. Anyone who dies becomes a map reader on voice only, free to give good or bad directions.",
+   "status": "in the set",
+   "why": "in the set: doors-relay",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-024",
+   "name": "Throw An Egg Into Space: how high does it go?",
+   "platform": "Roblox",
+   "game": "Throw An Egg Into Space",
+   "url": "https://www.roblox.com/games/128516664027669",
+   "format": "launch-to-collect",
+   "titles": [
+    "How HIGH Can I Throw an Egg in Roblox?",
+    "I Threw an Egg Into SPACE"
+   ],
+   "pitch": "The video asks one question and answers it: what does the game do when an egg goes higher than the map? The friends train in turns, and each must call a height before every throw. A missed call costs him his next turn in the gym. The game only reached Roblox's charts this week, which is far earlier than SSundee usually arrives.",
+   "status": "in the set",
+   "why": "in the set: egg-space-one-throw",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-025",
+   "name": "Steal An Egg: the old base against three new accounts",
+   "platform": "Roblox",
+   "game": "Steal An Egg",
+   "url": "https://www.roblox.com/games/107778070777162",
+   "format": "steal",
+   "titles": [
+    "I Returned To Steal An Egg and My Friends Robbed Me Blind",
+    "My OLD Base vs 3 NOOBS in Steal An Egg"
+   ],
+   "pitch": "SSundee played Steal An Egg once in August and never went back, while it stayed the biggest game of the season. He logs into that months-old account and three friends start new ones. Their job is to rob him poor in one session. His job is to defend an old base with rusty skills. The format is crowded and plain videos on it stopped beating normal in November, so this only works as a return with the friends against him.",
+   "status": "in the set",
+   "why": "in the set: egg-heist",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-107",
+   "name": "How They Built the Pyramids: Pharaoh gives the orders",
+   "platform": "Steam",
+   "game": "How They Built the Pyramids",
+   "url": "https://store.steampowered.com/app/5458210/",
+   "format": "job-sim",
+   "titles": [
+    "I Forced My Friends To Build Me a PYRAMID",
+    "CRAINER Is Pharaoh and It's Going Badly"
+   ],
+   "pitch": "One friend is Pharaoh and may not carry a single brick. He gives orders from the top of the ramp and decides the shape, and the workers may overthrow him once per episode. The game came out in mid-November, so it is still inside the four-to-six-week window in which these Steam co-op games produce their biggest videos.",
+   "status": "in the set",
+   "why": "in the set: pyramid-pharaoh-shifts",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-110",
+   "name": "Sonic Pico Park: one friend ruins three levels",
+   "platform": "Steam",
+   "game": "SONIC PICO PARK (and PICO PARK 2)",
+   "url": "https://store.steampowered.com/app/4304060/",
+   "format": null,
+   "titles": [
+    "We Went Back To PICO PARK (With Sonic)",
+    "One of Us Is RUINING Sonic Pico Park"
+   ],
+   "pitch": "SSundee's group trolled each other in Pico Park years ago, and the new Sonic version is the reason to go back. One friend is secretly told to ruin exactly three levels and make each look like an accident. The group gets a single accusation at the end.",
+   "status": "in the set",
+   "why": "in the set: sonic-pico-blame",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-003",
+   "name": "Throw a Friend for Monsters: Crainer is the ammo",
+   "platform": "Roblox",
+   "game": "Throw a Friend for Monsters",
+   "url": "https://www.roblox.com/games/135753683017288",
+   "format": "launch-to-collect",
+   "titles": [
+    "I Threw CRAINER To Catch a Monster",
+    "Throwing My Friends For Monsters in Roblox"
+   ],
+   "pitch": "The game needs someone to be thrown, so the friends take turns as the projectile while the thrower keeps the monster. The group rates every flight, and whoever flies worst stays the projectile for the next zone. It is new this autumn, on the trending chart, and puts a named friend in the title by design.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The same family as Throw An Egg Into Space, which is in the week: one is enough.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-007",
+   "name": "Dummy Lab: guess the X-ray",
+   "platform": "Roblox",
+   "game": "Dummy Lab",
+   "url": "https://www.roblox.com/games/73517220164735",
+   "format": "ragdoll",
+   "titles": [
+    "Guess The X-RAY in Dummy Lab",
+    "Our Science Fair Went WRONG (Dummy Lab)"
+   ],
+   "pitch": "Each friend builds one launch or drop setup from the gadget list. Before the button is pressed, the others guess what the X-ray will show afterwards. Closest guess scores, and the builder scores if nobody is close. That turns a sandbox with no goal into a game show with a scoreboard, which is what the ragdoll games on the chart are missing.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: A ragdoll sandbox, and the ragdoll tab is already full for the week.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-009",
+   "name": "100 Miles Down the River: one of us is the saboteur",
+   "platform": "Roblox",
+   "game": "100 Miles Down the River",
+   "url": "https://www.roblox.com/games/95105291546154",
+   "format": "coop-survival",
+   "titles": [
+    "One of Us Is SINKING The Raft",
+    "Can We Reach MILE 100 With a Traitor On Board?"
+   ],
+   "pitch": "The whole group shares one raft toward mile 100, and before recording one friend is privately told to slow it down without being caught. At each checkpoint the crew may vote one person off the tiller. Run it as a three-part arc by distance, with each part ending on a vote. The game is still growing week on week and almost everyone who plays it likes it.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: Crowded and under normal: many channels have posted it and their videos run clearly under those channels' normal.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-012",
+   "name": "Lifeguard Sim: jet ski against paddle board",
+   "platform": "Roblox",
+   "game": "Lifeguard Sim",
+   "url": "https://www.roblox.com/games/87976997054785",
+   "format": "job-sim",
+   "titles": [
+    "Lifeguard RESCUE RACE vs My Friends",
+    "I Got The JET SKI and Crainer Got a Paddle"
+   ],
+   "pitch": "Two teams of lifeguards work the same beach and race for rescues. After each round the winners keep their upgrades and the losers go back to the paddle board. Lifeguard Sim is weeks old and high on both trending charts. SSundee's last plain job video was one of his weakest, so the contest between named friends is the whole point.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: No video on it anywhere yet, and his job videos as a group run under his normal.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-013",
+   "name": "Clean The Ballpit: what is at the bottom?",
+   "platform": "Roblox",
+   "game": "Clean The Ballpit!",
+   "url": "https://www.roblox.com/games/126221718321318",
+   "format": "job-sim",
+   "titles": [
+    "What's Hiding at The BOTTOM of The Ballpit?",
+    "We Found Something in The Ballpit..."
+   ],
+   "pitch": "The game hides rare objects under the balls, so the video is a treasure hunt with a question in the title. Each friend takes a corner of the same room, every rare find is held up to the camera, and whoever finds the fewest clears the last room alone. It is a month-old chore game that is still growing and is labelled Minimal.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: Cleaning-game videos run clearly under their channels' normal and so do his own; the lifts on this game are on small channels.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-014",
+   "name": "Barber Empire: the blind barber",
+   "platform": "Roblox",
+   "game": "Barber Empire",
+   "url": "https://www.roblox.com/games/129516203408961",
+   "format": "job-sim",
+   "titles": [
+    "I Cut Hair BLIND and Crainer Gives The Orders",
+    "CRAINER Tells Me How To Cut Hair (Bad Idea)"
+   ],
+   "pitch": "Hair is cut strand by strand to match an order, so split the job in two. Crainer can see the order card and may only describe it. SSundee holds the clippers and never sees the card. Stars pay for the shop, and after every bad cut they swap. The game is new and near the top of the trending chart, and the scout channels started on barber games in the last week of November.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: Videos on it run under their channels' normal.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-015",
+   "name": "Driving test: teaching Crainer to drive",
+   "platform": "Roblox",
+   "game": "Can You Pass A Driving Test?",
+   "url": "https://www.roblox.com/games/91652462379782",
+   "format": "job-sim",
+   "titles": [
+    "Teaching CRAINER How To Drive in Roblox",
+    "Can My Friends Pass a DRIVING TEST?"
+   ],
+   "pitch": "SSundee plays the instructor and Crainer the learner. Crainer may only do what he is told, word for word, and the instructions get worse on purpose. Then the whole group takes the real in-game test, and the lowest score rides as a passenger and backseat driver for everyone else's driving jobs. Teach-someone-to-drive videos did above normal on three other channels this autumn.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: One very small video on it, and the saved pitch is a roleplay, not a contest.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-016",
+   "name": "Backseat Offroad: never let Crainer navigate",
+   "platform": "Roblox",
+   "game": "Backseat Offroad",
+   "url": "https://www.roblox.com/games/92623405941973",
+   "format": "coop-communication",
+   "titles": [
+    "I Can't SEE and Crainer Is Giving Directions",
+    "Driving BLIND With My Friends in Roblox"
+   ],
+   "pitch": "A two-seat off-road game in the split-information format: one friend drives and the one in the back calls the route. The friends pair up and run the same course, and after every run the pairs are reshuffled so each driver ends up with the navigator he trusts least. The format was singled out as the cleverest new idea of the autumn, this version is weeks old, and SSundee has played neither.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The saved hook (a blind driver and a navigator) is not in the game: its page describes an off-road sandbox with no timer and no race. Three vehicle ideas are already in the week.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-019",
+   "name": "Steal with Spider Arms: Crainer is the bait",
+   "platform": "Roblox",
+   "game": "Steal with Spider Arms",
+   "url": "https://www.roblox.com/games/120413462077800",
+   "format": "steal",
+   "titles": [
+    "I Made CRAINER The Bait in Roblox",
+    "Escaping Up The WALL With Stolen Eggs"
+   ],
+   "pitch": "Eggs sit under sleeping creatures and the only way out is straight up the wall. Run it as a heist crew with fixed jobs: one decoy who wakes the creature on purpose, one grabber and one lookout. The decoy is whoever earned least in the last round. The steal format is crowded, but this one is new this month, adds a climbing escape, and players rate it very highly.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The steal format is crowded and two steal ideas are already in the week.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-106",
+   "name": "Moon Sweepers: the boss keeps the wallet",
+   "platform": "Steam",
+   "game": "Moon Sweepers",
+   "url": "https://store.steampowered.com/app/5335510/",
+   "format": "job-sim",
+   "titles": [
+    "I Made My Friends Clean The MOON With Toothbrushes",
+    "Cleaning The Moon With ONLY a Toothbrush (Moon Sweepers)"
+   ],
+   "pitch": "SSundee's Roblox version of this idea landed at normal, so the Steam original needs the stage framing other channels use, and a boss. In episode one the friends clean with toothbrushes only while SSundee controls the money and decides who earns the first real tool. Later episodes move on to vehicles and then machines.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: A cleaning game: cleaning-game videos run under their channels' normal, and his own video cleaning the moon in Roblox ran about his normal.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-109",
+   "name": "Moo Who: keep the animal voice",
+   "platform": "Steam",
+   "game": "Moo Who?",
+   "url": "https://store.steampowered.com/app/4948000/",
+   "format": "social-deduction",
+   "titles": [
+    "Make an Animal Noise or Get Caught (Moo Who?)",
+    "My Friends Are TERRIBLE at Being Cows"
+   ],
+   "pitch": "Hiders stand among computer-controlled farm animals and have to moo, cluck or oink into the microphone when asked, while hunters listen for the fake. The group plays a ladder in which every caught hider keeps that animal's voice on the call for the whole next round. Rounds are very short and there is nothing to cut for a family audience.",
+   "status": "passed",
+   "why": "passed on 2026-12-04: Its one large video is from early September and almost nobody was playing at the start of December.",
+   "check": null,
+   "his": null
+  },
+  {
+   "id": "c-004",
+   "name": "Throw Food For Animals: fresh accounts at the admin event",
+   "platform": "Roblox",
+   "game": "Throw Food For Animals",
+   "url": "https://www.roblox.com/games/120219252362013",
+   "format": "launch-to-collect",
+   "titles": [
+    "We Joined The ADMIN EVENT With Brand New Accounts",
+    "Starting Over at The ADMIN EVENT in Throw Food For Animals"
+   ],
+   "pitch": "SSundee has already done noob to pro here, so the return needs a new rule. Everyone makes a brand new account and joins during one of the game's weekend admin events, where the developers join servers and give things away live. Whatever each friend grabs in the event is his whole starting zoo for the race that follows. The game is past its peak, so this belongs on a December event weekend or not at all.",
+   "status": "posted",
+   "why": "already posted, as the set says: Posted on 18 Nov. Snipe For Animals is the follow-up.",
+   "check": "leans on the game's owner or an admin panel: against the play-today rule unless it can be done without",
+   "his": null
+  },
+  {
+   "id": "c-023",
+   "name": "99 Nights: back with one job each",
+   "platform": "Roblox",
+   "game": "99 Nights in the Forest",
+   "url": "https://www.roblox.com/games/79546208627805",
+   "format": "coop-survival",
+   "titles": [
+    "We Went Back To 99 Nights With ONE JOB Each",
+    "CRAINER Is Only Allowed To Chop Wood"
+   ],
+   "pitch": "SSundee has survived the 99 nights already, so the return comes with a rule. Each friend is locked to one job for the whole run: Crainer may only chop wood, Lookumz only gathers food, Pat only fights, and SSundee only tends the fire. Nobody may touch another job, even while the camp falls apart. The game has grown again since September.",
+   "status": "posted",
+   "why": "2 of his titles name it",
+   "check": null,
+   "his": {
+    "titles": 2,
+    "best": {
+     "id": "w5EGjzZNtIc",
+     "title": "I Survived 99 Nights in The Forest",
+     "views": 1414839
+    }
+   }
+  },
+  {
+   "id": "c-111",
+   "name": "Human Fall Flat: a Workshop level about the channel",
+   "platform": "Steam",
+   "game": "Human Fall Flat (Workshop levels)",
+   "url": "https://store.steampowered.com/app/477160/",
+   "format": "ragdoll",
+   "titles": [
+    "I Hid My Whole Channel Inside Human Fall Flat",
+    "My Friends Play a Level About ME"
+   ],
+   "pitch": "Videos about the creators themselves beat normal more often than almost any other framing, and Human Fall Flat's Workshop lets anyone build a level. Commission one that is a wobbly tour of SSundee's own history, with a lucky block room, a sky island and a crewmate vent, and have the friends play it blind while he watches them spot the references.",
+   "status": "posted",
+   "why": "1 of his titles name it",
+   "check": null,
+   "his": {
+    "titles": 1,
+    "best": {
+     "id": "4j6bOvMZBfg",
+     "title": "HANG ON To FINISH THE PUZZLE (Human: Fall Flat)",
+     "views": 4342014
+    }
+   }
+  }
+ ],
+ "signals": [
+  {
+   "title": "Fish for Secret Animals!",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 107192230357786,
+   "url": "https://www.roblox.com/games/107192230357786",
+   "subtitle": "37,555 playing · created 2026-11-02",
+   "value": 37555,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "คนใต เนท ฟ - Native Southerner",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 129481103505596,
+   "url": "https://www.roblox.com/games/129481103505596",
+   "subtitle": "22,200 playing · created 2026-11-08",
+   "value": 22200,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Block PVP",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 104293512812895,
+   "url": "https://www.roblox.com/games/104293512812895",
+   "subtitle": "19,767 playing · created 2026-11-16",
+   "value": 19767,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "pvp-arena",
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Throw a Seed",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 129081220403721,
+   "url": "https://www.roblox.com/games/129081220403721",
+   "subtitle": "19,654 playing · created 2026-11-07",
+   "value": 19654,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Anime Champions X",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 78266264678775,
+   "url": "https://www.roblox.com/games/78266264678775",
+   "subtitle": "19,151 playing · created 2026-11-20",
+   "value": 19151,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Realistic Ragdoll Traps",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 91173480534811,
+   "url": "https://www.roblox.com/games/91173480534811",
+   "subtitle": "18,534 playing · created 2026-11-12",
+   "value": 18534,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "ragdoll",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Shoot Arrows For Animals!",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 128749725449995,
+   "url": "https://www.roblox.com/games/128749725449995",
+   "subtitle": "18,445 playing · created 2026-11-05",
+   "value": 18445,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Run for PS5 GAMES",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 79796059986653,
+   "url": "https://www.roblox.com/games/79796059986653",
+   "subtitle": "17,021 playing · created 2026-11-22",
+   "value": 17021,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "steal",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Block Building Sandbox",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 80185241599008,
+   "url": "https://www.roblox.com/games/80185241599008",
+   "subtitle": "15,803 playing · created 2026-11-13",
+   "value": 15803,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Skiing",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 129949708602192,
+   "url": "https://www.roblox.com/games/129949708602192",
+   "subtitle": "15,725 playing · created 2026-10-21",
+   "value": 15725,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "BARRY'S PRISON RUN!",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 8712817601,
+   "url": "https://www.roblox.com/games/8712817601",
+   "subtitle": "14,380 playing · created 2022-02-02",
+   "value": 14380,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Wake Up An Animal",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 122281262593872,
+   "url": "https://www.roblox.com/games/122281262593872",
+   "subtitle": "13,571 playing · created 2026-11-11",
+   "value": 13571,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Illegal Bikes",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 104094931084106,
+   "url": "https://www.roblox.com/games/104094931084106",
+   "subtitle": "13,551 playing · created 2026-11-10",
+   "value": 13551,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "River Hunter",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 92700843475315,
+   "url": "https://www.roblox.com/games/92700843475315",
+   "subtitle": "13,230 playing · created 2026-11-05",
+   "value": 13230,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Cast For Fish!",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 131424283721618,
+   "url": "https://www.roblox.com/games/131424283721618",
+   "subtitle": "11,712 playing · created 2026-11-10",
+   "value": 11712,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Hatching Mania",
+   "kind": "new",
+   "status": "open",
+   "why": "open",
+   "place": 85707831065318,
+   "url": "https://www.roblox.com/games/85707831065318",
+   "subtitle": "11,031 playing · created 2026-11-21",
+   "value": 11031,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Shadow Legends",
+   "kind": "rising",
+   "status": "open",
+   "why": "open",
+   "place": 129347988554907,
+   "url": "https://www.roblox.com/games/129347988554907",
+   "subtitle": "11,800 playing · up 141% since 2026-12-01",
+   "value": 141,
+   "unit": "% change",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Build a Bakery",
+   "kind": "rising",
+   "status": "open",
+   "why": "open",
+   "place": 113450637321433,
+   "url": "https://www.roblox.com/games/113450637321433",
+   "subtitle": "39,697 playing · up 95% since 2026-12-01",
+   "value": 95,
+   "unit": "% change",
+   "read_at": "2026-12-02",
+   "tags": [
+    "job-sim",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Tap Simulator REBORN",
+   "kind": "rising",
+   "status": "open",
+   "why": "open",
+   "place": 72858262610964,
+   "url": "https://www.roblox.com/games/72858262610964",
+   "subtitle": "55,691 playing · up 73% since 2026-12-01",
+   "value": 73,
+   "unit": "% change",
+   "read_at": "2026-12-02",
+   "tags": [
+    "simulator-incremental",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Blox Fruits",
+   "kind": "rising",
+   "status": "open",
+   "why": "open",
+   "place": 2753915549,
+   "url": "https://www.roblox.com/games/2753915549",
+   "subtitle": "416,524 playing · up 65% since 2026-12-01",
+   "value": 65,
+   "unit": "% change",
+   "read_at": "2026-12-02",
+   "tags": [
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Snipe For Animals",
+   "kind": "new",
+   "status": "in the set",
+   "why": "in the set: snipe-animals",
+   "place": 134649509355224,
+   "url": "https://www.roblox.com/games/134649509355224",
+   "subtitle": "112,185 playing · created 2026-11-14",
+   "value": 112185,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Crash Engine",
+   "kind": "new",
+   "status": "in the set",
+   "why": "in the set: crash-gauntlet",
+   "place": 81268852194868,
+   "url": "https://www.roblox.com/games/81268852194868",
+   "subtitle": "39,915 playing · created 2026-11-17",
+   "value": 39915,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "ragdoll",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Throw An Egg Into Space",
+   "kind": "new",
+   "status": "in the set",
+   "why": "in the set: egg-space-one-throw",
+   "place": 128516664027669,
+   "url": "https://www.roblox.com/games/128516664027669",
+   "subtitle": "27,780 playing · created 2026-11-10",
+   "value": 27780,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "In This World",
+   "kind": "new",
+   "status": "in the set",
+   "why": "in the set: in-this-world",
+   "place": 98272441761103,
+   "url": "https://www.roblox.com/games/98272441761103",
+   "subtitle": "14,198 playing · created 2026-11-04",
+   "value": 14198,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "coop-survival",
+    "maturity:Minimal"
+   ]
+  },
+  {
+   "title": "Steal with Spider Arms",
+   "kind": "new",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The steal format is crowded and two steal ideas are already in the week.",
+   "place": 120413462077800,
+   "url": "https://www.roblox.com/games/120413462077800",
+   "subtitle": "45,732 playing · created 2026-11-13",
+   "value": 45732,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "steal",
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Lifeguard Sim",
+   "kind": "new",
+   "status": "passed",
+   "why": "passed on 2026-12-04: No video on it anywhere yet, and his job videos as a group run under his normal.",
+   "place": 87976997054785,
+   "url": "https://www.roblox.com/games/87976997054785",
+   "subtitle": "31,614 playing · created 2026-11-12",
+   "value": 31614,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "job-sim",
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Throw a Friend for Monsters",
+   "kind": "new",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The same family as Throw An Egg Into Space, which is in the week: one is enough.",
+   "place": 135753683017288,
+   "url": "https://www.roblox.com/games/135753683017288",
+   "subtitle": "17,228 playing · created 2026-11-03",
+   "value": 17228,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "launch-to-collect",
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Dummy Lab",
+   "kind": "new",
+   "status": "passed",
+   "why": "passed on 2026-12-04: A ragdoll sandbox, and the ragdoll tab is already full for the week.",
+   "place": 73517220164735,
+   "url": "https://www.roblox.com/games/73517220164735",
+   "subtitle": "14,405 playing · created 2026-11-07",
+   "value": 14405,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "ragdoll",
+    "maturity:Mild"
+   ]
+  },
+  {
+   "title": "Realistic Ragdoll MMA",
+   "kind": "new",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The videos on it are cheat showcases and small channels running under their normal.",
+   "place": 124780003623150,
+   "url": "https://www.roblox.com/games/124780003623150",
+   "subtitle": "11,868 playing · created 2026-11-05",
+   "value": 11868,
+   "unit": "playing",
+   "read_at": "2026-12-02",
+   "tags": [
+    "ragdoll",
+    "maturity:Mild"
+   ]
+  }
+ ],
+ "outliers": [
+  {
+   "title": "This Game Got BANNED Off Roblox..",
+   "game": "Banned Roblox game",
+   "status": "open",
+   "why": "open",
+   "multiple": 3.31,
+   "url": "https://www.youtube.com/watch?v=gPAA_DG6Vpk",
+   "subtitle": "CaylusBlox · 2,075,048 views · 3.31x the channel's normal · Banned Roblox game",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "Exploring ABANDONED Roblox Games..",
+   "game": "Abandoned / dead Roblox games tour",
+   "status": "open",
+   "why": "open",
+   "multiple": 3.19,
+   "url": "https://www.youtube.com/watch?v=nN88bWgCZOA",
+   "subtitle": "CaylusBlox · 2,091,182 views · 3.19x the channel's normal · Abandoned / dead Roblox games tour",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "ROBLOX JUMP TO STEAL PHONKS…",
+   "game": "Steal-an-Egg spin-offs (X for eggs, steal X)",
+   "status": "open",
+   "why": "open",
+   "multiple": 3,
+   "url": "https://www.youtube.com/watch?v=xicMjSTDdYI",
+   "subtitle": "CashBlox · 2,238,523 views · 3x the channel's normal · Steal-an-Egg spin-offs (X for eggs, steal X)",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "Roblox Ragdolls have gone TOO FAR...",
+   "game": "Ragdoll physics games (Hyper Realistic Ragdoll etc.)",
+   "status": "open",
+   "why": "open",
+   "multiple": 2.57,
+   "url": "https://www.youtube.com/watch?v=SoY9ijyKALk",
+   "subtitle": "Sketch · 1,055,246 views · 2.57x the channel's normal · Ragdoll physics games (Hyper Realistic Ragdoll etc.)",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "ROBROS VS TECHY CREW!",
+   "game": null,
+   "status": "open",
+   "why": "no game named",
+   "multiple": 2.3,
+   "url": "https://www.youtube.com/watch?v=hFtkgFjTzy8",
+   "subtitle": "RoBros · 721,463 views · 2.3x the channel's normal",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "They Made a Horror Game About Me..",
+   "game": "Horror game about the creator",
+   "status": "open",
+   "why": "open",
+   "multiple": 2.07,
+   "url": "https://www.youtube.com/watch?v=szpisZywv6k",
+   "subtitle": "CaylusBlox · 1,296,252 views · 2.07x the channel's normal · Horror game about the creator",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "Trolling Foltyn As The MIMIC..",
+   "game": "Mimic",
+   "status": "passed",
+   "why": "passed on 2026-12-04: The wave was two months ago and mostly in other languages; last month's videos on it run at their channels' normal.",
+   "multiple": 5.78,
+   "url": "https://www.youtube.com/watch?v=TzQSKilJgHI",
+   "subtitle": "CaylusBlox · 3,618,543 views · 5.78x the channel's normal · Mimic",
+   "read_at": "2026-12-01"
+  },
+  {
+   "title": "Spending $8,592,692 To Stop The TSUNAMI In Roblox..",
+   "game": "Stop the Tsunami",
+   "status": "passed",
+   "why": "dropped from the set: It was here on other channels' results, and those have dried up: new videos on it are getting a fraction of what they did.",
+   "multiple": 2.06,
+   "url": "https://www.youtube.com/watch?v=JmK5KVkZd-s",
+   "subtitle": "FoltynPlays · 1,588,926 views · 2.06x the channel's normal · Stop the Tsunami",
+   "read_at": "2026-12-01"
+  }
+ ],
+ "falling": [
+  {
+   "title": "Murderers VS Sheriffs",
+   "url": "https://www.roblox.com/games/135856908115931",
+   "subtitle": "21,328 playing · down 50% since 2026-12-01",
+   "read_at": "2026-12-02"
+  }
+ ],
+ "formats": [
+  {
+   "format": "Liminal sound-stealth horror",
+   "tag": "horror",
+   "stage": "emerging",
+   "examples": "DONT SPLASH (97K on 2026-11-02, 25.5K on 2026-11-18)",
+   "core_loop": "Cross repeating rooms quietly, solve valves, reach the exit",
+   "twist": "The monster is blind and hunts by sound, so movement noise is the risk",
+   "watchability": "high"
+  },
+  {
+   "format": "Ragdoll / crash-physics sandbox",
+   "tag": "ragdoll",
+   "stage": "emerging",
+   "examples": "Hyper Realistic Ragdoll (90.9K), Crash Engine (39.8K), BloxNG, Realistic Ragdoll MMA",
+   "core_loop": "Throw, drop, crash or trap a ragdoll and watch the result",
+   "twist": "\"Realistic\" active-ragdoll physics as the whole show",
+   "watchability": "high"
+  },
+  {
+   "format": "Arcade physics sports",
+   "tag": "sports",
+   "stage": "emerging",
+   "examples": "Ragdoll Soccer (51K), Volley Bomb (23K), Turbo Soccer (19K), Cat Battles, Be a Soccer Legend",
+   "core_loop": "Short competitive matches with unlockable cosmetics",
+   "twist": "A sport crossed with one silly rule: cars, ragdolls, bombs, or cats in a sumo ring",
+   "watchability": "high"
+  },
+  {
+   "format": "Two-player communication co-op (single-game signal)",
+   "tag": "coop-communication",
+   "stage": "emerging",
+   "examples": "Backseat Rally (13K, 92% liked)",
+   "core_loop": "Driver steers blind, co-driver calls the route",
+   "twist": "One player has the controls, the other has the information",
+   "watchability": "high"
+  },
+  {
+   "format": "Territory conquest strategy (single-game signal)",
+   "tag": "conquest",
+   "stage": "emerging",
+   "examples": "RoWorld (14K, up to 55 players)",
+   "core_loop": "Grow a nation, attack neighbours, ally, win at 80% of the map",
+   "twist": "A browser \".io\" strategy game rebuilt as a Roblox lobby",
+   "watchability": "medium"
+  },
+  {
+   "format": "\"Verb for animals\" collectors",
+   "tag": "launch-to-collect",
+   "stage": "peaking",
+   "examples": "Throw Food For Animals (184,865 on 2026-11-18), Climb For Animals Eggs, Jump for Animals",
+   "core_loop": "Use a trained stat to reach zones, attract or collect animals, place for income",
+   "twist": "One physical verb (throw, jump, climb) gates which zone you can reach",
+   "watchability": "medium"
+  },
+  {
+   "format": "Cosy job sim with anomaly turn",
+   "tag": "job-sim",
+   "stage": "peaking",
+   "examples": "Sell Fries!, 7 Days Cat-Sitting, Home Alone Anomalies",
+   "core_loop": "Do a simple job loop by day, survive or spot anomalies by night",
+   "twist": "A calm job hides a horror or \"spot what is wrong\" phase",
+   "watchability": "medium"
+  },
+  {
+   "format": "Luck and dice-roll idle (RNG)",
+   "tag": "rng-roll",
+   "stage": "peaking",
+   "examples": "Anime Dice (65K October average)",
+   "core_loop": "Roll for rarity, earn idle income, upgrade luck",
+   "twist": "One roll button with huge \"1 in N\" odds; anime skin",
+   "watchability": "low"
+  },
+  {
+   "format": "Steal-a-thing base raiding",
+   "tag": "steal",
+   "stage": "saturated",
+   "examples": "Steal An Egg (454K on 2026-11-18), Break and Steal an Egg, Fake an Egg",
+   "core_loop": "Get units, place them at base for income, upgrade, raid other players' bases",
+   "twist": "Other players can take your stuff; 2026 versions add a speed-gated chase, egg smashing, or an egg disguise",
+   "watchability": "high"
+  },
+  {
+   "format": "Fishing collection",
+   "tag": "fishing",
+   "stage": "saturated",
+   "examples": "Fisch (78K), Fish It (73K), Net a Fish!, Steal Fish Eggs",
+   "core_loop": "Cast, catch by rarity, sell, upgrade rod, unlock areas",
+   "twist": "Fish It: removed friction and visible \"1 in X\" odds",
+   "watchability": "low"
+  },
+  {
+   "format": "Co-op survival horror with a finish line",
+   "tag": "coop-survival",
+   "stage": "saturated",
+   "examples": "99 Nights in the Forest (194K October average), The Hollow (event)",
+   "core_loop": "Gather, craft, keep the fire lit, survive nights together",
+   "twist": "A defined 99-night end goal plus weekly update party",
+   "watchability": "high"
+  },
+  {
+   "format": "Social deduction rounds",
+   "tag": "social-deduction",
+   "stage": "saturated",
+   "examples": "Murder Mystery 2 (423K October average, about 1.93M daily average on October 25), MM2 of The Locust",
+   "core_loop": "Short rounds: one murderer, one sheriff, innocents",
+   "twist": "Hidden roles plus a collectable cosmetic economy and seasonal events",
+   "watchability": "high"
+  },
+  {
+   "format": "Grow-a-thing plot farming",
+   "tag": "grow-farm",
+   "stage": "fading",
+   "examples": "Grow a Garden (outside October 2026 top 20), Grow a Chicken Fighter",
+   "core_loop": "Buy seeds, wait, harvest, sell, expand plot",
+   "twist": "Shared restock clock and weekly online-only exclusive items",
+   "watchability": "low"
+  },
+  {
+   "format": "Brainrot-themed collecting",
+   "tag": "brainrot-collect",
+   "stage": "fading",
+   "examples": "Steal a Brainrot (159K October average), Catch a Brainrot",
+   "core_loop": "Collect meme characters by rarity, place for income, rebirth",
+   "twist": "AI meme characters as collectables with absurd names",
+   "watchability": "medium"
+  },
+  {
+   "format": "\"+1 per step\" speed-escape incremental",
+   "tag": "plus-one",
+   "stage": "fading",
+   "examples": "+1 Speed Keyboard Escape (114K October average), +1 Stone Skipping, +1 Loot To Forge",
+   "core_loop": "Every step adds a stat; run a course; rebirth",
+   "twist": "More speed makes the course harder to control",
+   "watchability": "low"
+  },
+  {
+   "format": "Tsunami / hazard-run escape",
+   "tag": "hazard-run",
+   "stage": "fading",
+   "examples": "Escape Tsunami for Brainrots (about 3.6K off-peak in late October)",
+   "core_loop": "Run out to grab items, race back before the wave, bank, buy speed",
+   "twist": "The world takes what you carry, not another player",
+   "watchability": "high"
+  },
+  {
+   "format": "Pet-as-mount egg hunting",
+   "tag": "pet-mount",
+   "stage": "fading",
+   "examples": "Ride A Pet (peak about 1.6M on 2026-10-03)",
+   "core_loop": "Find eggs, hatch pets, ride them to reach rarer eggs, mutate",
+   "twist": "The pet is the vehicle and its speed is the progression",
+   "watchability": "medium"
+  },
+  {
+   "format": "Obby / tower variants",
+   "tag": "climb-obby",
+   "stage": "fading",
+   "examples": "Tower of Hell (about 30K off-peak), obby-style horror (DONT SPLASH), \"+1\" escape courses",
+   "core_loop": "Climb or cross an obstacle course without falling",
+   "twist": "No checkpoints and a random tower; 2026 variants add a stat or a monster",
+   "watchability": "medium"
+  }
+ ]
+}

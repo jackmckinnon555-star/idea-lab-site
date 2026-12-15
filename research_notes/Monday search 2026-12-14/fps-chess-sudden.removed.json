@@ -1,0 +1,93 @@
+{
+ "id": "fps-chess-sudden",
+ "title": "FPS Chess But ONE Lost Fight Ends The Game",
+ "alt_titles": [
+  "Sudden Death FPS Chess: 8 Players, 1 Winner",
+  "Every Capture Is Checkmate in FPS Chess"
+ ],
+ "game": "Chess Shooter",
+ "priority": "more",
+ "format": "sudden-death chess knockout",
+ "tags": [
+  "All Out",
+  "Chess"
+ ],
+ "when": "Play today",
+ "why_now": "His chess videos have worked when the pieces fight or have abilities, and this year they have worked every time he came back: FPS Chess in July ran at {m:6IGENILj6Dc} of his normal at the time, the piece-abilities video in May at {m:8s_lp9xxADE}, and September's video launching his own All Out version at {m:hKsu5WG_x24}. That version is {ao:6a7d5107dbca3ad582251786}. The older ones were bigger still: {m:1lcd5VeB_78} and {m:JGe7fInlJaM}. Most were sold as a climb to the top; the one sold as a tournament between friends ran at {m:jg_hQyNoHIA}. A knockout where one lost fight ends the match gives every capture the weight of a checkmate and keeps eight players inside one episode.",
+ "beats": [
+  "Eight friends, a knockout bracket drawn at random, on Chess Shooter.",
+  "The rule: the first player to lose a single piece fight loses the whole match, whether attacking or defending.",
+  "So nobody wants to take first. Every capture is a duel both players have to decide to risk.",
+  "Quarter-finals, semi-finals, final. Each match is over in minutes, so the whole bracket fits one episode.",
+  "The final is best of three. The last player left wins."
+ ],
+ "thumbnail": "A pawn holding a tiny pistol faces a queen with a rocket launcher across one glowing square, his face behind the pawn, sweating. Text: ONE FIGHT.",
+ "caution": "A chess idea is already in this set (four-player chess with plain pieces): take one of the two. This is the one his record backs: apart from one Among Us mod, every chess video of his that beat his normal had fights or abilities in it. September's was also the launch of the game, so part of its pull was the launch. The sudden-death rule is not in the game: the players keep it, resigning the moment they lose a fight, so say it on screen. Chess Shooter is small, so check that eight friends can get into private matches; the same rule works in FPS Chess on Steam, which is free. The channels we follow are not posting this, and the few a search finds run about level with their own normal (see the backing below), so nothing outside adds to it.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 8,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "6IGENILj6Dc",
+ "proof": [
+  "1lcd5VeB_78",
+  "hKsu5WG_x24",
+  "jg_hQyNoHIA"
+ ],
+ "trend_match": "fps chess|chess shooter|chess,? but|chess with",
+ "trend_label": "Chess-with-a-twist videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "fps chess",
+  "chess but"
+ ],
+ "own": {
+  "label": "His chess videos with guns or abilities",
+  "match": "fps chess|chess shooter|chess boxing|abilit.{0,30}chess"
+ },
+ "hooks": [
+  {
+   "label": "\"But\" rule titles",
+   "match": "\\bbut\\b"
+  },
+  {
+   "label": "Tournament titles",
+   "match": "tournament"
+  }
+ ],
+ "contest": "Eight friends in a knockout bracket: a match ends the moment a player loses a single piece fight, and the last player left wins.",
+ "detail": [
+  "It looks like chess until two pieces meet, and then it is a duel. With sudden death on, losing one of those duels ends the whole match, so both players spend the opening refusing to take anything.",
+  "Matches last minutes, which lets eight friends play a full bracket in one episode. The final is best of three, and the picture of the video is two players staring at a free capture neither dares to make."
+ ],
+ "options": [
+  {
+   "name": "Three lives",
+   "title": "FPS Chess But You Only Get 3 LIVES",
+   "text": "Each player may lose two fights, and the third ends the match. The last player left in the bracket wins."
+  },
+  {
+   "name": "Pawns decide",
+   "title": "FPS Chess But Only PAWNS Can End The Game",
+   "text": "Only a fight started by a pawn is sudden death. The last player left wins."
+  },
+  {
+   "name": "Mover and fighter",
+   "title": "I Move The Pieces, My Friend FIGHTS For Them (FPS Chess)",
+   "text": "Pairs share a board, one moving the pieces and one fighting the duels. The last pair left wins."
+  },
+  {
+   "name": "Winner stays on",
+   "title": "FPS Chess But The Winner Stays ON",
+   "text": "No bracket: challenger after challenger against whoever holds the board. The longest streak wins."
+  }
+ ],
+ "carried": "2026-11-30",
+ "shelf": "On All Out"
+}

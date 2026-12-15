@@ -1,0 +1,574 @@
+[
+ {
+  "id": "dont-slip-count",
+  "title": "Whoever SLIPS The Most LOSES in Roblox DONT SLIP",
+  "alt_titles": [
+   "Every Time You SLIP, You Get a Point (Roblox)",
+   "Don't Fall In The Water Or You LOSE (Roblox DONT SLIP)"
+  ],
+  "game": "DONT SLIP",
+  "priority": "more",
+  "format": "fewest slips over the whole map",
+  "tags": [
+   "Roblox",
+   "Slip count"
+  ],
+  "when": "Play today",
+  "why_now": "DONT SLIP is one of the new Roblox games of the month: [made on 14 Nov, about 21,600 playing on 14 Dec, co-op for one to six](https://games.roblox.com/v1/games?universeIds=10776720353), and [seventh on Roblox's trending list on 13 Dec](https://trendoday.com/roblox/trending/2026/12/13). It is a horror obby over a pool: narrow tiled walls above dark water, and whatever lives in the water chases anyone who falls in. It had the widest spread of channels of any game in this week's search, most of them on ordinary Roblox channels: Hat Snow Player's team run has {v:3pQL7u472PE}, RABBIT & TURTLE's has {v:Q8oVmZ-GU_M} and xKarutaClanx's has {v:K2uS5fqdK_w}. Every one we read is a group crossing it together, and none keeps score. It is the next game in the \"DONT\" family he has already played: his DONT SPLASH video has {v:Bqi5Y8a-EDk}, which ran at {m:Bqi5Y8a-EDk} of his normal at the time, and his ocean one, DON'T SWIM TOO FAR, ran at {m:rgXebxV9YxM}. So his record says the family fits him without lifting him; the case is how wide this game is right now, and the fact that every fall is a moment the whole group sees. Counting them turns a co-op crossing into a contest.",
+  "beats": [
+   "Six friends, one server, the whole map from the start. Every fall into the water is a slip, and one friend keeps the tally on screen.",
+   "Getting caught by the thing in the water after a slip counts as two more.",
+   "Items that lead the monster away can be used to save yourself, or to send it after a friend who is already in the water.",
+   "At the end of each stretch the friend with the most slips walks the next stretch first.",
+   "Fewest slips at the end of the map wins, and the most slips takes the forfeit."
+  ],
+  "detail": [
+   "The opening stretch is careful and quiet, all six edging along the tiles, until the first friend goes in and the chase starts. That first slip sets the tone: the others stop to watch and laugh instead of helping, because his point is their lead.",
+   "It turns once the tally is uneven. Whoever is far behind on slips has to lead every stretch, on the narrowest walls, with the rest close behind and nobody wanting to pass him. The monster items become weapons: a friend in the water is easy to keep in the water.",
+   "The last stretch is the deciding one, with the two lowest tallies a slip or two apart and the leader forced to the front. It ends on the final wall and the count."
+  ],
+  "options": [
+   {
+    "name": "Last one dry",
+    "title": "Last One To SLIP Wins in Roblox DONT SLIP",
+    "text": "No tally: the first slip puts you out to watch, and the last friend still dry at the end of the map wins."
+   },
+   {
+    "name": "Pairs",
+    "title": "2v2v2 But If Your Partner SLIPS You Both Lose a Point",
+    "text": "Three pairs, and a pair shares one tally. The pair with the fewest slips at the end wins."
+   },
+   {
+    "name": "Nightmare mode",
+    "title": "DONT SLIP On NIGHTMARE Mode: Fewest Slips Wins",
+    "text": "The same count on the hardest setting the game offers. Fewest slips wins."
+   },
+   {
+    "name": "Back to the family",
+    "title": "DONT SLIP vs DONT SPLASH: Who Falls In The Least?",
+    "text": "One map of each game, slips counted across both. The fewest over the two wins."
+   }
+  ],
+  "thumbnail": "Six friends on a thin tiled wall over black water, one mid-fall with a long shape rising under him, and a scoreboard in the corner reading SLIPS. Text: DON'T.",
+  "caution": "His own record on the DONT games is about his normal, so this rests on how wide the game is this week, not on his catalogue. The game is built as co-op: check how a fall works in play (whether you climb back or restart a stretch) before fixing the scoring. It is a mild horror game: the only threat in its description is a monster in the water.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "3pQL7u472PE",
+  "proof": [
+   "Q8oVmZ-GU_M",
+   "K2uS5fqdK_w",
+   "gI79yj-oeeA"
+  ],
+  "trend_match": "don'?t slip|dont slip",
+  "trend_label": "DONT SLIP videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox dont slip"
+  ],
+  "own": {
+   "label": "DONT SLIP videos",
+   "match": "don'?t slip|dont slip"
+  },
+  "hooks": [
+   {
+    "label": "The DONT family of games",
+    "match": "don'?t (splash|swim|slip)|dont (splash|swim|slip)"
+   },
+   {
+    "label": "LOSES titles",
+    "match": "\\bloses?\\b"
+   }
+  ],
+  "players": {
+   "roblox": 128907779901494
+  },
+  "contest": "Everyone against everyone across one map: every fall into the water is a point against you, getting caught is two more, and the fewest points at the end wins.",
+  "shelf": "Roblox: survive and escape"
+ },
+ {
+  "id": "draw-me-portraits",
+  "title": "We Drew Each Other And The WORST Portrait Loses (Roblox Draw Me)",
+  "alt_titles": [
+   "Drawing My Friends in Roblox Draw Me (The Vote Decides)",
+   "Whoever Draws Me The UGLIEST Loses in Roblox"
+  ],
+  "game": "Draw Me!",
+  "priority": "more",
+  "format": "portrait contest scored by the lobby vote",
+  "tags": [
+   "Roblox",
+   "Drawing"
+  ],
+  "when": "Play today",
+  "why_now": "Draw Me! is an older Roblox game that came back hard: it was [the fourth-biggest gainer on the platform in the week of 30 Nov](https://rowatcher.com/news/roblox-week-in-numbers-2026-w49), and it holds [twelve to a server, with players drawing each other and voting on the best](https://games.roblox.com/v1/games?universeIds=7628118889). The videos on it are on the channels that play it with friends: Nerealka's has {v:D1ss2ynOSkM}, MickeyMunch's stream has {v:nZf4whsmEp8} and Adventure Story's has {v:1s-EJ0HlndM}. LilyGumdrop's newest one, drawing only YouTubers, has {v:IgR8MJg6WXw}. None of those keeps a score across the video. Drawing games have been mixed for him: his Gartic Phone video ran at {m:4fLYU1hxzTg} of his normal at the time, but his Skribbl.io one ran at {m:47uEoGU9TyE}. What differs here is that the drawing is of each other, which is the joke a friend group makes best, and the game's own vote is the scoreboard.",
+  "beats": [
+   "Six friends in a private server. Each round the game hands every player someone to draw.",
+   "The game's vote scores each round, and one friend keeps a running tally of votes on screen.",
+   "Whoever is drawn worst in a round, by the group's shout, picks a rule for the next one: one colour, eyes closed for ten seconds, left hand only.",
+   "Eight rounds.",
+   "Most votes overall wins. Fewest votes has his worst portrait set as everyone's thumbnail face."
+  ],
+  "detail": [
+   "The first rounds are honest attempts, and that is where the laughs start: six people trying to draw a friend's avatar and getting it badly wrong. Every reveal is the drawn friend seeing himself.",
+   "It turns when the rules come in. The friend drawn worst gets to pick a rule for the next round, so the worst artist slowly makes everyone else as bad as him. Somewhere in the middle a friend realises flattering portraits win votes and starts drawing his subjects as heroes.",
+   "The last two rounds have no rules and the top two a few votes apart. It ends on the final reveal and the tally."
+  ],
+  "options": [
+   {
+    "name": "Draw only him",
+    "title": "Everyone Had To Draw ME in Roblox Draw Me",
+    "text": "Every round everyone draws the same friend, who picks the winner himself. Most rounds won takes it."
+   },
+   {
+    "name": "Ten seconds",
+    "title": "10 Second Portraits in Roblox Draw Me",
+    "text": "Each friend may only draw for ten seconds of the round and then must stop. Most votes wins."
+   },
+   {
+    "name": "Public server",
+    "title": "Can Our Drawings Win In a PUBLIC Server? (Roblox Draw Me)",
+    "text": "Play in public lobbies, so strangers vote. The friend who wins the most rounds against strangers wins."
+   },
+   {
+    "name": "Pairs",
+    "title": "2v2v2 Drawing Battle in Roblox Draw Me",
+    "text": "Three pairs, votes added up per pair. The pair with the most votes after eight rounds wins."
+   }
+  ],
+  "thumbnail": "His avatar next to a terrible crayon drawing of it, giant head and tiny legs, with five friends laughing behind. Text: THIS IS ME??",
+  "caution": "His drawing videos are split, some above his normal and some well under, so the bet is on the game's own rise, which was a sharp weekly jump and swings a lot by the day. The game lets players flag drawings, so keep every drawing clean. Check how the game assigns who draws whom before recording; if it is random, keep the house rules and let the vote do the scoring.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0
+  },
+  "lead": "D1ss2ynOSkM",
+  "proof": [
+   "nZf4whsmEp8",
+   "IgR8MJg6WXw",
+   "1s-EJ0HlndM"
+  ],
+  "trend_match": "draw me\\b",
+  "trend_label": "Draw Me! videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox draw me"
+  ],
+  "own": {
+   "label": "Draw Me! videos",
+   "match": "draw me\\b"
+  },
+  "hooks": [
+   {
+    "label": "Drawing each other titles",
+   "match": "drew each other|draw(ing)? (each other|my friends|me)"
+   },
+   {
+    "label": "WORST and UGLIEST titles",
+    "match": "\\bworst\\b|\\bugliest\\b"
+   }
+  ],
+  "players": {
+   "roblox": 80898524797320
+  },
+  "contest": "Friend against friend over eight rounds of drawing each other: the game's vote scores every portrait, and the most votes overall wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "scary-stairs-scream",
+  "title": "Every Time You SCREAM, You Go Back Down (Roblox Climb Scary Stairs)",
+  "alt_titles": [
+   "First To The TOP of The Scary Stairs Wins (Roblox)",
+   "Don't SCREAM On The Scary Stairs in Roblox"
+  ],
+  "game": "Climb Scary Stairs",
+  "priority": "more",
+  "format": "climb race where a scream costs a flight",
+  "tags": [
+   "Roblox",
+   "Climb race"
+  ],
+  "when": "Play today",
+  "why_now": "Stair-climbing scare games are a steady wave on Roblox channels this month, and the one the videos name is Climb Scary Stairs: [made on 8 Nov, for up to 100 to a server, climb the stairs and reach the top while something scary lurks nearby](https://games.roblox.com/v1/games?universeIds=10775394358). Octorazone's stream on it has {v:DDA300EEtlk}, Mellomeoo's has {v:YpYOZTtP4BY}, FrostbiteGaming's has {v:G003LMQ4VgE} and DoriSuni's, where falling means game over, has {v:qqoGUEyNL10}. The wider search on scary stairs is spread across many small and mid channels, OmarG's included at {v:0xEVDbmQt0s}. Every one of them is a reaction video: a channel climbing and jumping at the scares. None of them races. A climb has a finish line built in, and the scares are what make it a contest with friends: whoever flinches loudest pays for it.",
+  "beats": [
+   "Five friends at the bottom, the same start, one rule: the first to the top wins.",
+   "Any scream that is heard on the call sends the screamer back down one flight. The others decide by a shout whether it counted.",
+   "Falling or being caught by whatever lurks there follows the game's own rules.",
+   "Nobody may wait for the others: whoever stops on a flight for more than ten seconds goes back down one.",
+   "The first to the top wins; the last one up takes the forfeit."
+  ],
+  "detail": [
+   "The start is a sprint up the first easy flights, everyone joking that nothing scary has happened yet. The first scare lands on whoever is in front, he screams, and the rule sends him back down past everybody he was beating.",
+   "From then on the leader is the one most likely to be caught out, because he meets every scare first. The middle of the video is friends deliberately hanging back to let someone else walk into the next one, and the ten-second rule stops them from hanging back too long. The arguments are over what counted as a scream.",
+   "The last flights are the hardest part of the climb with two or three friends close together and nobody wanting to lead. It ends at the top."
+  ],
+  "options": [
+   {
+    "name": "Silent climb",
+    "title": "Climb Scary Stairs But We Can't Make a SOUND",
+    "text": "Any sound at all, not only a scream, costs a flight. The first to the top wins."
+   },
+   {
+    "name": "Relay",
+    "title": "2v2 Scary Stairs Relay in Roblox",
+    "text": "Two pairs, one climber at a time. A scream hands the climb to the partner from where it stopped. The first pair to the top wins."
+   },
+   {
+    "name": "Blind leader",
+    "title": "My Friend Guides Me Up The Scary Stairs With My Eyes CLOSED",
+    "text": "One climber with his eyes closed, his partner calling the steps. The pair with the fastest climb wins."
+   },
+   {
+    "name": "Another tower",
+    "title": "We Raced Up EVERY Scary Tower in Roblox",
+    "text": "The same race on three of the scary climb games, one after another. Most climbs won wins."
+   }
+  ],
+  "thumbnail": "A tall dark staircase, his avatar halfway up screaming with a pale shape on the landing above, and the friends running past him upward. Text: DON'T SCREAM.",
+  "caution": "Mild scares only. The game itself is small next to its videos (a few hundred playing when read), so the videos are the reason, not the player count. Several stair games share the theme: check that this is the one with a clear top and that a five-friend server is easy to join. Agree before recording who decides what counts as a scream, and keep it a laugh.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 5,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "DDA300EEtlk",
+  "proof": [
+   "YpYOZTtP4BY",
+   "G003LMQ4VgE",
+   "qqoGUEyNL10"
+  ],
+  "trend_match": "scary stairs|scariest stairs|terrifying stairs|terror stairs|horror stairs",
+  "trend_label": "Scary stairs videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox scary stairs"
+  ],
+  "own": {
+   "label": "Scary stairs videos",
+   "match": "scary stairs|scariest stairs|terrifying stairs|terror stairs|horror stairs"
+  },
+  "hooks": [
+   {
+    "label": "Scream titles",
+    "match": "\\bscream"
+   },
+   {
+    "label": "Climb race titles",
+    "match": "first to the top|race (up|to the top)"
+   }
+  ],
+  "players": {
+   "roblox": 134591419708043
+  },
+  "contest": "Friend against friend up the same staircase: every scream heard on the call sends you back down a flight, and the first to the top wins.",
+  "shelf": "Roblox: survive and escape"
+ },
+ {
+  "id": "dumpster-gang-piles",
+  "title": "Whoever Steals The MOST Wins: 4 Raccoons, 1 House (Dumpster Gang)",
+  "alt_titles": [
+   "We Became RACCOONS and Robbed a House",
+   "Raccoon Heist But Everyone Keeps Their OWN Loot"
+  ],
+  "game": "Dumpster Gang",
+  "priority": "more",
+  "format": "every raccoon for himself, own pile counted",
+  "tags": [
+   "PC game",
+   "Raccoon heist"
+  ],
+  "when": "Play today",
+  "why_now": "Dumpster Gang is a new co-op game where a gang of raccoons breaks into houses, steals whatever they can carry and dodges an exterminator who jails them: [out on Steam since 3 Dec, one to four players, with about 5,000 playing when read on 14 Dec](https://store.steampowered.com/app/2870790/). The videos on it come from co-op channels across several countries: Obit's has {v:DB6fBDlCxeg}, BroughtYouThisThing's, titled Grand Theft Raccoon, has {v:AB6loHYhftk} and Tango Tek's has {v:jpB7UufDDLo}. They play it as a team. Stealing from under someone's nose is one of his strongest themes: in his Perfect Heist series, faking his death to steal ran at {m:w2HGO3thSHE} of his normal at the time and pickpocketing his friends at {m:zWjvlTUoz00}. This turns the raccoon gang into the same thing: four thieves in one house, each keeping his own haul.",
+  "beats": [
+   "Four raccoons, one house. Each friend picks a corner of the hideout as his pile.",
+   "Anything carried back to your own pile is yours. Grabbing from another raccoon's pile is allowed while he is out.",
+   "Get jailed by the exterminator and you lose what you are holding.",
+   "Three houses, three heists, piles counted after each.",
+   "The biggest total over three heists wins; the smallest pile has to carry the others' loot first on the next heist."
+  ],
+  "detail": [
+   "The first heist starts as teamwork, because the game is built for it: one raccoon distracts the exterminator while the others go in. It lasts about a minute before someone runs off with the thing the others were lifting together.",
+   "From there it is four thieves in one house. Friends race for the biggest items, raid each other's piles while the owner is out, and lead the exterminator to whoever is carrying the most. The jail is the turn: one capture can wipe a lead.",
+   "The last heist is the biggest house the group has reached, with the totals close. It ends with the four piles counted one item at a time."
+  ],
+  "options": [
+   {
+    "name": "One raccoon at a time",
+    "title": "Who Can Rob a House ALONE in Dumpster Gang?",
+    "text": "Each friend runs the same house alone against the clock while the others watch. The biggest haul wins."
+   },
+   {
+    "name": "Pairs",
+    "title": "2v2 Raccoon Heist: Which Team Steals More?",
+    "text": "Two pairs, two piles. The pair with the bigger pile after three heists wins."
+   },
+   {
+    "name": "One item called",
+    "title": "First Raccoon To Steal The TV Wins",
+    "text": "Each round one friend names an item in the house. The first to get it back to his pile wins the round."
+   },
+   {
+    "name": "Snitch",
+    "title": "One Raccoon Is Secretly Working For The EXTERMINATOR",
+    "text": "One friend is picked in secret to get the others jailed. If he gets two caught before the end, he wins; otherwise the biggest pile wins."
+   }
+  ],
+  "thumbnail": "Four raccoons in a living room each dragging something bigger than themselves, one with a TV, one with a turkey, and a man in an exterminator suit in the doorway. Text: MINE.",
+  "caution": "Make one of these: the page already has two stealing ideas, Steal An Egg and the two crews in Criminal Simulator. It is a co-op game turned into a contest, so check in a test run that items can be dropped in separate spots and stay there. It is a paid game, and four is the most it holds. The theme is cartoon raccoons stealing; nothing in it goes past that.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "AB6loHYhftk",
+  "proof": [
+   "DB6fBDlCxeg",
+   "jpB7UufDDLo",
+   "IGQFHp6fIbg"
+  ],
+  "trend_match": "dumpster gang",
+  "trend_label": "Dumpster Gang videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "dumpster gang game"
+  ],
+  "own": {
+   "label": "Dumpster Gang videos",
+   "match": "dumpster gang"
+  },
+  "hooks": [
+   {
+    "label": "Raccoon titles",
+    "match": "raccoons?"
+   },
+   {
+    "label": "Steal the most titles",
+    "match": "steals? the most|stole the most"
+   }
+  ],
+  "players": {
+   "steam": 2870790
+  },
+  "contest": "Raccoon against raccoon in the same house: everything you carry to your own pile counts, getting jailed loses what you hold, and the biggest pile after three heists wins.",
+  "shelf": "PC, browser and card games"
+ },
+ {
+  "id": "volleyball-one-vs-all",
+  "title": "I Have To Beat ALL My Friends At Once in Volleyball",
+  "alt_titles": [
+   "1v1 Volleyball Tournament, Then The Winner Plays EVERYONE",
+   "Who Is The Best Volleyball Player In Our Group?"
+  ],
+  "game": "just volleyball",
+  "priority": "more",
+  "format": "1v1 bracket, then the champion against everyone",
+  "tags": [
+   "PC game",
+   "Tournament"
+  ],
+  "when": "Play today",
+  "why_now": "just volleyball is the new sports game of the month on Steam: [out since 16 Nov, with games from one against one up to six against six, and about 4,600 playing when read on 14 Dec](https://store.steampowered.com/app/5037200/). The videos on it run across gaming and streaming channels: xQc's two have {v:jjV836grmKs} and {v:pdun2xNrW_c}, ABEN's has {v:DeYBT4fEOM0}, and Daishi Games teaching his friends the game has {v:pTm0TRt4W6I}. He has a volleyball record of his own on Roblox: becoming the top player in Volley Bomb this month has {v:ZcFhXqUrj5A}, and his volleyball RNG video ran at {m:t7crKS9DWaI} of his normal at the time, a little under. So the sport is not a lift by itself. The bet is the bracket: a group tournament with a clear champion, and a last game where the champion has to stand alone against everyone he beat.",
+  "beats": [
+   "Four friends, a 1v1 knockout bracket, games to a short score.",
+   "The loser of each first-round game plays a quick 1v1 for third place.",
+   "The champion then plays one game alone against the other three on the far side of the net.",
+   "If he wins it, he keeps the title. If the three beat him, the title goes to whichever of them scored the most points in that game.",
+   "The last of the four does the forfeit."
+  ],
+  "detail": [
+   "The first games are friends learning the controls while trying to beat each other: missed serves, spikes into the net and one friend who is plainly better than the rest after three points. The bracket makes every game a knockout, so nobody gets to settle in.",
+   "It turns at the final, where the two best players in the group meet. The friends who lost watch from the side and talk the whole way through.",
+   "The last ten minutes are the champion alone against three. The game is built for teams, so three on a side should be an even fight against one good player, and everyone who lost gets a second shot at him. It ends on the last point of that game."
+  ],
+  "options": [
+   {
+    "name": "Six friends",
+    "title": "3v3 Volleyball But The Losers Swap Every Game",
+    "text": "With six, play teams of three; the losing team trades one player each game. Whoever has won the most games at the end wins."
+   },
+   {
+    "name": "Serve only",
+    "title": "Who Has The Best SERVE In Our Group? (just volleyball)",
+    "text": "No rallies: each friend serves ten balls at a target the others choose. The most hits wins."
+   },
+   {
+    "name": "Ranked",
+    "title": "Which Of Us Gets The HIGHEST Rank in Volleyball?",
+    "text": "Each friend plays ranked games for an hour. The highest rank at the end wins."
+   },
+   {
+    "name": "Handicap",
+    "title": "Volleyball But The Winner Plays With a HANDICAP",
+    "text": "Whoever wins a game must play the next one only spiking, never setting. Most games won wins."
+   }
+  ],
+  "thumbnail": "His player alone on one side of the net mid-spike, three friends on the other side all jumping to block. Text: 1 vs 3.",
+  "caution": "His own volleyball videos ran at about his normal, so the sport is not the lift; the bracket and the last game are. It is a paid game, so every friend needs a copy. Check in a private game that a one against three match can be set up before recording.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "jjV836grmKs",
+  "proof": [
+   "pdun2xNrW_c",
+   "DeYBT4fEOM0",
+   "pTm0TRt4W6I"
+  ],
+  "trend_match": "just volleyball",
+  "trend_label": "just volleyball videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "just volleyball game"
+  ],
+  "own": {
+   "label": "Volleyball videos",
+   "match": "volleyball|volley bomb"
+  },
+  "hooks": [
+   {
+    "label": "One against everyone titles",
+    "match": "\\b1 ?vs? ?(3|all)\\b|against (everyone|all)|at once"
+   },
+   {
+    "label": "Tournament titles",
+    "match": "tournament|bracket"
+   }
+  ],
+  "players": {
+   "steam": 5037200
+  },
+  "contest": "Friend against friend in a 1v1 knockout bracket, then the champion plays alone against the other three: beat them and he keeps the title, lose and it goes to whichever of them scored most.",
+  "shelf": "PC, browser and card games"
+ },
+ {
+  "id": "fn-winterfest-cabin-loot",
+  "title": "First To Crackshot's CABIN Picks Our LOOT (Fortnite Winterfest)",
+  "alt_titles": [
+   "Winterfest Race For LOOT in Fortnite",
+   "Fortnite Got SNOWED IN: Race For LOOT"
+  ],
+  "game": "Fortnite",
+  "priority": "more",
+  "format": "race to the cabin for first pick of the loot",
+  "tags": [
+   "Fortnite",
+   "For LOOT"
+  ],
+  "when": "Wednesday 17 Dec, when Winterfest opens",
+  "why_now": "Fortnite's holiday event, Winterfest, [opens with the v44.10 update on 17 Dec and runs to 8 Jan, with Crackshot's Cabin back on the map and the whole of Barrier Bay under snow](https://beebom.com/fortnite-winterfest-2026-start-date/). The videos ahead of it are news and present guides: iRushAlways' first look has {v:JGr9a_TEDNY}, oShven's has {v:XUvrLqZkk-8} and the trailer on PlayStation's channel has {v:EMy3_dPvKus}. None of them is a game with friends. For LOOT is the rule he built, and holiday presents are where it did some of its best work: Present LOOT WARS ran at {m:SjRsmeEUJno} of his normal at the time and PRESENTS For LOOT at {m:4LcmHvmvX-k}. The snow-covered map with the cabin on it gives the race its finish line on the first day.",
+  "beats": [
+   "Four friends drop as a squad on the first day of Winterfest. Every chest they open goes into one shared pile, nobody keeps anything.",
+   "When the group calls it, everyone races across the snow to Crackshot's Cabin. The order they arrive is the order they pick from the pile.",
+   "The squad plays out the match with what they picked. Eliminations score a point each.",
+   "Three matches, a new race and a new pile each time.",
+   "The most eliminations over three matches wins, and last into the cabin in the final race picks nothing at all."
+  ],
+  "detail": [
+   "The first match opens on the new snow, the group seeing the map change for the first time while hunting chests. Every good weapon goes on the pile, which means every friend who finds a rare one has to give it up and hope to win it back in the race.",
+   "The race is the middle of every match: four friends crossing the snow, shoving through buildings and arguing about shortcuts, with the best gun waiting for whoever arrives first. The last to arrive gets what is left and has to make it work.",
+   "The third match decides it, with the elimination tally close and the race worth the most. It ends on the last fight of the match and the count."
+  ],
+  "options": [
+   {
+    "name": "Presents only",
+    "title": "We Can ONLY Use Loot From The Same Chest (Fortnite Winterfest)",
+    "text": "No pile: each friend may only use what came from the first chest he opened. Most eliminations wins."
+   },
+   {
+    "name": "Solos",
+    "title": "Fortnite Winterfest But My Friends Are My ENEMIES",
+    "text": "After the race and the pick, everyone queues solo in the same match. The friend who places highest wins."
+   },
+   {
+    "name": "Snow race only",
+    "title": "Who Can Reach Crackshot's Cabin FIRST? (Fortnite)",
+    "text": "No loot at all: three races across the snowy map from three different drop spots. Most races won wins."
+   },
+   {
+    "name": "Loser wraps",
+    "title": "The Loser Has To WRAP Our Loot For Each Other (Fortnite)",
+    "text": "The last to the cabin hands out the pile to the others in an order they choose. Most eliminations over three matches wins."
+   }
+  ],
+  "thumbnail": "Four skins sprinting through deep snow towards a glowing log cabin with a pile of gold weapons on its porch, one friend face-down in a drift. Text: FIRST PICK.",
+  "caution": "Check on the day it opens that Crackshot's Cabin is on the Battle Royale map as the article says, and pick another landmark if it is not. Most of what else is said about the update (skins, a crossbow) comes from leaks, so build nothing on it. The shared pile and the race are house rules, so agree before the first match who drops what.",
+  "attrs": {
+   "platform": "Other game",
+   "format": "modded-or-custom-rules",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "JGr9a_TEDNY",
+  "proof": [
+   "XUvrLqZkk-8",
+   "tQIzBe-5Cqk",
+   "EMy3_dPvKus"
+  ],
+  "trend_match": "winterfest",
+  "trend_label": "Fortnite Winterfest videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "fortnite winterfest 2026",
+   "fortnite for loot"
+  ],
+  "own": {
+   "label": "His \"for LOOT\" videos",
+   "match": "for (our |rare |the )?loot"
+  },
+  "hooks": [
+   {
+    "label": "Winterfest and present titles",
+    "match": "winterfest|presents?"
+   },
+   {
+    "label": "\"First to\" titles",
+    "match": "first to\\b"
+   }
+  ],
+  "history": {
+   "kind": "fortnite",
+   "key": "loot"
+  },
+  "contest": "Friend against friend over three matches: a race across the snow to Crackshot's Cabin sets who picks first from the shared loot pile, and the most eliminations over the three wins.",
+  "shelf": "PC, browser and card games"
+ }
+]

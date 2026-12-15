@@ -1,0 +1,179 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-hush-hall",
+  "title": "Hush Hall",
+  "format": "hide from a monster that hunts by noise",
+  "tags": [
+   "Hide and escape",
+   "1 hunts up to 9"
+  ],
+  "topic": {
+   "name": "Gilla (the Meta Quest horror game)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "Play Gilla, its developers",
+   "alternatives": [
+    "A night in an empty school where one player is the monster and can only find the others by the noise they make",
+    "A sneak-and-escape round where running, doors and jumping show up as rings the hunter can see"
+   ],
+   "seen": [
+    {
+     "text": "A fan wiki: Gilla came out in early access on 10 November 2026, on Meta Quest only",
+     "source": "https://gillavr.org/"
+    },
+    {
+     "text": "A fan wiki: its first monster comes to the sound of players talking",
+     "source": "https://gillavr.org/monsters/"
+    }
+   ],
+   "match": "\\bgilla\\b",
+   "search": [
+    "gilla vr",
+    "gilla game"
+   ]
+  },
+  "pitch": "One player is the monster and cannot see the others, only the noise they make. Everyone else sneaks through a dark school for three keys and the way out.",
+  "video_title": "Make ONE Sound And The Monster Finds You",
+  "alt_titles": [
+   "Don't RUN: The Monster Can Hear You",
+   "Escape The School Without Making A Sound"
+  ],
+  "contest": "One monster against everyone else: hiders who get out the door win the round, and the monster wins if it catches them all first.",
+  "why_now": "Gilla is the hide-from-the-monster game of the month: {f:w14-gilla-release}, and {f:w14-gilla-hear}. ViewStats' sweep this week is full of it. slat.'s Gilla Hide & Seek has {v:nTS42QbO3qk} at {m:nTS42QbO3qk} against its channel's normal, and his next one, {v:brcznmhxzc4}. xtreme_vr's Gilla video has {v:h2nOmP4I4D4} at {m:h2nOmP4I4D4}, h4kpy's has {v:mrS8hiRR8L8}, and Scarffy's Gilla Hide And Seek has {v:3_GVfzSYYiA}. Why they did well: a new horror game where staying quiet is the whole skill, played as hide and seek with friends. Strike what will not carry: the headset (it is VR only, and part of the draw is VR channels showing VR), and talking as the noise. What is left is the hiding rule itself, and that a game anyone can open on a phone or a PC lets the viewers who have no headset play the thing they are watching.",
+  "beats": [
+   "Up to ten players in a dark school. One is the monster: fast, strong, and blind to anyone who is not making noise.",
+   "Walking and crouching are silent. Running, jumping, slamming a door or knocking over a bin sends out a ring the monster can see.",
+   "Hiders hunt for three keys spread over the floors, then the one door that opens with all three.",
+   "A caught hider becomes a small, slow monster that can catch too. Every hider who gets out wins the round; if nobody does, the monster wins.",
+   "The player who escaped fastest is the monster next round."
+  ],
+  "thumbnail": "A tall shadow at the end of a school corridor, glowing sound rings spreading from a hider who has just dropped a tray, the others frozen mid-step on tiptoe.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "hide-and-seek",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 10
+  },
+  "lead": "nTS42QbO3qk",
+  "proof": [
+   "h2nOmP4I4D4",
+   "brcznmhxzc4",
+   "3_GVfzSYYiA"
+  ],
+  "trend_match": "\\bgilla\\b",
+  "trend_label": "Gilla videos",
+  "trend_topic": "\\bgilla\\b",
+  "search": [
+   "gilla vr",
+   "gilla game"
+  ],
+  "own": {
+   "label": "Gilla videos",
+   "match": "\\bgilla\\b"
+  },
+  "hooks": [
+   {
+    "label": "Hide and seek titles",
+    "match": "hide (and|&|n) seek"
+   },
+   {
+    "label": "Monster titles",
+    "match": "\\bmonsters?\\b"
+   },
+   {
+    "label": "Quiet and sound titles",
+    "match": "\\bsound\\b|\\bquiet\\b|\\bhear\\b|\\bsilent\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One school floor plan with lockers, doors and loose things to knock over, a noise system the monster sees as rings, three keys and a door. The rings have to read clearly on a phone, and the monster has to feel fast without being unfair."
+  },
+  "all_out_like": [
+   {
+    "id": "6b05d877350b6b2b90e9c142",
+    "why": "A scary multiplayer game whose name is one letter off Gilla's, public since a fortnight after Gilla came out",
+    "differs": "Its page sells rough cartoon attacks on players and says nothing about hiding, keys or noise; ours is a sneak-and-escape round where the hunter only sees sound. Needs a play-check."
+   },
+   {
+    "id": "6b142c5af9394be549f65821",
+    "why": "A new multiplayer horror game named Quiet",
+    "differs": "Its page says only that it is a horror game to play with friends. If staying quiet is its rule, ours sits close: play it before building."
+   },
+   {
+    "id": "69656dbdda5626277f25de72",
+    "why": "Hide and seek, busy and long public",
+    "differs": "Hiding by blending in, with no monster and no way out; ours is a chase where you hide by keeping quiet and win by escaping."
+   },
+   {
+    "id": "66a7eee64183dc70ad924539",
+    "why": "Plain hide and seek",
+    "differs": "A seeker who can see; ours has a hunter who only sees noise, and keys and an exit."
+   },
+   {
+    "id": "6b02c3d6b85ea97fdadfa2ea",
+    "why": "One player becomes the monster and hunts the hiders",
+    "differs": "Its page says it is not for younger players; ours is a mild scare with catches, no hurting, and a door to win by."
+   },
+   {
+    "id": "6b079b2faa612bc443c670ae",
+    "why": "Arm-swing movement and tag, which is how Gilla moves",
+    "differs": "Ours uses ordinary walking and running; the noise rule is the game, not the movement."
+   }
+  ],
+  "on_all_out": "Hide and seek is played there ({ao:69656dbdda5626277f25de72}, {ao:66a7eee64183dc70ad924539}), a one-monster game is busy ({ao:6b02c3d6b85ea97fdadfa2ea}), and two new scary games may sit close: {ao:6b05d877350b6b2b90e9c142}, whose name is one letter off Gilla's, and {ao:6b142c5af9394be549f65821}. None says on its page that the monster hunts by sound. These were read from their names, figures and pages, not played: play Grilla and Quiet before building.",
+  "loop": {
+   "do": "Creep past the monster, sprint when you dare, and freeze when the rings give you away.",
+   "get": "A key, a near miss or a catch inside a minute.",
+   "again": "Rounds last a few minutes, the caught still chase, and the fastest out is the monster next."
+  },
+  "case": "Gilla is the hide-from-the-monster game kids are watching this month, and it is VR only, so most of the people watching cannot play it. A sneak-and-escape round on All Out, where the hunter only sees noise, is that same feeling on a phone or a PC, with our own monster and school.",
+  "holds": "Every round has a new monster, and being the monster is the reward for escaping fastest. Caught players keep chasing, so nobody waits out a round.",
+  "risk": "The Gilla wave is a month old and rides VR channels, and the headset is a big part of the draw, which a flat-screen game cannot share. Grilla on All Out may already be the Gilla copy players find first: if a play-check shows it hides and hunts by noise, this idea moves to the section's already list.",
+  "too_close": "Nothing from Gilla: not the name, its monsters, its base, its ores or its arm-swing movement. Voice is never the noise. Stay clear of the find-the-copy games (Mimic and anomaly) and the hidden-traitor games already in the section's already list: there is no traitor and nothing to spot.",
+  "outside": [
+   {
+    "label": "Gilla on YouTube",
+    "text": "slat.'s Gilla Hide & Seek ran at {m:nTS42QbO3qk} against its channel's normal, and xtreme_vr's Gilla video at {m:h2nOmP4I4D4}."
+   },
+   {
+    "label": "Against",
+    "text": "It is a VR game, and the videos sell the headset too: elevenzgaming's video on Gilla as his first ever VR game ran at {m:u5eav7xaE60} against its channel's normal. And on Gilla itself {f:w14-gilla-modes}, so a player as the monster is not new."
+   }
+  ],
+  "detail": [
+   "A new player learns the rule in the first minute: walk and you are silent, run and a ring spreads from you that the monster can see through walls. The first sprint for a key usually ends in a catch, and that teaches it better than any sign.",
+   "The middle of a round is the keys. Three are spread over the school, so hiders have to cross open corridors, and a slammed door or a jump down the stairs is a gamble: faster, but loud. Caught hiders become small, slow monsters, so the school fills with hunters as the round goes on.",
+   "A round ends when the last hider is out the door or caught. The fastest hider out is the monster next round, which is the prize everyone wants, so the lobby goes again."
+  ],
+  "options": [
+   {
+    "name": "One key, no exit",
+    "text": "The smallest first version: one floor, no keys, a three-minute clock. Hiders who are not caught when it runs out win."
+   },
+   {
+    "name": "Noise as bait",
+    "text": "Hiders can throw a bell that rings across the hall, sending the monster the wrong way. Each hider has two. Escaping still wins."
+   },
+   {
+    "name": "Two monsters",
+    "text": "For a full lobby, two monsters who see each other's rings. The hiders win by getting the most of their side out."
+   },
+   {
+    "name": "Snow day",
+    "text": "A winter coat: the school snowed in, crunching snow outside is loud, and the exit is the bus. Won the same way."
+   },
+   {
+    "name": "A new wing each month",
+    "text": "Every month a new part of the school opens (the gym, the library, the roof) with one new noisy thing in it. Same win: get out or catch them all."
+   }
+  ]
+ }
+]

@@ -1,0 +1,302 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-keeper-wars",
+  "title": "Keeper Wars",
+  "format": "every player guards a goal of their own, let in three and you are out",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Hyper Goal (the Roblox soccer game where every player defends a goal)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (soccer and goalkeeping are nobody's)",
+   "alternatives": [
+    "A ring of goals, one per player, and a ball everyone kicks at everyone else's goal"
+   ],
+   "seen": [
+    {
+     "text": "Hyper Goal's own page: every player defends a goal, with one ball in play",
+     "source": "https://www.roblox.com/games/134033829554817"
+    }
+   ],
+   "match": "hyper ?goal",
+   "search": [
+    "hyper goal roblox"
+   ]
+  },
+  "pitch": "A round pitch with a goal for every player around the edge. One ball, then two, then three. Save your own goal and score on everyone else's. Let in three and your goal is bricked up. The last keeper with an open goal wins.",
+  "video_title": "Everyone Is The GOALIE",
+  "alt_titles": [
+   "Let In Three Goals And You're OUT",
+   "Last Keeper Standing Wins"
+  ],
+  "contest": "Everyone against everyone: each player guards a goal, three goals let in and you are out, and the last player with an open goal wins.",
+  "why_now": "ViewStats shows no outlier on this game yet, and our YouTube searches have not caught videos on it, so the case is the game's own numbers. Hyper Goal is a young Roblox game where every player defends a goal of their own ({f:w14-r9-hypergoal-about}), and it is climbing: {f:w14-r9-hypergoal-rise}. The direction: up on every read since we started logging it, with visits growing faster than the player count. Why the source did well: soccer is the game every kid already knows, and making every player the goalkeeper turns a team sport into a free-for-all where you are always defending and always shooting. What carries over: one goal each, a ball everyone fights over, and the panic when two shots come at you at once. What does not: their pitch, their art and their name. His own soccer record is strong: [Illegal Soccer in Minecraft](https://www.youtube.com/watch?v=kKSd2apvZZM) has {v:kKSd2apvZZM}, [FPS Soccer in Minecraft](https://www.youtube.com/watch?v=s-iiwjIBuck) has {v:s-iiwjIBuck}, and his Roblox [ILLEGAL Soccer](https://www.youtube.com/watch?v=-2IBCYf9vR8) has {v:-2IBCYf9vR8}.",
+  "beats": [
+   "Everyone gets a goal around the edge of one round pitch, and a ball drops in the middle.",
+   "Block shots at your goal and kick the ball at anyone else's. Three goals let in and your goal is bricked up.",
+   "Every minute another ball drops in, so keepers have to choose which shot to stop.",
+   "When a player is out, the pitch shrinks and the goals close in.",
+   "The last two keepers play a sudden-death shootout with every ball at once."
+  ],
+  "thumbnail": "His avatar diving full stretch in front of a glowing goal, three balls flying at him from different sides, bricked-up goals of knocked-out friends around the edge.",
+  "proof": [],
+  "trend_match": "hyper ?goal",
+  "trend_label": "Hyper Goal videos",
+  "search": [
+   "hyper goal roblox"
+  ],
+  "players": {
+   "roblox": 134033829554817
+  },
+  "own": {
+   "label": "His soccer videos",
+   "match": "soccer|football|\\bfifa\\b"
+  },
+  "hooks": [
+   {
+    "label": "Last one standing",
+    "match": "last (one|to|man|person|keeper)\\b"
+   },
+   {
+    "label": "\"Everyone is\" titles",
+    "match": "\\beveryone is\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One round pitch, a goal per player, a ball with good kick and bounce, a dive to block and a goal counter. The feel of the kick and the save is the part to get right. Prove it with four players and one ball first."
+  },
+  "all_out_like": [
+   {
+    "id": "6807f988ad32d2ef247ae0ff",
+    "why": "A soccer game by its name",
+    "differs": "By its name it is team soccer; here there are no teams, every player is a keeper, and you are knocked out by goals against you."
+   },
+   {
+    "id": "6aee48bc5b3a2d0437940d80",
+    "why": "A ball game with players knocked out",
+    "differs": "In dodgeball you are hit by the ball; here you guard a goal, and a save matters as much as a shot."
+   }
+  ],
+  "on_all_out": "Soccer and ball games are there ({ao:6807f988ad32d2ef247ae0ff} and {ao:6aee48bc5b3a2d0437940d80}). Nothing found by name is a game where every player guards a goal of their own. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Dive to save shots at your goal and kick the ball at everyone else's.",
+   "get": "A friend's goal bricked up every time you score the third one on them.",
+   "again": "A round lasts a few minutes, more balls keep coming in, and the shootout at the end can turn on one save."
+  },
+  "case": "Hyper Goal is climbing fast on Roblox, but ViewStats shows no outlier on it and our searches have no videos on it yet, so the case is the game's own numbers. Soccer is one of his steadier topics. All Out has team soccer, but no game where every player is a goalkeeper.",
+  "holds": "Every shot is also a gap in your own goal: you can attack or defend, never both, so a greedy shot gets punished.",
+  "risk": "No video has done well on this game yet, so the draw for viewers is untested. It is three weeks old and could fade. Many balls at once could be hard to follow on a phone screen.",
+  "too_close": "No Hyper Goal name, art or pitch shape. Our own round pitch and our own goals.",
+  "outside": [
+   {
+    "label": "Roblox",
+    "text": "[Hyper Goal went from 10,862 playing on 10 Dec to 12,498 on 14 Dec](https://games.roblox.com/v1/games?universeIds=10778856433) in our daily read, and [its page](https://www.roblox.com/games/134033829554817) says every player defends a goal."
+   },
+   {
+    "label": "ViewStats",
+    "text": "No outlier on Hyper Goal in the [ViewStats Outliers](https://www.viewstats.com/outliers) sweeps of 14 Dec, the weekly gaming sweep or the monthly one."
+   },
+   {
+    "label": "Against",
+    "text": "The Roblox soccer game that did well last month, [Ragdoll Soccer](https://www.roblox.com/games/106931373443671), is past its best, and new videos on it are smaller than last month's."
+   }
+  ],
+  "detail": [
+   "A new player gets it in one ball: there is a goal behind you, a ball coming at it, and a button to dive. Block it and kick it at someone else. A counter over each goal shows how many it has let in, and at three the goal is bricked up and that player is out.",
+   "The middle of a round is about choosing. Another ball drops in every minute, so a keeper who runs out to shoot leaves the goal open, and two friends can gang up on the leader by shooting at the same goal at once. As players go out the pitch shrinks, so the shots get shorter and harder to save.",
+   "A round ends with the last two keepers facing each other in sudden death with every ball in play. Rounds are short, so a lobby can play several in a row, and the scoreboard counts wins across the session."
+  ],
+  "options": [
+   {
+    "name": "Two against two",
+    "text": "Pairs share a wide goal and one of them can only save while the other can only shoot. The last pair with an open goal wins."
+   },
+   {
+    "name": "Golden ball",
+    "text": "Every so often a golden ball drops in, and a goal scored with it counts double. Same win: the last keeper with an open goal."
+   },
+   {
+    "name": "Moving goals",
+    "text": "The goals slide around the edge of the pitch, so you have to follow your own goal while you play. The last keeper standing wins."
+   },
+   {
+    "name": "Penalty king",
+    "text": "No running: everyone stays on their goal line and takes turns shooting at any goal they like. Three in and you are out. The last one left wins."
+   },
+   {
+    "name": "Snow pitch",
+    "text": "A winter pitch for January where the ball slows down in snow drifts and speeds up on ice. Won the same way."
+   }
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is the game's own player count on Roblox, with no videos on it yet."
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-last-seat",
+  "title": "Last Seat",
+  "format": "musical chairs on a moving floor, one seat fewer every round",
+  "tags": [
+   "Versus",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "50 Player Musical Chairs (the Roblox musical chairs game)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (musical chairs is nobody's)",
+   "alternatives": [
+    "Musical chairs where the chairs move, hide and sometimes run away"
+   ],
+   "seen": [
+    {
+     "text": "50 Player Musical Chairs: race other players to a chair when the music stops",
+     "source": "https://www.roblox.com/games/127682143676579"
+    }
+   ],
+   "match": "musical chairs?",
+   "search": [
+    "roblox musical chairs"
+   ]
+  },
+  "pitch": "The music plays and everyone dances around the chairs. The music stops and everyone dives for a seat. There is always one seat too few, the chairs move, and some of them are fakes. The last one sitting wins.",
+  "video_title": "The Last One SITTING Wins",
+  "alt_titles": [
+   "One Of These Chairs Is FAKE",
+   "When The Music Stops, RUN"
+  ],
+  "contest": "Everyone against everyone: each round has one seat fewer than players, whoever is left standing is out, and the last player sitting wins.",
+  "why_now": "ViewStats shows no outlier on musical chairs this month, so the case is our YouTube searches and the game's player count. 50 Player Musical Chairs is still climbing on Roblox: {f:w14-r9-chairs-rise}. In our search for it on 10 Dec, kids' channels were posting it every day: Luniblox's [MUSICAL CHAIRS 100 Players in Roblox](https://www.youtube.com/watch?v=X8kwUGjwd74) from three days before has {v:X8kwUGjwd74} and RosaBlox's [MUSICAL CHAIRS vs 100 PLAYERS](https://www.youtube.com/watch?v=J5h05D1LLyM) from the same day has {v:J5h05D1LLyM}, against Sam's Gaming's from three weeks before at {v:OgoNJOBIqAk}. Every one of these is small, said plainly, so the proof is how many channels keep posting it, not how big any video got. The direction: players up between our reads, and new uploads holding level with older ones. Why the source did well: everyone knows musical chairs, and a huge lobby diving for too few chairs is instant chaos. What carries over: the music, the stop, and the dive. What does not: a plain ring of chairs, which gets samey after a few rounds, so ours moves and lies. His own record on it is strong: [Fortnite MUSICAL CHAIRS For LOOT!](https://www.youtube.com/watch?v=UuAp57-UXKU) has {v:UuAp57-UXKU}.",
+  "beats": [
+   "Everyone dances around a ring of chairs while the music plays. There is one chair fewer than players.",
+   "The music stops without warning. Dive for a seat, push others off, and whoever is left standing is out.",
+   "Each round the floor changes: the chairs spin on a turntable, slide apart, or sink and pop up somewhere else.",
+   "Some chairs are fakes and drop you through the floor, so the safe seat is not always the nearest one.",
+   "The final round is two players and one chair in the middle of a moving floor."
+  ],
+  "thumbnail": "His avatar mid-dive toward the last chair, a friend flying off a fake chair that has collapsed, music notes in the air and the rest of the lobby standing out.",
+  "lead": "X8kwUGjwd74",
+  "proof": [
+   "J5h05D1LLyM",
+   "OgoNJOBIqAk"
+  ],
+  "trend_match": "musical chairs?",
+  "trend_label": "Musical chairs videos",
+  "search": [
+   "roblox musical chairs"
+  ],
+  "players": {
+   "roblox": 127682143676579
+  },
+  "own": {
+   "label": "His musical chairs videos",
+   "match": "musical chairs?"
+  },
+  "hooks": [
+   {
+    "label": "Last one standing",
+    "match": "last (one|to|man|person)\\b"
+   },
+   {
+    "label": "\"Wins\" titles",
+    "match": "\\bwins\\b"
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One round floor, chairs that can move, sink and turn out to be fakes, music that stops at random, a sit button and a shove. The scramble when the music stops is the part to get right. Prove it with four players and a plain ring first."
+  },
+  "all_out_like": [
+   {
+    "id": "6ab2c27768c59423861392de",
+    "why": "Rounds where you react to a call or you are out",
+    "differs": "There you follow orders; here it is a race and a shove for a seat, with the floor moving under you."
+   },
+   {
+    "id": "6aef34f048c1e645f9bd9730",
+    "why": "A floor that knocks players out, by its name",
+    "differs": "By its name you stay off the lava; here you race for a seat, and one seat too few means someone is always out."
+   }
+  ],
+  "on_all_out": "Elimination party games are there ({ao:6ab2c27768c59423861392de} and {ao:6aef34f048c1e645f9bd9730}). Nothing found by name is musical chairs. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Dance around the chairs, then race and shove for a seat the moment the music stops.",
+   "get": "A friend left standing and out every round, and a seat closer to the win.",
+   "again": "A round lasts seconds, the floor changes every time, and a whole game is a few minutes."
+  },
+  "case": "The Roblox musical chairs game is still gaining players, and kids' channels post it every day, but every video on it is small and ViewStats shows no outlier, so it is a spare. He has done musical chairs before and it did well. All Out has elimination party games, but no musical chairs.",
+  "holds": "Standing near a chair is not safe: the chairs move and some are fakes, so reading the floor beats camping.",
+  "risk": "Every video on the Roblox game is tiny, so nothing yet shows a viewer draw. Plain musical chairs runs dry fast, so the moving and fake chairs have to carry it.",
+  "too_close": "No art, name or floor layout from the Roblox game. Our own floor, chairs and music.",
+  "outside": [
+   {
+    "label": "Roblox",
+    "text": "[50 Player Musical Chairs went from 8,158 playing on 10 Dec to 10,658 on 14 Dec](https://www.roblox.com/games/127682143676579) in our chart reads."
+   },
+   {
+    "label": "YouTube",
+    "text": "Our [10 Dec search for Roblox musical chairs](https://www.youtube.com/results?search_query=roblox%20musical%20chairs&sp=CAMSBAgEEAE%3D) found new uploads from many small channels every day."
+   },
+   {
+    "label": "Against",
+    "text": "Every upload in [that search](https://www.youtube.com/results?search_query=roblox%20musical%20chairs&sp=CAMSBAgEEAE%3D) is small, and ViewStats shows no outlier on musical chairs this month."
+   }
+  ],
+  "detail": [
+   "A new player gets it in one round: music plays, everyone walks around the chairs, and when it stops you press to sit. There is one chair too few, so somebody is always left standing, and they are out. Rounds last seconds.",
+   "The middle of a game is the floor. One round the chairs spin on a turntable, the next they slide apart, the next they sink and pop up somewhere else, and some chairs are fakes that drop you through the floor. A shove can knock a friend off a seat, so the scramble is a fight, not just a race.",
+   "A game ends with two players and one chair in the middle of a moving floor. The winner gets a crown for the next game, and the next game starts with a new floor."
+  ],
+  "options": [
+   {
+    "name": "Two lobbies, one chair",
+    "text": "Two teams dance on opposite sides and every chair one team takes is one the other team cannot. The last team with a player sitting wins."
+   },
+   {
+    "name": "Hot seat",
+    "text": "One chair glows each round, and whoever sits on it picks who is out next round. The last one sitting wins."
+   },
+   {
+    "name": "Running chairs",
+    "text": "The chairs have legs and run away when the music stops. Catch one and sit. Same win: the last one sitting."
+   },
+   {
+    "name": "Quiet stop",
+    "text": "The music fades instead of stopping, so players have to listen for the moment. The last one sitting wins."
+   },
+   {
+    "name": "Snow floor",
+    "text": "A winter floor for January where players slide on ice toward the chairs. Won the same way."
+   }
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on musical chairs; the case is our YouTube searches and the game's player count."
+ }
+]

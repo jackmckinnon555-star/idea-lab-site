@@ -1,0 +1,267 @@
+[
+ {
+  "id": "pool-clean-off",
+  "title": "Whoever Has The CLEANEST Pool In One Hour WINS (Roblox)",
+  "alt_titles": [
+   "Dirtiest Pool to SPARKLING: Fastest Cleaner Wins in Roblox",
+   "We Raced To Clean The NASTIEST Pool in Roblox"
+  ],
+  "game": "Clean a Pool!",
+  "priority": "more",
+  "format": "one-hour cleaning race, judged before and after",
+  "tags": [
+   "Roblox",
+   "Before and after"
+  ],
+  "when": "Play today",
+  "why_now": "Clean a Pool! is a small Roblox game with a one-line goal: [made on 3 Nov: skim the trash, scrub the grime and dive for lost things until a filthy pool turns blue, buying better tools with the coins](https://www.roblox.com/games/105806886567421). It is climbing fast: [it was 13th on Roblox's trending chart and 5th on Up and coming when read on 14 Dec, with about 32,600 playing](https://www.roblox.com/charts#/sortName/up-and-coming), and our daily player log has it more than twice as busy this Monday as it was last Monday and up on every read since last Tuesday. [About 28,400 were playing when read again a few minutes later](https://games.roblox.com/v1/games?universeIds=10774538332). No friend group has raced it in any video we read. His own cleaning games are the backing: I Cleaned The Moon in Roblox has {v:UiTNG7Tc2YM}, at {m:UiTNG7Tc2YM} of his normal at the time, and Roblox CLEAN YOUR ROOM has {v:N2FGI7Rp7Cc}.",
+  "beats": [
+   "Everyone starts on the same dirty backyard pool at the same moment, each in his own server, with the starting skimmer.",
+   "Coins from every bit of trash buy the next tool. Spend early on a better scrubber or keep skimming by hand: that choice splits the group.",
+   "Every fifteen minutes each friend screenshots his pool from the same corner, so the video cuts the four pools side by side.",
+   "Anyone who dives up a lost item shows it off; the rarest find is a bonus point.",
+   "At the hour, the cleanest pool wins. If two look the same, the most coins earned breaks it."
+  ],
+  "detail": [
+   "It opens on a row of green, rubbish-filled pools and one skimmer each. The first minutes are slow and gross, which is the joke: everyone is fishing out the same floating junk and complaining that his is worse.",
+   "The middle is the upgrade race and the treasure dives. Whoever buys the right tool first pulls ahead, and whoever dives for lost things instead of cleaning can either find something great or fall behind with a pool still murky.",
+   "The end is the reveal: four pools from murky to sparkling, cut before and after, and the last place has to show his still-green water to everyone."
+  ],
+  "options": [
+   {
+    "name": "Hardest pool first",
+    "title": "Cleaning The DIRTIEST Pool in Roblox (Fastest Wins)",
+    "text": "Everyone skips straight to the hardest map they can unlock. The first to get it fully blue wins."
+   },
+   {
+    "name": "Treasure only",
+    "title": "Whoever Finds The RAREST Thing In The Pool Wins (Roblox)",
+    "text": "No cleaning score: one hour of diving for lost items, and the rarest single find wins."
+   },
+   {
+    "name": "Swap pools",
+    "title": "I Had To Finish My Friend's DIRTY Pool in Roblox",
+    "text": "At half time everyone swaps to the next friend's server and finishes his pool. The cleanest pool at the end wins for the friend who finished it."
+   },
+   {
+    "name": "Rubber duck hunt",
+    "title": "First To Find The Yellow DUCK Wins (Clean a Pool)",
+    "text": "The game hides a little yellow duck in the pools. The first friend to find it in his own pool wins the round; best of three maps."
+   }
+  ],
+  "thumbnail": "Split pool, one half thick green sludge with a boot and a tyre floating, the other half bright blue with a gold chest on the floor. Him with a skimmer in the middle. Text: DIRTY TO CLEAN.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game yet; the case is Roblox's charts and our daily player log. Check that each friend gets his own pool to clean at the same stage before filming, and agree the screenshot corner first so the before and after cut lines up.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0
+  },
+  "lead": "UiTNG7Tc2YM",
+  "proof": [
+   "N2FGI7Rp7Cc"
+  ],
+  "trend_match": "clean a pool",
+  "trend_label": "Clean a Pool! videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "clean a pool roblox"
+  ],
+  "own": {
+   "label": "His cleaning game videos",
+   "match": "\\bclean(ed|ing)?\\b.*roblox|roblox.*\\bclean(ed|ing)?\\b|clean a pool"
+  },
+  "hooks": [
+   {
+    "label": "Before and after titles",
+    "match": "dirty.{0,10}to.{0,10}clean|before.{0,5}after"
+   }
+  ],
+  "contest": "Everyone cleans his own pool for one hour from the same start: the cleanest pool at the hour wins, and the most coins breaks a tie.",
+  "shelf": "Roblox: tycoons and simulators",
+  "players": {
+   "roblox": 105806886567421
+  }
+ },
+ {
+  "id": "bike-crash-distance",
+  "title": "Whoever Flies The FARTHEST Off Their Bike WINS (Roblox)",
+  "alt_titles": [
+   "The BIGGEST Bike Crash Wins in Roblox",
+   "Crashing Bikes For Distance in Roblox Realistic Bike Crashes"
+  ],
+  "game": "Realistic Bike Crashes",
+  "priority": "more",
+  "format": "crash-for-distance ladder, three runs each",
+  "tags": [
+   "Roblox",
+   "Ragdoll"
+  ],
+  "when": "Play today",
+  "why_now": "Realistic Bike Crashes is a new Roblox game: [made on 24 Nov: ride an open world of highways and mountains, crash hard, ragdoll down the road, and bend and snap the bike, with tricks chained into cash](https://www.roblox.com/games/86643068378208). [It was 10th on Roblox's trending chart when read on 14 Dec, with about 20,900 playing](https://www.roblox.com/charts#/sortName/top-trending). Our daily player log has it close to twice as busy as ten days ago; it is a little under its Thursday high, so the direction is up over ten days and levelling this week. [About 16,600 were playing when read again a few minutes later](https://games.roblox.com/v1/games?universeIds=10778887318). Crash-physics games are a busy corner of Roblox's charts this month, but no friend group has made a contest of this one in any video we read. His own bike video is the backing: his flying-on-a-bike Roblox video has {v:yUlYMBwGqmw}, at {m:yUlYMBwGqmw} of his normal at the time.",
+  "beats": [
+   "Everyone picks the same starter bike and the same ramp at the top of the mountain road.",
+   "Three runs each: full speed off the edge, and the distance from the ramp to where the body stops is the score.",
+   "Between runs, crash money buys upgrades, so the first runs pay for faster bikes later.",
+   "Last place after each round picks the next ramp for everyone.",
+   "Best single run of the three wins."
+  ],
+  "detail": [
+   "It opens with everyone lined up at the same ramp on the same bike, and the first runs are mostly short and silly: people clipping the barrier and folding over the handlebars.",
+   "The middle is the money: big crashes and tricks pay, so whoever crashes best early can buy a faster bike and pull ahead. Each round's loser chooses a worse ramp for everyone else, which keeps it close.",
+   "The final runs are slow-motion and loud, the whole group watching one body tumble down the road. The farthest single crash wins."
+  ],
+  "options": [
+   {
+    "name": "Most damage",
+    "title": "Whoever Wrecks Their Bike The WORST Wins (Roblox)",
+    "text": "No distance: the bike with the most bent and snapped parts after one crash wins."
+   },
+   {
+    "name": "Trick combo",
+    "title": "Biggest TRICK Combo Before I Crash Wins (Roblox)",
+    "text": "Chain wheelies and flips into one combo; the highest combo cash in a single run wins."
+   },
+   {
+    "name": "Cheapest bike",
+    "title": "Can The CHEAPEST Bike Beat Mine? (Realistic Bike Crashes)",
+    "text": "Last place each round must ride the worst bike next round. Most round wins after five rounds wins."
+   },
+   {
+    "name": "Land on target",
+    "title": "Crash Onto The TARGET To Win (Roblox Bike Crashes)",
+    "text": "Pick a spot down the hill; whoever's body stops closest to it wins the round. Best of five."
+   }
+  ],
+  "thumbnail": "A rider flying high off a snapped dirt bike over a mountain road, the bike in pieces behind him, friends tiny at the ramp. A tape-measure line from ramp to landing. Text: HOW FAR?",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is Roblox's charts and our daily player log. Players eased a little since Thursday, so film this week rather than later. Check the game shows distance or agree a landmark to measure against before filming; keep the crashes cartoon ragdoll, nothing gory in the thumbnail.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "yUlYMBwGqmw",
+  "proof": [],
+  "trend_match": "realistic bike crash(es)?|bike crash",
+  "trend_label": "Realistic Bike Crashes videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "realistic bike crashes roblox"
+  ],
+  "own": {
+   "label": "Realistic Bike Crashes videos",
+   "match": "realistic bike crash(es)?"
+  },
+  "hooks": [
+   {
+    "label": "His bike and flying-distance titles",
+    "match": "\\bbike\\b.*roblox|flying [0-9,]+ feet"
+   }
+  ],
+  "contest": "Everyone gets three crashes off the same ramp: the farthest a body flies and slides from the ramp in a single run wins.",
+  "shelf": "Roblox: cars, planes and crashes",
+  "players": {
+   "roblox": 86643068378208
+  }
+ },
+ {
+  "id": "wings-height-race",
+  "title": "First To Fly ABOVE The Clouds Wins (Roblox Grow Wings)",
+  "alt_titles": [
+   "Tiny Wings to GIANT Wings: Whoever Flies Highest WINS",
+   "NOOB vs PRO Wings in Roblox Grow Wings!"
+  ],
+  "game": "Grow Wings!",
+  "priority": "more",
+  "format": "grow then fly, highest altitude wins",
+  "tags": [
+   "Roblox",
+   "Grow a X"
+  ],
+  "when": "Play today",
+  "why_now": "Grow Wings! is a new Roblox \"grow a X\" game: [made on 7 Nov: start with tiny wings, collect feathers and flying pets, grow them huge and fly up to floating islands above the clouds](https://www.roblox.com/games/135213262003668). [It was 17th on Roblox's trending chart when read on 14 Dec, with about 25,800 playing](https://www.roblox.com/charts#/sortName/top-trending). Our daily player log has it more than twice as busy as two weeks ago; it peaked on Thursday and is a little under that now, so it is level after a two-week climb. [About 22,400 were playing when read again a few minutes later](https://games.roblox.com/v1/games?universeIds=10775233577). The only video we found in our searches is a small guide, so no friend contest exists on it yet. His grow games are the backing: GROW a Chicken Fighter in Roblox has {v:dSwNmC_uHBU}, at {m:dSwNmC_uHBU} of his normal at the time, and NOOB To BILLIONAIRE in Roblox Grow a Beanstalk has {v:5mWiD1v__go}.",
+  "beats": [
+   "Everyone starts a fresh save with tiny wings in the same server.",
+   "Forty-five minutes of collecting feathers and catching flying pets to grow the wings. Nobody may leave the ground for a scored flight yet.",
+   "At the bell everyone lines up at the same spot and takes one flight straight up.",
+   "The highest point anyone reaches, or the highest island landed on, wins.",
+   "The lowest flier has to show his wings next to the winner's."
+  ],
+  "detail": [
+   "It opens with a row of friends with comically small wings flapping a foot off the ground. The first choice is where to spend: more feathers now, or chase the rare flying pets that might unlock bigger wings.",
+   "The middle is the grind made into a race, with everyone calling out wing sizes and someone catching a rare pet and pulling away.",
+   "The end is one flight each, all of them going up at once, filmed from below as the group spreads out into the sky. Whoever gets highest wins."
+  ],
+  "options": [
+   {
+    "name": "Rarest pet",
+    "title": "Whoever Catches The RAREST Flying Pet Wins (Roblox)",
+    "text": "No flight at the end: one hour of catching, and the rarest pet wins."
+   },
+   {
+    "name": "Island race",
+    "title": "First To Land On The HIGHEST Island Wins (Grow Wings)",
+    "text": "No timer: the first friend to land on the top floating island wins."
+   },
+   {
+    "name": "Biggest wings",
+    "title": "Tiny Wings vs GIANT Wings in Roblox",
+    "text": "Forty-five minutes, then everyone stands side by side; the biggest wings win, compared in one shot."
+   },
+   {
+    "name": "Sky tag",
+    "title": "Wing TAG Above The Clouds in Roblox",
+    "text": "After the grow, a tagger chases in the air; the last friend untagged wins."
+   }
+  ],
+  "thumbnail": "Him with huge rainbow wings high above the clouds, a friend far below with tiny stub wings flapping. Text: TOO SMALL.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is Roblox's charts and our daily player log. Players are a little off their Thursday high, so film soon. A server holds eight, enough for the group. Check the game shows height or that the islands sit at clear levels before filming.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "dSwNmC_uHBU",
+  "proof": [
+   "5mWiD1v__go"
+  ],
+  "trend_match": "grow wings",
+  "trend_label": "Grow Wings! videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "grow wings roblox"
+  ],
+  "own": {
+   "label": "Grow Wings! videos",
+   "match": "grow wings"
+  },
+  "hooks": [
+   {
+    "label": "His grow-a-X titles",
+    "match": "\\bgrow(ing)? (a|an)\\b"
+   }
+  ],
+  "contest": "Everyone grows his wings for forty-five minutes from the same start, then takes one flight straight up: the highest flier wins.",
+  "shelf": "Roblox: tycoons and simulators",
+  "players": {
+   "roblox": 135213262003668
+  }
+ }
+]

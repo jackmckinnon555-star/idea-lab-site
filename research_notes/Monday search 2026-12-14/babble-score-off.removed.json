@@ -1,0 +1,80 @@
+{
+ "id": "babble-score-off",
+ "title": "Highest SCORE Wins: Towers Of Babble Against My Friends",
+ "alt_titles": [
+  "Every Word Is A Tower: Who Spells The Best Defense?",
+  "We Played The Scrabble Tower Defense Game"
+ ],
+ "game": "Towers of Babble",
+ "priority": "more",
+ "format": "spelling tower defense score-off",
+ "tags": [
+  "PC game",
+  "Steam"
+ ],
+ "when": "Play today",
+ "why_now": "{f:w14-r4ps-babble-game}. Northernlion's two videos on it in the last week both beat his channel's normal: It might be GOTY and I'm being serious (Towers of Babble) has {v:Mx6PAO6jnGg}, {m:Mx6PAO6jnGg} his channel's normal on ViewStats, four days old, and Y'all don't know bocce like me (Towers of Babble) has {v:BkAuexBTzZo}, {m:BkAuexBTzZo} his channel's normal, a day old. Both are one channel, so the wave is young and narrow. On Steam, {f:w14-r4ps-babble-reviews}, and [2,929 were playing when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4984400), one read only, so the direction on Steam is not known. It is a solo game with high scores; four friends on the same level, comparing words and scores, is the contest.",
+ "beats": [
+  "Four friends, one Towers of Babble level picked live, nobody has played it.",
+  "Everyone plays it at the same time on his own screen.",
+  "Each player reads out his best word as he builds it.",
+  "The highest score on the level wins the round.",
+  "Three levels; the most rounds won takes it."
+ ],
+ "detail": [
+  "It opens with everyone spelling the longest word they can think of and learning that long is not always strong. The jokes come from the words: someone builds a defense out of very silly nouns and it works.",
+  "It turns on the hardest level, when the leader runs out of good letters and the others catch up. The last ten minutes are the final level, the scores read out one by one at the end."
+ ],
+ "options": [
+  {
+   "name": "Word bans",
+   "title": "Towers Of Babble But The Loser Bans A Word",
+   "text": "After each round the lowest scorer bans one word for everyone. The most rounds won wins."
+  },
+  {
+   "name": "Short words only",
+   "title": "Only 3 Letter Words: Towers Of Babble Challenge",
+   "text": "Nobody may spell a word longer than three letters. The highest score on the level wins."
+  },
+  {
+   "name": "Pick for each other",
+   "title": "I Picked My Friends The HARDEST Towers Of Babble Level",
+   "text": "Each friend picks the level for the player on his left. The highest total score wins."
+  },
+  {
+   "name": "Theme words",
+   "title": "Towers Of Babble But Every Word Must Be FOOD",
+   "text": "Each round has a theme every word must fit. A word off the theme costs a point; the highest score wins."
+  }
+ ],
+ "thumbnail": "A word-built fortress spelling out a silly word, enemies piling into it, four scores above it with his on top. Text: HIGHEST SCORE.",
+ "caution": "It is a single-player game with shared levels: check that everyone can open the same level before recording. Both outliers are from one channel, so treat it as a test.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "Mx6PAO6jnGg",
+ "proof": [
+  "BkAuexBTzZo"
+ ],
+ "trend_match": "towers? of babble",
+ "trend_label": "Towers of Babble videos",
+ "ready_to_play": true,
+ "search": [
+  "towers of babble"
+ ],
+ "own": {
+  "label": "His Towers of Babble videos",
+  "match": "towers? of babble"
+ },
+ "hooks": [
+  {
+   "label": "Highest score titles",
+   "match": "highest score|high score"
+  }
+ ],
+ "players": {
+  "steam": 4984400
+ },
+ "contest": "Four friends play the same Towers of Babble levels on their own screens: the highest score wins each level, and the most levels won takes it."
+}

@@ -1,0 +1,156 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-bumper-goal",
+ "title": "Bumper Goal",
+ "format": "car soccer on a field that changes shape",
+ "tags": [
+  "Versus",
+  "2 to 8 players"
+ ],
+ "topic": {
+  "name": "Rocket League (and its custom-field videos)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": "Psyonix and Epic Games",
+  "alternatives": [
+   "Small toy cars with a giant beach ball, on a field that turns into a bowl, a hill or a box every goal"
+  ],
+  "seen": [
+   {
+    "text": "about 27,800 people were playing Rocket League on Steam when read on 14 Dec, a counter that misses everyone who plays it through Epic or on a console",
+    "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=252950"
+   }
+  ],
+  "match": "rocket league",
+  "search": [
+   "rocket league 1v1 friends",
+   "rocket league mutators"
+  ]
+ },
+ "pitch": "Little cars, a huge ball, two goals. Every goal changes the field: a box, a hill, a bowl, a field with a hole in the middle. First to five goals wins.",
+ "video_title": "Every Goal Changes The Field",
+ "alt_titles": [
+  "Car Soccer But The Field Is A BOX",
+  "I Scored From The Top Of A Hill"
+ ],
+ "contest": "Team against team in little cars: score in the other goal, and the first team to five goals wins the match.",
+ "why_now": "Rocket League is back on the outlier lists this week, and custom fields are one of its best formats. In ViewStats' month sweep Lethamyr's pro one-on-one on a field turned into a perfect box, six days old, has {v:KXw2iSe1_Eg}, {m:KXw2iSe1_Eg} its channel's normal on ViewStats, feer's video has {v:AMjWawY-kYU}, {m:AMjWawY-kYU} its channel's normal on ViewStats, and alphakep's look at a new version of the game has {v:Hmvd0QxrGts}, {m:Hmvd0QxrGts} its channel's normal on ViewStats. In our search today Lethamyr's earlier field video, the perfect hill, has {v:WrkRPDMw0xQ}, and Evample's one-on-ones from last month have {v:ZokIg8pZOHw}. The direction is up this week: three outliers in six days. {f:w14-r4h-rl-steam}. Why they did well: a ball game anyone understands, played with cars, and a field that breaks the rules. Strike what will not carry: the pro and esports channels' audiences and the game's own players. What is left is car soccer with a twist on the field, which kids already know from the big streamers.",
+ "beats": [
+  "Two teams of little cars, a giant ball and two goals.",
+  "Drive, boost and jump into the ball. Bumping a rival car spins it out for a second.",
+  "Every goal changes the field: a box, a hill, a bowl, a hole in the middle.",
+  "The team that was scored on picks the next field from two.",
+  "The first team to five goals wins the match."
+ ],
+ "thumbnail": "His little car flying off the top of a grassy hill field into a giant ball, a rival car spinning underneath, the goal glowing far below.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 8
+ },
+ "lead": "AMjWawY-kYU",
+ "proof": [
+  "KXw2iSe1_Eg",
+  "Hmvd0QxrGts",
+  "WrkRPDMw0xQ"
+ ],
+ "trend_match": "rocket league",
+ "trend_label": "Rocket League videos",
+ "search": [
+  "rocket league 1v1 friends",
+  "rocket league mutators"
+ ],
+ "own": {
+  "label": "Rocket League and car soccer videos",
+  "match": "rocket league|car soccer|car football"
+ },
+ "hooks": [
+  {
+   "label": "\"But\" rule titles",
+   "match": "\\bbut\\b"
+  },
+  {
+   "label": "Every-time titles",
+   "match": "\\bevery (goal|time)\\b"
+  }
+ ],
+ "players": {
+  "steam": 252950,
+  "note": "Most Rocket League players are on Epic and consoles, which this counter does not see."
+ },
+ "build": {
+  "size": "medium",
+  "text": "Cars that drive, boost and jump, a big ball with good bounce, and four or five fields that swap between goals. The feel of hitting the ball is the whole game: prove it first with one car, one ball and the flat field."
+ },
+ "all_out_like": [
+  {
+   "id": "6807f988ad32d2ef247ae0ff",
+   "why": "A soccer game",
+   "differs": "By its name played on foot; ours is played in cars and the field changes every goal."
+  },
+  {
+   "id": "6a97f642205f448eb8325069",
+   "why": "A ball game",
+   "differs": "By its name a ball battle; ours is two goals, cars and a first to five."
+  },
+  {
+   "id": "6acc11cb3f887d600181eb1c",
+   "why": "Small vehicles bumping in arenas",
+   "differs": "By its name a crash arena; ours is scored with goals, not knock-outs."
+  }
+ ],
+ "on_all_out": "Nothing found by name is car soccer. The nearest are a soccer game on foot ({ao:6807f988ad32d2ef247ae0ff}), a ball game ({ao:6a97f642205f448eb8325069}) and a car arena ({ao:6acc11cb3f887d600181eb1c}). These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Drive, boost and jump your car into a giant ball.",
+  "get": "A goal, or a flip into the air, within the first minute.",
+  "again": "A match lasts minutes, every goal brings a new field, and the losing team picks the next one."
+ },
+ "case": "Rocket League has three ViewStats outliers in six days, and custom-field videos are among its biggest. Car soccer is known to every kid who watches the big streamers, and changing the field every goal turns each match into something new.",
+ "holds": "Matches are short, the fields keep it new, and being scored on gives you the pick of the next field.",
+ "risk": "The channels behind the outliers are Rocket League and esports channels, older than his audience, so the pull with kids rests on the big streamers' past videos. Car handling has to feel good on a phone, and if it does not, it is just bumping.",
+ "too_close": "Nothing from Rocket League: not its cars, arenas, boost pads or names. Our cars are small toys and the ball is a beach ball.",
+ "outside": [
+  {
+   "label": "Rocket League on YouTube",
+   "text": "Lethamyr's box-field video ran at {m:KXw2iSe1_Eg} against its channel's normal six days after upload, and feer's at {m:AMjWawY-kYU}."
+  },
+  {
+   "label": "Against",
+   "text": "The outliers are on Rocket League channels, not kids' channels, and [the game's own players](https://store.steampowered.com/app/252950/) cannot all be counted."
+  }
+ ],
+ "detail": [
+  "A new player learns the game in the first minute: the cars drive, boost and jump, the ball is huge, and the first touch sends it flying. The first goal comes quickly and the field changes under everyone's wheels.",
+  "The middle of a match is the fields. A hill means shots from the top, a bowl sends the ball rolling back to the middle, a hole means a careless drive drops you out for a few seconds. The team that was scored on picks the next field, so the losing side always has a plan.",
+  "A match ends at five goals. It takes a few minutes, teams are shuffled, and the group goes again to try the fields they have not seen."
+ ],
+ "options": [
+  {
+   "name": "One on one, flat field",
+   "text": "The smallest first version: two cars, one ball and one flat field. The first to three goals wins."
+  },
+  {
+   "name": "Two balls",
+   "text": "Two balls on the field at once in the last minute. The first team to five still wins."
+  },
+  {
+   "name": "Golden goal on the hill",
+   "text": "At four goals each the field turns into the hill and the next goal wins."
+  },
+  {
+   "name": "Snow field",
+   "text": "A winter coat: a snowy field where cars slide and the ball gathers snow and grows. Won the same way."
+  },
+  {
+   "name": "A new field every week",
+   "text": "One new field shape each week, with the most goals of the week on a board in the lobby. The win is still first to five."
+  }
+ ]
+}

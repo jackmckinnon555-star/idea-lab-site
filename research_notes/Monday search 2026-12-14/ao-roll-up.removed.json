@@ -1,0 +1,133 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-roll-up",
+ "title": "Roll Up",
+ "format": "roll the biggest snowball, flatten rivals",
+ "tags": [
+  "Versus",
+  "2 to 12 players"
+ ],
+ "topic": {
+  "name": "Snow and winter (the winter updates lifting the biggest Roblox games)",
+  "kind": "game-trend",
+  "source": "roblox",
+  "owned_by": null,
+  "match": "snowball|snow ?fight|snowman",
+  "search": [
+   "snowball fight roblox",
+   "roblox winter update"
+  ]
+ },
+ "pitch": "A snowy hilltop and a snowball each. Roll it through fresh snow and it grows. Bigger balls knock smaller ones flat and swallow their snow. Keep growing, stay on the hill, and be the last one rolling.",
+ "video_title": "Biggest Snowball Wins, Last One On The Hill Wins",
+ "alt_titles": [
+  "My Snowball Got TOO BIG",
+  "Roll Them Off The Mountain"
+ ],
+ "contest": "Every player for themselves on one snowy hill: grow your snowball, knock the others off the edge, and the last one still rolling wins.",
+ "why_now": "Winter is lifting the biggest games on Roblox this month: {f:w14-r4i-rivals}, and {f:w14-r4i-fisch}. Both are in their winter coats until early January. Snow keeps going past Christmas, so a snow game is not over when the presents are opened. Why the winter games are doing well: a seasonal coat on a game kids already play. Strike what will not carry: those games' own players. What is left is snow itself in the season, and a snowball that grows as it rolls is a toy every kid knows. All Out has no snowball game by name.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on a snowball or snow-fight game; the case is the winter lift in RIVALS and Fisch player counts.",
+ "beats": [
+  "Everyone starts on a snowy hilltop with a small snowball.",
+  "Roll through fresh snow and your ball grows. Packed tracks give nothing, so you have to find untouched snow.",
+  "Hit a smaller ball and it splits, your ball grows, and its owner is sent rolling down the slope.",
+  "The hilltop shrinks as the snow melts at the edges, so the big balls are pushed together.",
+  "The last player still rolling on the hill wins the round. Best of three."
+ ],
+ "thumbnail": "A huge snowball with his avatar riding on top, rolling over a tiny snowball as its owner flies off the edge of the hill.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "trend_match": "snowball",
+ "trend_label": "Snowball videos",
+ "search": [
+  "snowball fight roblox",
+  "roblox winter update"
+ ],
+ "own": {
+  "label": "Snowball and snow-fight videos",
+  "match": "snowball|snow ?fight"
+ },
+ "hooks": [
+  {
+   "label": "Biggest wins",
+   "match": "biggest"
+  },
+  {
+   "label": "Last one standing",
+   "match": "last (one|to|man|person)\\b"
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One hilltop of snow that is used up as players roll over it, a ball that grows with the snow it picks up, a bump that splits the smaller ball, and an edge that melts in. The growth has to look good on a phone; prove it with four players on a small hill."
+ },
+ "all_out_like": [
+  {
+   "id": "6750e3c3e905a4db3fee057a",
+   "why": "Stay on top of the hill",
+   "differs": "By its name a fight for a hilltop; ours is fought with snowballs that grow as they roll."
+  },
+  {
+   "id": "6a97f642205f448eb8325069",
+   "why": "Balls bumping each other",
+   "differs": "By its name a ball fight; ours has balls that grow from snow and a hill that melts in."
+  }
+ ],
+ "on_all_out": "Hill and ball fights are here ({ao:6750e3c3e905a4db3fee057a}, {ao:6a97f642205f448eb8325069}), and Christmas coats are on several games already. Nothing found by name is a snowball or a snow game. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Roll through fresh snow to grow, and bump smaller balls off the hill.",
+  "get": "A bigger ball, and a rival sent tumbling, inside the first minute.",
+  "again": "Rounds take a couple of minutes, the snow is fresh every round, and a small ball can still win by dodging."
+ },
+ "case": "Winter coats have lifted RIVALS and Fisch sharply since last Monday, which says the season is drawing players now. A snowball that grows as it rolls is a winter toy every child knows, it reads in one look, and it makes a short last-one-standing game that is still in season in January.",
+ "holds": "Every round has a giant ball and a last-second upset, the hill is fresh each time, and it is short enough to go again at once.",
+ "risk": "No video on a snowball game shows up above normal; the case is the season, not a viral game. The winter lift belongs to games kids already play, and a new snow game might not share it. A seasonal game also has a shelf life, so it needs a coat for after the snow.",
+ "too_close": "Nothing from RIVALS or Fisch: not a name, a map or a look. The hill and the snowballs are our own.",
+ "outside": [
+  {
+   "label": "Winter on Roblox",
+   "text": "RIVALS and Fisch, both in winter coats, had far more playing on Monday than a week before."
+  },
+  {
+   "label": "Against",
+   "text": "ViewStats shows no outlier on a snowball or snow-fight game this month."
+  }
+ ],
+ "detail": [
+  "A new player learns the game in the first minute: the ball grows as it rolls through clean snow, and the first bump between two players shows that the bigger ball wins. Someone small always gets flattened early, and everyone sees how it works.",
+  "The middle of a round is the hunt for fresh snow. The used tracks give nothing, so players spread out to grow and then come back to hunt, and the edges melting in pushes the big balls together.",
+  "A round ends with two or three giant balls on a small hilltop, and one bump decides it. Rounds are short, the snow is fresh each time, and it is best of three."
+ ],
+ "options": [
+  {
+   "name": "Four players, one hill",
+   "text": "The smallest first version: a small round hill, no melting edge, four players. The last one rolling wins, and it proves the growth and the bump."
+  },
+  {
+   "name": "Teams of two",
+   "text": "Partners can roll into each other to merge into one huge ball with two riders. The last team rolling wins."
+  },
+  {
+   "name": "Downhill race",
+   "text": "The same snowballs down a long slope: the biggest ball goes fastest but steers worst. The first to the bottom wins."
+  },
+  {
+   "name": "After the snow",
+   "text": "A spring coat for February: a hill of mud and a ball that picks up leaves. Won the same way."
+  },
+  {
+   "name": "Biggest of the week",
+   "text": "The biggest ball of the week on a board in the lobby. Rounds are still won by the last one rolling."
+  }
+ ]
+}

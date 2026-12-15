@@ -1,0 +1,472 @@
+[
+ {
+  "id": "dti-winter-runway",
+  "title": "Whoever Places HIGHEST On The Winter Runway Wins (Dress To Impress)",
+  "alt_titles": [
+   "Can I Beat My Friends At FASHION? (Roblox Dress To Impress)",
+   "Last Place On The Runway LOSES (Dress To Impress Winter Update)"
+  ],
+  "game": "Dress To Impress",
+  "priority": "more",
+  "format": "public runway, best total placing over five themes",
+  "tags": [
+   "Roblox",
+   "New update"
+  ],
+  "when": "Play today: the Winter Update came out on 12 Dec",
+  "why_now": "Dress To Impress put out its Winter Update this weekend: {f:w14-r4s-dti-winter}. The players came straight back: [about 52,300 were playing on Monday 7 Dec, about 62,400 on Friday 11 Dec and about 89,800 on Monday 14 Dec, and its visits per day more than doubled after the update](https://games.roblox.com/v1/games?universeIds=5203828273). ViewStats has the update as an outlier on one channel three times over: callmehhaley's Duo Rainbow Challenge But Christmas, six days old, has {v:Yf4qE1OwCKw}, {m:Yf4qE1OwCKw} its channel's normal on ViewStats; her guide to the winter items, two days old, has {v:UTlMM5G94w0}, {m:UTlMM5G94w0} its channel's normal on ViewStats; and her winter Shorts round-up a week ago has {v:pmhRPnPFB0Q}, {m:pmhRPnPFB0Q} its channel's normal on ViewStats. The newest of the three is the youngest and still above her normal, so the wave is still building. The game is already a contest: every round a public lobby dresses to a theme and votes, and the runway gives a place to everyone. His own fashion contest worked: I HOSTED a FORTNITE FASHION SHOW ran at {m:pOs9bKEl1Zc} against his normal at the time.",
+  "beats": [
+   "Four friends join the same public Dress To Impress server, a full lobby of strangers voting with them.",
+   "Five rounds, whatever themes the game hands out. Nobody may copy another friend's outfit.",
+   "After each runway, everyone writes down their own place in the lobby's results.",
+   "Lowest total of places after five rounds wins. A tie goes to whoever won a round outright.",
+   "Last place has to wear the winner's choice of outfit for the final runway."
+  ],
+  "detail": [
+   "The opening is four people who have never taken fashion seriously trying to read a theme in the new winter wardrobe while the timer runs down. The first runway is a shock: strangers vote, and they vote hard against whatever looks lazy.",
+   "It turns when one friend works out what the lobby rewards, a full look with every slot filled and a pose that fits the theme, and starts placing near the top. The others start watching what he picks and trying to beat it without copying it.",
+   "The last round is played for the title, with the scores read out before it. It ends on the final results screen, where the places decide it."
+  ],
+  "options": [
+   {
+    "name": "Winter themes only",
+    "title": "Only WINTER Outfits Allowed (Dress To Impress)",
+    "text": "Every look must use at least one item from the Winter Update, whatever the theme. Best total placing after five rounds wins."
+   },
+   {
+    "name": "Pick for each other",
+    "title": "My Friends Picked My Outfit And I Still Have To WIN",
+    "text": "Each friend dresses the friend on his left. The friend with the best total placing wins, so a bad outfit hurts the one who picked it only if he wants it to."
+   },
+   {
+    "name": "First to the top",
+    "title": "First To WIN a Round in Dress To Impress Wins",
+    "text": "No set number of rounds: the first friend to finish first in a public runway wins."
+   },
+   {
+    "name": "Ten seconds",
+    "title": "We Had TEN SECONDS To Dress (Dress To Impress)",
+    "text": "Everyone walks out after ten seconds of dressing, whatever they have on. Best total placing after five rounds wins."
+   }
+  ],
+  "thumbnail": "Before and after: his avatar in a plain default outfit on the left, the same avatar in a glittering winter gown and fur hat on the right, a giant gold number one over his head and three friends' avatars below with low numbers. Text: 1ST PLACE?",
+  "caution": "All three ViewStats outliers are on one channel, and the game's biggest audience is younger girls, so this is a bet that his viewers enjoy watching him take a game seriously that he would not usually play. His fashion show was in Fortnite, years ago. Check how many players a public lobby holds and how places are shown before recording; if only the top three are shown, score three, two and one point for those places instead.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0
+  },
+  "lead": "Yf4qE1OwCKw",
+  "proof": [
+   "UTlMM5G94w0",
+   "pmhRPnPFB0Q",
+   "pOs9bKEl1Zc"
+  ],
+  "trend_match": "dress to impress|\\bdti\\b",
+  "trend_label": "Dress To Impress videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "dress to impress winter update",
+   "dress to impress with friends"
+  ],
+  "own": {
+   "label": "Dress To Impress videos",
+   "match": "dress to impress|\\bdti\\b"
+  },
+  "hooks": [
+   {
+    "label": "Fashion and runway titles",
+    "match": "fashion|runway|outfit"
+   },
+   {
+    "label": "First place titles",
+    "match": "\\b1st\\b|first place|highest"
+   }
+  ],
+  "players": {
+   "roblox": 15101393044
+  },
+  "contest": "Everyone against everyone in the same public lobby: five runway rounds voted by strangers, and the lowest total of places wins.",
+  "shelf": "Roblox: head to head"
+ },
+ {
+  "id": "driving-empire-air-race",
+  "title": "Same Money, Buy Any PLANE: First Around The Map Wins (Driving Empire)",
+  "alt_titles": [
+   "Who Buys The FASTEST Plane With The Same Money? (Roblox)",
+   "Cheap Plane vs Expensive Plane RACE in Driving Empire"
+  ],
+  "game": "Driving Empire",
+  "priority": "more",
+  "format": "same budget, buy a plane, checkpoint air race",
+  "tags": [
+   "Roblox",
+   "New update"
+  ],
+  "when": "Play today: the Air Update came out on 11 Dec",
+  "why_now": "Driving Empire, a Roblox driving game that has been running for years, added planes and helicopters in its Air Update on Friday. Players more than doubled on the day: [about 24,900 were playing on Monday 7 Dec, about 59,000 on Friday 11 Dec, and about 29,800 on Monday 14 Dec, when its visits per day were still about twice the week before](https://games.roblox.com/v1/games?universeIds=1202096104). So the peak of the first day has passed, but the game sits well above where it was a week ago. ViewStats has two outliers on it: ProjectSupreme's video spending a fortune on planes in Driving Empire, three days old, has {v:Uf42WawPq-Q}, {m:Uf42WawPq-Q} its channel's normal on ViewStats, and carterdacar's video on what was coming to the game, two weeks ago, has {v:Bwna1wjIolM}, {m:Bwna1wjIolM} its channel's normal on ViewStats. The newer one is about planes and scores higher. His record on Roblox planes and cars is solid: I Bought The Most EXPENSIVE Plane in Roblox ran at {m:GmI8bc4j_jY} against his normal at the time.",
+  "beats": [
+   "Four friends, each handed the same amount of in-game cash.",
+   "Ten minutes in the dealership: buy any plane or helicopter the money covers, and upgrades if there is cash left.",
+   "Everyone lines up on the same runway. The course is a set of landmarks around the map, called out before the start.",
+   "Touch each landmark in order, then land back on the runway. Crash and you respawn at the last landmark.",
+   "First wheels down on the runway wins. Best of three races, a new course each time."
+  ],
+  "detail": [
+   "The opening is the shopping. One friend spends everything on the fastest plane he can afford, one buys a helicopter for the tight turns, and one buys something cheap and pours the rest into upgrades. Nobody knows yet which of them is right.",
+   "It turns in the first race, when the fast plane overshoots every landmark and the helicopter starts picking them off. By the second race everyone is rethinking what they bought, and the loser of each race may sell and buy again.",
+   "The last race decides it, on the longest course of the three, with every landmark called out before the start. It ends on the runway, on the first landing."
+  ],
+  "options": [
+   {
+    "name": "Cheapest only",
+    "title": "Racing The CHEAPEST Planes in Driving Empire",
+    "text": "Everyone must buy the cheapest plane in the game. Same course, best of three, and it is all flying."
+   },
+   {
+    "name": "Helicopters vs planes",
+    "title": "HELICOPTERS vs PLANES Race (Driving Empire)",
+    "text": "Two teams of two, one in helicopters and one in planes. The team whose last flier lands first wins."
+   },
+   {
+    "name": "Landing on the spot",
+    "title": "First To Land On The ROOF Wins (Driving Empire)",
+    "text": "No course: the group picks a rooftop and the first to land on it and stop wins. Best of five rooftops."
+   },
+   {
+    "name": "Loser upgrades",
+    "title": "Every Time I LOSE I Get a Better Plane",
+    "text": "After each race, the last finisher is given more cash to upgrade. First to win three races wins."
+   }
+  ],
+  "thumbnail": "A tiny cheap plane and a huge jet side by side on a runway, both with friends' avatars in the cockpit, a checkered flag over the runway. Text: SAME MONEY.",
+  "caution": "The day-one peak has passed: players on Monday were about half of Friday's. Read the game again on the day. Check that a plane can be bought with a set amount of cash on a fresh save, or agree a spending cap on whatever cash each friend already has. The two ViewStats videos are a spending run and a news video, so nothing yet shows a race in it working. An earlier week had a plane-landing idea on another game: this one is a race, not a landing contest.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "Uf42WawPq-Q",
+  "proof": [
+   "Bwna1wjIolM",
+   "GmI8bc4j_jY"
+  ],
+  "trend_match": "driving empire",
+  "trend_label": "Driving Empire videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "driving empire air update",
+   "driving empire planes"
+  ],
+  "own": {
+   "label": "Driving Empire videos",
+   "match": "driving empire"
+  },
+  "hooks": [
+   {
+    "label": "Plane titles",
+    "match": "\\bplanes?\\b|helicopter|\\bjet\\b"
+   },
+   {
+    "label": "Race titles",
+    "match": "\\brace\\b|first to"
+   }
+  ],
+  "players": {
+   "roblox": 3351674303
+  },
+  "contest": "Everyone against everyone: the same money to buy any plane, then a race around called-out landmarks, and the first to land back on the runway wins. Best of three races wins.",
+  "shelf": "Roblox: cars, planes and crashes"
+ },
+ {
+  "id": "mc-chunk-makeover",
+  "title": "Who Can Turn ONE Ugly Chunk Into The Best Base? (Minecraft)",
+  "alt_titles": [
+   "1 Chunk, 1 Hour: Whose Build Is The BEST? (Minecraft)",
+   "From WORST Chunk To BEST Chunk in Minecraft"
+  ],
+  "game": "Minecraft",
+  "priority": "more",
+  "format": "chunk makeover, judged before and after",
+  "tags": [
+   "Minecraft",
+   "Build contest"
+  ],
+  "when": "Play today",
+  "why_now": "Chunk videos, where a whole video happens on one sixteen-by-sixteen piece of the world, are showing up among ViewStats' Minecraft outliers again. PrestonPlayz's From POOR to MILLIONAIRE Chunk, two days old, has {v:6L2dMhJ-G10}, {m:6L2dMhJ-G10} its channel's normal on ViewStats, and Mikey and JJ Friends' NOOB vs PRO HULK Minecraft Chunk three weeks ago has {v:rNwt59SAhbQ}, {m:rNwt59SAhbQ} its channel's normal on ViewStats. Building itself is also over the line this week: stan616's build of a One Piece city in Minecraft, two days old, has {v:o1tW-dUVQtw}, {m:o1tW-dUVQtw} its channel's normal on ViewStats. Those are solo videos and an animation channel, not friends competing. This idea leans on what his own record says works: a build-off between friends with a before-and-after picture. His Build Off in Sky Factory ran at {m:6LHxcmIjL-U} against his normal at the time, and HUSBAND VS WIFE Build Battle at {m:MScLAPyZnb4}.",
+  "beats": [
+   "Same survival seed. Each friend is given one chunk, picked by the others to be as ugly as possible: a swamp, a gravel pit, a lump of mountain.",
+   "Screenshot every chunk from the same spot before anything is touched.",
+   "One hour. Only what can be gathered or crafted inside your own chunk, plus one trip outside for ten minutes.",
+   "At the end, screenshot each chunk from the same spot again.",
+   "A friend who did not play judges the before-and-after pairs without knowing whose is whose. Best makeover wins."
+  ],
+  "detail": [
+   "The opening is the chunk draft: everyone hunting for the worst chunk on the map to hand to someone else, and the groans when each one is revealed. The before pictures are taken on camera, and they are bad.",
+   "It turns halfway through, when it becomes clear that the friend who was given the swamp is doing something clever with the water and the one on the mountain has spent half an hour digging. The one trip outside the chunk becomes the big decision: who goes for wood, who goes for glass, who saves it.",
+   "The last ten minutes are the reveal. Each before-and-after pair goes up side by side, the judge picks without knowing who built what, and it ends on the winning pair."
+  ],
+  "options": [
+   {
+    "name": "Swap halfway",
+    "title": "We SWAPPED Chunks Halfway Through (Minecraft)",
+    "text": "After thirty minutes everyone moves to the next friend's chunk and finishes it. The finished chunk the judge picks wins for both builders, so the best partner wins."
+   },
+   {
+    "name": "Richest chunk",
+    "title": "Whose Chunk Is Worth The MOST After 1 Hour?",
+    "text": "Skip the judge: everything of value inside each chunk is counted at the end, ores and blocks by an agreed list, and the richest chunk wins."
+   },
+   {
+    "name": "Noob vs Pro",
+    "title": "NOOB vs PRO Chunk Makeover in Minecraft",
+    "text": "The worst builder in the group gets two hours, the best gets twenty minutes. The judge picks blind."
+   },
+   {
+    "name": "Public judges",
+    "title": "Strangers Judged Our Minecraft Builds",
+    "text": "The before-and-after pairs are posted to his community tab, and the most-voted pair wins on the next video."
+   }
+  ],
+  "thumbnail": "Before and after: on the left a grey gravel pit chunk with a dead bush, on the right the same chunk as a glowing glass treehouse over a pond, an arrow between them and his avatar pointing at it. Text: 1 CHUNK.",
+  "caution": "The chunk outliers are thin: PrestonPlayz's newest only just clears his normal and the other is an animation channel, so the wave is not clearly rising and the case rests mostly on his own build-off record. An earlier week had a build battle with a secret cheater: this one has no cheater and no public build battle server, so keep the title away from the word cheat. The SkyFactory and sword-forge ideas on this page are also one-hour Minecraft builds: make at most one of them.",
+  "attrs": {
+   "platform": "Minecraft",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0
+  },
+  "lead": "6L2dMhJ-G10",
+  "proof": [
+   "rNwt59SAhbQ",
+   "o1tW-dUVQtw",
+   "6LHxcmIjL-U"
+  ],
+  "trend_match": "\\bchunk\\b",
+  "trend_label": "Minecraft chunk videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "minecraft chunk challenge",
+   "minecraft one chunk"
+  ],
+  "own": {
+   "label": "His build-off videos",
+   "match": "build off|build battle|\\bchunk\\b"
+  },
+  "hooks": [
+   {
+    "label": "Before and after titles",
+    "match": "worst.*best|poor to|noob vs pro|before and after"
+   },
+   {
+    "label": "Build titles",
+    "match": "\\bbuild|\\bbuilt\\b"
+   }
+  ],
+  "contest": "Everyone against everyone: one ugly chunk each and one hour to make it over, then a judge who did not play picks the best before-and-after pair without knowing whose it is.",
+  "shelf": "Minecraft"
+ },
+ {
+  "id": "dandys-world-deepest-floor",
+  "title": "Random Toon Every Run: Whoever Gets DEEPEST Wins (Dandy's World)",
+  "alt_titles": [
+   "Last Toon Standing WINS in Roblox Dandy's World",
+   "I Got The WORST Toon And Still Have To Win (Dandy's World)"
+  ],
+  "game": "Dandy's World",
+  "priority": "more",
+  "format": "random toon each run, deepest floor wins",
+  "tags": [
+   "Roblox",
+   "Rising game"
+  ],
+  "when": "Play today: the Christmas update is live",
+  "why_now": "Dandy's World is a cartoon mascot horror game on Roblox: a team of toons repairs machines floor by floor while the twisted versions of the cast chase them. Its Christmas update landed on Friday and the players came in fast: [about 62,900 were playing on Monday 7 Dec, about 110,500 on Friday 11 Dec, and about 159,200 on Monday 14 Dec, and its visits per day roughly quadrupled from the week before](https://games.roblox.com/v1/games?universeIds=5569032992). That is the steepest climb among the big Roblox games we log this week, and it was still going up on Monday. ViewStats has only one outlier on it, and an older one: microguardian's video in its new lab mode three weeks ago has {v:Z7zNBeE0lMk}, {m:Z7zNBeE0lMk} its channel's normal on ViewStats. Each run is already a contest: toons fall one by one, and whoever is still standing deepest gets the most. His Roblox survival videos with a creature after them hold near his normal, for example Trying To Survive Roblox Skinwalkers at {m:_v43S6XDdhE} against his normal at the time.",
+  "beats": [
+   "Four friends in one private run. Before each run, everyone gets a random toon from those they own, picked by a spin.",
+   "Play the run as the game intends: repair the machines together, reach the elevator, go down.",
+   "When a friend is caught, the floor he reached is his score for that run.",
+   "Three runs, a new random toon each time. Scores are added up.",
+   "Most floors in total wins. A tie goes to whoever repaired more machines on the last run."
+  ],
+  "detail": [
+   "The opening is the spin: one friend gets a fast toon, one gets a slow one that can barely outrun anything, and the complaining starts before the first floor. The first floors are easy and everyone is cocky.",
+   "It turns when the twisted toons start showing up two at a time and the team has to choose between staying together to repair and splitting up to survive. Helping a friend costs you floors, so every rescue is a choice.",
+   "The last run decides it, with the scores read out before the elevator goes down. It ends when the last friend is caught, on the floor that settles the total."
+  ],
+  "options": [
+   {
+    "name": "Same toon",
+    "title": "We All Played The SAME Toon in Dandy's World",
+    "text": "Everyone uses the same toon for all three runs, so the only difference is how they play. Most floors in total wins."
+   },
+   {
+    "name": "No helping",
+    "title": "Every Toon For Himself in Dandy's World",
+    "text": "No reviving or carrying anyone. The last friend standing in each run gets a point, and most points after three runs wins."
+   },
+   {
+    "name": "Christmas only",
+    "title": "Only CHRISTMAS Toons Allowed (Dandy's World)",
+    "text": "Everyone must play a toon or skin from the Christmas update. Most floors in total wins."
+   },
+   {
+    "name": "Machine count",
+    "title": "Whoever Fixes The MOST Machines Wins (Dandy's World)",
+    "text": "Floors do not count: the friend who repairs the most machines across three runs wins."
+   }
+  ],
+  "thumbnail": "His toon running down a bright pastel corridor toward a glowing elevator, a twisted cartoon flower mascot reaching out behind him, three friends' toons already caught in the background. Text: DEEPEST WINS.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one outlier on this game, three weeks old; the case is the game's player count and our daily player log. Nothing on YouTube we have read yet shows this update being played, so read the game again on the day and check new videos on it are landing. It is a horror game, though a cartoon one made for younger players: keep the thumbnail bright, and keep the twisted toons cute rather than scary. Check that a private run can hold four friends and how toons are unlocked on a fresh account, as everyone needs at least three to spin from. The Hob idea on this page is also a game with a creature hunting the friends: make one of the two.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "Z7zNBeE0lMk",
+  "proof": [
+   "_v43S6XDdhE"
+  ],
+  "trend_match": "dandy'?s world",
+  "trend_label": "Dandy's World videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "dandy's world christmas update",
+   "dandy's world"
+  ],
+  "own": {
+   "label": "Dandy's World videos",
+   "match": "dandy'?s world"
+  },
+  "hooks": [
+   {
+    "label": "Survive and last one titles",
+    "match": "surviv|last (one|toon)|deepest"
+   },
+   {
+    "label": "Random pick titles",
+    "match": "random|every run|worst"
+   }
+  ],
+  "players": {
+   "roblox": 16116270224
+  },
+  "contest": "Everyone against everyone across three runs on a random toon each: the floor each friend is caught on is his score, and the most floors in total wins.",
+  "shelf": "Roblox: survive and escape"
+ },
+ {
+  "id": "donut-smp-first-elytra",
+  "title": "Fresh Accounts: First To Afford ELYTRA on Donut SMP Wins",
+  "alt_titles": [
+   "We Started With NOTHING on Minecraft's Biggest Server",
+   "Who Gets Rich FASTEST on Donut SMP? (Minecraft)"
+  ],
+  "game": "Minecraft (Donut SMP server)",
+  "priority": "more",
+  "format": "fresh-account race to afford one item",
+  "tags": [
+   "Minecraft",
+   "Public server"
+  ],
+  "when": "Play today",
+  "why_now": "Donut SMP is a public Minecraft survival server built on a player economy: money, a shop, an auction house and orders, with thousands of strangers playing at once. It shows up twice among ViewStats' outliers this month: authies' Hacking on Donut SMP Until DrDonut Bans Me, about a week old, has {v:IFWobECoPiA}, {m:IFWobECoPiA} its channel's normal on ViewStats, and beepstv's I Became Donut SMP's Richest Bounty Hunter three weeks ago has {v:k_JnpU-ltuk}, {m:k_JnpU-ltuk} its channel's normal on ViewStats. Both are one player against the server, not friends racing, and the hacking one is exactly what he would not do. The draw for him is the money race on a huge public lobby, which is what his record says works: his Roblox videos about getting rich from nothing hold near his normal, for example I Became THE RICHEST PLAYER in Build an RNG Farm at {m:8ihIabZrwGk} against his normal at the time, and Minecraft with a crowd around it is his home ground.",
+  "beats": [
+   "Four friends make brand-new accounts and join Donut SMP the same minute, with nothing.",
+   "The target is set before the start: the first to have enough money to buy an elytra from the server's own market.",
+   "Anything the server allows: mining, selling, filling other players' orders, trading. No giving money or items to each other, and no fighting each other.",
+   "Everyone checks his balance on camera every fifteen minutes.",
+   "The first friend to buy the elytra and fly with it wins."
+  ],
+  "detail": [
+   "The opening is the shock of a huge public server: spawn crowded with strangers, prices nobody understands, and four friends with empty pockets running off in different directions. Someone finds out what sells within minutes and keeps it quiet.",
+   "It turns when one friend discovers that filling strangers' orders pays far more than mining and his balance jumps at the fifteen-minute check. The others start following him, and the market they are all selling into starts to dry up.",
+   "The last stretch is the race to the price. Two friends are a few sales short at the same time, and it ends with the first purchase and the first flight off spawn."
+  ],
+  "options": [
+   {
+    "name": "Richest in an hour",
+    "title": "Who Is RICHEST After 1 Hour on Donut SMP?",
+    "text": "No target item: the friend with the highest balance after one hour wins."
+   },
+   {
+    "name": "Mining only",
+    "title": "Only MINING Allowed: First To Afford Elytra Wins",
+    "text": "No trading or orders: money may only come from selling what you mine yourself. First to afford the elytra wins."
+   },
+   {
+    "name": "Hunt the leader",
+    "title": "Whoever Is RICHEST Gets Hunted (Donut SMP)",
+    "text": "At every fifteen-minute check the leader must give his coordinates. The others may not take his money, but they may race him to the same spots. First to afford the elytra wins."
+   },
+   {
+    "name": "Strangers pick",
+    "title": "Strangers Decided How We Make Money on Donut SMP",
+    "text": "Each friend must ask the first stranger he meets how to make money and follow that advice only. First to afford the elytra wins."
+   }
+  ],
+  "thumbnail": "Before and after: his avatar in a plain shirt with empty hands on a crowded spawn on the left, the same avatar flying away on elytra over a pile of gold on the right, three friends looking up. Text: FROM NOTHING.",
+  "caution": "The newer ViewStats outlier is listed as about a week old, which may be just over ten days, and neither is a contest between friends, so whether the server is still rising is not read. The server allows player fighting and base raiding, and it runs a paid store: play only the free route on camera, keep the friends from fighting strangers, and read the server's rules and the current elytra price before the day so the target can be reached in one sitting. An item a fresh account cannot reach in about an hour should be swapped for a cheaper one.",
+  "attrs": {
+   "platform": "Minecraft",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 4,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0
+  },
+  "lead": "IFWobECoPiA",
+  "proof": [
+   "k_JnpU-ltuk",
+   "8ihIabZrwGk"
+  ],
+  "trend_match": "donut ?smp",
+  "trend_label": "Donut SMP videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "donut smp",
+   "donut smp from nothing"
+  ],
+  "own": {
+   "label": "Donut SMP videos",
+   "match": "donut ?smp"
+  },
+  "hooks": [
+   {
+    "label": "Rich and money titles",
+    "match": "richest|\\brich\\b|money|from nothing"
+   },
+   {
+    "label": "First to titles",
+    "match": "first to|fastest"
+   }
+  ],
+  "contest": "Everyone against everyone from brand-new accounts on a public server: the first to buy an elytra from the server's market with money he made himself wins.",
+  "shelf": "Minecraft"
+ }
+]

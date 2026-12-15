@@ -1,0 +1,87 @@
+{
+ "id": "mc-skyfactory-race",
+ "title": "Who Builds The RICHEST Sky Island In One Hour? (SkyFactory 7)",
+ "alt_titles": [
+  "One Tree, One Hour: SkyFactory Race",
+  "SkyFactory 7 Race Against My Friends"
+ ],
+ "game": "Minecraft (SkyFactory 7 modpack)",
+ "priority": "more",
+ "format": "sky island wealth race",
+ "tags": [
+  "Minecraft",
+  "Modpack"
+ ],
+ "when": "Play today",
+ "why_now": "SkyFactory is the strongest thing on his main channel this year: his Season 7 start has {v:DLwiQdy-Q9g} at {m:DLwiQdy-Q9g} his normal, and a video only about changes coming to it has {v:Xfpbynkea14}. The series itself is a slow build. This keeps the world and the audience it pulls, and turns one fresh start into a race with a clock and a winner. ViewStats shows no outlier on this game in the last 30 days, so the case rests on his own record.",
+ "beats": [
+  "Four players, four fresh SkyFactory 7 islands side by side: one tree and a block of dirt each.",
+  "One hour on the clock. Everyone can see the others' islands, nobody can touch them.",
+  "Check-ins at twenty and forty minutes: each player shows the one thing they are proudest of.",
+  "At the hour, every chest is emptied onto a scale of what each item is worth.",
+  "The richest island wins. The poorest has to live on the winner's island for the next video."
+ ],
+ "thumbnail": "Four tiny sky islands in a row, one with a towering machine and a pile of diamonds, the others bare; his face shocked beside the big one. Text: 1 HOUR.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own record and the other channels in the backing. Agree the scale of what items are worth before the start and put it on screen, or the count at the end turns into an argument.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0
+ },
+ "lead": "DLwiQdy-Q9g",
+ "proof": [
+  "Xfpbynkea14"
+ ],
+ "trend_match": "sky ?factory",
+ "trend_label": "SkyFactory videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "skyfactory 7",
+  "minecraft skyfactory"
+ ],
+ "own": {
+  "label": "His SkyFactory videos",
+  "match": "sky ?factory"
+ },
+ "hooks": [
+  {
+   "label": "Race and richest titles",
+   "match": "\\brace\\b|first to|richest"
+  }
+ ],
+ "contest": "Everyone against everyone on their own island: whoever has the most banked after one hour wins.",
+ "detail": [
+  "Everyone starts the way SkyFactory always starts, with one tree and almost nothing, but on four islands in view of each other. The race is the same climb his series takes over weeks, squeezed into one hour, so every shortcut and every mistake shows.",
+  "The two check-ins give the middle a shape: a player who looked far behind at twenty minutes can be the one with a working machine at forty. The count at the end is the finale, item by item."
+ ],
+ "options": [
+  {
+   "name": "Teams of two",
+   "title": "2v2 SkyFactory Race: Richest Island Wins",
+   "text": "Two islands, two players each. The richer team island after an hour wins."
+  },
+  {
+   "name": "First to a machine",
+   "title": "First To Build a Working MACHINE Wins (SkyFactory 7)",
+   "text": "No count at the end: the first player with a named machine running wins."
+  },
+  {
+   "name": "Steal one thing",
+   "title": "SkyFactory Race But You Can STEAL Once",
+   "text": "Each player may take one item from a rival's island once in the hour. The richest island wins."
+  },
+  {
+   "name": "Shrinking clock",
+   "title": "SkyFactory In 10, 30 and 60 Minutes",
+   "text": "Three rounds of different lengths on fresh islands. The most round wins takes it."
+  }
+ ],
+ "shelf": "Minecraft",
+ "carried": "2026-12-07"
+}

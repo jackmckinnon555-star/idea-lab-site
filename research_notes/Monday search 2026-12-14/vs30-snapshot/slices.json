@@ -1,0 +1,987 @@
+{
+ "day": "2026-12-14",
+ "filter": {
+  "range": "30d",
+  "views": 50000,
+  "score": 2,
+  "subs": 0,
+  "duration": 279,
+  "niches": [
+   "Gaming"
+  ],
+  "keywords": [
+   "roblox",
+   "minecraft",
+   "fortnite"
+  ]
+ },
+ "videos": 1342,
+ "searches": 93,
+ "complete": 26,
+ "splitIntoNarrower": 67,
+ "unresolved": [],
+ "allSearch": null,
+ "onlyInAllSearch": 0,
+ "keywords": [
+  {
+   "q": "roblox",
+   "videos": 127,
+   "notInSweep": 91,
+   "unrelated": 0,
+   "complete": false
+  },
+  {
+   "q": "minecraft",
+   "videos": 123,
+   "notInSweep": 90,
+   "unrelated": 1,
+   "complete": false
+  },
+  {
+   "q": "fortnite",
+   "videos": 36,
+   "notInSweep": 31,
+   "unrelated": 0,
+   "complete": true
+  }
+ ],
+ "unrelatedSetAside": 0,
+ "pageLoads": 93,
+ "crawlState": "running",
+ "pending": {
+  "niche": 45,
+  "keyword": 0
+ },
+ "list": [
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&viewCountMin=50000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&viewCountMin=50000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\"",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=2&viewCountMin=50000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\"",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=fortnite&isShort=false&outlierScoreMin=2&viewCountMin=50000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"fortnite\"",
+   "niche": "q:fortnite",
+   "cat": null,
+   "q": "fortnite",
+   "n": 36,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 230K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=2&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\", views 50K-230K",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=2&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\", views 230K+",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 2-5.5",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 5.5+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+, score 2-5.5",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+, score 5.5+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K, score 2-5.5",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=5.5&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K, score 5.5+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 18,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 230K+, score 2-5.5",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 230K+, score 5.5+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 15,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\", views 50K-230K, score 2-5.5",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 37,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=5.5&viewCountMin=50000&viewCountMax=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\", views 50K-230K, score 5.5+",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 24,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\", views 230K+, score 2-5.5",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 38,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=minecraft&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"minecraft\", views 230K+, score 5.5+",
+   "niche": "q:minecraft",
+   "cat": null,
+   "q": "minecraft",
+   "n": 25,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 5.5+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+, score 5.5+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K+, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K, score 2-5.5, subs 0-100K",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 2,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K, score 2-5.5, subs 100K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 230K+, score 2-5.5, subs 0-100K",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 230K+, score 2-5.5, subs 100K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 2-3.2, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 3.2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 5.5-15, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=50000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 15+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 5.5-15, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-230K, score 15+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 4,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 5.5+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 5.5+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 30,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 5.5+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K, score 2-3.2, subs 100K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 38,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 50K-230K, score 3.2-5.5, subs 100K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 8,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 230K-700K, score 2-5.5, subs 100K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 29,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?q=roblox&isShort=false&outlierScoreMin=2&outlierScoreMax=5.5&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "keyword \"roblox\", views 700K+, score 2-5.5, subs 100K+",
+   "niche": "q:roblox",
+   "cat": null,
+   "q": "roblox",
+   "n": 17,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=100000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 2-3.2, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=100000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 2-3.2, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=100000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 3.2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=100000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 3.2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=50000&viewCountMax=100000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 5.5-15, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=100000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 5.5-15, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=50000&viewCountMax=100000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 15+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 31,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=100000&viewCountMax=230000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 15+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 5.5-15, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 5.5-15, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 15+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 24,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 15+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 32,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=230000&viewCountMax=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 2-3.2, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 21,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 3.2-5.5, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 27,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 2-3.2, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 3.2-5.5, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=230000&viewCountMax=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 5.5-15, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 39,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=230000&viewCountMax=700000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 15+, subs 0-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 37,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 5.5-15, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=230000&viewCountMax=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 230K-700K, score 15+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=5.5&outlierScoreMax=15&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 5.5-15, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=15&viewCountMin=700000&subscriberCountMin=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 700K+, score 15+, subs 100K+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=100000&subscriberCountMax=3000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 2-3.2, subs 0-3K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=3000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 2-3.2, subs 3K-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=100000&viewCountMax=230000&subscriberCountMax=3000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 2-3.2, subs 0-3K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=3000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 2-3.2, subs 3K-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=100000&subscriberCountMax=3000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 3.2-5.5, subs 0-3K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=3000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 3.2-5.5, subs 3K-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=100000&viewCountMax=230000&subscriberCountMax=3000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 3.2-5.5, subs 0-3K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 0,
+   "ended": true,
+   "split": false
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=3.2&outlierScoreMax=5.5&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=3000&subscriberCountMax=100000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 3.2-5.5, subs 3K-100K",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 2-3.2, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=50000&viewCountMax=100000&subscriberCountMin=3000000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 50K-100K, score 2-3.2, subs 3M+",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  },
+  {
+   "url": "/pro/outliers?category=20&isShort=false&outlierScoreMin=2&outlierScoreMax=3.2&viewCountMin=100000&viewCountMax=230000&subscriberCountMin=100000&subscriberCountMax=3000000&minDuration=279&relativeTimeRange=30d",
+   "label": "Gaming, views 100K-230K, score 2-3.2, subs 100K-3M",
+   "niche": "Gaming",
+   "cat": 20,
+   "q": null,
+   "n": 40,
+   "ended": false,
+   "split": true
+  }
+ ]
+}

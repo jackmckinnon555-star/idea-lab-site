@@ -1,0 +1,695 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-eyes-only",
+  "title": "Eyes Only",
+  "format": "blind-pick creature bracket",
+  "tags": [
+   "Versus",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Choose Your Starter Pokemon (the pick-by-one-clue videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "Nintendo and The Pokemon Company (the creatures); picking blind is nobody's",
+   "alternatives": [
+    "Our own creatures, picked from behind a curtain with only their eyes showing, then thrown straight into a bracket"
+   ],
+   "match": "choose your starter|starter pok[eé]mon",
+   "search": [
+    "choose your starter pokemon by only seeing its eyes",
+    "choose your starter pokemon"
+   ]
+  },
+  "pitch": "Every round, three creatures hide behind a curtain with only their eyes showing. Pick one, see what you really got, and take it into a quick fight against a friend's pick.",
+  "video_title": "Pick Your Fighter By ONLY Its Eyes",
+  "alt_titles": [
+   "I Picked The Cutest Eyes And Got A Monster",
+   "Choose Blind, Then Fight"
+  ],
+  "contest": "Everyone against everyone in a bracket: each round you pick a creature by its eyes alone and fight with it, and the last player unbeaten wins.",
+  "why_now": "The lead is Vintendo's Choose Your Starter Pokemon By Only Seeing Its Eyes, {v:zEZDMTyoE8E} at {m:zEZDMTyoE8E} its channel's normal on ViewStats. The same pick-by-one-clue format is working on other channels too: raidawayplus's Choose Your Starter Pokemon From Their Location Theme has {v:exDiErv3Bp0} at {m:exDiErv3Bp0} its channel's normal, and Vintendo's earlier Choose Your Starter Pokemon But There's ACTUALLY 5 had {v:Nl_UqyHFNRA} at {m:Nl_UqyHFNRA} its channel's normal in the 2 Dec sweep. Why they did well: picking with one clue, then the reveal of what you actually got. Strike what will not carry: the Pokemon themselves and the audience that comes with them. What is left is the blind pick and the reveal, and that works with creatures of our own.",
+  "beats": [
+   "Up to twelve players. Each round a curtain shows three pairs of eyes: big and round, tiny and mean, sleepy.",
+   "Everyone picks a pair in ten seconds. Then the curtain drops and you see what you chose.",
+   "Picks are paired off for a thirty-second fight in a small ring. Every creature has one move and one weakness.",
+   "Losers drop to the stands and can throw snacks that boost the fighter they backed.",
+   "The bracket narrows to a final, and the last unbeaten player wins."
+  ],
+  "thumbnail": "Three pairs of glowing eyes behind a red curtain, his avatar pointing at the cutest pair, and beside it the reveal: a huge spiky creature with those same tiny eyes.",
+  "lead": "zEZDMTyoE8E",
+  "proof": [
+   "exDiErv3Bp0",
+   "Nl_UqyHFNRA"
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 1,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "choose your starter|starter pok[eé]mon",
+  "trend_label": "Choose Your Starter videos",
+  "trend_topic": "choose your starter|starter pok[eé]mon",
+  "search": [
+   "choose your starter pokemon by only seeing its eyes",
+   "choose your starter pokemon"
+  ],
+  "own": {
+   "label": "Choose Your Starter videos",
+   "match": "choose your starter|starter pok[eé]mon"
+  },
+  "hooks": [
+   {
+    "label": "\"Only\" one clue titles",
+    "match": "\\b(only|just) (seeing|its|their|by)\\b"
+   },
+   {
+    "label": "Pick or choose titles",
+    "match": "\\b(choose|pick)\\b"
+   }
+  ],
+  "case": "Creature fights already hold players on All Out: the busiest game there is one ({ao:675095a0e905a4db3fee01af}). Ours takes the collecting out and keeps only the blind pick and a short fight, so a whole match fits in one sitting.",
+  "on_all_out": "Creature battling is All Out's biggest kind ({ao:675095a0e905a4db3fee01af}), and there are smaller pick-and-fight games ({ao:6acd15b9b6f6dcec71995698}, {ao:6ab215f268c5942386136145}). Nothing found by name picks a fighter blind. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "675095a0e905a4db3fee01af",
+    "why": "Catch creatures and battle them",
+    "differs": "There, players catch and raise a team over many sessions. Ours has no collecting: a new blind pick every round and a bracket that ends in ten minutes."
+   },
+   {
+    "id": "6acd15b9b6f6dcec71995698",
+    "why": "Pets that fight, rolled by chance",
+    "differs": "A roll gives you a pet; ours shows the eyes first and lets you choose, so the laugh is in the wrong guess."
+   },
+   {
+    "id": "6ab215f268c5942386136145",
+    "why": "A battle game built on picking units"
+   }
+  ],
+  "holds": "The pick is a gamble every round and the reveal is a laugh every round, so nobody plays the same match twice. New creatures are cheap to add, and each one is a new pair of eyes to learn.",
+  "risk": "Fishermon owns creature fights on All Out, so players may see ours as a smaller version of it. The fights have to stay short and simple, or the game turns into a stats sheet and the blind pick stops mattering.",
+  "too_close": "No Pokemon names, shapes, types or the word starter in the game. Our creatures are our own, and nothing in the look should echo Fishermon's fish.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "The format ran well above normal on two channels: {m:zEZDMTyoE8E} and {m:Nl_UqyHFNRA} for Vintendo, and {m:exDiErv3Bp0} for raidawayplus."
+   },
+   {
+    "label": "Against",
+    "text": "These are small channels on a format built on Pokemon, and the views are lower than the scores suggest: {v:exDiErv3Bp0} on the best of them. The pull of the real creatures is part of it, and we cannot use them."
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "A curtain with eyes, a set of creatures each with one move and one weakness, a small ring and a bracket. About twelve creatures to start; the eyes have to read on a phone."
+  },
+  "loop": {
+   "do": "Pick a pair of eyes, see what you got, and fight with it.",
+   "get": "A reveal and a result every minute.",
+   "again": "Every round is a new blind pick, and a match is over in about ten minutes."
+  },
+  "detail": [
+   "A new player learns the game from the first curtain: three pairs of eyes, ten seconds to choose, and then the reveal. The first pick is a guess; by the third, players are reading eyes for size and mood, and still getting it wrong.",
+   "The middle of a match is the bracket. Fights are thirty seconds in a small ring, one move each, so a good read of the other creature's weakness wins more than speed. Knocked-out players sit in the stands and throw snacks at the fighter they backed, so nobody waits with nothing to do.",
+   "The final is two players and one last curtain. The winner takes a crown into the next match, which everyone can see, and the lobby goes again."
+  ],
+  "options": [
+   {
+    "name": "Pairs only",
+    "text": "The first version: two players, three rounds, best of three. It tests the pick and the reveal before a bracket is built. Most rounds won wins."
+   },
+   {
+    "name": "Other clues",
+    "text": "Some rounds show a shadow, a footprint or a sound instead of the eyes. Same bracket, and the last unbeaten player wins."
+   },
+   {
+    "name": "Teams of three",
+    "text": "Each player picks blind for a team, and the three creatures fight together. The last team with a creature standing wins."
+   },
+   {
+    "name": "Winter eyes",
+    "text": "A snow coat where every creature wears a scarf over half its face. Won the same way."
+   },
+   {
+    "name": "A new creature each week",
+    "text": "One new pair of eyes added every week, with a board for the most finals reached. It gives players a day to come back on."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-two-realms",
+  "title": "Two Realms",
+  "format": "whole-lobby two-side war",
+  "tags": [
+   "Team versus",
+   "20 to 50 players"
+  ],
+  "topic": {
+   "name": "Minecraft player wars (End vs Nether, Nether vs Overworld)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "the Minecraft creators who run them (the sides are Mojang's); a big two-side war is nobody's",
+   "alternatives": [
+    "One big lobby split into a fire side and an ice side, fighting over the bridges between them"
+   ],
+   "match": "player (minecraft )?war|nether vs|vs nether",
+   "search": [
+    "minecraft player war end vs nether",
+    "minecraft war nether vs overworld"
+   ]
+  },
+  "pitch": "The whole lobby is split into two sides, fire and ice, on two halves of one map. Hold the bridges, push into their land, and knock over their tower before they reach yours.",
+  "video_title": "50 Players, 2 Sides, 1 Winner",
+  "alt_titles": [
+   "Fire vs Ice: The Biggest War In All Out",
+   "Our Side Has To Win This War"
+  ],
+  "contest": "One side against the other: the side that knocks over the enemy tower first wins, or the side holding more bridges when the clock runs out.",
+  "why_now": "The lead is spokeishere's Minecraft player war, End vs Nether, {v:FZcTjE_PdBU} at {m:FZcTjE_PdBU} its channel's normal on ViewStats. The 2 Dec sweep had the one before it, parrotx2's player war of Nether vs Overworld, {v:-YEo4K3UcRk} at {m:-YEo4K3UcRk} its channel's normal, and flamefragsmc's server event Protecting the Tomb of the Minecraft Mafia has {v:XbNyc7Azh7A} at {m:XbNyc7Azh7A}. Why they did well: a huge crowd split into two sides, and the viewer picks one. Strike what will not carry: these are big Minecraft channels with their own audiences, running about twice their normal, and the thousands of players were their fans. What is left is the two-side war itself, which All Out can hold at a smaller size in one lobby.",
+  "beats": [
+   "Everyone joins and is sorted into fire or ice. Each side has a home half of the map and a tower at the back.",
+   "Three bridges cross the middle. Holding a bridge lets your side build a ramp further into their land.",
+   "Players fight with knockback weapons, so a fight on a bridge ends with someone in the river.",
+   "Halfway through, the river freezes or boils, and the middle opens up for a big push.",
+   "The first side to knock over the other's tower wins. If the clock runs out, the side holding more bridges wins."
+  ],
+  "thumbnail": "A long bridge over a river, a wall of red players on one side and a wall of blue on the other, his avatar in front with a giant hammer raised.",
+  "lead": "FZcTjE_PdBU",
+  "proof": [
+   "-YEo4K3UcRk",
+   "XbNyc7Azh7A"
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 50
+  },
+  "trend_match": "player (minecraft )?war|nether vs|vs nether",
+  "trend_label": "Minecraft player war videos",
+  "trend_topic": "player (minecraft )?war|nether vs|vs nether",
+  "search": [
+   "minecraft player war end vs nether",
+   "minecraft war nether vs overworld"
+  ],
+  "own": {
+   "label": "Big player war videos",
+   "match": "player (minecraft )?war|nether vs|vs nether"
+  },
+  "hooks": [
+   {
+    "label": "\"vs\" titles",
+    "match": "\\bvs\\.?\\b"
+   },
+   {
+    "label": "Player count titles",
+    "match": "\\b[\\d,]+ players?\\b"
+   }
+  ],
+  "case": "Team wars already hold players on All Out: {ao:675ca48b432135705eb966f9} is one of its busiest games. Ours keeps the team fight and drops the small teams and the beds: one lobby, two sides, three bridges.",
+  "on_all_out": "Team base wars are there and busy ({ao:675ca48b432135705eb966f9}), with smaller ones beside it ({ao:6979d52bfe63568d505a407a}, {ao:670751a7553a37412d333787}). Nothing found by name splits a whole lobby into two sides. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "675ca48b432135705eb966f9",
+    "why": "Teams defend a base and break the others'",
+    "differs": "There, several small teams guard beds. Ours has only two sides of up to fifty, and the fight is over three bridges."
+   },
+   {
+    "id": "6979d52bfe63568d505a407a",
+    "why": "Castles attacked and defended",
+    "differs": "Ours is one big lobby on two halves of a map, not castle against castle."
+   },
+   {
+    "id": "670751a7553a37412d333787",
+    "why": "Battles over banners"
+   }
+  ],
+  "holds": "Picking a side is a reason to bring friends, and a side's win counts for everyone on it. The middle changes halfway through every match, so the last few minutes are never the same.",
+  "risk": "It needs full lobbies: a two-side war with eight players is a small skirmish. Bed Wars already gives All Out's players a team fight they know. And these Minecraft wars ran only about twice their channels' normal, so the topic is steady rather than hot.",
+  "too_close": "No End, Nether, Overworld, dragons or portals, and nothing that looks like blocks. Fire and ice are our own sides, and there are no beds.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "Two big Minecraft wars two weeks apart, each above normal: {m:FZcTjE_PdBU} and {m:-YEo4K3UcRk}."
+   },
+   {
+    "label": "Against",
+    "text": "The views are the creators' own audiences doing their usual series: the Mafia tomb event ran at {m:XbNyc7Azh7A}, about the same, and these channels post a server war every few weeks."
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One map with two halves, three bridges, two towers, knockback weapons and a middle that changes halfway. Lobbies of up to fifty have to run smoothly on a phone."
+  },
+  "loop": {
+   "do": "Pick a side, hold a bridge, and knock players into the river.",
+   "get": "A bridge won or lost every minute, and a tower falling at the end.",
+   "again": "Matches take about ten minutes, and the losing side wants the rematch."
+  },
+  "detail": [
+   "A first match starts with the sort: fire or ice. A new player learns in the first minute that the bridges are where everything happens, and that a hit near the edge sends someone into the river.",
+   "The middle of a match is the push. A side that holds a bridge builds a ramp into the other half, and the fight moves toward a tower. Halfway through, the river freezes or boils, and the whole middle opens up.",
+   "A match ends when a tower falls or the clock runs out. The losing side is offered to swap or stay, and most stay for the rematch."
+  ],
+  "options": [
+   {
+    "name": "One bridge",
+    "text": "The first version: two sides, one bridge, one tower each. It tests whether a crowd fight is fun before the full map is built. The first tower down wins."
+   },
+   {
+    "name": "Captains",
+    "text": "Each side has a captain who can be knocked out only once. Knock out the enemy captain and their tower falls faster. The first tower down wins."
+   },
+   {
+    "name": "Snowball war",
+    "text": "A winter coat with snowballs for weapons and ice bridges that crack. Won the same way."
+   },
+   {
+    "name": "Weekly side score",
+    "text": "Every win adds to a weekly count for fire or ice, shown in the lobby. The side with more wins that week gets a banner."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-undetected",
+  "title": "Undetected",
+  "format": "sneak in past player guards",
+  "tags": [
+   "Sneak",
+   "1 guard to 3 sneakers"
+  ],
+  "topic": {
+   "name": "Breaking in undetected (the GTA 6 breach and robbery videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "Rockstar Games (GTA 6); sneaking past guards is nobody's",
+   "alternatives": [
+    "A museum after closing where some players guard and the rest sneak in for the prize without being seen"
+   ],
+   "match": "undetected",
+   "search": [
+    "gta 6 undetected",
+    "breached undetected"
+   ]
+  },
+  "pitch": "Some players are guards with torches. Everyone else sneaks into a museum after closing, grabs the prize and gets out. Step into a torch beam and you are caught.",
+  "video_title": "Steal The Diamond Without Being Seen",
+  "alt_titles": [
+   "If The Guards See You, You Lose",
+   "We Broke In UNDETECTED"
+  ],
+  "contest": "Guards against sneakers: sneakers win if one of them carries the prize out, and the guards win if they catch every sneaker first.",
+  "why_now": "The lead is hjdoogan's I Breached The Prison UNDETECTED in GTA 6, {v:ENVC5G6A4mY} at {m:ENVC5G6A4mY} its channel's normal on ViewStats. The same rule carries other GTA 6 videos this week: typicalgamer's Robbing TRILLIONAIRE Mansions has {v:AAbVu3r0mAI} at {m:AAbVu3r0mAI} its channel's normal. Why they did well: GTA 6 is new, and the one rule (get in without being seen) turns free roam into a contest. Strike what will not carry: GTA 6's own launch and its older audience, and its guns and police. What is left is the rule, which works with torches, a museum and friends as the guards.",
+  "beats": [
+   "Teams of guards and sneakers. Guards carry torches whose beams show on the floor.",
+   "Sneakers start outside and pick a way in: a window, a vent, the roof.",
+   "Inside, the prize sits in the middle room behind lasers that switch off for a few seconds at a time.",
+   "A caught sneaker goes to a cell, and a free sneaker can open it.",
+   "If one sneaker carries the prize out, the sneakers win. If every sneaker is caught, the guards win. Sides swap each round."
+  ],
+  "thumbnail": "His avatar in black hanging from a rope over a glowing diamond, a guard's torch beam passing a hand's width below his feet.",
+  "lead": "ENVC5G6A4mY",
+  "proof": [
+   "AAbVu3r0mAI",
+   "WXo35q3HAPw"
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "hide-and-seek",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "trend_match": "undetected",
+  "trend_label": "Undetected videos",
+  "trend_topic": "undetected",
+  "search": [
+   "gta 6 undetected",
+   "breached undetected"
+  ],
+  "own": {
+   "label": "Undetected break-in videos",
+   "match": "undetected"
+  },
+  "hooks": [
+   {
+    "label": "Without being seen",
+    "match": "undetected|without being (seen|caught)|\\bunseen\\b"
+   },
+   {
+    "label": "Steal or rob titles",
+    "match": "\\b(steal|stole|rob|robbing|robbed)\\b"
+   }
+  ],
+  "case": "Cops-and-robbers games are on All Out but small ({ao:6aac6db0c28cd2a40819faf6}, {ao:69fe17f5c7d3f2ab7f86587e}), and a one-hunter game is busy ({ao:6b02c3d6b85ea97fdadfa2ea}). Ours puts the sneaking first: guards who can only see what their torch lights, and one prize.",
+  "on_all_out": "Cops and robbers is there twice, with few players ({ao:6aac6db0c28cd2a40819faf6}, {ao:69fe17f5c7d3f2ab7f86587e}), and a one-monster hunt is busy ({ao:6b02c3d6b85ea97fdadfa2ea}). Nothing found by name is a sneak-in heist. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "6aac6db0c28cd2a40819faf6",
+    "why": "Robbers and police, by its name",
+    "differs": "Its name points to a chase across a city. Ours is one building, guards who see only by torchlight, and one prize to carry out."
+   },
+   {
+    "id": "69fe17f5c7d3f2ab7f86587e",
+    "why": "Cops against robbers",
+    "differs": "Ours has no chase on foot: being seen is being caught."
+   },
+   {
+    "id": "6b02c3d6b85ea97fdadfa2ea",
+    "why": "A hunter against a group",
+    "differs": "There, one player hunts as a monster. Ours has several guards, no scare, and the sneakers win by escaping with the prize."
+   }
+  ],
+  "holds": "Sides swap every round, so everyone gets to guard and to sneak. Each way in plays differently, and a new building is a cheap monthly update.",
+  "risk": "The wave rides GTA 6's launch, and that game's audience is older than his. Only one of the breach videos ran far above normal: hjdoogan's next one, the power plant, ran at {m:WXo35q3HAPw}. A sneak game needs guards who are fun to play, or nobody wants that side.",
+  "too_close": "Nothing from GTA 6: no city, cars, guns, police or its characters. Ours is a museum with torches. Stay clear of Hush Hall's hunter-by-noise rule: here guards see, and noise does nothing.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "The undetected rule did best of all the GTA 6 play videos in the sweep: {m:ENVC5G6A4mY} for the prison, and {m:AAbVu3r0mAI} for robbing mansions."
+   },
+   {
+    "label": "Against",
+    "text": "It is one creator's series, and the follow-up fell back to about his normal: {m:WXo35q3HAPw}."
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One museum with three ways in, torch beams that show on the floor, lasers on a timer, a cell and a prize. The beams have to be easy to read on a phone."
+  },
+  "loop": {
+   "do": "Creep past torch beams, time the lasers, and grab the prize.",
+   "get": "A near miss every few seconds, and a catch or an escape inside a few minutes.",
+   "again": "Sides swap every round, so the guard who caught you is the one you sneak past next."
+  },
+  "detail": [
+   "A first round starts outside the museum. A new sneaker learns in a minute that the torch beam on the floor is the danger, and a new guard learns that standing still in a doorway catches more than running about.",
+   "The middle of a round is the prize room. Lasers switch off for a few seconds at a time, so sneakers bunch up waiting, and that is when a guard walks in. A caught sneaker sits in a cell until a friend opens it.",
+   "A round ends with the prize out of the door or the last sneaker caught. Sides swap, the building gets a new way in, and the group goes again."
+  ],
+  "options": [
+   {
+    "name": "One guard",
+    "text": "The first version: one guard, three sneakers, one floor. It tests whether the beams are fair before anything else is built. The sneakers win by getting the prize out."
+   },
+   {
+    "name": "Lights out",
+    "text": "Every minute the power cuts for five seconds and the torches are all the light there is. Same win."
+   },
+   {
+    "name": "Two prizes",
+    "text": "Two prizes in two rooms, and the sneakers have to get both out. The guards win by stopping either."
+   },
+   {
+    "name": "Snowed-in lodge",
+    "text": "A winter coat: a lodge in the snow where footprints show for a few seconds. Won the same way."
+   },
+   {
+    "name": "A new building each month",
+    "text": "A bank, a castle, a toy shop: one new building a month with its own ways in. A board counts the most prizes carried out."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-myth-run",
+  "title": "Myth Run",
+  "format": "race through true-or-false shortcuts",
+  "tags": [
+   "Race",
+   "4 to 12 players"
+  ],
+  "topic": {
+   "name": "Testing game myths (Fortnite Infinite and Rivals myth and clickbait tests)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "match": "\\bmyths?\\b|clickbait",
+   "search": [
+    "busted every myth fortnite infinite",
+    "testing clickbait myths"
+   ]
+  },
+  "pitch": "A race course covered in signs: jump here for a secret launch, this wall is fake, the lava is safe. Some are true and some are traps, and they change every round. Trust the right ones and you win.",
+  "video_title": "Testing Myths To WIN The Race",
+  "alt_titles": [
+   "Only ONE Of These Shortcuts Is Real",
+   "Is This Myth True? Jump And Find Out"
+  ],
+  "contest": "Everyone races everyone: the first player across the finish wins the round, and the most round wins takes the game.",
+  "why_now": "The lead is Tomato's I Busted EVERY MYTH in Fortnite Infinite, {v:Y-gNmGnEAZY} at {m:Y-gNmGnEAZY} its channel's normal on ViewStats. Testing myths is working across games this week: Macmacs's I Tested Clickbait Fortnite Infinite Shorts has {v:hSkCdTCmx24} at {m:hSkCdTCmx24} its channel's normal, and jetski2saucy's Testing Clickbait Myths To See If They're Real on Rivals has {v:GOipyeskKK8} at {m:GOipyeskKK8}. Why they did well: a new game is full of claims, and kids want to know which are true. Strike what will not carry: Fortnite Infinite's launch and the creators' own audiences. What is left is the test itself, will this work or not, and a race makes every test a gamble.",
+  "beats": [
+   "Up to twelve players on a race course with signs everywhere: secret launch pads, fake walls, safe lava.",
+   "Every sign is a shortcut if it is true and a trap if it is not. The course shuffles which ones are true each round.",
+   "Players who test a sign first show everyone else the answer, so being brave helps the others too.",
+   "Halfway, a big sign promises the best shortcut of all, and someone always tries it.",
+   "The first player across the line wins the round. Most round wins takes the game."
+  ],
+  "thumbnail": "His avatar mid-jump toward a sign reading SECRET LAUNCH PAD, one friend flying high off a pad behind him and another falling through a fake floor.",
+  "lead": "Y-gNmGnEAZY",
+  "proof": [
+   "hSkCdTCmx24",
+   "GOipyeskKK8"
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "\\bmyths?\\b|clickbait",
+  "trend_label": "Myth-testing videos",
+  "search": [
+   "busted every myth fortnite infinite",
+   "testing clickbait myths"
+  ],
+  "own": {
+   "label": "Myth-testing videos",
+   "match": "\\bmyths?\\b|clickbait"
+  },
+  "hooks": [
+   {
+    "label": "Testing titles",
+    "match": "\\b(test|testing|tested|busted)\\b"
+   },
+   {
+    "label": "Real or fake titles",
+    "match": "\\b(real|fake|true)\\b"
+   }
+  ],
+  "case": "Courses where the wrong step drops you are played on All Out ({ao:6aeeaa50d1cc6be5c5582c3a}, {ao:6aef34f048c1e645f9bd9730}). Ours turns every step into a claim to test, and the reward for a true one is a shortcut, not just staying alive.",
+  "on_all_out": "A guess-the-safe-step game is there ({ao:6aeeaa50d1cc6be5c5582c3a}), and so is a stay-off-the-floor game ({ao:6aef34f048c1e645f9bd9730}). Nothing found by name is a race built on testing claims. These were read from their names and figures, not played.",
+  "all_out_like": [
+   {
+    "id": "6aeeaa50d1cc6be5c5582c3a",
+    "why": "Pick the safe glass or fall",
+    "differs": "There, each step is a coin toss on one bridge. Ours is a race with signs that make claims, shortcuts that pay off, and a course that shuffles each round."
+   },
+   {
+    "id": "6aef34f048c1e645f9bd9730",
+    "why": "Stay off the floor or you are out"
+   }
+  ],
+  "holds": "A round is a couple of minutes and the true signs move every round, so no one can learn the course by heart. New kinds of sign are cheap to add.",
+  "risk": "The myth videos ride new launches (Fortnite Infinite this week), and they ran about twice their channels' normal, not more. If the signs feel random, the race turns into a coin toss and stops being fun.",
+  "too_close": "Nothing from Fortnite or Rivals: no maps, items or skins from either. Stay clear of the glass-bridge game: no tiles to guess between.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "Three channels on two games, each above normal: {m:Y-gNmGnEAZY}, {m:hSkCdTCmx24} and {m:GOipyeskKK8}."
+   },
+   {
+    "label": "Against",
+    "text": "The topic follows whatever game is new, and none of the three ran far above normal: the biggest of them has {v:Y-gNmGnEAZY}."
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One course, a set of signs that can be true or a trap, and a shuffle each round. The traps have to be funny, not punishing: a fall back to the last checkpoint, not out of the game."
+  },
+  "loop": {
+   "do": "Read a sign, decide whether to trust it, and jump.",
+   "get": "A shortcut or a fall every few seconds.",
+   "again": "The true signs move each round, and a round takes a couple of minutes."
+  },
+  "detail": [
+   "A new player learns the course from the first sign: a launch pad that says secret. Someone tries it and either flies ahead or drops back, and everyone behind now knows. Inside a minute the race is about who dares go first.",
+   "The middle of a round is the gamble. Testing a sign first is the only way to get a big lead, but it shows the answer to everyone behind you. Halfway there is one big sign that promises the best shortcut, and it is a trap about half the time.",
+   "A round ends at the finish line. The signs shuffle, the leader board shows round wins, and the group goes again until someone has the most."
+  ],
+  "options": [
+   {
+    "name": "Five signs",
+    "text": "The first version: a short course with five signs, shuffled each round. It tests whether the gamble is fun before more are made. The first across wins."
+   },
+   {
+    "name": "Fake your own sign",
+    "text": "Each player can post one sign of their own, true or a trap, before the round starts. The first across still wins."
+   },
+   {
+    "name": "Teams",
+    "text": "Two teams, and a sign tested by one team stays hidden from the other. The team with the most players finished wins."
+   },
+   {
+    "name": "Winter course",
+    "text": "A snow coat where some signs promise a safe frozen lake. Won the same way."
+   },
+   {
+    "name": "Myth of the week",
+    "text": "One new kind of sign each week, with a board for the fastest round. It gives players a reason to come back."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-sun-out",
+  "title": "Sun Out",
+  "format": "crew race to put out a sun",
+  "tags": [
+   "Team race",
+   "2 crews of 2 to 6"
+  ],
+  "topic": {
+   "name": "Hired to put out the sun (the co-op job game big channels played this week)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "its developers; putting out a sun is nobody's",
+   "alternatives": [
+    "Two crews, two small suns, and a race to cool yours first with water, ice and snow"
+   ],
+   "match": "put out the sun|extinguish the sun",
+   "search": [
+    "hired to put out the sun",
+    "extinguish the sun"
+   ]
+  },
+  "pitch": "Two crews, two small suns burning over a floating city. Haul water, ice and snow up to your sun and throw it in. The first crew to put theirs out wins, and you can steal from the other crew's pile.",
+  "video_title": "First Team To Put Out The SUN Wins",
+  "alt_titles": [
+   "We Had To Put Out The Sun",
+   "Our Sun vs Their Sun"
+  ],
+  "contest": "Crew against crew: the first crew to put out its own sun wins, and stealing the other crew's water is allowed.",
+  "why_now": "The lead is Beckbroplays's We Got Hired to Put Out the Sun, {v:B6pHBeNldr4} at {m:B6pHBeNldr4} its channel's normal on ViewStats. Blitz played the same game the same week: I was hired to extinguish the sun has {v:QV35kvWabWw} at {m:QV35kvWabWw} its channel's normal. Why they did well: two big friend-group channels played a new co-op job game with a silly goal. Strike what will not carry: their audiences, and that it is a game people already play. What is left is the goal itself, a sun to put out, and it only becomes ours as a race between two crews.",
+  "beats": [
+   "Two crews of up to six, two small suns over a floating city.",
+   "Water, ice and snow sit in piles around the city. Carry them up ladders and jet pads and throw them in.",
+   "Each sun flares now and then and blows nearby players back down.",
+   "Either crew can raid the other's pile, so someone has to stay home and guard.",
+   "The first crew to put its sun out wins."
+  ],
+  "thumbnail": "A huge glowing sun over a city, his avatar on a jet pad throwing a bucket of water into it, the other crew's sun burning in the background.",
+  "lead": "B6pHBeNldr4",
+  "proof": [
+   "QV35kvWabWw"
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "trend_match": "put out the sun|extinguish the sun",
+  "trend_label": "Put out the sun videos",
+  "trend_topic": "put out the sun|extinguish the sun",
+  "search": [
+   "hired to put out the sun",
+   "extinguish the sun"
+  ],
+  "own": {
+   "label": "Put out the sun videos",
+   "match": "put out the sun|extinguish the sun"
+  },
+  "hooks": [
+   {
+    "label": "\"First to\" titles",
+    "match": "\\bfirst (team|to|one)\\b"
+   },
+   {
+    "label": "\"Hired\" titles",
+    "match": "\\bhired\\b"
+   }
+  ],
+  "case": "Nothing on All Out is built on a goal this silly, and team races are a kind its players know. Ours keeps the silly goal and adds what the source game lacks: another crew to beat and steal from.",
+  "on_all_out": "Nothing found by name puts out a sun or races crews to a shared goal. These were read from their names and figures, not played.",
+  "all_out_like": [],
+  "holds": "Each match is under ten minutes, the raids make every match different, and a crew that loses wants the rematch. New suns (a moon, a volcano) are easy coats.",
+  "risk": "This is the thinnest idea in the batch: only two videos, and both are big channels playing a game that already exists, which is most of why they did well. Carrying water is close to a chore; the raids and the flares have to carry the fun, or it is a job with a scoreboard.",
+  "too_close": "Not the source game's name, its look or its job framing. Ours has no boss, no hiring and two suns, not one.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "Two big channels played it the same week, both above normal: {m:B6pHBeNldr4} and {m:QV35kvWabWw}."
+   },
+   {
+    "label": "Against",
+    "text": "Both are the creators' own audiences on a game that already exists, and there are no smaller channels on it in the sweep."
+   }
+  ],
+  "build": {
+   "size": "small",
+   "text": "One floating city, two suns that shrink as water goes in, piles of water, ice and snow, ladders and jet pads. The flares and the raids are the parts to get right."
+  },
+  "loop": {
+   "do": "Grab water, climb, throw, and raid the other crew's pile.",
+   "get": "Your sun shrinking with every throw, and theirs growing back when you steal.",
+   "again": "Matches take under ten minutes, and the loser wants the rematch."
+  },
+  "detail": [
+   "A new player learns the game from the first trip: grab a bucket, climb, throw, and watch the sun shrink a little. The first flare knocks someone off a ladder, and the crew learns to time the climb.",
+   "The middle of a match is the raids. The other crew's pile is close, so some players stop carrying and start stealing, and one player has to stay home and guard. The suns flare more often as they shrink.",
+   "A match ends when one sun goes out with a hiss and a cloud of steam over the city. The crews swap sides of the city, and the group goes again."
+  ],
+  "options": [
+   {
+    "name": "One sun, every player",
+    "text": "The first version: one sun, free for all, and whoever throws the most water in wins. It tests whether carrying and throwing is fun."
+   },
+   {
+    "name": "Ice is worth more",
+    "text": "Ice puts out three times as much as water but sits far away. Same win: first sun out."
+   },
+   {
+    "name": "Moon night",
+    "text": "A coat where the crews light a moon instead, carrying lanterns up. Won the same way."
+   },
+   {
+    "name": "Weekly fastest crew",
+    "text": "A board for the fastest sun put out each week. It gives crews a reason to come back."
+   }
+  ]
+ }
+]

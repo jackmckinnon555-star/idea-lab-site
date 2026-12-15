@@ -1,0 +1,509 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-lock-up",
+  "title": "Lock Up",
+  "format": "fortify a house, then the other team breaks in",
+  "tags": ["Versus", "4 to 12 players"],
+  "topic": {
+   "name": "Security House (the Minecraft \"vs Security House\" and safest-base videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "seen": [],
+   "match": "security house|safest (house|base|room)|can'?t get into my (minecraft )?base",
+   "search": ["minecraft security house", "minecraft noob vs pro safest house build battle"]
+  },
+  "pitch": "One team gets three minutes to turn a plain house into a fortress: walls, doors, locks and gadgets. Then the other team gets three minutes to break in and grab the prize inside. Swap sides and see who got in faster.",
+  "video_title": "We Built The SAFEST House, Can My Friends Break In?",
+  "alt_titles": ["Builders vs Breakers", "3 Minutes To Lock It Up"],
+  "contest": "Team against team, one round each way: the breakers win a round by grabbing the prize before the clock runs out, and the team that breaks in faster across both rounds wins.",
+  "why_now": "The security-house format is running above normal on ViewStats on kids' Minecraft channels. The lead is a JJ and Mikey fan channel's GRINCH vs Security House, {v:KW2BHsvuGrk}, {m:KW2BHsvuGrk} its channel's normal on ViewStats, a week old, and the same channel's SNOWMAN vs Security House a week before it has {v:LJFbjkjs_Ts}, {m:LJFbjkjs_Ts} its channel's normal. Two other channels have the same idea from the other side: Granny Can't Get Into My Minecraft Base, {v:SCp2cGLvEA8}, {m:SCp2cGLvEA8} its channel's normal, and Can I Die In Minecraft's Safest Room?, {v:O_uBIWUBlN4}, {m:O_uBIWUBlN4} its channel's normal, a month old. The direction is steady: the newest security-house video has more views at a week than the one before it had at two. Why they did well: a house that looks safe, and a pest that keeps finding the one gap. Strike what will not carry: the JJ and Mikey characters and those channels' own audiences, and the Christmas villains. What is left is build a defence against the clock and watch your friends try to beat it, which a game of ours can be built on. ViewStats shows these as Minecraft videos; no Roblox or All Out game has the format by name.",
+  "beats": [
+   "Two teams, one plain house each, and a prize on a table inside.",
+   "Builders get three minutes and a kit: walls, doors, locks, a trapdoor, a fan that blows people back.",
+   "Breakers get three minutes and a kit of their own: a hammer, a ladder, a drill and one small bomb.",
+   "The builders stay inside and can patch holes while the breakers work.",
+   "Swap sides. The quicker break-in wins the match."
+  ],
+  "thumbnail": "A tiny house wrapped in layers of walls and padlocks, his avatar on the roof holding a drill, the defenders inside pressing on the door.",
+  "lead": "KW2BHsvuGrk",
+  "proof": ["LJFbjkjs_Ts", "SCp2cGLvEA8", "O_uBIWUBlN4"],
+  "trend_match": "security house|safest (house|base|room)",
+  "trend_label": "Security house and safest-base videos",
+  "search": ["minecraft security house", "minecraft noob vs pro safest house build battle"],
+  "own": {
+   "label": "Security house and safest-base videos",
+   "match": "security house|safest (house|base|room)|can'?t get into my (minecraft )?base"
+  },
+  "hooks": [
+   {"label": "\"Safest\" titles", "match": "\\bsafest\\b"},
+   {"label": "\"vs\" titles", "match": "\\bvs\\b"}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One house plot per team, a small building kit that snaps to a grid, a breaking kit, and a three-minute clock each way. The parts to get right are walls that break in a satisfying way and a kit small enough that a house is done in time. Prove it first with one house and two players a side."
+  },
+  "all_out_like": [
+   {
+    "id": "675ca48b432135705eb966f9",
+    "why": "A busy defend-your-base game",
+    "differs": "Bed Wars is a long fight between bases; ours is two short timed rounds, build then break in, with the sides swapping."
+   },
+   {
+    "id": "6979d52bfe63568d505a407a",
+    "why": "A castle game by its name",
+    "differs": "By its name a war between castles; ours is one house, a build clock and a break-in clock."
+   },
+   {
+    "id": "6aa3beb993e01c26e732c459",
+    "why": "Keep a door shut, by its name",
+    "differs": "By its name one locked door; ours lets the defenders build the whole house and the attackers pick their way in."
+   }
+  ],
+  "on_all_out": "Base games are played there, Bed Wars above all ({ao:675ca48b432135705eb966f9}), and two small games read close by name ({ao:6979d52bfe63568d505a407a}, {ao:6aa3beb993e01c26e732c459}). Nothing found builds a house to a clock and then breaks into it. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Build walls and locks against the clock, then smash and climb your way into the other team's house.",
+   "get": "A house that held, or a break-in through the one gap they missed, every three minutes.",
+   "again": "Every round you learn a trick for the other side, so the next house is better and the next break-in is quicker."
+  },
+  "case": "Security-house videos keep landing above normal on kids' Minecraft channels, a new one a week, and the safest-base idea turns up on other channels too. Nothing on All Out builds to a clock and then breaks in, and both halves are things players do with their hands.",
+  "holds": "Rounds are three minutes, the sides swap every round, and the house a team builds is different every time.",
+  "risk": "The videos are on one channel for the newest two, and Christmas villains gave them a seasonal lift. If the building kit is fiddly on a phone, nobody finishes a house in time.",
+  "too_close": "Nothing from the JJ and Mikey videos or from Minecraft: no characters, no villains, no block art. Our house, our kits.",
+  "outside": [
+   {"label": "Security houses on YouTube", "text": "The newest GRINCH vs Security House ran at {m:KW2BHsvuGrk} against its channel's normal a week after upload, and Granny Can't Get Into My Minecraft Base at {m:SCp2cGLvEA8}."},
+   {"label": "Against", "text": "The two newest videos are from one fan channel, and both ride Christmas villains."}
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the build clock starts, the kit shows walls, doors and locks, and the house in front of them has one open door and a prize on a table. Everyone throws up walls, and the first round is mostly learning that a wall with no gaps is harder than it looks.",
+   "The middle is the swap. The builders who just watched their house get drilled now hold the hammer, and they go straight for the trick that beat them. Defenders learn to stay inside and patch, so a break-in becomes a race between the drill and the repair.",
+   "A match ends after both sides have broken in, and the quicker break-in wins. A match is under ten minutes, and the losing team always has an idea for a better house, so the group goes again."
+  ],
+  "options": [
+   {"name": "One against one", "text": "The smallest first version: one small house, one builder, one breaker. The quicker break-in over two rounds wins, and it proves the kits."},
+   {"name": "Everyone breaks in", "text": "One team builds while every other team breaks into the same house at once. The first team to the prize wins, and the builders win if nobody gets in."},
+   {"name": "Spend the budget", "text": "Each part of the kit costs coins from one budget, so a team chooses between many cheap walls and a few strong ones. Won the same way, on the quicker break-in."},
+   {"name": "Snow fort", "text": "A winter coat for January: an ice house, snow walls that melt where the breakers light a fire, and a sled for the getaway. Won the same way."},
+   {"name": "House of the week", "text": "Each week the lobby shows the house that held out longest. Teams can try to break into it for a badge, and matches are still won on the quicker break-in."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-snap-hunt",
+  "title": "Snap Hunt",
+  "format": "photograph rare creatures, best shots win",
+  "tags": ["Free for all", "2 to 10 players"],
+  "topic": {
+   "name": "Caught on camera (the rare-mob and camera-hunt videos)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": null,
+   "seen": [],
+   "match": "caught on camera|using cameras? to find|rarest .{0,20}mobs",
+   "search": ["rarest minecraft mobs caught on camera", "using cameras to find minecraft"]
+  },
+  "pitch": "A night map full of shy creatures, each with its own rarity. Everyone gets a camera and ten shots. The rare ones only show up for a moment, and a sharp, close photo of one is worth more than a dozen blurry ones of the common kind.",
+  "video_title": "Whoever Takes The RAREST Photo Wins",
+  "alt_titles": ["10 Shots To Catch The Rarest Creature", "Caught On Camera: Who Got The Best Shot?"],
+  "contest": "Everyone against everyone: each photo is scored on the creature's rarity, how close and how sharp it is, and the highest total from ten shots wins the round.",
+  "why_now": "Camera-hunt videos are above normal on ViewStats on kids' Minecraft channels. The lead is a JJ and Mikey fan channel's Using Cameras to find SCARY Crying Villager, {v:QLa0BnEccEg}, {m:QLa0BnEccEg} its channel's normal on ViewStats, a week old. A week before it, a rarest-mobs-caught-on-camera video had {v:9S51j8BWXk4}, {m:9S51j8BWXk4} its channel's normal. Two channels in a fortnight, so it reads as rising, on a small sample. Why they did well: a glimpse of something rare that you only half see, and the wait for it to show. Strike what will not carry: the Minecraft mobs, the JJ and Mikey characters and those channels' audiences. What is left is hunting for a rare thing with a camera, which a game of ours can be built around: the shot is the action and the photo is the score.",
+  "beats": [
+   "A night map: a forest, a pond, a ruined barn. Creatures hide in all of it.",
+   "Everyone has a camera with ten shots and a short zoom.",
+   "Commons wander in the open. Rares appear for a few seconds after a sound, a light or a ripple.",
+   "Walking spooks them, crouching does not, and a flash sends everything nearby running.",
+   "At the end each player's best photos are shown and scored. Highest total wins."
+  ],
+  "thumbnail": "A glowing, wide-eyed creature half behind a tree in a viewfinder frame, his avatar crouched with a camera, a friend's flash going off in the background.",
+  "lead": "QLa0BnEccEg",
+  "proof": ["9S51j8BWXk4"],
+  "trend_match": "caught on camera|using cameras? to find",
+  "trend_label": "Caught-on-camera videos",
+  "search": ["rarest minecraft mobs caught on camera", "using cameras to find minecraft"],
+  "own": {
+   "label": "Caught-on-camera and camera-hunt videos",
+   "match": "caught on camera|using cameras? to find|rarest .{0,20}mobs"
+  },
+  "hooks": [
+   {"label": "\"Rarest\" titles", "match": "\\brarest\\b"},
+   {"label": "\"Whoever\" titles", "match": "\\bwhoever\\b"}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One night map, a dozen creatures with simple hide-and-show behaviour, a camera with a viewfinder, and a scorer that reads rarity, distance and whether the creature is in frame. The scoring reveal at the end is where the laughs are, so it has to be quick and clear. Prove it with three creatures and one map."
+  },
+  "all_out_like": [
+   {
+    "id": "6b02334571ca70969b02750d",
+    "why": "A camera game by its name",
+    "differs": "By its name a defence game; ours uses the camera to take photos that are scored."
+   }
+  ],
+  "on_all_out": "One busy game has a camera in its name ({ao:6b02334571ca70969b02750d}). Nothing found is about taking photos. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Creep up on a shy creature, frame it and take the shot before it runs.",
+   "get": "A photo with a score on it, and now and then a rare one nobody else got.",
+   "again": "Rounds are short, the rares turn up in new places each time, and the scoreboard shows whose shot was best."
+  },
+  "case": "Two kids' channels landed camera-hunt videos above normal inside a fortnight. All Out has no photo game, and taking a picture is a real action with a clear score.",
+  "holds": "The creatures move differently every round, the rare ones are a chase, and the reveal of everyone's photos is a moment the whole lobby watches together.",
+  "risk": "Two videos is a small sample, and both are Minecraft. The creature with the crying face is a mild scare; keep ours cute and odd, not frightening. If the scoring feels random, players stop caring about the shot.",
+  "too_close": "No Minecraft mobs, no JJ and Mikey, and nothing from Pokemon Snap's creatures or look. Our creatures are our own.",
+  "outside": [
+   {"label": "Camera hunts on YouTube", "text": "The rarest-mobs-caught-on-camera video ran at {m:9S51j8BWXk4} against its channel's normal, and the camera video a week later at {m:QLa0BnEccEg}."},
+   {"label": "Against", "text": "Only two videos so far, so the wave is young and could stay small."}
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the lights go down, the camera comes up, and a common creature wanders past close enough to shoot. The first photo pops up with a score, and right after it something rare flickers at the edge of the pond and is gone.",
+   "The middle is learning the map. Players find that crouching keeps creatures calm, that a ripple means something is about to surface, and that a friend's flash scares away the creature they were stalking. Ten shots is not many, so every shot is a choice.",
+   "A round ends when the clock runs out or everyone has used their shots, and each player's best three photos go up on a board with their scores. The winner is clear, the worst photo gets a laugh, and the next round starts on a new map."
+  ],
+  "options": [
+   {"name": "One creature, one map", "text": "The smallest first version: one map and three creatures, one of them rare. Highest photo score wins, and it proves the camera and the scorer."},
+   {"name": "Photo bounty", "text": "Each round names one creature, and the first sharp photo of it wins on the spot. Everyone else keeps hunting for second place."},
+   {"name": "Teams of two", "text": "One player lures with food or a light, the other shoots. The pair with the highest total wins."},
+   {"name": "Winter night", "text": "A snowy coat for January, with creatures that leave tracks and hide in drifts. Won the same way, on the highest total."},
+   {"name": "Album of the month", "text": "A monthly board of the rarest photos anyone has taken, shown in the lobby. Rounds are still won on the round's score."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-knockout-kart",
+  "title": "Knockout Kart",
+  "format": "kart race where last place drops out each lap",
+  "tags": ["Race", "4 to 12 players"],
+  "topic": {
+   "name": "Mario Kart World (its Knockout Tour update) and kart racing",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "Mario Kart is Nintendo's; kart racing is nobody's",
+   "alternatives": ["A kart race with pick-ups where the last kart over the line is out every lap"],
+   "seen": [
+    {"text": "Formula Racing - Mugello was fourth on Fortnite Creative's rising list on 14 Dec", "source": "https://livegamepicks.com/fortnite/"}
+   ],
+   "match": "mario kart|kart racing|knockout tour",
+   "search": ["mario kart world"]
+  },
+  "pitch": "Karts, pick-ups and a short track. At the end of every lap the kart in last place is out, until two are left for the final lap. Hold first and you are safe; sit at the back and you are gone.",
+  "video_title": "Last Place Every Lap Is ELIMINATED",
+  "alt_titles": ["Don't Finish Last", "12 Karts, 1 Winner"],
+  "contest": "Everyone against everyone: last place is knocked out at the end of every lap, and whoever crosses the line first on the final lap wins.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one kart outlier, two weeks old; the case is our YouTube searches on Mario Kart World and a racing map rising on Fortnite.",
+  "why_now": "ViewStats shows one kart video above normal: The New Mario Kart World Update Almost Ruined Us, {v:yq6WQwwldEA}, {m:yq6WQwwldEA} its channel's normal on ViewStats, two weeks old. Our YouTube searches add more channels in the last month: Shortcat's video on the new update and its Knockout Tour, {v:ubmvshs3Qpw}, Joe Bart's I Joined A Mario Kart Tournament, {v:BMFx2HfqQlI}, and a hundred-player Mario Kart Wii race, {v:8iagI6awRuw}. Racing is rising on Fortnite too: {f:w14-r5-formula}. The direction is level for Mario Kart, with a lift from the update, and up for racing on Fortnite. Why they did well: a race where anyone can be knocked from first to last by one pick-up, and the update's elimination mode makes every lap matter. Strike what will not carry: Nintendo's characters and tracks, and the big channels' own audiences. What is left is a kart race with pick-ups and a cut every lap, which a game of ours can be. All Out has no kart or racing game by name.",
+  "beats": [
+   "Twelve karts on a short loop with jumps and boost pads.",
+   "Boxes on the track give one pick-up: a boost, a banana-like slick, a bump, a shield.",
+   "At the end of each lap the kart in last place is out and turns into a ghost that can drop one slick.",
+   "The track changes a little every lap: a gate closes, a shortcut opens.",
+   "Two karts on the final lap. First over the line wins."
+  ],
+  "thumbnail": "Two karts side by side at a finish line, his kart a nose ahead, a row of ghost karts behind them with big red X marks.",
+  "lead": "yq6WQwwldEA",
+  "proof": ["ubmvshs3Qpw", "BMFx2HfqQlI", "8iagI6awRuw"],
+  "trend_match": "mario kart|kart",
+  "trend_label": "Mario Kart and kart racing videos",
+  "search": ["mario kart world"],
+  "own": {
+   "label": "Mario Kart and kart racing videos",
+   "match": "mario kart|kart racing|knockout tour|go-?kart"
+  },
+  "hooks": [
+   {"label": "\"Eliminated\" titles", "match": "eliminat"},
+   {"label": "\"Last place\" titles", "match": "last place"}
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One short track, a kart that drifts and boosts, four pick-ups and a lap counter that removes last place. The handling is the game: it has to feel good on a phone with one thumb. Prove it with four karts and no pick-ups first."
+  },
+  "all_out_like": [
+   {
+    "id": "6b131eedbcf7a47c8742ddff",
+    "why": "A race, by its name",
+    "differs": "By its name a flying race; ours is karts on a track, with a cut every lap."
+   },
+   {
+    "id": "6acaca8f615d418992c8927e",
+    "why": "A driving game by its name",
+    "differs": "By its name a highway chase; ours is a lap race with pick-ups."
+   }
+  ],
+  "on_all_out": "A flying race is busy there ({ao:6b131eedbcf7a47c8742ddff}) and a small chase game drives on a highway ({ao:6acaca8f615d418992c8927e}). Nothing found is a kart race. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Drift through corners, grab a pick-up and use it on the kart just ahead.",
+   "get": "A pass, a hit or a narrow escape from last place on every lap.",
+   "again": "A race is a few minutes, anyone can win the final lap, and the knocked-out want the next race."
+  },
+  "case": "Kart racing is one of the oldest things kids watch friends play, Mario Kart World's update gave it an elimination mode, and racing maps are rising on Fortnite. All Out has nothing like it by name.",
+  "holds": "Every lap ends in a cut, so there is always a fight at the back as well as the front, and the knocked-out still have a job as ghosts.",
+  "risk": "ViewStats has only one kart outlier, and Mario Kart videos run level, not up. Driving that feels bad on a phone would sink it, and players knocked out early may leave unless the ghost job is fun.",
+  "too_close": "No Nintendo characters, item looks, tracks or the Knockout Tour name. Our karts, our pick-ups, our tracks.",
+  "outside": [
+   {"label": "Mario Kart on YouTube", "text": "The New Mario Kart World Update Almost Ruined Us ran at {m:yq6WQwwldEA} against its channel's normal, and the update and tournament videos are from several channels this month."},
+   {"label": "Against", "text": "Only one ViewStats outlier, two weeks old, and Mario Kart's own wave is level."}
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the lights go green, the kart drifts round the first bend, and a box gives them a boost. At the end of the first lap a buzzer goes, the kart at the back turns into a ghost, and everyone understands at once that the back is the danger.",
+   "The middle of the race is the squeeze. With fewer karts the pick-ups matter more, players hold a slick for the kart just behind, and the ghosts drop slicks of their own to get back at whoever knocked them out. The track opens a shortcut on the later laps, which is a gamble.",
+   "The final lap is two karts and every ghost on the track. Whoever crosses first wins, the race is over in a few minutes, and the first one out is already in the next race."
+  ],
+  "options": [
+   {"name": "Four karts, no pick-ups", "text": "The smallest first version: one track, four karts, last place out each lap. It proves the driving before anything else is built."},
+   {"name": "Teams of two", "text": "Pairs share a fate: a pair is out only when both karts are at the back. The pair with a kart over the line first wins."},
+   {"name": "Battle arena", "text": "No laps: karts in a bowl with balloons, pop the others' balloons with pick-ups. The last kart with a balloon wins."},
+   {"name": "Ice track", "text": "A winter coat for January: an icy track with less grip and snow banks for shortcuts. Won the same way."},
+   {"name": "Cup of the week", "text": "Four tracks in a row each week, points for every lap survived. The highest total takes the cup and a badge."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-rail-rush",
+  "title": "Rail Rush",
+  "format": "crew train race, shovel coal and switch tracks",
+  "tags": ["Teams", "4 to 12 players"],
+  "topic": {
+   "name": "Train games on Roblox (Dead Rails, Hideout, Survive the Liminal Train)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (trains are nobody's)",
+   "alternatives": ["Two crews racing their own steam trains across a snowy map"],
+   "roblox": [116495829188952, 126585979330205, 111362636621019],
+   "seen": [
+    {"text": "Dead Rails had 35,422 playing on 14 Dec, against 19,035 in our log on 2 Dec", "source": "https://games.roblox.com/v1/games?universeIds=7018190066"}
+   ],
+   "match": "dead rails|liminal train|hideout roblox|train race",
+   "search": ["roblox survive the liminal train", "dead rails roblox"]
+  },
+  "pitch": "Two crews, two steam trains, one long track across the snow. Shovel coal to go faster, jump out to clear the line, and pull the levers at the junctions. Send the other train down the slow line if you get there first.",
+  "video_title": "2 Trains, 1 Finish Line: First Crew There Wins",
+  "alt_titles": ["Keep The Train Moving", "We Raced Steam Trains"],
+  "contest": "Crew against crew: the first train to reach the last station wins, and a crew can throw a junction lever to send the other train the long way.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one train video, two weeks old, and that one is a prank; the case is Roblox's player counts for three train games.",
+  "why_now": "Three train games are gaining players on Roblox at once. {f:w14-r5-deadrails}. {f:w14-r5-hideout}. {f:w14-r5-liminal}. The direction is up on all three across the week. On ViewStats there is one train video above normal, a video pranking a train driver, {v:VJlfhQnfGYk}, {m:VJlfhQnfGYk} its channel's normal on ViewStats, two weeks old. Why they did well: a train is a moving base that the group has to keep running together while the world goes past. Strike what will not carry: the Roblox games' own players and their zombie and horror stories. What is left is a crew keeping a train going, which we can turn into a race between two crews. All Out has no train game by name.",
+  "beats": [
+   "Two trains side by side at the first station, a crew in each.",
+   "The fire needs coal: shovel it and the train speeds up, stop and it slows.",
+   "Snowdrifts, a fallen tree and stray cows block the line. Someone has to jump down and clear them.",
+   "At each junction the first crew there can throw the lever and send the other train the long way.",
+   "The first train into the last station wins."
+  ],
+  "thumbnail": "Two steam trains racing side by side through snow, his avatar leaning out of the cab with a shovel, a friend on the other train yanking a lever.",
+  "proof": ["VJlfhQnfGYk"],
+  "trend_match": "dead rails|liminal train|train race",
+  "trend_label": "Roblox train game videos",
+  "search": ["roblox survive the liminal train", "dead rails roblox"],
+  "own": {
+   "label": "Train game videos",
+   "match": "dead rails|liminal train|\\btrains?\\b"
+  },
+  "hooks": [
+   {"label": "\"First\" titles", "match": "\\bfirst\\b"},
+   {"label": "Number titles", "match": "\\b2\\b"}
+  ],
+  "players": {"roblox": 116495829188952},
+  "build": {
+   "size": "medium",
+   "text": "Two trains on one track with junctions, a firebox that turns shovelling into speed, a few things that block the line, and levers. The shovel and the lever have to feel good; the rest is a map. Prove it with one train against a clock first."
+  },
+  "all_out_like": [],
+  "on_all_out": "Nothing found by name is a train or rail game. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Shovel coal, jump down to clear the line, and race to the junction lever.",
+   "get": "The train speeding up, the rival train slowed, and a lead that changes at every junction.",
+   "again": "A race is ten minutes, crews swap jobs, and the junctions mean the losing crew is never far behind."
+  },
+  "case": "Three train games are all gaining players on Roblox this week, the biggest of them close to doubling in under two weeks. All Out has no train game, and a race between two crews turns a co-op chore into a contest.",
+  "holds": "Every job on the train matters, the lead changes at each junction, and the crews can swap jobs between races.",
+  "risk": "ViewStats shows almost nothing on trains, so the case is player counts, not videos. The train games' players come for survival stories we are not copying. Shovelling can turn into a chore if the speed it buys is not felt.",
+  "too_close": "No zombies, no Frostbitten, nothing from Dead Rails, Hideout or the Liminal Train's maps. Our trains, our track.",
+  "outside": [
+   {"label": "Train games on Roblox", "text": "{f:w14-r5-hideout}."},
+   {"label": "Against", "text": "One ViewStats video, and it is a prank on a driver, not a race."}
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the whistle goes, the fire is low, and the coal pile is right there. Shovel and the train picks up; stop and the other train pulls ahead. Then the first snowdrift appears on the line and someone has to jump down.",
+   "The middle is the junctions. Each one has a lever the first crew can throw, so crews send a runner ahead on foot to get there first, and the trains trade the lead. Crews learn to split the jobs: a shoveller, a clearer and a runner.",
+   "The last stretch is a straight run to the station with both trains flat out. The first in wins, and the losing crew always knows which junction cost them, so they ask to swap jobs and go again."
+  ],
+  "options": [
+   {"name": "One train, one clock", "text": "The smallest first version: one crew races a clock to the station. The fastest crew of the day wins, and it proves the shovel and the lever."},
+   {"name": "Four trains", "text": "Four crews of two on a map with more junctions. The first train in wins."},
+   {"name": "Cargo run", "text": "Crates fall off on rough track and have to be thrown back on. The first train in with all its cargo wins."},
+   {"name": "Night line", "text": "A dark coat for January: lamps on the trains, a line lit only by the headlamp. Won the same way."},
+   {"name": "Line of the month", "text": "A new track each month with a board for the fastest run. Races are still won on the first train in."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-bake-off",
+  "title": "Bake Off",
+  "format": "timed bake-off on orders, most stars wins",
+  "tags": ["Free for all", "2 to 8 players"],
+  "topic": {
+   "name": "Build a Bakery (the Roblox bakery game)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (baking is nobody's)",
+   "alternatives": ["A kitchen race where everyone bakes the same orders by hand"],
+   "roblox": [113450637321433],
+   "seen": [
+    {"text": "Build a Bakery had 37,187 playing on 14 Dec, against 22,516 in our log on 2 Dec", "source": "https://games.roblox.com/v1/games?universeIds=9469309118"}
+   ],
+   "match": "build a bakery",
+   "search": ["build a bakery roblox"]
+  },
+  "pitch": "Everyone gets a kitchen and the same order board. Mix the dough, bake it to the right colour, decorate it and get it on the counter before the customer walks out. Burn it, drop it or get the topping wrong and the stars go to someone else.",
+  "video_title": "Whoever Bakes The BEST Cake Wins",
+  "alt_titles": ["We Ran A Bakery Race", "Don't Burn The Cake"],
+  "contest": "Everyone against everyone on the same orders: each finished bake earns up to three stars for speed and getting it right, and the most stars when the shop closes wins.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on it; the case is Roblox's player count for Build a Bakery.",
+  "why_now": "ViewStats shows no outlier on bakery games yet. The case is Roblox's own numbers: {f:w14-r5-bakery}. The direction is up, on players and on visits. Why it did well: making food with your hands and watching it come out of the oven, with a shop that grows. Strike what will not carry: the game's own players, and the shop-running, which has no winner. What is left is baking by hand to a clock, which we can make a contest: everyone gets the same orders and the best baker wins. All Out has no bakery or kitchen game by name, only one small game whose name mentions cooking.",
+  "beats": [
+   "Everyone has a kitchen in a row facing the same order board.",
+   "An order comes in: a cake with pink icing and three cherries.",
+   "Mix, pour, bake. The oven has a colour bar; take it out in the gold zone.",
+   "Decorate to match the picture and slide it onto the counter.",
+   "Stars for speed and getting it right. Most stars at closing time wins."
+  ],
+  "thumbnail": "A row of kitchens, his cake piled high and perfect, the friend next to him pulling a black, smoking cake out of the oven.",
+  "trend_match": "build a bakery",
+  "trend_label": "Build a Bakery videos",
+  "search": ["build a bakery roblox"],
+  "own": {
+   "label": "Bakery and baking game videos",
+   "match": "build a bakery|bakery|bake ?off|baking"
+  },
+  "hooks": [
+   {"label": "\"Best\" titles", "match": "\\bbest\\b"},
+   {"label": "\"Whoever\" titles", "match": "\\bwhoever\\b"}
+  ],
+  "players": {"roblox": 113450637321433},
+  "build": {
+   "size": "medium",
+   "text": "A row of kitchens, an order board, a mixer, an oven with a timing bar and a decorating step that is checked against a picture. The oven timing is the skill; it has to be readable at a glance. Prove it with one recipe and two kitchens."
+  },
+  "all_out_like": [
+   {
+    "id": "6aff7e5081fc4571535c1880",
+    "why": "Cooking, by its name",
+    "differs": "We cannot tell from the name what it is; ours is a timed bake-off on shared orders with a winner."
+   }
+  ],
+  "on_all_out": "One small game mentions cooking in its name ({ao:6aff7e5081fc4571535c1880}). Nothing found is a bakery or a kitchen race. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Mix, bake to the gold zone and decorate to match the order.",
+   "get": "A star rating on every bake, and a burnt cake next door to laugh at.",
+   "again": "A shop day is five minutes, orders get harder, and the scoreboard is always close."
+  },
+  "case": "Build a Bakery is gaining players fast on Roblox, so baking games have an audience now. Ours turns a shop with no winner into a bake-off with one.",
+  "holds": "Every order is a small race, the oven timing is a skill that improves, and the orders get harder through the day.",
+  "risk": "No videos back it yet, and the Roblox game's players may come for the calm shop, not a race. Baking is a softer theme than his usual games, so the burnt-cake moments carry the video.",
+  "too_close": "Nothing from Build a Bakery: no recipes, animal helpers, layout or name. Our kitchens, our recipes.",
+  "outside": [
+   {"label": "Build a Bakery on Roblox", "text": "{f:w14-r5-bakery}."},
+   {"label": "Against", "text": "ViewStats shows no bakery video above normal, so the audience for a video is unproven."}
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the shop opens, the first order is a plain loaf, and the kitchen shows mixer, oven and counter in a line. The oven bar slides through pale, gold and burnt, and the first loaf usually comes out a bit dark, which is the lesson.",
+   "The middle of the day brings harder orders: two layers, icing colours, toppings in a pattern. Players start to work two bakes at once, and that is when things burn. Rush hour doubles the orders for a minute near the end.",
+   "The shop closes, the stars are added up and the best baker is crowned. Five minutes a day, and the one who burnt the last cake always wants another day."
+  ],
+  "options": [
+   {"name": "One recipe, two bakers", "text": "The smallest first version: two kitchens, one cake recipe, ten orders. Most stars wins, and it proves the oven."},
+   {"name": "Steal the counter", "text": "Finished bakes sit on a shared counter for a moment, and a quick rival can sell yours as theirs. Most stars still wins."},
+   {"name": "Kitchen pairs", "text": "Two players share one kitchen, one mixing and one decorating. The pair with the most stars wins."},
+   {"name": "Gingerbread week", "text": "A winter coat for January: gingerbread and frosting orders and a snowy shop front. Won the same way."},
+   {"name": "Recipe of the week", "text": "A new hard recipe each week with a board for the fastest perfect bake. Days are still won on stars."}
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-swarm-wars",
+  "title": "Swarm Wars",
+  "format": "grow a bee swarm, fight over flower fields",
+  "tags": ["Free for all", "4 to 12 players"],
+  "topic": {
+   "name": "Bee Swarm Simulator (the Roblox bee game)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (bees are nobody's)",
+   "alternatives": ["A swarm of bees that follows you, grows as you gather, and fights other swarms for the best flowers"],
+   "roblox": [1537690962],
+   "seen": [
+    {"text": "Bee Swarm Simulator had 91,013 playing on 14 Dec, against 52,453 in our log on 2 Dec", "source": "https://games.roblox.com/v1/games?universeIds=601130232"}
+   ],
+   "match": "bee swarm",
+   "search": ["bee swarm simulator"]
+  },
+  "pitch": "Everyone starts with three bees that follow them around. Run through flower fields to gather pollen, take it home to make honey, and every jar of honey hatches another bee. Meet another swarm in the same field and the bees fight over it.",
+  "video_title": "Biggest Bee Swarm Wins",
+  "alt_titles": ["3 Bees vs 100 Bees", "Whoever Makes The Most Honey Wins"],
+  "contest": "Everyone against everyone: gather pollen and fight for the best fields, and whoever has the most honey when the bell rings wins.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one Bee Swarm video, two weeks old; the case is Roblox's player count for Bee Swarm Simulator.",
+  "why_now": "Bee Swarm Simulator is having a big December on Roblox: {f:w14-r5-bees}. The direction is up, day after day. ViewStats has one video on it above normal, a Bee Swarm Simulator video with every bee ability multiplied, {v:El5YE5ub3cs}, {m:El5YE5ub3cs} its channel's normal on ViewStats, two weeks old. Why it did well: a swarm that grows and follows you is a cute thing to show off, and gathering is simple enough for anyone. Strike what will not carry: the game's own players and its years of upgrades and quests. What is left is a swarm you grow by doing something, which we can make a short contest by putting every swarm in the same fields. All Out has no bee game by name.",
+  "beats": [
+   "Everyone spawns with three bees and a hive.",
+   "Run through a flower field and the bees gather pollen. Carry it home to make honey.",
+   "Every jar of honey hatches a new bee, so the swarm grows.",
+   "Two swarms in one field fight: the bigger swarm drives the smaller one off.",
+   "A rare golden field opens for one minute near the end. Most honey at the bell wins."
+  ],
+  "thumbnail": "His avatar running with a huge cloud of bees behind him, a friend with three bees running the other way.",
+  "proof": ["El5YE5ub3cs"],
+  "trend_match": "bee swarm",
+  "trend_label": "Bee Swarm Simulator videos",
+  "search": ["bee swarm simulator"],
+  "own": {
+   "label": "Bee swarm videos",
+   "match": "bee swarm|\\bbees?\\b"
+  },
+  "hooks": [
+   {"label": "\"vs\" titles", "match": "\\bvs\\b"},
+   {"label": "\"Biggest\" titles", "match": "\\bbiggest\\b"}
+  ],
+  "players": {"roblox": 1537690962},
+  "build": {
+   "size": "medium",
+   "text": "A small map of flower fields, a swarm that follows the player and grows, a hive that turns pollen into honey, and a simple rule for swarms that meet. Many bees on screen must stay smooth on a phone. Prove it with one field and two players."
+  },
+  "all_out_like": [],
+  "on_all_out": "Nothing found by name is a bee, swarm or flower game. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Run through flowers to gather pollen, carry it home and steer your swarm into rival fields.",
+   "get": "A new bee for every jar of honey, and a rival swarm chased off a field.",
+   "again": "A round is ten minutes, the swarm grows fast, and the golden field at the end can turn it."
+  },
+  "case": "Bee Swarm Simulator nearly doubled its players on Roblox in twelve days. All Out has no bee game, and a swarm that grows as you play is easy to understand in one look.",
+  "holds": "The swarm visibly grows, fields are worth fighting over, and the golden field near the end keeps the last minute open.",
+  "risk": "One ViewStats video, and the Roblox game's rise may be a December event that ends. Bee Swarm's players like long upgrade paths; a ten-minute round may feel thin to them. Hundreds of bees on screen could be heavy on a phone.",
+  "too_close": "Nothing from Bee Swarm Simulator: no bee types, bears, fields or names. Our bees, our map.",
+  "outside": [
+   {"label": "Bee Swarm on Roblox", "text": "{f:w14-r5-bees}."},
+   {"label": "Against", "text": "Only one ViewStats video on it, two weeks old."}
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: three bees buzz behind them, the nearest field lights up as they run through it, and the hive turns their first pollen into a jar and a fourth bee. The loop is clear before the first minute is out.",
+   "The middle is the fields. The best flowers are in the middle of the map, where every swarm ends up, and the bigger swarm drives the smaller one away. Small swarms learn to raid fields while the big ones are carrying pollen home.",
+   "A round ends at the bell, a minute after the golden field has opened and every swarm has rushed it. The jar counts go up, the biggest swarm is shown off, and the next round everyone starts with three bees again."
+  ],
+  "options": [
+   {"name": "Two players, one field", "text": "The smallest first version: one field, two hives. Most honey in five minutes wins, and it proves the swarm."},
+   {"name": "Hive teams", "text": "Teams share one hive and one swarm count. The team with the most honey wins."},
+   {"name": "Queen hunt", "text": "One queen bee flies around the map; the swarm that catches her doubles its honey for a minute. Most honey still wins."},
+   {"name": "Winter flowers", "text": "A snowy coat for January, with frost flowers that only open in the sun. Won the same way."},
+   {"name": "Biggest swarm of the week", "text": "A weekly board for the biggest swarm anyone reached in a round. Rounds are still won on honey."}
+  ]
+ }
+]

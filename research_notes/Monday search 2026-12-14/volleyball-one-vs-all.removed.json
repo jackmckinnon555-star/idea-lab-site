@@ -1,0 +1,95 @@
+{
+ "id": "volleyball-one-vs-all",
+ "title": "I Have To Beat ALL My Friends At Once in Volleyball",
+ "alt_titles": [
+  "1v1 Volleyball Tournament, Then The Winner Plays EVERYONE",
+  "Who Is The Best Volleyball Player In Our Group?"
+ ],
+ "game": "just volleyball",
+ "priority": "more",
+ "format": "1v1 bracket, then the champion against everyone",
+ "tags": [
+  "PC game",
+  "Tournament"
+ ],
+ "when": "Play today",
+ "why_now": "just volleyball is the new sports game of the month on Steam: [out since 16 Nov, with games from one against one up to six against six, and about 4,600 playing when read on 14 Dec](https://store.steampowered.com/app/5037200/). The videos on it run across gaming and streaming channels: xQc's two have {v:jjV836grmKs} and {v:pdun2xNrW_c}, ABEN's has {v:DeYBT4fEOM0}, and Daishi Games teaching his friends the game has {v:pTm0TRt4W6I}. He has a volleyball record of his own on Roblox: becoming the top player in Volley Bomb this month has {v:ZcFhXqUrj5A}, and his volleyball RNG video ran at {m:t7crKS9DWaI} of his normal at the time, a little under. So the sport is not a lift by itself. The bet is the bracket: a group tournament with a clear champion, and a last game where the champion has to stand alone against everyone he beat.",
+ "beats": [
+  "Four friends, a 1v1 knockout bracket, games to a short score.",
+  "The loser of each first-round game plays a quick 1v1 for third place.",
+  "The champion then plays one game alone against the other three on the far side of the net.",
+  "If he wins it, he keeps the title. If the three beat him, the title goes to whichever of them scored the most points in that game.",
+  "The last of the four does the forfeit."
+ ],
+ "detail": [
+  "The first games are friends learning the controls while trying to beat each other: missed serves, spikes into the net and one friend who is plainly better than the rest after three points. The bracket makes every game a knockout, so nobody gets to settle in.",
+  "It turns at the final, where the two best players in the group meet. The friends who lost watch from the side and talk the whole way through.",
+  "The last ten minutes are the champion alone against three. The game is built for teams, so three on a side should be an even fight against one good player, and everyone who lost gets a second shot at him. It ends on the last point of that game."
+ ],
+ "options": [
+  {
+   "name": "Six friends",
+   "title": "3v3 Volleyball But The Losers Swap Every Game",
+   "text": "With six, play teams of three; the losing team trades one player each game. Whoever has won the most games at the end wins."
+  },
+  {
+   "name": "Serve only",
+   "title": "Who Has The Best SERVE In Our Group? (just volleyball)",
+   "text": "No rallies: each friend serves ten balls at a target the others choose. The most hits wins."
+  },
+  {
+   "name": "Ranked",
+   "title": "Which Of Us Gets The HIGHEST Rank in Volleyball?",
+   "text": "Each friend plays ranked games for an hour. The highest rank at the end wins."
+  },
+  {
+   "name": "Handicap",
+   "title": "Volleyball But The Winner Plays With a HANDICAP",
+   "text": "Whoever wins a game must play the next one only spiking, never setting. Most games won wins."
+  }
+ ],
+ "thumbnail": "His player alone on one side of the net mid-spike, three friends on the other side all jumping to block. Text: 1 vs 3.",
+ "caution": "His own volleyball videos ran at about his normal, so the sport is not the lift; the bracket and the last game are. It is a paid game, so every friend needs a copy. Check in a private game that a one against three match can be set up before recording.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "jjV836grmKs",
+ "proof": [
+  "pdun2xNrW_c",
+  "DeYBT4fEOM0",
+  "pTm0TRt4W6I"
+ ],
+ "trend_match": "just volleyball",
+ "trend_label": "just volleyball videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "just volleyball game"
+ ],
+ "own": {
+  "label": "Volleyball videos",
+  "match": "volleyball|volley bomb"
+ },
+ "hooks": [
+  {
+   "label": "One against everyone titles",
+   "match": "\\b1 ?vs? ?(3|all)\\b|against (everyone|all)|at once"
+  },
+  {
+   "label": "Tournament titles",
+   "match": "tournament|bracket"
+  }
+ ],
+ "players": {
+  "steam": 5037200
+ },
+ "contest": "Friend against friend in a 1v1 knockout bracket, then the champion plays alone against the other three: beat them and he keeps the title, lose and it goes to whichever of them scored most.",
+ "shelf": "PC, browser and card games"
+}

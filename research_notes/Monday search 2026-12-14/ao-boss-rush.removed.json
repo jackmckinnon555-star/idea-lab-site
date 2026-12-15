@@ -1,0 +1,140 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-boss-rush",
+ "title": "Boss Rush",
+ "format": "squads race the same boss gauntlet",
+ "tags": [
+  "Versus",
+  "2 to 8 players"
+ ],
+ "topic": {
+  "name": "Boss rush videos (every boss in a row)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": null,
+  "alternatives": [
+   "Two squads fighting the same row of bosses side by side, first to clear the last one wins"
+  ],
+  "match": "boss rush|every boss|all boss(es)?",
+  "search": [
+   "boss rush every game",
+   "i killed all bosses"
+  ]
+ },
+ "pitch": "Two squads, two identical arenas, the same row of short boss fights. Beat the last boss before the other squad does.",
+ "video_title": "Who Can Beat EVERY Boss First?",
+ "alt_titles": [
+  "Boss Rush Race Against My Friends",
+  "Five Bosses, One Winner"
+ ],
+ "contest": "Squad against squad on the same row of bosses; the first squad to beat the last boss wins.",
+ "why_now": "The lead is soapyyyy's I Made a Boss Rush with EVERY Game Ever. Help., {v:OWqYyGqxLuw}, {m:OWqYyGqxLuw} its channel's normal on ViewStats, six days old when read. The new Silksong expansion has boss videos running high right now, such as crankytemplar's all-bosses run at {v:Ej5HupBxCTA}, {m:Ej5HupBxCTA} its channel's normal, three days old, and tyafkin_games' I KILLED ALL Bosses in Minecraft Survival had {v:4YSTEs8ECYg}, {m:4YSTEs8ECYg} its channel's normal a month ago. Why they did well: one big fight after another with no walking between, and the question of whether the next one is the one that stops you. Strike the Silksong release (a one-off) and each game's own fans: what is left is a fast row of boss fights, and racing a rival squad through it adds the contest. The Silksong videos are full playthroughs, not friends racing.",
+ "beats": [
+  "Two squads of up to four each get the same arena, side by side, with a window to see the other.",
+  "Five short bosses in a row, each with one big attack to dodge and one weak spot.",
+  "A downed player respawns at the next boss, so nobody sits out for long.",
+  "Beating a boss early sends a small hazard into the other squad's arena.",
+  "The first squad to beat the fifth boss wins."
+ ],
+ "thumbnail": "A giant cartoon snowman boss towering over his squad while the rival squad, through a glass wall, is already on a bigger boss.",
+ "lead": "OWqYyGqxLuw",
+ "proof": [
+  "Ej5HupBxCTA",
+  "4YSTEs8ECYg"
+ ],
+ "attrs": {
+  "platform": "All Out",
+  "format": "versus",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 8
+ },
+ "trend_match": "boss rush|every boss|all boss(es)?",
+ "trend_label": "Boss rush videos",
+ "trend_topic": "boss rush|every boss|all boss(es)?",
+ "search": [
+  "boss rush every game",
+  "i killed all bosses"
+ ],
+ "own": {
+  "label": "Boss videos",
+  "match": "\\bboss(es)?\\b"
+ },
+ "hooks": [
+  {
+   "label": "Every boss titles",
+   "match": "\\bevery boss|all boss"
+  },
+  {
+   "label": "Who can titles",
+   "match": "\\bwho can\\b"
+  }
+ ],
+ "case": "A boss-hunting game is already busy on All Out ({ao:6b14ee779bfb937f454cbe98}), only days after going public. Ours is a race between squads, so a fight that takes too long is a loss and every boss is a moment.",
+ "on_all_out": "A new boss-hunting game is busy there ({ao:6b14ee779bfb937f454cbe98}) and a smaller one shoots a boss ({ao:6ae2608cd0bb23f61c4d2d27}). Nothing found by name races two squads through the same bosses. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "6b14ee779bfb937f454cbe98",
+   "why": "Hunting one huge boss",
+   "differs": "By its tags it grows a player over time against one titan. Ours is five short fights in a row and a race against another squad, done in one sitting."
+  },
+  {
+   "id": "6ae2608cd0bb23f61c4d2d27",
+   "why": "A boss to shoot down"
+  }
+ ],
+ "holds": "Bosses are cheap to add one at a time, and the order can change each day. Squads want a rematch after a close finish.",
+ "risk": "Boss fights take craft to make readable on a phone. If one boss is much harder than the rest, every race is decided there.",
+ "too_close": "No bosses, looks or names from Silksong, Minecraft or any other game. Our bosses are our own, and stay cartoon and not gory.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "Boss-rush and all-bosses videos ran above normal on several channels: {m:OWqYyGqxLuw} for soapyyyy, {m:Ej5HupBxCTA} for crankytemplar and {m:4YSTEs8ECYg} for tyafkin_games."
+  },
+  {
+   "label": "Against",
+   "text": "Much of this month's boss interest is one game's new expansion, which will pass. Only soapyyyy's video is a boss rush in our sense, and none are friends racing each other."
+  }
+ ],
+ "build": {
+  "size": "large",
+  "text": "Five bosses with one attack and one weak spot each, two mirrored arenas and a hazard sender. Start with three bosses."
+ },
+ "loop": {
+  "do": "Dodge the boss's big attack and hit its weak spot with your squad.",
+  "get": "A boss down every minute or so, and a hazard thrown at the other squad.",
+  "again": "Close finishes, and a different boss order each day."
+ },
+ "detail": [
+  "The first boss is the lesson: a big slow attack with a warning, and a glowing weak spot. A new player has dodged and hit it within a minute and sees through the glass how far the other squad has got.",
+  "The middle bosses add a second idea each, and the hazards start flying between arenas. A squad that is behind can catch up by beating a boss quickly and sending trouble across.",
+  "The fifth boss is the race's finish. Ties are rare, and the losing squad usually asks for one more."
+ ],
+ "options": [
+  {
+   "name": "Three bosses",
+   "text": "The first version: three bosses, two squads. Proves the race works. First to beat the third wins."
+  },
+  {
+   "name": "Solo ladder",
+   "text": "Everyone for themselves, eight small arenas. First to beat the last boss wins."
+  },
+  {
+   "name": "Shuffled order",
+   "text": "The bosses come in a random order each match. Same win."
+  },
+  {
+   "name": "Winter boss",
+   "text": "A seasonal boss swapped into the row each month. Won the same way."
+  },
+  {
+   "name": "Weekly record",
+   "text": "A board for the fastest clear of the week's order."
+  }
+ ]
+}

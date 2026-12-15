@@ -1,0 +1,95 @@
+{
+ "id": "dumpster-gang-piles",
+ "title": "Whoever Steals The MOST Wins: 4 Raccoons, 1 House (Dumpster Gang)",
+ "alt_titles": [
+  "We Became RACCOONS and Robbed a House",
+  "Raccoon Heist But Everyone Keeps Their OWN Loot"
+ ],
+ "game": "Dumpster Gang",
+ "priority": "more",
+ "format": "every raccoon for himself, own pile counted",
+ "tags": [
+  "PC game",
+  "Raccoon heist"
+ ],
+ "when": "Play today",
+ "why_now": "Dumpster Gang is a new co-op game where a gang of raccoons breaks into houses, steals whatever they can carry and dodges an exterminator who jails them: [out on Steam since 3 Dec, one to four players, with about 5,000 playing when read on 14 Dec](https://store.steampowered.com/app/2870790/). The videos on it come from co-op channels across several countries: Obit's has {v:DB6fBDlCxeg}, BroughtYouThisThing's, titled Grand Theft Raccoon, has {v:AB6loHYhftk} and Tango Tek's has {v:jpB7UufDDLo}. They play it as a team. Stealing from under someone's nose is one of his strongest themes: in his Perfect Heist series, faking his death to steal ran at {m:w2HGO3thSHE} of his normal at the time and pickpocketing his friends at {m:zWjvlTUoz00}. This turns the raccoon gang into the same thing: four thieves in one house, each keeping his own haul.",
+ "beats": [
+  "Four raccoons, one house. Each friend picks a corner of the hideout as his pile.",
+  "Anything carried back to your own pile is yours. Grabbing from another raccoon's pile is allowed while he is out.",
+  "Get jailed by the exterminator and you lose what you are holding.",
+  "Three houses, three heists, piles counted after each.",
+  "The biggest total over three heists wins; the smallest pile has to carry the others' loot first on the next heist."
+ ],
+ "detail": [
+  "The first heist starts as teamwork, because the game is built for it: one raccoon distracts the exterminator while the others go in. It lasts about a minute before someone runs off with the thing the others were lifting together.",
+  "From there it is four thieves in one house. Friends race for the biggest items, raid each other's piles while the owner is out, and lead the exterminator to whoever is carrying the most. The jail is the turn: one capture can wipe a lead.",
+  "The last heist is the biggest house the group has reached, with the totals close. It ends with the four piles counted one item at a time."
+ ],
+ "options": [
+  {
+   "name": "One raccoon at a time",
+   "title": "Who Can Rob a House ALONE in Dumpster Gang?",
+   "text": "Each friend runs the same house alone against the clock while the others watch. The biggest haul wins."
+  },
+  {
+   "name": "Pairs",
+   "title": "2v2 Raccoon Heist: Which Team Steals More?",
+   "text": "Two pairs, two piles. The pair with the bigger pile after three heists wins."
+  },
+  {
+   "name": "One item called",
+   "title": "First Raccoon To Steal The TV Wins",
+   "text": "Each round one friend names an item in the house. The first to get it back to his pile wins the round."
+  },
+  {
+   "name": "Snitch",
+   "title": "One Raccoon Is Secretly Working For The EXTERMINATOR",
+   "text": "One friend is picked in secret to get the others jailed. If he gets two caught before the end, he wins; otherwise the biggest pile wins."
+  }
+ ],
+ "thumbnail": "Four raccoons in a living room each dragging something bigger than themselves, one with a TV, one with a turkey, and a man in an exterminator suit in the doorway. Text: MINE.",
+ "caution": "Make one of these: the page already has two stealing ideas, Steal An Egg and the two crews in Criminal Simulator. It is a co-op game turned into a contest, so check in a test run that items can be dropped in separate spots and stay there. It is a paid game, and four is the most it holds. The theme is cartoon raccoons stealing; nothing in it goes past that.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "AB6loHYhftk",
+ "proof": [
+  "DB6fBDlCxeg",
+  "jpB7UufDDLo",
+  "IGQFHp6fIbg"
+ ],
+ "trend_match": "dumpster gang",
+ "trend_label": "Dumpster Gang videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "dumpster gang game"
+ ],
+ "own": {
+  "label": "Dumpster Gang videos",
+  "match": "dumpster gang"
+ },
+ "hooks": [
+  {
+   "label": "Raccoon titles",
+   "match": "raccoons?"
+  },
+  {
+   "label": "Steal the most titles",
+   "match": "steals? the most|stole the most"
+  }
+ ],
+ "players": {
+  "steam": 2870790
+ },
+ "contest": "Raccoon against raccoon in the same house: everything you carry to your own pile counts, getting jailed loses what you hold, and the biggest pile after three heists wins.",
+ "shelf": "PC, browser and card games"
+}

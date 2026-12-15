@@ -1,0 +1,93 @@
+{
+ "id": "clash-2v2-barbarian-king",
+ "title": "2v2 Clash Royale But We MUST Use The New Barbarian King",
+ "alt_titles": [
+  "Silly Decks Only: 2v2 Clash Royale With My Friends",
+  "The NEW Barbarian King Decides Who Wins (Clash Royale)"
+ ],
+ "game": "Clash Royale",
+ "priority": "more",
+ "format": "2v2 silly-deck ladder with a forced card",
+ "tags": [
+  "Mobile",
+  "Clash Royale"
+ ],
+ "when": "Play today",
+ "why_now": "{f:w14-barbarian-king}, and the Clash Royale videos about him are in ViewStats' sweep this week: RyleyCR's Supercell Made the Barbarian King BROKEN!! has {v:QyzGcd_grkk}, {m:QyzGcd_grkk} its channel's normal, Orange Juice's Barbarian King is Pretty Average... has {v:NRcOlcFsngw}, {m:NRcOlcFsngw}, and BEST Barbarian King Deck in Clash Royale!! has {v:1lxhbXIeQR8}, {m:1lxhbXIeQR8}. These are deck guides and reviews from Clash channels, not friends playing, and the multiples are modest. What makes it his is his own record: friends' two-against-two Clash Royale with silly decks was one of his best runs on the game, his HUSBAND vs WIFE Clash Royale video with silly decks, at {m:ejrdWlj2R50} against his normal at the time, though that was years ago.",
+ "beats": [
+  "Teams of two, friendly 2v2 battles. Every deck must include the new Barbarian King.",
+  "Before each match the other team picks one silly rule for your deck: only spells, only buildings, only cards that cost one elixir besides the King.",
+  "Win a match and your team climbs a rung of the ladder.",
+  "Losing team swaps one card with the winners before the next match.",
+  "First team to the top of the ladder wins; the losers play the last match with a deck chosen by the winners."
+ ],
+ "detail": [
+  "The opening is the deck building, with every rule written to make the other team's King useless, and the first match where nobody knows how strong he really is.",
+  "It turns when the card swaps start: the losing team hands over its worst card and takes the winners' best, so a team that pulls ahead keeps getting weaker and every match is close.",
+  "The last ten minutes are the top rung, both teams on their silliest decks, and the forfeit match with a deck the winners chose."
+ ],
+ "options": [
+  {
+   "name": "King mirror",
+   "title": "Barbarian King vs Barbarian King: 1v1 Bracket",
+   "text": "Everyone plays the same deck around the King in a knockout bracket. The last player unbeaten wins."
+  },
+  {
+   "name": "Random decks",
+   "title": "Random Decks, NEW King: 2v2 Clash Royale",
+   "text": "Decks are drawn at random except the King. Best of five matches wins."
+  },
+  {
+   "name": "One elixir",
+   "title": "Barbarian King + The CHEAPEST Cards Only",
+   "text": "Every deck is the King plus the cheapest cards in the game. Most wins across the session takes it."
+  },
+  {
+   "name": "Pass unlocked",
+   "title": "Who Unlocks The Barbarian King FIRST For Free?",
+   "text": "A race on fresh accounts to earn him from his free reward track. The first to play him in a match wins."
+  }
+ ],
+ "thumbnail": "The Barbarian King roaring in the middle of a 2v2 arena, his team's towers on one side and his friends' on the other, each half of the arena with a big silly card stamped over it. Text: SILLY DECKS.",
+ "caution": "The three sweep videos are deck guides and reviews from Clash channels, and his strong 2v2 Clash Royale videos are years old: this is the thinnest of the seven, worth making only if he wants a mobile episode. Every player needs the King unlocked before recording, through his reward track or the pass.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "QyzGcd_grkk",
+ "proof": [
+  "NRcOlcFsngw",
+  "1lxhbXIeQR8",
+  "ejrdWlj2R50"
+ ],
+ "trend_match": "barbarian king",
+ "trend_label": "Barbarian King videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "clash royale barbarian king",
+  "clash royale 2v2 with friends"
+ ],
+ "own": {
+  "label": "His Clash Royale videos",
+  "match": "clash royale"
+ },
+ "hooks": [
+  {
+   "label": "2v2 titles",
+   "match": "\\b2v2\\b"
+  },
+  {
+   "label": "Silly deck titles",
+   "match": "silly decks?"
+  }
+ ],
+ "contest": "Two teams of two climb a ladder of friendly 2v2 Clash Royale matches, every deck built around the new Barbarian King with a silly rule the other team picks: first team to the top wins.",
+ "shelf": "PC, browser and card games"
+}

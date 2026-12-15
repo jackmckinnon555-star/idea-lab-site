@@ -1,0 +1,325 @@
+[
+ {
+  "id": "marathon-loot-out",
+  "title": "Most Loot OUT Wins: Marathon Free Week Against My Friends",
+  "alt_titles": [
+   "3 Runs Each: Who Brings Out The Most In Marathon?",
+   "We All Tried Marathon For Free, Richest Runner Wins"
+  ],
+  "game": "Marathon",
+  "priority": "more",
+  "format": "solo runs, most loot value brought out",
+  "tags": [
+   "Shooter",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Marathon is having a comeback week: {f:w14-r4ps-marathon-symbiosis}, and {f:w14-r4ps-marathon-free}. Two ViewStats outliers on it are a week old: Kruzer's Marathon Haters... you failed has {v:mPURgO1cQZc}, {m:mPURgO1cQZc} his channel's normal on ViewStats, and FalloutPlays' Marathons Symbiosis Update: EVERYTHING You Need to Know! has {v:GCI-3glN6OM}, {m:GCI-3glN6OM} its channel's normal. The first is a reaction to the comeback and the second a guide, so neither is friends playing. The players are rising fast: [16,533 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=3065800), against [a November average of 1,935 and a peak of 50,503 in the last 30 days on SteamCharts](https://steamcharts.com/app/3065800). Some of that will fall away when the free week ends. Four friends new to the game, each trying to bring out more than the others, is the contest.",
+  "beats": [
+   "Four friends, all new to Marathon, each queue on their own.",
+   "Three runs each. Only what you bring out alive counts.",
+   "After every run the value of what each player brought out goes up on a board.",
+   "A run that ends in death adds nothing.",
+   "The highest total after three runs wins."
+  ],
+  "detail": [
+   "It opens with four people who have never played it reading the map and the loadout screens, then splitting up. Cutting between four solo runs keeps it moving: one is sneaking with a full bag, one is in a fight he cannot win, one is lost.",
+   "It turns on the second run, when the leader has to decide whether to play safe or go for more, and the player at the bottom has nothing to lose. The last ten minutes are the third runs, cut side by side, with the board waiting at the end."
+  ],
+  "options": [
+   {
+    "name": "Crews of two",
+    "title": "2v2 Marathon: Which Crew Brings Out More?",
+    "text": "Two crews of two run together. The crew with the highest total after three runs wins."
+   },
+   {
+    "name": "Duel pit final",
+    "title": "Marathon Loot Race, Then A DUEL For The Win",
+    "text": "The top two after the runs meet in the dueling pit in the social hub. The winner of the duel takes it."
+   },
+   {
+    "name": "One run",
+    "title": "One Run, No Second Chances (Marathon)",
+    "text": "A single run each, sudden death. The most brought out wins, and dying means last place."
+   },
+   {
+    "name": "Team Deathmatch",
+    "title": "3v3 Marathon Team Deathmatch With My Friends",
+    "text": "Six friends in the new Team Deathmatch mode, three against three. Best of five matches wins."
+   }
+  ],
+  "thumbnail": "Four runners standing over four piles of loot, one pile towering over the rest, him on top of it. Text: MOST LOOT WINS.",
+  "caution": "Record this week: the free week ends very soon, and after it every friend needs to buy the game. The players will likely drop when it ends, so this is a now-or-never video. It is a shooter; Steam lists no blood warning for it, but keep any death shots short. The section has no extraction shooter left (Tarkov was taken out), and this is scored differently: three solo runs, most brought out.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "mPURgO1cQZc",
+  "proof": [
+   "GCI-3glN6OM"
+  ],
+  "trend_match": "\\bmarathons?\\b.*(?:symbiosis|bungie|runner|haters)|bungie'?s marathon|marathon symbiosis",
+  "trend_label": "Marathon videos",
+  "ready_to_play": true,
+  "search": [
+   "marathon symbiosis",
+   "marathon free week"
+  ],
+  "own": {
+   "label": "His Marathon videos",
+   "match": "\\bmarathon\\b"
+  },
+  "hooks": [
+   {
+    "label": "Most loot titles",
+    "match": "most (?:loot|money)|richest"
+   }
+  ],
+  "players": {
+   "steam": 3065800
+  },
+  "contest": "Four friends each play three solo runs in Marathon: whoever brings out the most loot value across the three wins, and a run that ends in death counts for nothing."
+ },
+ {
+  "id": "babble-score-off",
+  "title": "Highest SCORE Wins: Towers Of Babble Against My Friends",
+  "alt_titles": [
+   "Every Word Is A Tower: Who Spells The Best Defense?",
+   "We Played The Scrabble Tower Defense Game"
+  ],
+  "game": "Towers of Babble",
+  "priority": "more",
+  "format": "spelling tower defense score-off",
+  "tags": [
+   "PC game",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "{f:w14-r4ps-babble-game}. Northernlion's two videos on it in the last week both beat his channel's normal: It might be GOTY and I'm being serious (Towers of Babble) has {v:Mx6PAO6jnGg}, {m:Mx6PAO6jnGg} his channel's normal on ViewStats, four days old, and Y'all don't know bocce like me (Towers of Babble) has {v:BkAuexBTzZo}, {m:BkAuexBTzZo} his channel's normal, a day old. Both are one channel, so the wave is young and narrow. On Steam, {f:w14-r4ps-babble-reviews}, and [2,929 were playing when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4984400), one read only, so the direction on Steam is not known. It is a solo game with high scores; four friends on the same level, comparing words and scores, is the contest.",
+  "beats": [
+   "Four friends, one Towers of Babble level picked live, nobody has played it.",
+   "Everyone plays it at the same time on his own screen.",
+   "Each player reads out his best word as he builds it.",
+   "The highest score on the level wins the round.",
+   "Three levels; the most rounds won takes it."
+  ],
+  "detail": [
+   "It opens with everyone spelling the longest word they can think of and learning that long is not always strong. The jokes come from the words: someone builds a defense out of very silly nouns and it works.",
+   "It turns on the hardest level, when the leader runs out of good letters and the others catch up. The last ten minutes are the final level, the scores read out one by one at the end."
+  ],
+  "options": [
+   {
+    "name": "Word bans",
+    "title": "Towers Of Babble But The Loser Bans A Word",
+    "text": "After each round the lowest scorer bans one word for everyone. The most rounds won wins."
+   },
+   {
+    "name": "Short words only",
+    "title": "Only 3 Letter Words: Towers Of Babble Challenge",
+    "text": "Nobody may spell a word longer than three letters. The highest score on the level wins."
+   },
+   {
+    "name": "Pick for each other",
+    "title": "I Picked My Friends The HARDEST Towers Of Babble Level",
+    "text": "Each friend picks the level for the player on his left. The highest total score wins."
+   },
+   {
+    "name": "Theme words",
+    "title": "Towers Of Babble But Every Word Must Be FOOD",
+    "text": "Each round has a theme every word must fit. A word off the theme costs a point; the highest score wins."
+   }
+  ],
+  "thumbnail": "A word-built fortress spelling out a silly word, enemies piling into it, four scores above it with his on top. Text: HIGHEST SCORE.",
+  "caution": "It is a single-player game with shared levels: check that everyone can open the same level before recording. The section's Geometry Dash idea is also a race on one level; this is a word game scored on points, but make one of the two if the team wants only one.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "Mx6PAO6jnGg",
+  "proof": [
+   "BkAuexBTzZo"
+  ],
+  "trend_match": "towers? of babble",
+  "trend_label": "Towers of Babble videos",
+  "ready_to_play": true,
+  "search": [
+   "towers of babble"
+  ],
+  "own": {
+   "label": "His Towers of Babble videos",
+   "match": "towers? of babble"
+  },
+  "hooks": [
+   {
+    "label": "Highest score titles",
+    "match": "highest score|high score"
+   }
+  ],
+  "players": {
+   "steam": 4984400
+  },
+  "contest": "Four friends play the same Towers of Babble levels on their own screens: the highest score wins each level, and the most levels won takes it."
+ },
+ {
+  "id": "citystate-biggest-city",
+  "title": "Biggest City In 1 HOUR Wins (Citystate Metropolis)",
+  "alt_titles": [
+   "We All Built A City From Nothing, Biggest Wins",
+   "1 Map, 4 Mayors: Who Builds The Biggest City?"
+  ],
+  "game": "Citystate Metropolis",
+  "priority": "more",
+  "format": "timed city build-off, biggest population",
+  "tags": [
+   "Strategy",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "{f:w14-r4ps-citystate-launch}. Nivarias's first two videos on it both beat his channel's normal on ViewStats: Developing a DOWNTOWN Area in Citystate Metropolis #02 has {v:lWQqHzBlkt8}, {m:lWQqHzBlkt8} his channel's normal, a day old, and Starting my FIRST City in Citystate Metropolis has {v:sZrBEbIlSZo}, {m:sZrBEbIlSZo} his channel's normal, three days old. Both are one builder's channel, and the second came in about as strong as the first. It is small on Steam: [1,916 were playing when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2828020), against [a peak of 2,448 since launch on SteamCharts](https://steamcharts.com/app/2828020), so it is holding near its launch level. These are one player building alone; four friends on the same map with a clock and a population count is the contest.",
+  "beats": [
+   "Four friends, the same starting map, a fresh city each.",
+   "One hour on the clock, everyone starts at the same moment.",
+   "A check-in every fifteen minutes: each reads out his population.",
+   "Running out of money means starting the last stretch from what is left.",
+   "The biggest population when the hour ends wins."
+  ],
+  "detail": [
+   "It opens with four empty maps and four very different plans: one builds roads everywhere, one zones houses as fast as he can, one spends all his money in the first minute. The check-ins give the video its shape, with the order changing each time.",
+   "It turns when the fastest grower hits traffic or runs out of money and the slow builder starts to pass him. The last ten minutes are a scramble to squeeze in more people before the clock stops, then the final numbers side by side."
+  ],
+  "options": [
+   {
+    "name": "Copy the leader",
+    "title": "Biggest City Wins But We Can Copy The Leader",
+    "text": "At each check-in the last-place player may copy one idea from the leader's city. The biggest population at the end wins."
+   },
+   {
+    "name": "Ugliest city",
+    "title": "We Each Built A City, Then Voted On The WORST",
+    "text": "Biggest population wins the main prize; then everyone votes on the ugliest city, and the most votes loses a forfeit."
+   },
+   {
+    "name": "No highways",
+    "title": "Biggest City Wins But NO Highways Allowed",
+    "text": "Normal streets only. The biggest population after the hour wins."
+   },
+   {
+    "name": "Two sessions",
+    "title": "Biggest City After 2 Hours Wins",
+    "text": "A longer race over two sessions, with a check-in at the end of the first. The biggest population at the end of the second wins."
+   }
+  ],
+  "thumbnail": "Four cities side by side from above, one a sprawling skyline and three still small towns, him standing over the big one. Text: BIGGEST CITY WINS.",
+  "caution": "The game is single-player in Early Access: everyone plays the same map at the same moment on his own PC, with the check-ins said out loud. It is a small game on Steam, so this is a test of a new builder, not a sure thing. The All Out games tab cites the second video above for a city-building game; this is friends playing Citystate itself, so the two do not compete.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "lWQqHzBlkt8",
+  "proof": [
+   "sZrBEbIlSZo"
+  ],
+  "trend_match": "citystate",
+  "trend_label": "Citystate Metropolis videos",
+  "ready_to_play": true,
+  "search": [
+   "citystate metropolis"
+  ],
+  "own": {
+   "label": "His Citystate videos",
+   "match": "citystate"
+  },
+  "hooks": [
+   {
+    "label": "Biggest titles",
+    "match": "\\bbiggest\\b"
+   }
+  ],
+  "players": {
+   "steam": 2828020
+  },
+  "contest": "Four friends each build a city on the same map for one hour in Citystate Metropolis: the biggest population when the clock stops wins."
+ },
+ {
+  "id": "rivals-random-duels",
+  "title": "Random Hero 1v1s: Who's The BEST Marvel Rivals Player?",
+  "alt_titles": [
+   "I Hosted A Marvel Rivals 1v1 Tournament For My Friends",
+   "Marvel Rivals But Your Hero Is Picked For You"
+  ],
+  "game": "Marvel Rivals",
+  "priority": "more",
+  "format": "random-hero 1v1 bracket",
+  "tags": [
+   "Shooter",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Marvel Rivals' mid-season update is days old: {f:w14-r4ps-rivals-115}. ViewStats has two outliers on it from the last week, both small and neither friends playing: Lootward's All New Season 11.5 Unique Hero Interactions Marvel Rivals has {v:d8cE6rbxqT0}, {m:d8cE6rbxqT0} its channel's normal on ViewStats, and Somjuu's live stream MARVEL RIVALS IS BACK!!! has {v:qXBzxpXkPDE}, {m:qXBzxpXkPDE} its channel's normal, both five days old. Kingsman's Season 11 tier list from three weeks ago has {v:aUhY_p3G6zI}, {m:aUhY_p3G6zI} its channel's normal. In today's saved YouTube search, the game's own Season 11.5 video has {v:LUOp6aA1owI} at six days old. The update lifted the players after months of falling: [51,373 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2767030), against [a November average of 41,947, down from 84,281 in July, on SteamCharts](https://steamcharts.com/app/2767030). A bracket of friends on random heroes is the contest.",
+  "beats": [
+   "Four friends, a bracket drawn live, a private custom room.",
+   "Before every match each player's hero is rolled at random.",
+   "First to three wins takes the match.",
+   "The two losers of the first round play for third place.",
+   "The winner of the final is the best player in the group."
+  ],
+  "detail": [
+   "It opens with the draw and the first rolls: someone gets a healer against a heavy hitter and has to find a way. The random roll keeps it fair between friends of different skill and gives every match a story of its own.",
+   "It turns when the favourite rolls a hero he has never played and loses to the weakest player. The last ten minutes are the final, with a fresh roll before each round and the whole group watching."
+  ],
+  "options": [
+   {
+    "name": "Loser picks",
+    "title": "Marvel Rivals 1v1s But The LOSER Picks Your Hero",
+    "text": "After each round the loser picks the winner's next hero. First to three wins takes the match."
+   },
+   {
+    "name": "Every hero",
+    "title": "Win With EVERY Marvel Rivals Hero To Win",
+    "text": "Each win moves you to the next hero on a list. The first to win with every hero on the list wins."
+   },
+   {
+    "name": "2v2",
+    "title": "2v2 Marvel Rivals Random Hero Tournament",
+    "text": "Pairs instead of singles, both heroes rolled at random. The pair that wins the final takes it."
+   },
+   {
+    "name": "King of the hill",
+    "title": "Beat The Champion Or You're Out (Marvel Rivals)",
+    "text": "The winner stays on and takes the next challenger. The most wins in a row at the end wins."
+   }
+  ],
+  "thumbnail": "Two heroes mid-fight in a small arena, a slot-machine reel above each showing a random hero, him with arms up in front. Text: RANDOM HERO 1V1.",
+  "caution": "Record it while the update is fresh: the game's players fell for months before it, so this is not a long wave. Leave the new hero added in this update out of the random pool and the thumbnail, so nothing dark gets onto a Plus card. Test a one-on-one custom room before recording. The section already has an Overwatch free-for-all; this is a different game and a bracket, but make one of the two if the team wants one hero shooter.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "d8cE6rbxqT0",
+  "proof": [
+   "qXBzxpXkPDE",
+   "aUhY_p3G6zI"
+  ],
+  "trend_match": "marvel rivals",
+  "trend_label": "Marvel Rivals videos",
+  "ready_to_play": true,
+  "search": [
+   "rivals christmas update",
+   "marvel rivals 1v1"
+  ],
+  "own": {
+   "label": "His Marvel Rivals videos",
+   "match": "marvel rivals"
+  },
+  "hooks": [
+   {
+    "label": "1v1 titles",
+    "match": "\\b1v1s?\\b"
+   }
+  ],
+  "players": {
+   "steam": 2767030
+  },
+  "contest": "Four friends play a 1v1 bracket in Marvel Rivals on heroes rolled at random before every match: whoever wins the final is the best player in the group."
+ }
+]

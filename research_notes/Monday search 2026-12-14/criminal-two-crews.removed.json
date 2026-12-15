@@ -1,0 +1,95 @@
+{
+ "id": "criminal-two-crews",
+ "title": "2 Crews, 1 City: Who Robs The MOST Before The Deadline? (Roblox)",
+ "alt_titles": [
+  "Stealing $10,000,000 Before My Friends Can (Roblox Criminal Simulator)",
+  "We Robbed The Whole City in ONE Night (Roblox)"
+ ],
+ "game": "Criminal Simulator",
+ "priority": "more",
+ "format": "two heist crews, bigger haul by the deadline",
+ "tags": [
+  "Roblox",
+  "Heist"
+ ],
+ "when": "Play today",
+ "why_now": "Criminal Simulator is two months old and still busy: it [opened on 8 Oct and had about 31,000 playing on 7 Dec](https://www.roblox.com/games/83048653078891). A crew of up to four robs a city at night, slips past residents, outruns the police and their dogs, and has to sell the loot before a deadline to pay off a debt. On YouTube it is a guides game so far: the most-viewed videos of the month are walkthroughs on small channels ({v:M8wCcfnHdWU}, {v:g5WSucfaaGI}), and the one played as a money run has {v:K3N1tkW9a8c} for More Andy. None of the videos we hold makes a contest of it. The deadline is the thing to borrow: it is a clock the game already runs, so two crews on the same clock is a race that needs no house rule. Exact-money titles are his own lately too: {v:Hy1bZ1QKYDk}. ViewStats shows no outlier on this game in the last 30 days, so the case rests on his own record.",
+ "beats": [
+  "Two crews of two or three, each in its own run, starting on the same count.",
+  "Same debt, same deadline. Each crew calls its total out loud at every sale.",
+  "Caught by the police or the dogs: that player sits out until the crew's next sale.",
+  "Each crew gets one block: name a building and the other crew may not rob it.",
+  "The crew that has paid off more of the debt at the deadline wins. A crew that misses the deadline scores nothing."
+ ],
+ "detail": [
+  "The first night is clumsy on purpose: both crews learning what is worth carrying, somebody waking a resident, somebody else running from a dog with a television. The totals called out at each sale are the scoreboard, so the viewer always knows who is ahead.",
+  "It turns when the blocks are played. Each crew gets to shut one building to the other, and the right moment is just as the other crew reaches it. From there it is a choice between the safe houses and the one big target that could decide it.",
+  "The last stretch is the deadline. Both crews are selling with seconds left, and a crew that is a little short has to decide whether to go back for one more thing. It ends on the two totals side by side."
+ ],
+ "options": [
+  {
+   "name": "One crew, split the take",
+   "title": "Whoever Carries Out The MOST Loot From Our Heist Wins (Roblox)",
+   "text": "Everyone in one crew, scored alone on what each carried to the sale. The biggest earner wins."
+  },
+  {
+   "name": "No selling until the end",
+   "title": "We Can't Sell ANYTHING Until The Last Minute (Roblox Criminal Simulator)",
+   "text": "Nothing may be sold before the last minute, so each crew guesses its total. The bigger haul wins."
+  },
+  {
+   "name": "The quiet round",
+   "title": "If You TALK During The Robbery, You Lose Your Loot (Roblox)",
+   "text": "One night with no talking inside a building. A crew that speaks gives up what it is carrying. The bigger haul over the session wins."
+  },
+  {
+   "name": "Swap one player",
+   "title": "We Traded Crew Members HALFWAY Through The Heist (Roblox)",
+   "text": "At half time the crews trade a player, who brings what they know. The crew with more paid off at the deadline wins."
+  }
+ ],
+ "thumbnail": "A city street at night split down the middle, a crew on each side running with armfuls of loot, police lights behind both, and a big clock between them. Text: WHO STOLE MORE?",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own record and the other channels in the backing. The whole game is burglary, with a sniper as the fail state, and Roblox labels it mild: watch a full night before choosing it for the main channel. The videos on it so far are guides on small channels, so nothing shows a group contest working here. A crew is up to four: check that two crews can play at once, in one server or in two. Its players fell by about a quarter in the week to 14 Dec, so play it soon or not at all.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "versus",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "K3N1tkW9a8c",
+ "proof": [
+  "M8wCcfnHdWU",
+  "Hy1bZ1QKYDk"
+ ],
+ "trend_match": "criminal simulator",
+ "trend_label": "Criminal Simulator videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "criminal simulator roblox"
+ ],
+ "own": {
+  "label": "Criminal Simulator videos",
+  "match": "criminal simulator"
+ },
+ "hooks": [
+  {
+   "label": "Exact-money titles",
+   "match": "\\$\\d[\\d,]{6,}"
+  },
+  {
+   "label": "Crew against crew titles",
+   "match": "\\bcrews?\\b|\\bvs\\b"
+  }
+ ],
+ "players": {
+  "roblox": 83048653078891
+ },
+ "contest": "Crew against crew on the same clock: the crew that has paid off more of the debt at the deadline wins.",
+ "shelf": "Roblox: tycoons and simulators",
+ "carried": "2026-12-07"
+}

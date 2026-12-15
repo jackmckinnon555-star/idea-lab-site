@@ -1,0 +1,80 @@
+{
+ "id": "quickdrive-last-car",
+ "title": "Touch ANY Car And You're Out: Last Driver Alive Wins (Quickdrive)",
+ "alt_titles": [
+  "1 Crash = Eliminated: Racing My Friends Through Traffic",
+  "The Losers Ride Along And Try To Make Me Crash"
+ ],
+ "game": "Quickdrive",
+ "priority": "more",
+ "format": "last driver alive, the out heckle",
+ "tags": [
+  "Party",
+  "PC game"
+ ],
+ "when": "Play today",
+ "why_now": "Quickdrive is a new party driving game: {f:w14-r4c-quickdrive}. In today's saved YouTube search it is being posted by many small channels in the last few days, from Oakley Knight's Going for gold! ({v:gGtreEXKNMM}) to DONSWORLD's I RACED THE BULLET TRAIN IN QUICKDRIVE ({v:EYYrpJS7VNI}) and BIG BOSS JACK's first part ({v:usXyHP-lMX0}), but none is from a big channel yet. Steam had [about 530 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5643690), against [about 370 at an earlier read the same day](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5643690), four days after release. This is an early bet: the knocked-out players heckling the leader from inside his car is built into the game, and no bigger creator has played it with friends yet.",
+ "beats": [
+  "Four to eight friends in one private lobby.",
+  "Everyone drives the same road through traffic.",
+  "Touch any car and you are out.",
+  "The knocked-out ride along in a leader's car, honking, flashing lights and spraying washer fluid.",
+  "The last driver alive takes the round; most rounds over five wins."
+ ],
+ "detail": [
+  "The first round ends fast for someone, and then that friend is in the leader's car with the horn. Every round after that gets harder for whoever is still driving, because the people trying to make him crash are the ones he just beat.",
+  "It turns when the best driver is down to the last two and everyone else is spraying his windscreen. The last ten minutes are the final round, one car left and a whole lobby trying to put it into a bus."
+ ],
+ "options": [
+  {
+   "name": "One life",
+   "title": "Quickdrive But You Only Get ONE Run All Night",
+   "text": "No rounds: one long road, one life each. The last one still driving wins."
+  },
+  {
+   "name": "Time trial",
+   "title": "Who Gets The FASTEST Time Through Traffic?",
+   "text": "Everyone runs the same route on his own. The fastest clean run wins."
+  },
+  {
+   "name": "Leader handicap",
+   "title": "Whoever Wins Has To Drive With The Lights OFF",
+   "text": "The round winner starts the next round with every ride-along in his car. Most rounds wins."
+  }
+ ],
+ "thumbnail": "His car squeezing between two trucks, three friends hanging out of its windows spraying the windscreen. Text: DON'T TOUCH ANYTHING.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is many small uploads in our YouTube search of 14 Dec and its Steam player count, both small. Its store page says it was made with AI help. Check that a private lobby can be set to friends only before recording. This and the BeamNG last car moving idea are both last-car-standing contests: make one of the two.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "gGtreEXKNMM",
+ "proof": [
+  "EYYrpJS7VNI",
+  "usXyHP-lMX0"
+ ],
+ "trend_match": "quick ?drive",
+ "trend_label": "Quickdrive videos",
+ "ready_to_play": true,
+ "search": [
+  "quickdrive game"
+ ],
+ "own": {
+  "label": "Quickdrive videos",
+  "match": "quick ?drive"
+ },
+ "hooks": [
+  {
+   "label": "Last one alive titles",
+   "match": "last (driver|one|car)|alive|eliminated"
+  },
+  {
+   "label": "\"Touch\" titles",
+   "match": "\\btouch\\b|crash"
+  }
+ ],
+ "players": {
+  "steam": 5643690
+ },
+ "contest": "Everyone drives the same road through traffic and one touch puts you out, while the knocked-out ride along trying to make the leaders crash: last driver alive takes the round, most rounds wins."
+}

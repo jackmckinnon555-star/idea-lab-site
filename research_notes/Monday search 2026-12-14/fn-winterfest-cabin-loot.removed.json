@@ -1,0 +1,97 @@
+{
+ "id": "fn-winterfest-cabin-loot",
+ "title": "First To Crackshot's CABIN Picks Our LOOT (Fortnite Winterfest)",
+ "alt_titles": [
+  "Winterfest Race For LOOT in Fortnite",
+  "Fortnite Got SNOWED IN: Race For LOOT"
+ ],
+ "game": "Fortnite",
+ "priority": "more",
+ "format": "race to the cabin for first pick of the loot",
+ "tags": [
+  "Fortnite",
+  "For LOOT"
+ ],
+ "when": "Wednesday 17 Dec, when Winterfest opens",
+ "why_now": "Fortnite's holiday event, Winterfest, [opens with the v44.10 update on 17 Dec and runs to 8 Jan, with Crackshot's Cabin back on the map and the whole of Barrier Bay under snow](https://beebom.com/fortnite-winterfest-2026-start-date/). The videos ahead of it are news and present guides: iRushAlways' first look has {v:JGr9a_TEDNY}, oShven's has {v:XUvrLqZkk-8} and the trailer on PlayStation's channel has {v:EMy3_dPvKus}. None of them is a game with friends. For LOOT is the rule he built, and holiday presents are where it did some of its best work: Present LOOT WARS ran at {m:SjRsmeEUJno} of his normal at the time and PRESENTS For LOOT at {m:4LcmHvmvX-k}. The snow-covered map with the cabin on it gives the race its finish line on the first day.",
+ "beats": [
+  "Four friends drop as a squad on the first day of Winterfest. Every chest they open goes into one shared pile, nobody keeps anything.",
+  "When the group calls it, everyone races across the snow to Crackshot's Cabin. The order they arrive is the order they pick from the pile.",
+  "The squad plays out the match with what they picked. Eliminations score a point each.",
+  "Three matches, a new race and a new pile each time.",
+  "The most eliminations over three matches wins, and last into the cabin in the final race picks nothing at all."
+ ],
+ "detail": [
+  "The first match opens on the new snow, the group seeing the map change for the first time while hunting chests. Every good weapon goes on the pile, which means every friend who finds a rare one has to give it up and hope to win it back in the race.",
+  "The race is the middle of every match: four friends crossing the snow, shoving through buildings and arguing about shortcuts, with the best gun waiting for whoever arrives first. The last to arrive gets what is left and has to make it work.",
+  "The third match decides it, with the elimination tally close and the race worth the most. It ends on the last fight of the match and the count."
+ ],
+ "options": [
+  {
+   "name": "Presents only",
+   "title": "We Can ONLY Use Loot From The Same Chest (Fortnite Winterfest)",
+   "text": "No pile: each friend may only use what came from the first chest he opened. Most eliminations wins."
+  },
+  {
+   "name": "Solos",
+   "title": "Fortnite Winterfest But My Friends Are My ENEMIES",
+   "text": "After the race and the pick, everyone queues solo in the same match. The friend who places highest wins."
+  },
+  {
+   "name": "Snow race only",
+   "title": "Who Can Reach Crackshot's Cabin FIRST? (Fortnite)",
+   "text": "No loot at all: three races across the snowy map from three different drop spots. Most races won wins."
+  },
+  {
+   "name": "Loser wraps",
+   "title": "The Loser Has To WRAP Our Loot For Each Other (Fortnite)",
+   "text": "The last to the cabin hands out the pile to the others in an order they choose. Most eliminations over three matches wins."
+  }
+ ],
+ "thumbnail": "Four skins sprinting through deep snow towards a glowing log cabin with a pile of gold weapons on its porch, one friend face-down in a drift. Text: FIRST PICK.",
+ "caution": "Check on the day it opens that Crackshot's Cabin is on the Battle Royale map as the article says, and pick another landmark if it is not. Most of what else is said about the update (skins, a crossbow) comes from leaks, so build nothing on it. The shared pile and the race are house rules, so agree before the first match who drops what.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "modded-or-custom-rules",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "JGr9a_TEDNY",
+ "proof": [
+  "XUvrLqZkk-8",
+  "tQIzBe-5Cqk",
+  "EMy3_dPvKus"
+ ],
+ "trend_match": "winterfest",
+ "trend_label": "Fortnite Winterfest videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "fortnite winterfest 2026",
+  "fortnite for loot"
+ ],
+ "own": {
+  "label": "His \"for LOOT\" videos",
+  "match": "for (our |rare |the )?loot"
+ },
+ "hooks": [
+  {
+   "label": "Winterfest and present titles",
+   "match": "winterfest|presents?"
+  },
+  {
+   "label": "\"First to\" titles",
+   "match": "first to\\b"
+  }
+ ],
+ "history": {
+  "kind": "fortnite",
+  "key": "loot"
+ },
+ "contest": "Friend against friend over three matches: a race across the snow to Crackshot's Cabin sets who picks first from the shared loot pile, and the most eliminations over the three wins.",
+ "shelf": "PC, browser and card games"
+}

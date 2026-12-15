@@ -1,0 +1,78 @@
+{
+ "id": "cah-knockout",
+ "title": "Cards Against Humanity But The LOSER Of Every Round Is OUT",
+ "alt_titles": [
+  "Lowest Score Goes Home",
+  "Last One Left At The Table Wins"
+ ],
+ "game": "Cards Against Humanity (online)",
+ "priority": "more",
+ "format": "card game knockout",
+ "tags": [
+  "Party",
+  "Card game"
+ ],
+ "when": "Play today",
+ "why_now": "This Is Going To Get Us Cancelled, his Cards Against Humanity video from 12 Nov, has {v:zR6SgcU6-b0}, the most of any SSundee Plus upload of the last two months outside Sky Factory and Murder Run. It is the clearest older-audience video on the channel: the jokes are the reason people watch, and nobody else in his lane posts it often. Other channels have big Cards Against Humanity videos, such as Kevin Langue's I Bought Cards Against Humanity... Again. with {v:x6eK3E2W39w}, but none in the last month, so this rests on his own video. The first one had no stakes; a knockout gives every round one.",
+ "beats": [
+  "Normal rounds, but a short game: five black cards per stage.",
+  "Lowest score at the end of a stage is out and becomes a permanent judge.",
+  "Knocked-out players judge together, by vote.",
+  "Ties are settled by one sudden-death card.",
+  "The last player still in wins."
+ ],
+ "detail": [
+  "The first stage plays like his last video, then the first player goes out, and from then on the out players judge. They know the remaining players' humour, which changes what wins.",
+  "By the last stage it is two players writing for a panel of their own friends; the last ten minutes are a head-to-head."
+ ],
+ "options": [
+  {
+   "name": "Custom deck",
+   "title": "Cards Against Humanity But We Wrote The Cards",
+   "text": "Each player adds blank cards about the others before the game."
+  },
+  {
+   "name": "Reverse",
+   "title": "The LEAST Funny Answer Wins",
+   "text": "Judges pick the worst card each round; the most wins still takes it."
+  },
+  {
+   "name": "Speed",
+   "title": "10 Seconds To Answer Or You Lose The Round",
+   "text": "A timer on every pick, so nobody gets to think."
+  },
+  {
+   "name": "Teams",
+   "title": "2v2 Cards Against Humanity",
+   "text": "Pairs agree on one card together."
+  }
+ ],
+ "thumbnail": "A card table with one empty chair and his name card face down on it, his friends laughing. Text: LOSER IS OUT.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own Cards Against Humanity video of 12 Nov. Use the same online version as that video and set the private room before recording. This and the Gartic Phone knockout are both browser party games with a knockout: make one of the two.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "zR6SgcU6-b0",
+ "proof": [
+  "x6eK3E2W39w"
+ ],
+ "trend_match": "cards against humanity",
+ "trend_label": "Cards Against Humanity videos",
+ "ready_to_play": true,
+ "search": [
+  "cards against humanity with friends"
+ ],
+ "own": {
+  "label": "His Cards Against Humanity videos",
+  "match": "cards against humanity"
+ },
+ "hooks": [
+  {
+   "label": "Elimination titles",
+   "match": "\\bout\\b|eliminat|loser"
+  }
+ ],
+ "contest": "Short stages of Cards Against Humanity: the lowest score after each stage is out and joins the judges, and the last player still in wins.",
+ "shelf": "Party and card games"
+}

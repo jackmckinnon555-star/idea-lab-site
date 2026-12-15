@@ -1,0 +1,150 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "proof": [
+  "EgZ29rzXS3E",
+  "zzV40sGybFI"
+ ],
+ "id": "ao-present-dash",
+ "title": "Present Dash",
+ "format": "present race of loot and traps",
+ "tags": [
+  "Race",
+  "4 to 12 players"
+ ],
+ "topic": {
+  "name": "Fortnite Winterfest 2026",
+  "kind": "game-trend",
+  "source": "films-shows-toys",
+  "owned_by": "Epic Games (Winterfest); opening presents is nobody's",
+  "alternatives": [
+   "A snowy town full of wrapped presents where some hold loot and some hold traps, and the most points at the bell wins"
+  ],
+  "match": "winterfest",
+  "search": [
+   "fortnite winterfest 2026"
+  ],
+  "date": {
+   "on": "2026-12-17",
+   "what": "Winterfest opens (to 8 January)",
+   "source": "https://beebom.com/fortnite-winterfest-2026-start-date/"
+  }
+ },
+ "pitch": "A snowy town covered in wrapped presents and three minutes on the clock. Rip one open: it might be loot worth points, a speed boost, or a trap that sends you flying. The most points at the bell wins.",
+ "video_title": "Some Presents Are TRAPS",
+ "alt_titles": [
+  "Open The Right Present To Win",
+  "Every Present Is Loot Or A Trap"
+ ],
+ "contest": "Everyone against everyone for three minutes: open presents, keep what you find, and the most points at the bell wins.",
+ "why_now": "The lead is iRushAlways's video on this year's free presents, {v:tQIzBe-5Cqk}, and the present round-ups do well: {v:EgZ29rzXS3E}. {f:w14-winterfest-dates}. Most of those views belong to Fortnite and to a one-off event, and neither carries. What carries is the moment of tearing a present open without knowing what is inside, which is not Fortnite's and does not end in January.",
+ "beats": [
+  "Everyone drops into a small snowy town with presents on every roof, porch and chimney.",
+  "Open a present by mashing it. Inside is loot worth points, a boost, or a trap: a snowball blast, a spring, a jack-in-the-box.",
+  "Gold presents are worth the most and are most often traps. Players can bump a rival off a present they are opening.",
+  "In the last thirty seconds a sleigh drops one giant present in the square.",
+  "The most points at the bell wins the round. Best of three."
+ ],
+ "thumbnail": "His avatar tearing open a glowing gold present as a spring launches a friend into the air beside him, the snowy town full of wrapped boxes behind them.",
+ "lead": "tQIzBe-5Cqk",
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "trend_match": "winterfest",
+ "trend_label": "Winterfest videos",
+ "trend_topic": "winterfest",
+ "search": [
+  "fortnite winterfest 2026"
+ ],
+ "own": {
+  "label": "Winterfest videos",
+  "match": "winterfest"
+ },
+ "hooks": [
+  {
+   "label": "Trap titles",
+   "match": "\\btraps?\\b"
+  },
+  {
+   "label": "Mystery and loot titles",
+   "match": "mystery|loot|present|gift"
+  }
+ ],
+ "case": "Christmas updates are drawing plays on All Out this month ({ao:6b0a35848b666e99faa8260e}), and loot games there are small ({ao:6a741cec8a4843f08cd2f129}). A short present race fits the season, and the loot-or-trap gamble keeps working after it as plain mystery boxes.",
+ "on_all_out": "Christmas updates are everywhere (the busiest found by name: {ao:6b0a35848b666e99faa8260e}), and loot games found by name are small ({ao:6a741cec8a4843f08cd2f129}). Nothing found by name is a race to open presents. These were read from their names and figures, not played.",
+ "all_out_like": [
+  {
+   "id": "6b0a35848b666e99faa8260e",
+   "why": "A busy game with a Christmas update"
+  },
+  {
+   "id": "6a741cec8a4843f08cd2f129",
+   "why": "Collect loot"
+  },
+  {
+   "id": "6b1210975288e07e64e08a4c",
+   "why": "A Christmas game"
+  }
+ ],
+ "holds": "Every present is a small gamble, and rounds are three minutes, so one more is cheap. The same game can swap its wrapping after the holidays, crates or birthday boxes, so it does not end with the season.",
+ "risk": "Timing. A Christmas game started now opens close to Christmas, the same reason a Christmas idea was left out last week, so it has to be small enough to ship within days or be built as a mystery-box race with a holiday coat. Winterfest's own pull belongs to Fortnite.",
+ "too_close": "Nothing from Fortnite: no Winterfest name, no Crackshot's Cabin, no Fortnite skins or look. Generic presents, snow and a sleigh only.",
+ "outside": [
+  {
+   "label": "YouTube",
+   "text": "Present videos are being watched before the event even opens: {v:tQIzBe-5Cqk}; {v:EgZ29rzXS3E}."
+  },
+  {
+   "label": "Fortnite",
+   "text": "The event and its daily presents are confirmed: {f:w14-winterfest-dates}."
+  },
+  {
+   "label": "Against",
+   "text": "The biggest videos in the search are trailers from big companies, such as {v:EMy3_dPvKus}, which is the event's draw and not a game's."
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One small snowy town, a present that opens into one of a dozen results, a points board and a clock. The traps are the content, and each one is small."
+ },
+ "loop": {
+  "do": "Run to a present, mash it open, and bump rivals off the ones they are opening.",
+  "get": "Points or a trap launching you across town every few seconds.",
+  "again": "Rounds take three minutes, every present is a gamble, and the giant present can flip the lead at the end."
+ },
+ "detail": [
+  "A first session starts in the town square with presents everywhere, and the first box teaches the game: it is points, a boost, or a spring that throws you over a roof. A new player learns inside a minute that gold boxes are worth the risk only when you are behind.",
+  "The middle of a round is the bumping. Opening takes a few seconds of mashing, so a rival can knock you off a present just before it opens and take it. Traps launch players across town, which keeps everyone moving and spreads the group out.",
+  "A round ends with the sleigh's giant present in the square and everyone running for it in the last thirty seconds. Best of three takes about ten minutes, and the giant present means the player in last place always has a chance."
+ ],
+ "options": [
+  {
+   "name": "One street first",
+   "text": "A single street, plain presents, three results and no sleigh. The most points at the bell wins. It shows whether the gamble is fun on its own."
+  },
+  {
+   "name": "Teams with a sack",
+   "text": "Teams of three fill one shared sack, and opened loot only counts once it is in the sack. The team with the fullest sack at the bell wins."
+  },
+  {
+   "name": "Wrap a trap",
+   "text": "Players can rewrap an opened present with a trap of their own inside for someone else. The most points at the bell still wins."
+  },
+  {
+   "name": "Mystery crates in January",
+   "text": "After the holidays the presents become crates and the town becomes a dock. The same race, won the same way."
+  },
+  {
+   "name": "Daily gold box",
+   "text": "One gold present a day for each player, opened from the lobby, that gives a small head start in the next round. A reason to come back each day."
+  }
+ ]
+}

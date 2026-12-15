@@ -1,0 +1,469 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-trap-party",
+  "title": "Trap Party",
+  "format": "take turns placing traps, then race the course",
+  "tags": [
+   "Party",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Hyper Realistic Ragdoll (and the Roblox ragdoll sandbox games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (ragdoll physics is nobody's)",
+   "alternatives": [
+    "A party race where every player adds one trap to the course and everyone is the ragdoll"
+   ],
+   "roblox": [
+    101277003916102
+   ],
+   "seen": [
+    {
+     "text": "Realistic Ragdoll Traps reached 59,460 players at once in the week of 30 Nov to 6 Dec, per RoWatcher",
+     "source": "https://rowatcher.com/news/roblox-week-in-numbers-2026-w49"
+    }
+   ],
+   "match": "hyper realistic ragdoll|realistic ragdoll|ragdoll trap|bonkos? ragdoll|roblox ragdoll",
+   "search": [
+    "roblox ragdoll"
+   ]
+  },
+  "pitch": "Everyone takes a turn placing one trap on the course: a swinging hammer, a spring floor, a fan, a conveyor. Then everyone runs it as a floppy ragdoll. Reach the flag to score, but if everyone makes it, nobody does.",
+  "video_title": "Every Friend Adds A Trap, Last One Standing Wins",
+  "alt_titles": [
+    "I Built The WORST Trap For My Friends",
+    "Can You Survive A Course Built By Your Friends?"
+  ],
+  "contest": "Everyone against everyone: each round every player adds a trap and then runs the course, points go to whoever reaches the flag while someone else fails, and the most points after ten rounds wins.",
+  "why_now": "Ragdoll sandboxes are the fastest-growing kind of game on Roblox this month, and the biggest is one where you set machines and traps on a ragdoll and watch it go: {f:w14-r4d-hrr}. In ViewStats' sweep DJHatesGames' video on the Roblox ragdoll games has {v:jlCGmJ9bGc8}, {m:jlCGmJ9bGc8} its channel's normal on ViewStats, ten days after upload, and ktggaming's has {v:DzJgBU4pPns}, {m:DzJgBU4pPns} its channel's normal on ViewStats. The wave is not slowing: DJHatesGames' newest ragdoll video, three days old, has {v:wq6_KUShTKY}, {m:wq6_KUShTKY} its channel's normal on ViewStats, and Bonko's two videos this week on his own ragdoll game have {v:_K8he8951Sk} and {v:UwlEyEhwJqk}. A game built only on traps had its own run, {f:w14-r4d-traps}, though {f:w14-r4d-traps-gone}. Why they did well: watching a body tumble through a machine you set up is funny, and the sandboxes let anyone do it. Strike what will not carry: the platform (these are games people already play on Roblox) and the big kid channels' audiences. What is left is the trap and the tumble. None of these games has a winner, and in ours the ragdoll is your friend, running a trap you placed.",
+  "beats": [
+   "Each round opens on a short course from start to flag with a few gaps in it.",
+   "Every player picks one trap from a random handful and places it anywhere on the course.",
+   "Then everyone runs the course at once as a ragdoll: jump, grab ledges, get flung.",
+   "Reach the flag while at least one other player fails and you score. If everyone makes it, nobody scores, so the next trap has to be meaner.",
+   "Traps stay from round to round, so the course gets harder until someone wins on points."
+  ],
+  "thumbnail": "A ragdoll avatar flying off a spring floor into a giant swinging hammer, three friends at the flag pointing and laughing, a hand placing one more trap from above.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "jlCGmJ9bGc8",
+  "proof": [
+   "DzJgBU4pPns",
+   "wq6_KUShTKY",
+   "_K8he8951Sk"
+  ],
+  "trend_match": "ragdoll",
+  "trend_label": "Roblox ragdoll videos",
+  "search": [
+   "roblox ragdoll"
+  ],
+  "own": {
+   "label": "Ragdoll and trap videos",
+   "match": "ragdoll|\\btraps?\\b"
+  },
+  "hooks": [
+   {
+    "label": "Friends against friends",
+    "match": "\\bfriends?\\b"
+   },
+   {
+    "label": "Trap titles",
+    "match": "\\btraps?\\b"
+   }
+  ],
+  "players": {
+   "roblox": 101277003916102
+  },
+  "build": {
+   "size": "medium",
+   "text": "One course, a dozen traps that can be placed anywhere and stack, a ragdoll runner that is fun to steer, and a scoring rule. The tumble has to look good on a phone, and placing a trap has to take seconds."
+  },
+  "all_out_like": [
+   {
+    "id": "6b0e4314186e348032966052",
+    "why": "A ragdoll sandbox, opened on 4 Dec",
+    "differs": "By its name a sandbox to play with ragdolls; ours is a scored race where the traps come from the other players."
+   },
+   {
+    "id": "6b0c7b8c2745d86e702bf363",
+    "why": "A ragdoll lab, opened on 30 Nov",
+    "differs": "By its name a place to test ragdolls; ours has rounds, a course and a winner."
+   },
+   {
+    "id": "6aa9b57426dcc38d3d68ebd9",
+    "why": "Players make obstacle courses",
+    "differs": "By its name a course maker you then play; ours builds the course one trap a turn, mid-game, against each other."
+   },
+   {
+    "id": "6ab2f6838d5c1ffb552147dd",
+    "why": "A trap course run",
+    "differs": "By its name one player works the traps against runners; in ours everyone places a trap and everyone runs."
+   }
+  ],
+  "on_all_out": "The ragdoll sandboxes are already here and busy for new games ({ao:6b0e4314186e348032966052}, {ao:6b0c7b8c2745d86e702bf363}), and so is a course maker ({ao:6aa9b57426dcc38d3d68ebd9}). Nothing found by name has players placing traps for each other and then racing. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Place a trap where a friend will land, then run the course as a ragdoll.",
+   "get": "A round in under a minute: someone flung, someone at the flag, points on the board.",
+   "again": "Your trap stays for the next round, and the last round's winner is the one everyone builds against."
+  },
+  "case": "Ragdoll sandboxes are the busiest new kind of game on Roblox, and their videos are still beating their channels' normal. Those sandboxes have no winner. Letting each player build one trap for the others, and then making everyone run it, turns the same tumble into a race with a score.",
+  "holds": "Every round leaves a harder course, every friend's trap is a grudge, and a set of rounds is short enough to start another straight away.",
+  "risk": "Ragdoll games come in waves on Roblox, and the trap game that led this one has already gone dark there. All Out already has three ragdoll sandboxes, so ours has to look different at a glance. This shares the ragdoll wave with Flop Fight on this page: make one of the two first.",
+  "too_close": "Nothing from Hyper Realistic Ragdoll, Realistic Ragdoll Traps or Bonko's game: not a name, a trap design or a map. Keep clear of the party-platform game this scoring rule is known from: borrow the rule, not its look or items. Traps stay slapstick: things bounce and fling, nothing hurts.",
+  "outside": [
+   {
+    "label": "Ragdoll games on YouTube",
+    "text": "DJHatesGames' video on the Roblox ragdoll games ran at {m:jlCGmJ9bGc8} against its channel's normal, and his newest at {m:wq6_KUShTKY}."
+   },
+   {
+    "label": "Against",
+    "text": "The traps game itself is gone from Roblox: {f:w14-r4d-traps-gone}. The views are on sandboxes, and a big share of them belong to a few big kid channels."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first round: the course is short and nearly empty, you place one trap, and then everyone runs. Most people reach the flag, nobody scores, and the lesson lands at once: your trap has to stop someone.",
+   "The middle of a session is the course filling up. A fan next to a gap, a conveyor that feeds a hammer, a spring floor in front of the flag. Players start placing traps against whoever is winning and learn the safe lines through their own traps. Every run is a pile of ragdolls tumbling into each other, which is where the laughs come from.",
+   "It ends when someone reaches the points total. The course is wiped and a new one begins, and the group goes again because everyone has a trap idea they did not get to use."
+  ],
+  "options": [
+   {
+    "name": "Three traps, one course",
+    "text": "The smallest first version: one short course, three kinds of trap, four players. First to five points wins."
+   },
+   {
+    "name": "Two against two",
+    "text": "Teams place traps together and score as a pair: a point when one of yours finishes and one of theirs does not. First team to the target wins."
+   },
+   {
+    "name": "Sabotage only",
+    "text": "No running for the placer: each round one player places every trap and everyone else runs. The placer scores for every ragdoll that fails, and the top score after everyone has placed wins."
+   },
+   {
+    "name": "Snow course",
+    "text": "A winter coat: an icy course where ragdolls slide, with a snowball cannon and a sled ramp as traps. Won the same way."
+   },
+   {
+    "name": "A new trap each week",
+    "text": "One new trap added every week, picked by the players' votes the week before. Same win: most points."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-flop-fight",
+  "title": "Flop Fight",
+  "format": "floppy fist-fight duels in a ring",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Half Punch (and the Roblox ragdoll fighting games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (ragdoll fighting is nobody's)",
+   "alternatives": [
+    "Floppy fist fights in a ring, won by putting the other player on the floor"
+   ],
+   "roblox": [
+    73547227876007,
+    130651619661025
+   ],
+   "match": "half punch|ragdoll (mma|boxing|fight)|fist fight arena",
+   "search": [
+    "roblox ragdoll",
+    "half punch roblox"
+   ]
+  },
+  "pitch": "Two wobbly ragdolls in a ring, one button per arm. Swing, duck, grab, and knock the other one flat. Stay down too long and you lose the round.",
+  "video_title": "Floppiest Fighter Wins The Tournament",
+  "alt_titles": [
+   "1v1 Ragdoll Fights With My Friends",
+   "Last One Standing In The Ring Wins"
+  ],
+  "contest": "One against one in a bracket: knock your rival down and keep them down to take the round, best of three goes through, and the last fighter left wins the tournament.",
+  "why_now": "Ragdoll games are the busiest new kind on Roblox this month, and their videos are still beating their channels' normal. In ViewStats' sweep DJHatesGames' newest ragdoll video, three days old, has {v:wq6_KUShTKY}, {m:wq6_KUShTKY} its channel's normal on ViewStats; sketchh's a month ago has {v:SoY9ijyKALk}, {m:SoY9ijyKALk} its channel's normal on ViewStats, and valekis's three weeks ago has {v:EUQtvGp_Pg8}, {m:EUQtvGp_Pg8} its channel's normal on ViewStats. Those videos are on sandbox games. The fighting ones carry players rather than views: {f:w14-r4d-halfpunch}, and {f:w14-r4d-mma}. So the players on the fighting games are level to rising and the videos on ragdoll games are rising. Why they did well: a ragdoll that falls over is funny, and a fight gives it a reason to fall. Strike the platform (these are games people already play on Roblox) and the big channels' audiences. What is left is the floppy fight itself, which no fighting game on All Out has.",
+  "beats": [
+   "Two players step into a small ring as wobbly ragdolls; the rest watch from the ropes and bet who wins.",
+   "Each arm has its own button: swing, block, grab. Your legs wobble on their own.",
+   "A clean hit knocks a fighter flat. Get up before the count ends or lose the round.",
+   "Best of three goes through to the next round of the bracket.",
+   "The last fighter left wins the tournament, and the bracket starts again."
+  ],
+  "thumbnail": "Two floppy ragdoll avatars mid-punch in a boxing ring, one bent backwards over the ropes, friends in the crowd cheering with a giant trophy above them.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "wq6_KUShTKY",
+  "proof": [
+   "SoY9ijyKALk",
+   "EUQtvGp_Pg8"
+  ],
+  "trend_match": "half punch|ragdoll (mma|boxing|fight)|fist fight arena",
+  "trend_label": "Roblox ragdoll fighting videos",
+  "trend_topic": "ragdoll",
+  "search": [
+   "roblox ragdoll",
+   "half punch roblox"
+  ],
+  "own": {
+   "label": "Ragdoll fight videos",
+   "match": "ragdoll (fight|boxing|mma|brawl)|half punch|fist fight"
+  },
+  "hooks": [
+   {
+    "label": "Tournament titles",
+    "match": "tournament|bracket"
+   },
+   {
+    "label": "1v1 titles",
+    "match": "\\b1 ?v ?1\\b|\\bvs\\b"
+   }
+  ],
+  "players": {
+   "roblox": 73547227876007
+  },
+  "build": {
+   "size": "medium",
+   "text": "One ring, a ragdoll body with arms on their own buttons, a knockdown count and a bracket. Fights that feel fair while looking silly are the hard part, and they have to work with a thumb on a phone."
+  },
+  "all_out_like": [
+   {
+    "id": "6af28b69c13642f62fd60857",
+    "why": "A slapping fight game, public a month and busy",
+    "differs": "One slap sends you flying off the map there; ours is a close-up duel in a ring, won by keeping the other player on the floor."
+   },
+   {
+    "id": "66b7a7cb4658d9adceceff41",
+    "why": "A fighting arena, public since 2024 and still busy",
+    "differs": "By its name a powers brawl for many at once; ours is two floppy fighters at a time and no powers."
+   },
+   {
+    "id": "6b0e4314186e348032966052",
+    "why": "A ragdoll sandbox, opened on 4 Dec",
+    "differs": "By its name a sandbox with nothing to win; ours is a bracket with a winner."
+   }
+  ],
+  "on_all_out": "Fighting games are among the ones All Out's players come back to: the slapping game ({ao:6af28b69c13642f62fd60857}) and a long-running arena ({ao:66b7a7cb4658d9adceceff41}) both still draw a crowd every day. The ragdoll sandboxes are already here too ({ao:6b0e4314186e348032966052}). Nothing found by name is a ragdoll duel. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Swing each arm on its own button to knock the other ragdoll flat.",
+   "get": "A knockdown or a fall of your own inside seconds, and a round won or lost inside a minute.",
+   "again": "Rounds are short, the bracket moves fast, and losing to a floppy punch makes you want the rematch."
+  },
+  "case": "Ragdoll games are what Roblox is playing this month, and the fighting ones hold tens of thousands of players at once. Fighting is a kind All Out's players already come back to. A floppy duel in a ring is easy to read on a thumbnail and ends every round with someone on the floor.",
+  "holds": "A bracket is quick to fill and quick to finish, and every friend has a rematch owed to them.",
+  "risk": "The views are on ragdoll sandboxes; the fighting games have players but almost no videos yet, so the case for a video rests on the wave around it. Floppy controls can feel unfair. This shares the ragdoll wave with Trap Party on this page: make one of the two first.",
+  "too_close": "Nothing from Half Punch, Half Sword, Ragdoll MMA Club or Fist Fight Arena: not a name, a move or a ring. Fists only, no weapons, and nothing that hurts: fighters flop and bounce.",
+  "outside": [
+   {
+    "label": "Ragdoll games on YouTube",
+    "text": "DJHatesGames' newest ragdoll video ran at {m:wq6_KUShTKY} against his channel's normal, three days after upload."
+   },
+   {
+    "label": "Against",
+    "text": "No ragdoll fighting game shows an outlier on ViewStats: the fighting games carry players, {f:w14-r4d-halfpunch}, but the videos are on sandboxes."
+   }
+  ],
+  "caution": "The ViewStats outliers are on ragdoll sandbox games, not on fighting ones: check the fighting games have videos of their own before building.",
+  "detail": [
+   "A new player learns the game in one fight: each arm on its own button, legs that wobble, and the first time a punch lands the other fighter folds up and the count starts. Most first fights end with both players on the floor, which is the joke that brings people back.",
+   "The middle of a tournament is players learning to grab. A grab and a swing together throws a rival into the ropes, and a fighter who guards high gets swept low. Everyone waiting watches from the ropes and can bet a little on who wins, so nobody stands about with nothing to do.",
+   "The final is two players who have learned the trick, and it is the slowest, tensest fight of the session. The winner gets the belt above their head in the next bracket, which makes them everyone's target."
+  ],
+  "options": [
+   {
+    "name": "One ring, one button",
+    "text": "The smallest first version: both arms on one button, one ring, best of three. Proves whether a floppy punch is fun before the rest is built."
+   },
+   {
+    "name": "Free-for-all ring",
+    "text": "Everyone in one big ring at once. The last ragdoll on its feet wins the round, and the ring shrinks as the round goes on."
+   },
+   {
+    "name": "Tag teams",
+    "text": "Two against two, tagging in from the corner. A team loses when both of its fighters are down at once."
+   },
+   {
+    "name": "Ice ring",
+    "text": "A winter coat: an icy ring where every punch slides you backwards. Won the same way, by keeping the other one down."
+   },
+   {
+    "name": "Weekly belt",
+    "text": "A weekly tournament: whoever holds the belt at the end of the week has their name on the ring for the next one."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-fishing-derby",
+  "title": "Fishing Derby",
+  "format": "timed biggest-catch derby on one lake",
+  "tags": [
+   "Versus",
+   "2 to 12 players"
+  ],
+  "topic": {
+   "name": "Fisch and its Fischmas event (the Roblox fishing games)",
+   "kind": "game-trend",
+   "source": "roblox",
+   "owned_by": "its Roblox developers (fishing is nobody's)",
+   "alternatives": [
+    "A timed derby on one lake, where the heaviest bag at the horn wins"
+   ],
+   "roblox": [
+    16732694052
+   ],
+   "match": "\\bfisch\\b|fischmas",
+   "search": [
+    "fisch fischmas",
+    "fisch roblox"
+   ]
+  },
+  "pitch": "Everyone fishes the same lake for six minutes. Cast, fight the fish on a timing bar, put it on the scale. When the horn goes, the heaviest bag wins.",
+  "video_title": "Whoever Catches The Heaviest Fish In 6 Minutes Wins",
+  "alt_titles": [
+   "We Fished Against Each Other For The Golden Fish",
+   "Biggest Catch Wins, Smallest Catch Loses"
+  ],
+  "contest": "Everyone against everyone on one lake: the heaviest total catch when the horn goes wins the derby, and best of three derbies wins the day.",
+  "why_now": "Fishing is having its biggest month on Roblox: {f:w14-r4d-fisch}. In ViewStats' sweep panicbuttonmemes' video on Fisch has {v:0-L2WpY2J-w}, {m:0-L2WpY2J-w} its channel's normal on ViewStats, a day after upload; carbonmeisterplays' stream on the run-up to Fischmas has {v:KzIeMDKOGAw}, {m:KzIeMDKOGAw} its channel's normal on ViewStats, and jaydumb's video on the update has {v:ujuRA43nXwc}, {m:ujuRA43nXwc} its channel's normal on ViewStats. Most of them are guides and update news, not friends competing, and more of them went up this week than last. Why they did well: Fisch is a big Roblox game with a Christmas event, so strike the platform and the event. That leaves the reason this is worth building: fishing is a loop players already come back to on All Out, where the most played game is a fishing game, {ao:675095a0e905a4db3fee01af}. None of these fishing games is a race between friends. A short derby on one lake makes the same cast and reel a contest.",
+  "beats": [
+   "Everyone starts on the same dock with the same rod, and a six-minute clock starts.",
+   "Cast, wait for the bite, then keep the fish inside a moving bar until it is landed.",
+   "Every fish goes on the scale and the board updates for the whole lake.",
+   "With a minute left a golden fish surfaces somewhere on the lake, and everyone rows for it.",
+   "The heaviest bag at the horn wins the derby. Best of three wins the day."
+  ],
+  "thumbnail": "Two avatars in tiny boats pulling on the same giant golden fish, a big scoreboard over the lake, a clock at the last few seconds.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 12
+  },
+  "lead": "0-L2WpY2J-w",
+  "proof": [
+   "KzIeMDKOGAw",
+   "ujuRA43nXwc",
+   "0FApHQLSi9s"
+  ],
+  "trend_match": "\\bfisch\\b|fischmas",
+  "trend_label": "Fisch videos",
+  "search": [
+   "fisch fischmas",
+   "fisch roblox"
+  ],
+  "own": {
+   "label": "Fishing videos",
+   "match": "\\bfisch\\b|fishing|fishermon|biggest (fish|catch)"
+  },
+  "hooks": [
+   {
+    "label": "Biggest catch titles",
+    "match": "biggest (fish|catch)|heaviest"
+   },
+   {
+    "label": "Timed titles",
+    "match": "\\bin \\d+ (minutes|seconds)\\b"
+   }
+  ],
+  "players": {
+   "roblox": 16732694052
+  },
+  "build": {
+   "size": "small",
+   "text": "One lake, one rod, a dozen fish with weights, a timing bar for the reel and a scoreboard. The reel has to feel good every time, because it is all the player does."
+  },
+  "all_out_like": [
+   {
+    "id": "675095a0e905a4db3fee01af",
+    "why": "A fishing game, the most played game on All Out",
+    "differs": "By its name and figures a long game of catching monsters to keep and battle; ours is a six-minute derby on one lake, won on weight, with nothing kept."
+   },
+   {
+    "id": "6acd4f590957cb727f69098a",
+    "why": "A fishing game with worlds to unlock",
+    "differs": "By its name a solo clicker for loot; ours is everyone on one lake against the clock."
+   },
+   {
+    "id": "6ac70191f49d69c6f04e6647",
+    "why": "A fishing game",
+    "differs": "By its name a dive for deeper fish; ours is a race with a horn and a scale."
+   }
+  ],
+  "on_all_out": "Fishing is the kind All Out's players come back to most: {ao:675095a0e905a4db3fee01af} is the busiest game there. The other fishing games found by name ({ao:6acd4f590957cb727f69098a}, {ao:6ac70191f49d69c6f04e6647}) are clickers. Nothing found by name is a derby against friends. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Cast and reel, keeping the fish inside a moving bar until it lands.",
+   "get": "A fish on the scale and your place on the lake's board every half minute.",
+   "again": "A derby is six minutes, the golden fish can swing it at the end, and the board is right there."
+  },
+  "case": "Fishing is the loop All Out's players already come back to, and on Roblox fishing is having its biggest month. The fishing games on both have no race in them. A six-minute derby on one lake keeps the cast and reel and adds a horn, a scale and a winner.",
+  "holds": "Every derby is short, every lake has one fish everyone wants, and the board shows exactly who you have to beat next time.",
+  "risk": "The Roblox videos behind this are guides and event news, so the wave says fishing is popular, not that a derby is. It also sits near the most played game on All Out, which could help or could make it look like a copy: it has to look and feel like a contest from the first second. The SSundee page has a Fischmas video on the same wave; they can go out together.",
+  "too_close": "Nothing from Fisch, Fish It! or Fishermon: not a name, a rod, a fish or a map. No monsters to keep: every fish goes back at the horn.",
+  "outside": [
+   {
+    "label": "Fishing on Roblox",
+    "text": "{f:w14-r4d-fisch}, and panicbuttonmemes' video on it ran at {m:0-L2WpY2J-w} against its channel's normal."
+   },
+   {
+    "label": "Against",
+    "text": "The Fisch outliers are guides and update news, such as cocajolaroblox's Fischmas guide at {m:0FApHQLSi9s}; none is friends racing to a catch."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first cast: throw, wait for the bobber to dip, then keep the fish in the moving bar until it is landed. The first fish is small, it goes on the scale, and the player sees their name on the lake's board. That is the whole loop inside a minute.",
+   "The middle of a derby is choosing where to fish. Deep water has heavy fish that fight harder; the shallows give quick small ones. Players watch the board and change spots, and two lines on the same fish turn into a tug for it.",
+   "In the last minute the golden fish surfaces, and every boat goes for it, so a player in last place can still win. The horn ends it, the bags are weighed, and the next derby starts on a new part of the lake."
+  ],
+  "options": [
+   {
+    "name": "One dock, one fish list",
+    "text": "The smallest first version: one dock, eight kinds of fish, a three-minute derby. Heaviest bag wins."
+   },
+   {
+    "name": "Team boats",
+    "text": "Two or three to a boat, one rows and the others fish. The heaviest boat at the horn wins."
+   },
+   {
+    "name": "Smallest fish is out",
+    "text": "Every minute, whoever has the lightest bag is out and has to cheer from the shore. The last angler fishing wins."
+   },
+   {
+    "name": "Ice fishing",
+    "text": "A winter coat: the lake frozen over, players cut their own holes and the golden fish swims under the ice. Won the same way."
+   },
+   {
+    "name": "A new lake each month",
+    "text": "A new lake every month with its own golden fish, and the month's heaviest single catch shown on the dock."
+   }
+  ]
+ }
+]

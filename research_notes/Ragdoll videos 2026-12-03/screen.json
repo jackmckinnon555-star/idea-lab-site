@@ -1,0 +1,9 @@
+[
+ { "name": "Ragdoll games, any title", "query": "roblox ragdoll", "match": "ragdoll" },
+ { "name": "Ragdoll takes: diabolical, disturbing, cursed", "query": "roblox ragdoll game diabolical", "match": "ragdoll.*(diabolical|disturb|cursed|insane|crazy)|(diabolical|disturb|cursed|insane|crazy).*ragdoll" },
+ { "name": "Machines and experiments on ragdolls", "query": "ragdoll experiment machine", "match": "ragdoll.*(machine|experiment|test|lab|simulator)|(machine|experiment|test|lab|simulator).*ragdoll" },
+ { "name": "Ragdoll sport", "query": "ragdoll soccer roblox", "match": "ragdoll.*(soccer|football|mma|boxing|wrestl|basketball|golf)|(soccer|football|mma|boxing|wrestl|basketball|golf).*ragdoll" },
+ { "name": "A count on a ragdoll title", "query": "1000 ragdolls", "match": "\\b\\d[\\d,]*\\+?\\s*(ragdoll|dumm|npc)|(ragdoll|dumm|npc).*\\b\\d{2,}" },
+ { "name": "Count ladders on Roblox videos", "query": "roblox 1 vs 100 vs 1000", "match": "\\b1\\b.*\\bvs\\b.*\\b1[0,]{2,}" },
+ { "name": "Price ladders", "query": "$1 vs $1,000,000", "match": "\\$\\s?1\\b.*\\bvs\\b.*\\$\\s?[\\d,]{4,}" }
+]

@@ -1,0 +1,432 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-dig-duel",
+  "title": "Dig Duel",
+  "format": "dig the ground out from under rival teams",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Dirt Town (and the new Steam digging games)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "its Steam developers (digging is nobody's)",
+   "alternatives": [
+    "Teams in small diggers on a floating island of soft dirt, scooping the ground out from under each other"
+   ],
+   "seen": [
+    {
+     "text": "Dirt Town opened in Steam Early Access on 4 Dec 2026",
+     "source": "https://store.steampowered.com/app/5275590/"
+    }
+   ],
+   "match": "dirt town|decube",
+   "search": [
+    "dirt town",
+    "dirt town multiplayer"
+   ]
+  },
+  "pitch": "Every team gets a digger on a floating island made of soft dirt. Scoop the ground away under the other teams, dump it where it helps you, and the last team with dirt under its wheels wins.",
+  "video_title": "Dig The Ground Out From Under Your Friends, Last One Standing Wins",
+  "alt_titles": [
+    "I Dug A Hole Under ALL My Friends",
+    "Don't Let Them Dig Under You"
+  ],
+  "contest": "Team against team on one island of dirt: dig the ground out from under the others, and the last team still standing on solid ground wins.",
+  "why_now": "Dirt Town is a Steam sandbox where you drive diggers and the dirt moves like real dirt: {f:w14-r4g-dirt-open}, and {f:w14-r4g-dirt-now}. In ViewStats' sweep drae's video on it has {v:yFKEE-u3wIo}, {m:yFKEE-u3wIo} its channel's normal on ViewStats, six days after upload, and ryastream's has {v:aSkDC-frAzY}, {m:aSkDC-frAzY} its channel's normal on ViewStats. The videos keep coming: in our search today Lexan's fifth episode, two days old, has {v:8rusBoDeIqk}, and TeleMenace's from last week has {v:nbUgXqKWGXw}. Digging is having a moment past this one game too: DeCube, where you mine a planet down to its core, {f:w14-r4g-decube}, and angorytom's video on it has {v:Yil0UjbVi0A}, {m:Yil0UjbVi0A} its channel's normal on ViewStats. Why they did well: dirt that slides, piles and caves in is satisfying to watch, and the game is brand new. Strike what will not carry: the sim and builder channels' own audiences and the newness of the game. What is left is the dirt itself. None of these games has a winner; in ours the dirt is the weapon.",
+  "beats": [
+   "Each team starts in a small digger on its own corner of one floating island of soft dirt.",
+   "Scoop dirt from under the other teams and dump it wherever you like: a wall, a bridge, or on top of them.",
+   "Dig too close to your own wheels and you go down with the ground you took.",
+   "Every minute the island's edge crumbles a little, so the fight moves to the middle.",
+   "The last team with a digger on solid ground wins the round. Best of three."
+  ],
+  "thumbnail": "A digger tipping into a deep hole as the ground gives way under it, a rival digger on the edge with its bucket full of dirt, his avatar waving from the rival cab.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "yFKEE-u3wIo",
+  "proof": [
+   "aSkDC-frAzY",
+   "Yil0UjbVi0A",
+   "8rusBoDeIqk"
+  ],
+  "trend_match": "dirt town",
+  "trend_label": "Dirt Town videos",
+  "search": [
+   "dirt town",
+   "dirt town multiplayer"
+  ],
+  "own": {
+   "label": "Digging and Dirt Town videos",
+   "match": "dirt town|decube|excavator|\\bdigger\\b"
+  },
+  "hooks": [
+   {
+    "label": "Last one standing",
+    "match": "last (one|to|team|man|person)\\b"
+   },
+   {
+    "label": "Against friends",
+    "match": "\\bfriends?\\b"
+   }
+  ],
+  "players": {
+   "steam": 5275590
+  },
+  "build": {
+   "size": "medium",
+   "text": "One island of dirt that can be dug and piled anywhere, one digger with a bucket, and ground that gives way when too much is taken from under it. The dirt is the whole game: it has to slide and cave in well on a phone, so prove that first with two diggers and a small island."
+  },
+  "all_out_like": [
+   {
+    "id": "65e93388700767d42b93196f",
+    "why": "A digging game",
+    "differs": "By its name a click-to-dig game; ours is a versus where the dirt you take is the floor under another team."
+   },
+   {
+    "id": "6aeaf17b3d33e9a1343f1c87",
+    "why": "Dig down to the core",
+    "differs": "By its name and kind a tycoon; ours has rounds and a last team standing."
+   },
+   {
+    "id": "6b04b940abc8ee1862a4dd35",
+    "why": "Dig for dinosaurs",
+    "differs": "By its name a dig-and-collect game; ours has no treasure, only the ground under your rivals."
+   }
+  ],
+  "on_all_out": "Digging games are here already, all of them click-to-dig or tycoons going by their names and kinds ({ao:65e93388700767d42b93196f}, {ao:6aeaf17b3d33e9a1343f1c87}, {ao:6b04b940abc8ee1862a4dd35}). Nothing found by name is a versus with diggers or dirt that caves in. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Scoop the ground away from under the other teams and dump it where it helps you.",
+   "get": "A rival digger sliding into a hole you made, inside the first minute.",
+   "again": "A round lasts a few minutes, the island is new each time, and it is best of three."
+  },
+  "case": "Dirt Town is new on Steam, thousands are playing it, and two ViewStats outliers on it are under a week old, with more channels posting every day. The draw is dirt that behaves like dirt, and none of the digging games has a winner. Turning the ground itself into the weapon makes it a contest friends can play in a few minutes.",
+  "holds": "Every round ends with someone falling into a hole a friend dug, the island changes each round, and it is short enough to go again at once.",
+  "risk": "The channels making Dirt Town videos are sim and builder channels, older than his audience, so the pull with kids is not shown yet. Dirt that caves in is the hard part to build, and if it feels stiff the game is just bumping diggers. Digging games on All Out so far are click-to-dig, so ours has to look like a fight at a glance.",
+  "too_close": "Nothing from Dirt Town or DeCube: not a name, a machine design or a map. Our diggers are small and cartoon, and the island floats.",
+  "outside": [
+   {
+    "label": "Dirt Town on YouTube",
+    "text": "drae's video ran at {m:yFKEE-u3wIo} against its channel's normal, and ryastream's at {m:aSkDC-frAzY}, both in the last week."
+   },
+   {
+    "label": "Against",
+    "text": "The views so far belong to sim and builder channels, not kids' channels, and the game is only ten days old."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: the island is small, your digger has one bucket, and the first thing you see is a rival scooping dirt from right beside you. You dig back, and the first team to go down shows everyone what the game is.",
+   "The middle of a round is the island getting smaller and the holes getting deeper. Teams start building walls from the dirt they take, and bridges over the gaps, and the clever move is to dig a trench the rival has to cross.",
+   "A round ends when one team is left on solid ground. Rounds take a few minutes and the island is shaped differently each time, so the group goes again straight away to get back at whoever dropped them."
+  ],
+  "options": [
+   {
+    "name": "Two diggers, one island",
+    "text": "The smallest first version: a one-on-one on a small round island with no crumbling edge. The last digger standing wins."
+   },
+   {
+    "name": "Every digger for itself",
+    "text": "Up to eight players alone on a bigger island. The last digger on solid ground wins, and the crumbling edge keeps it short."
+   },
+   {
+    "name": "Dig to the flag",
+    "text": "A flag sits deep under the middle of the island. The first team to dig down and grab it wins, but every hole you dig is one a rival can knock you into."
+   },
+   {
+    "name": "Snow island",
+    "text": "A winter coat: an island of snow that slides further when dug, with ice patches that crack under a heavy digger. Won the same way."
+   },
+   {
+    "name": "A new island each week",
+    "text": "A new island shape every week, with the fastest wins of the week on a board in the lobby. The win is still the last team standing."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-cable-clash",
+  "title": "Cable Clash",
+  "format": "tug of war over one heap of cables",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Untangle The Internet (the Steam cable game)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "its Steam developers (cables are nobody's)",
+   "alternatives": [
+    "Two teams pull plugs out of one shared heap and race to light up their own wall"
+   ],
+   "date": {
+    "on": "2027-01-13",
+    "what": "The full game comes out on Steam",
+    "source": "https://store.steampowered.com/app/5577160/"
+   },
+   "seen": [
+    {
+     "text": "The free demo of Untangle The Internet came out on Steam on 8 Dec 2026",
+     "source": "https://store.steampowered.com/app/5586490/"
+    }
+   ],
+   "match": "untangle the internet",
+   "search": [
+    "untangle the internet"
+   ]
+  },
+  "pitch": "One giant knotted heap of cables in the middle of the room, and a wall of sockets for each team. Pull a cable free and plug it into your wall to light it up. The first wall to light up completely wins, and any cable still in the heap is one the other team can grab.",
+  "video_title": "Whoever Plugs In The Most Cables Wins",
+  "alt_titles": [
+   "We Fought Over A Giant Pile Of Cables",
+   "I Stole Every Cable From My Friends"
+  ],
+  "contest": "Team against team over one shared heap: pull cables free, plug them into your own wall, and the first team to light up its whole wall wins.",
+  "why_now": "Untangle The Internet is a Steam game about a data centre floor buried under one giant heap of cables: pull one free, plug it in, and it lights up. Its free demo came out on 8 Dec and {f:w14-r4g-untangle-demo}; the full game {f:w14-r4g-untangle-full}. In ViewStats' sweep shadesofnate's video on the demo has {v:VSj4vEYjWeE}, {m:VSj4vEYjWeE} its channel's normal on ViewStats, three days after upload. It is the only outlier on it so far, and we have no saved YouTube search on it, so the wave is a few days old and unproven. Why it did well: a knot coming loose is satisfying, the heap is a funny sight, and the demo is free. Strike what will not carry: the newness of the demo and that one channel's audience. What is left is the heap and the click of a plug going in. The game itself is co-op; ours puts two teams on the same heap, and every cable you take is one they cannot have.",
+  "caution": "Not aligned with evidence from ViewStats: it shows one outlier on this game so far; the case is that video and the demo's player count on Steam. Read it again after the full game comes out in January.",
+  "beats": [
+   "Two teams, one giant heap of knotted cables in the middle, and a wall of sockets on each side.",
+   "Grab a cable end and pull: if it is knotted, the heap fights back, and someone has to untangle it.",
+   "Plug a cable into your wall and that socket lights up. A cable can only be pulled out again by the team that plugged it.",
+   "Some cables are tangled with the other team's, so both sides pull at once and the stronger pull wins it.",
+   "The first team with every socket lit wins the round. Best of three."
+  ],
+  "thumbnail": "His avatar leaning back on a cable in a tug of war against a friend, both of them knee deep in a mountain of knotted cables, one wall glowing and the other half dark.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "VSj4vEYjWeE",
+  "proof": [],
+  "trend_match": "untangle",
+  "trend_label": "Untangle The Internet videos",
+  "search": [
+   "untangle the internet"
+  ],
+  "own": {
+   "label": "Untangle The Internet and cable videos",
+   "match": "untangle the internet|\\bcables?\\b"
+  },
+  "hooks": [
+   {
+    "label": "\"Whoever\" titles",
+    "match": "\\bwhoever\\b"
+   },
+   {
+    "label": "Against friends",
+    "match": "\\bfriends?\\b"
+   }
+  ],
+  "players": {
+   "steam": 5586490,
+   "note": "This is the free demo's counter; the full game is not out until January."
+  },
+  "build": {
+   "size": "medium",
+   "text": "One heap of cables that knot and pull against each other, a wall of sockets per team, and a tug when two players hold the same cable. The heap has to feel alive when pulled and stay readable on a phone screen, so prove it with a small heap and two players first."
+  },
+  "all_out_like": [],
+  "on_all_out": "Nothing found by name is about cables, plugs or untangling. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Pull a cable out of the heap and plug it into your wall before a rival grabs it.",
+   "get": "A socket lighting up, and a tug of war over the cables both teams want.",
+   "again": "A round is a few minutes, the heap is knotted differently each time, and it is best of three."
+  },
+  "case": "Untangle The Internet's demo is a week old, has players on Steam, and its first video on ViewStats ran far above its channel's normal. The game is co-op with no winner. One shared heap and two walls turns the same satisfying pull into a tug of war.",
+  "holds": "Every round has a fight over the same cable, the heap is new each time, and losing a cable you nearly had is a grudge for the next round.",
+  "risk": "Only one outlier so far, and the full game is a month away, so the wave may not grow. A heap of cables is hard to read on a small screen. Ad Gauntlet on this page is also a race through a puzzle; ours is a fight over one shared heap, not the same puzzle side by side, but keep the two apart.",
+  "too_close": "Nothing from Untangle The Internet: not its name, its data centre or its look. Our heap is cartoon rope-thick cables in bright colours, and the walls are ours.",
+  "outside": [
+   {
+    "label": "Untangle The Internet on YouTube",
+    "text": "shadesofnate's video on the demo ran at {m:VSj4vEYjWeE} against its channel's normal, three days after upload."
+   },
+   {
+    "label": "Against",
+    "text": "It is one video. No second channel has an outlier on it yet, and the full game is not out until January."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: grab any cable end, pull, and plug it into your wall. The first few come free easily, so both walls start lighting up at once and everyone sees how close the race is.",
+   "The middle of a round is the knots. The cables left are tangled with each other, so pulling one drags three more, and some are tangled with the other team's cable. Two players end up pulling the same cable from both sides, and the rest of the team has to choose between helping and untangling.",
+   "A round ends when one wall is fully lit. The heap is knotted differently each round, so the group goes again knowing which cables to go for first."
+  ],
+  "options": [
+   {
+    "name": "One against one",
+    "text": "The smallest first version: two players, a small heap and a short wall each. The first lit wall wins."
+   },
+   {
+    "name": "Unplug to win",
+    "text": "Plugged cables can be pulled out by anyone, so teams have to guard their wall as well as fill it. The first wall fully lit wins."
+   },
+   {
+    "name": "Golden cable",
+    "text": "One gold cable sits at the very bottom of the heap. Plugging it in lights three sockets at once, so the race turns into a dig for it. Same win."
+   },
+   {
+    "name": "Christmas lights",
+    "text": "A seasonal coat: the cables are strings of fairy lights and the walls are two houses. The first house fully lit wins."
+   },
+   {
+    "name": "A bigger heap each week",
+    "text": "A new heap each week with one new knot to learn, and the fastest wins of the week on a board in the lobby. Same win."
+   }
+  ]
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-junk-tower",
+  "title": "Junk Tower",
+  "format": "smash junk into blocks, stack the tallest tower",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "SCRAPSCRAP (the Steam junk-stacking game)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "its Steam developers (stacking is nobody's)",
+   "alternatives": [
+    "Teams smash old junk into blocks and race to stack the tallest tower before the timer runs out"
+   ],
+   "seen": [
+    {
+     "text": "SCRAPSCRAP came out on Steam on 1 Dec 2026",
+     "source": "https://store.steampowered.com/app/5279840/"
+    }
+   ],
+   "match": "scrap ?scrap",
+   "search": [
+    "scrapscrap game"
+   ]
+  },
+  "pitch": "A junkyard full of old cars, fridges and TVs. Smash them into blocks, carry the blocks to your tower and stack them. The tallest tower still standing when the clock runs out wins, and a tower that leans too far comes down.",
+  "video_title": "Whoever Builds The TALLEST Junk Tower Wins",
+  "alt_titles": [
+   "I Built A Tower Out Of Trash",
+   "Don't Let Your Tower Fall"
+  ],
+  "contest": "Team against team, or everyone alone: smash junk into blocks and stack them, and the tallest tower still standing when the clock runs out wins.",
+  "why_now": "SCRAPSCRAP is a Steam game where a robot smashes old cars and stoves into blocks and stacks them into a tower: it {f:w14-r4g-scrap-open}, and {f:w14-r4g-scrap-now}. ViewStats shows no outlier on it yet. Building the tallest thing is a contest kids' channels already run: in ViewStats' sweep a Maizen channel's Mikey vs JJ vs Friends HIGHEST and LONGEST BED has {v:y97J8OoX7ZU}, {m:y97J8OoX7ZU} its channel's normal on ViewStats, though that was two weeks ago and in Minecraft. Why the game is doing well: smashing junk is satisfying, and a tower that sways as it grows is tense to watch. Strike what will not carry: the newness of the game and Minecraft's own audience. What is left is the smash and the wobbling tower. SCRAPSCRAP is a co-op game with no winner; ours puts the towers side by side and the clock on.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on SCRAPSCRAP yet, and only one on a tallest-build contest, two weeks old; the case is the game's player count on Steam. Check that the count holds before building.",
+  "beats": [
+   "Each team gets a base plate beside a junkyard full of old cars, fridges, TVs and stoves.",
+   "Smash the junk into blocks of different shapes and carry them back to your plate.",
+   "Stack the blocks: big ones are steady, odd shapes go higher but make the tower lean.",
+   "A strong wind blows now and then, and a leaning tower can drop its top half.",
+   "When the clock runs out, the tallest tower still standing wins. Best of three."
+  ],
+  "thumbnail": "Two wobbling towers of crushed cars and fridges side by side, one tipping over, his avatar on top of the other holding a fridge above his head.",
+  "attrs": {
+   "platform": "All Out",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  },
+  "lead": "y97J8OoX7ZU",
+  "proof": [],
+  "trend_match": "scrap ?scrap",
+  "trend_label": "SCRAPSCRAP videos",
+  "search": [
+   "scrapscrap game"
+  ],
+  "own": {
+   "label": "Tallest tower and junk videos",
+   "match": "scrap ?scrap|tallest tower|highest tower|\\bjunk\\b"
+  },
+  "trend_topic": "scrap ?scrap",
+  "hooks": [
+   {
+    "label": "\"Whoever\" titles",
+    "match": "\\bwhoever\\b"
+   },
+   {
+    "label": "Tallest and biggest titles",
+    "match": "\\b(tallest|highest|biggest)\\b"
+   }
+  ],
+  "players": {
+   "steam": 5279840
+  },
+  "build": {
+   "size": "medium",
+   "text": "A junkyard of things that smash into blocks, blocks that stack with real weight and lean, and a measured height for each tower. The stacking has to feel fair, so prove it with one plate, three block shapes and a timer before adding anything else."
+  },
+  "all_out_like": [],
+  "on_all_out": "Nothing found by name is about junk, scrap or stacking a tower; the tower games found by name are tower defense. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Smash a piece of junk into a block and stack it on your tower.",
+   "get": "A taller tower every few seconds, and a rival's tower tipping when the wind comes.",
+   "again": "A round is a few minutes, the junkyard is new each time, and it is best of three."
+  },
+  "case": "SCRAPSCRAP came out at the start of the month and thousands are playing it on Steam, but there is no outlier on it yet. Its draw, smashing junk and stacking it high, has no winner in the game itself. Side-by-side towers and a clock make it a race kids can read at a glance: whose tower is taller.",
+  "holds": "Every round ends on a tense last stack, a tower falling is the big laugh, and the next junkyard is different.",
+  "risk": "No video proof on the game yet, so this rests on Steam's count, which is one reading. A stacking game can feel slow if the smashing does not; both have to be quick. Smashing junk alone is close to a chore, so the clock and the wind are what make it a contest.",
+  "too_close": "Nothing from SCRAPSCRAP: not its robot, its press or its name. Ours is a junkyard race with our own blocks.",
+  "outside": [
+   {
+    "label": "Tallest-build contests on YouTube",
+    "text": "A Maizen channel's tallest-bed contest ran at {m:y97J8OoX7ZU} against its channel's normal two weeks ago."
+   },
+   {
+    "label": "Against",
+    "text": "ViewStats shows no outlier on SCRAPSCRAP itself, and the one tallest-build outlier is a Minecraft video from two weeks ago."
+   }
+  ],
+  "detail": [
+   "A new player learns the game in the first minute: smash a car, pick up the block, put it on your plate. By the end of the first minute both towers are a few blocks high and the race is on.",
+   "The middle of a round is the lean. Odd-shaped blocks get a tower higher faster but tilt it, and the first gust of wind shows who stacked badly. Teams split up, some smashing, some stacking, and the stacker who rushes loses the top of the tower.",
+   "A round ends when the clock runs out and the heights are measured. The last few seconds are everyone throwing one more block on top, and a tower that falls at the buzzer is the moment everyone remembers."
+  ],
+  "options": [
+   {
+    "name": "One tower, three shapes",
+    "text": "The smallest first version: one player against one, three block shapes, no wind. The taller tower at the buzzer wins."
+   },
+   {
+    "name": "Knock it down",
+    "text": "Each team gets a few throws at the other tower. A tower still standing at the buzzer is measured, and the tallest wins."
+   },
+   {
+    "name": "Everyone alone",
+    "text": "Up to eight players, each with their own plate around one junkyard. The tallest tower at the buzzer wins, and the junk runs out fast."
+   },
+   {
+    "name": "Snowman stack",
+    "text": "A winter coat: the junk is replaced by snowballs and old sleds, and the tower is a giant snowman. Won the same way."
+   },
+   {
+    "name": "A height record each week",
+    "text": "The same game with the tallest tower of the week shown in the lobby, and a new junkyard each week. Same win."
+   }
+  ]
+ }
+]

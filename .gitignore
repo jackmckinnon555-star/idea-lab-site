@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-glance/
+.netlify/
+.site-pin
+.session-secret
+*.log
+.superpowers/

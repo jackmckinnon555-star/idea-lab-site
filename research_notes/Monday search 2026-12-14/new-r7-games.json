@@ -1,0 +1,465 @@
+[
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-pop-party",
+  "title": "Pop Party",
+  "format": "throw darts by hand at one shared balloon stream, most pops wins",
+  "tags": [
+   "Versus",
+   "2 to 8 players"
+  ],
+  "topic": {
+   "name": "Bloons TD 6 and its newest update (the balloon-popping tower defense)",
+   "kind": "game-trend",
+   "source": "viewstats",
+   "owned_by": "Ninja Kiwi (Bloons, its monkeys and its bloons are theirs; popping balloons with darts is nobody's)",
+   "alternatives": [
+    "Everyone is the tower: aim and throw darts yourself at one stream of layered balloons, and steal pops from each other"
+   ],
+   "seen": [
+    {
+     "text": "Bloons TD 6's newest update, out on 2 Dec, added an official mod editor for towers, heroes and bloons",
+     "source": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566560"
+    }
+   ],
+   "match": "bloons|\\bbtd ?6\\b|bloonscrapper",
+   "search": [
+    "bloons td 6 update 58",
+    "bloons td 6 mod editor"
+   ]
+  },
+  "pitch": "One long track of balloons winds through a park, and every player stands along it with a hand full of darts. Aim, throw, pop. Big balloons hide smaller ones inside, so the last hit is the one that counts. Most pops at the end wins.",
+  "video_title": "Whoever POPS The Most Balloons Wins",
+  "alt_titles": [
+   "I Stole Every Pop From My Friends",
+   "We Became The Monkeys"
+  ],
+  "contest": "Everyone against everyone on one shared track: a pop scores for whoever lands the last hit, and the most pops when the last balloon is gone wins.",
+  "why_now": "Bloons is back on ViewStats this month on the back of a new update: {f:w14-r7-btd6-update}. The lead is tewbre's [SABOTAGING my friends Towers in BTD 6](https://www.youtube.com/watch?v=lthpGkFAwe0), friends playing against each other, {v:lthpGkFAwe0}, {m:lthpGkFAwe0} its channel's normal on ViewStats, two weeks old. Punji's guide to the update's new monkey knowledge has {v:qkccCIuQFN0}, {m:qkccCIuQFN0} its channel's normal on ViewStats, and boltrix's look at [Bloons TD Battles 2](https://www.youtube.com/watch?v=0T0Wys_lbjM) from a week ago has {v:0T0Wys_lbjM}, {m:0T0Wys_lbjM} its channel's normal on ViewStats. Most of these are guides and news for Bloons fans, said plainly. In our search today the newest uploads hold up against the older ones: Mehalic's pop-count test from nine days ago has {v:2FtPqh9kmO4}, Tewbre's mod one-on-one from four days ago has {v:8uqYdyDS0fE}, against ISAB's tower video from four months ago at {v:ROET__hpyro}. The game itself is steady: {f:w14-r7-btd6-players}. The direction: level to up since the update, no fall yet. Why the source did well: a new tower and new mods give fans something to try, and popping a screen full of balloons is satisfying to watch. What carries over: the balloons, the layers, and the pop. What does not: building towers and waiting, which is slow on video, so here the players are the towers. His own Bloons record is one of his strongest: his modded one-life challenge has {v:S1-DKoij-2M} and his one-tower challenge has {v:KfR1gi9OYig}.",
+  "beats": [
+   "Everyone gets a spot along one long winding track and a hand full of darts.",
+   "Balloons come in waves. A big one splits into smaller ones, and whoever pops the last layer gets the point.",
+   "Between waves, spend your pops on a better throw: three darts at once, a bomb for armored balloons, a slower dart that goes through.",
+   "Any balloon that reaches the end takes a point from whoever stood nearest to it.",
+   "The last wave is one giant balloon. The final pop is worth the most, so everyone runs for it."
+  ],
+  "thumbnail": "His avatar mid-throw on a path packed with bright balloons, a giant blimp-sized balloon behind, rival players throwing from both sides, pop bursts everywhere.",
+  "lead": "lthpGkFAwe0",
+  "proof": [
+   "qkccCIuQFN0",
+   "0T0Wys_lbjM",
+   "2FtPqh9kmO4",
+   "8uqYdyDS0fE"
+  ],
+  "trend_match": "bloons|\\bbtd ?6\\b|bloonscrapper",
+  "trend_label": "Bloons videos",
+  "search": [
+   "bloons td 6 update 58",
+   "bloons td 6 mod editor"
+  ],
+  "players": {
+   "steam": 960090
+  },
+  "own": {
+   "label": "His Bloons videos",
+   "match": "bloons|\\bbtd\\b"
+  },
+  "hooks": [
+   {
+    "label": "\"Whoever\" titles",
+    "match": "\\bwhoever\\b"
+   },
+   {
+    "label": "\"Most\" titles",
+    "match": "\\bmost\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "One winding track, a balloon that splits into smaller ones, a thrown dart with a little arc, a pop counter per player and three upgrades between waves. The throw is the part to get right: it has to feel good on a phone. Prove it with two players and one kind of balloon first."
+  },
+  "all_out_like": [
+   {
+    "id": "6a9c6f11e0108d602ac09668",
+    "why": "A tower defense game by its name",
+    "differs": "There you place towers and watch; here you are the thrower, and every pop is aimed by hand and counted against your friends."
+   },
+   {
+    "id": "6accdff7eb76efae4a7ba168",
+    "why": "A monkeys game by its name, quiet now",
+    "differs": "By its name you survive monkeys; ours has no survival, only a race for pops on a shared track."
+   }
+  ],
+  "on_all_out": "Tower defense games are there ({ao:6a9c6f11e0108d602ac09668} and others, all quiet). Nothing found by name is a balloon-popping game where the players throw. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Aim and throw darts at a stream of layered balloons before your friends pop them first.",
+   "get": "A pop on your counter for every last hit, and new throws to spend them on between waves.",
+   "again": "A wave lasts under a minute, the balloons get bigger, and the lead changes on every last hit."
+  },
+  "case": "Bloons has fresh ViewStats outliers this month after an update that gave its fans new things to try, and the newest videos in our search hold up against older ones. He has made many of his best videos on Bloons. All Out has tower defense games, but none where players throw the darts themselves and fight over the same balloons.",
+  "holds": "Every balloon is a small fight: you can hit a big one for nothing and watch a friend take the pop, so timing beats spamming.",
+  "risk": "Most of the outliers are guides and news for Bloons fans, not friends playing. The update spike could fade within weeks, and a shared track could get crowded with eight players on a phone screen.",
+  "too_close": "No Bloons monkeys, bloon names, colours in the same order or Ninja Kiwi art. Our own balloons and our own throwers.",
+  "outside": [
+   {
+    "label": "ViewStats",
+    "text": "tewbre's [SABOTAGING my friends Towers in BTD 6](https://www.youtube.com/watch?v=lthpGkFAwe0) ran at {m:lthpGkFAwe0} against its channel's normal, and boltrix's [The Sad Reality of Bloons TD Battles 2](https://www.youtube.com/watch?v=0T0Wys_lbjM) at {m:0T0Wys_lbjM}, both read in the ViewStats Outliers sweep of 14 Dec."
+   },
+   {
+    "label": "Steam",
+    "text": "[Bloons TD 6 had 11,234 playing on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=960090), and [its newest update added an official mod editor](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566560)."
+   },
+   {
+    "label": "Against",
+    "text": "The biggest uploads in [our search for the update](https://www.youtube.com/results?search_query=bloons%20td%206%20update%2058&sp=CAMSBAgFEAE%3D) are guides and tests by Bloons channels, and the uploads of the last few days there are small."
+   }
+  ],
+  "detail": [
+   "A new player understands it in one wave: balloons float along a path, you tap to throw a dart where you aim, and a number over your head goes up for every balloon you finish off. Big balloons burst into smaller ones, so the first hit is not always the one that scores.",
+   "The middle of a game is about stealing. Players learn to leave a big balloon for someone else to crack open and then take the small ones, or to stand further down the track where the leftovers come. Between waves, pops buy new throws, and a bomb or a piercing dart changes who wins the next wave.",
+   "A game ends on one giant balloon that takes the whole lobby to bring down. The final pop is worth the most, so the scoreboard can flip on the last throw, and the next game starts on a new track."
+  ],
+  "options": [
+   {
+    "name": "Two on one track",
+    "text": "The smallest version: two players, one short track, one kind of balloon. It proves the throw and the stolen pop. Most pops wins."
+   },
+   {
+    "name": "Teams by colour",
+    "text": "Two teams, and each team can only pop balloons of its own colour. Pop the wrong one and it splits into more for the other team. Most team pops wins."
+   },
+   {
+    "name": "Hold the end",
+    "text": "One player guards the end of the track and loses a point for every balloon that gets past; everyone else wants balloons to get past. The guard rotates each wave, and the best guard wins."
+   },
+   {
+    "name": "Moving perches",
+    "text": "Players ride small platforms that circle the track, so the best spot keeps changing. Same win: most pops."
+   },
+   {
+    "name": "Snow balloons",
+    "text": "A winter track for January where balloons freeze and need a hot dart to crack. Won the same way."
+   }
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "versus",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  }
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-block-haul",
+  "title": "Block Haul",
+  "format": "team roller race, carry the back log to the front to move a giant stone",
+  "tags": [
+   "Race",
+   "Teams of 2 to 4"
+  ],
+  "topic": {
+   "name": "How They Built the Pyramids (the Steam pyramid-building game)",
+   "kind": "game-trend",
+   "source": "steam",
+   "owned_by": "its developers (building a pyramid by hand is nobody's)",
+   "alternatives": [
+    "Teams race to roll a giant stone up a ramp on logs, carrying the back log to the front again and again"
+   ],
+   "seen": [
+    {
+     "text": "How They Built the Pyramids is on Steam for one to eight players, out since 13 Nov",
+     "source": "https://store.steampowered.com/app/5458210"
+    }
+   ],
+   "match": "how they built the pyramids|buil[dt]\\w*.{0,25}pyramid",
+   "search": [
+    "how they built the pyramids game"
+   ]
+  },
+  "pitch": "Every team has one giant stone sitting on wooden logs. Push it, and the logs roll out the back, so someone has to run the back log round to the front before the stone hits the sand. First team to get its stone to the top of the pyramid wins.",
+  "video_title": "First Team To Get The Giant Stone To The Top WINS",
+  "alt_titles": [
+   "We Moved A Stone The Ancient Way",
+   "Don't Let The Stone Touch The Sand"
+  ],
+  "contest": "Team against team on side-by-side ramps: the first team to roll its stone to the top of the pyramid wins the round, and the first to three rounds takes the race.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is our YouTube searches and the game's Steam player count.",
+  "why_now": "How They Built the Pyramids is a month-old Steam game that friend groups are still piling into. The lead is Hardy's I FORCED MY FRIEND TO BUILD A PYRAMID!, eight days old, at {v:RMASlJW4ZOo}. In the same search Cap Joga's crew of seven building the pyramids, four days old, has {v:IGqe0TBP_hA}, SHAKAch's, six days old, has {v:aKa9cn-Jy58}, and his friend MrCrainer posted We Actually Built the PYRAMIDS! a day ago, at {v:yMxvoHuapkw}. Those new uploads stand level with the ones from four weeks ago, such as Barış Can's, at {v:fojcH_J0AHo}, and more channels are posting each week. {f:w14-r7-pyramids-players}. The direction: level to up on YouTube, a little down on Steam since early December. ViewStats shows no outlier on it yet. Why the source did well: a job far too big for a few friends, done by hand, where everyone is needed and somebody always drops a brick. What carries over: moving something huge together, and the panic when it starts to slip. What does not: the long building and the factory upgrades, which we cut down to one stone and one ramp per round.",
+  "beats": [
+   "Each team starts at the foot of its own ramp with one giant stone lying on three logs.",
+   "Push the stone and it rolls forward, but the back log rolls out behind it.",
+   "Someone has to grab that log and run it round to the front before the stone drops onto the sand.",
+   "If it drops, the whole team has to lever it back up, which costs seconds.",
+   "First team to get its stone onto the top of the pyramid wins the round. First to three."
+  ],
+  "thumbnail": "A giant stone block tipping on wooden logs halfway up a sand ramp, his avatar sprinting with a log under his arm, the rival team's stone just ahead on the next ramp, a half-built pyramid behind.",
+  "lead": "RMASlJW4ZOo",
+  "proof": [
+   "IGqe0TBP_hA",
+   "aKa9cn-Jy58",
+   "yMxvoHuapkw",
+   "fojcH_J0AHo"
+  ],
+  "trend_match": "how they built the pyramids|buil[dt]\\w*.{0,25}pyramid",
+  "trend_label": "Pyramid-building videos",
+  "search": [
+   "how they built the pyramids game"
+  ],
+  "players": {
+   "steam": 5458210
+  },
+  "own": {
+   "label": "His pyramid and Egypt videos",
+   "match": "pyramid|pharaoh|egypt"
+  },
+  "hooks": [
+   {
+    "label": "\"First to\" titles",
+    "match": "\\bfirst (team |one |person )?to\\b"
+   },
+   {
+    "label": "\"Giant\" titles",
+    "match": "\\bgiant\\b"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "Two ramps, one stone with real weight, three logs that roll out the back and can be carried, and a drop that needs a lever to fix. The roll is the part to get right: the stone must feel heavy and the log run must feel urgent. Prove it with one team of two on a flat track first."
+  },
+  "all_out_like": [
+   {
+    "id": "6ad050f8ca51f68f96801ed6",
+    "why": "Lifting rocks, by its name",
+    "differs": "By its name you lift rocks for treasure on your own; ours is a team racing another team, and the stone only moves if someone keeps the logs coming."
+   },
+   {
+    "id": "6ab3ce56f4f5f2784c0acc4b",
+    "why": "Lifting something heavy for points, by its name, now quiet",
+    "differs": "A clicker by its name; ours is a run-and-carry race with a winner every round."
+   }
+  ],
+  "on_all_out": "Lifting games are there ({ao:6ad050f8ca51f68f96801ed6} and the quiet {ao:6ab3ce56f4f5f2784c0acc4b}). Nothing found by name is a team race to move a giant stone on rollers. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Push the stone, then sprint the back log round to the front before the stone drops.",
+   "get": "Metres up the ramp, a drop that costs the team, and a round won or lost by a stone's length.",
+   "again": "A round is a couple of minutes, the ramp changes, and a dropped stone always wants a rematch."
+  },
+  "case": "Pyramid building is a new Steam game that friend groups keep posting, with this week's uploads level with the first ones a month ago. Nothing on All Out is a team race to move one giant thing together, and the roller trick gives every player a job every second.",
+  "holds": "Nobody can stand still: the pushers need the log runners and the log runners need the pushers, so the team that talks best wins, and the one that panics drops the stone.",
+  "risk": "ViewStats shows no outlier on it, so the case rests on our searches. Steam players are down a little from early December, and the source game is about building, not racing.",
+  "too_close": "None of the source game's art, bricks, factory or upgrades. Our own stone, logs and ramp.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "In [our search of 14 Dec](https://www.youtube.com/results?search_query=how%20they%20built%20the%20pyramids%20game&sp=CAMSBAgFEAE%3D) the uploads of the last week, such as [Hardy's](https://www.youtube.com/watch?v=RMASlJW4ZOo) and [Cap Joga's](https://www.youtube.com/watch?v=IGqe0TBP_hA), sit level with those from four weeks before, such as [Barış Can's](https://www.youtube.com/watch?v=fojcH_J0AHo)."
+   },
+   {
+    "label": "Steam",
+    "text": "The game is [on Steam for one to eight players, out since 13 Nov](https://store.steampowered.com/app/5458210), and [4,341 were playing on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5458210)."
+   },
+   {
+    "label": "Against",
+    "text": "Our [7 Dec set read about 5,700 playing on 4 Dec](https://store.steampowered.com/app/5458210), more than today, and [ViewStats' month sweep](https://www.viewstats.com/outliers) has no outlier on the game."
+   }
+  ],
+  "detail": [
+   "A new player gets it from the first push: the stone rolls forward on its logs, a log pops out the back, and a glowing arrow shows where it has to go. Carry it round, drop it in front, push again. A team of two can move the stone, slowly.",
+   "The middle of a round is the rhythm. Good teams split into pushers and runners and shout the moment a log comes free. The ramp has bumps and a narrow bend, so the stone has to be steered, and a team that pushes too hard runs out of logs and drops it.",
+   "A round ends at the top of the pyramid, where the stone has to be tipped into its slot. Side-by-side ramps mean you can see the other team the whole time, so a drop near the top is a big moment. First to three rounds wins the race."
+  ],
+  "options": [
+   {
+    "name": "One team, one flat track",
+    "text": "The smallest version: one team of two, one stone, a flat track against the clock. It proves the roll and the log run. Best time wins."
+   },
+   {
+    "name": "Steal a log",
+    "text": "Runners can grab a log from the other team's ramp. Their stone drops, yours goes faster. First to the top still wins."
+   },
+   {
+    "name": "Everyone on one stone",
+    "text": "The whole lobby moves one huge stone together, and the player who carried the most logs when it reaches the top wins."
+   },
+   {
+    "name": "Bigger stone each round",
+    "text": "Every round the stone grows and the logs get shorter, so the last round is chaos. Same win."
+   },
+   {
+    "name": "Icy ramp",
+    "text": "A winter ramp for January: the stone slides on ice and logs are not needed until the slope, where it starts to slip back. Won the same way."
+   }
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "race",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  }
+ },
+ {
+  "game": "All Out",
+  "priority": "more",
+  "family_friendly": true,
+  "id": "ao-everybody-up",
+  "title": "Everybody Up",
+  "format": "team-against-team co-op puzzle race where every door needs the whole team",
+  "tags": [
+   "Race",
+   "Teams of 2 to 4"
+  ],
+  "topic": {
+   "name": "Sonic Pico Park (and Pico Park, the co-op puzzle platformers)",
+   "kind": "game-trend",
+   "source": "kids-youtube",
+   "owned_by": "PICO PARK Inc. and SEGA (Pico Park and Sonic are theirs; puzzles that need the whole team are nobody's)",
+   "alternatives": [
+    "Two teams race through mirrored puzzle rooms where every door, lift and button needs every player on the team"
+   ],
+   "seen": [
+    {
+     "text": "Sonic Pico Park came out on 12 Nov for two to eight players online, on Steam and the consoles",
+     "source": "https://store.steampowered.com/app/4304060/"
+    }
+   ],
+   "match": "pico park",
+   "search": [
+    "sonic pico park"
+   ]
+  },
+  "pitch": "Two teams, two copies of the same puzzle course, side by side. Every door needs the whole team: stand on each other to reach a key, all press a button at once, all fit on a lift. One friend out of place and your team is stuck. First team through wins.",
+  "video_title": "Every Door Needs The WHOLE Team",
+  "alt_titles": [
+   "One Friend Keeps Ruining It",
+   "We Can Only Win If NOBODY Messes Up"
+  ],
+  "contest": "Team against team on mirrored courses: the first team to get every player through the last door wins the round, best of five rooms.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is our YouTube searches.",
+  "why_now": "Sonic Pico Park, the new version of the friendship-ruining puzzle game, keeps drawing friend groups a month after release. The lead is Animators VS Games' SONIC DESTROYED OUR FRIENDSHIP, with [TheOdd1sOut](https://www.youtube.com/watch?v=IKbh7RgEN-I), six days old, at {v:IKbh7RgEN-I}. In the same search AQUISI's PLAYING SONIC PICO PARK was a BAD IDEA, a day old, has {v:9gAt3lXDmKI}, and The Sonic Squad's, a week old, has {v:mICRnwghkb8}. Those stand level with the launch videos three weeks ago, such as Çağrı Ergün's, at {v:DlBT8bN59Qc}. {f:w14-r7-pico-players}. The direction: level on YouTube, with new channels still finding it. ViewStats shows no outlier on it yet. He has played Pico Park before: DONT PUSH THE BUTTON has {v:YKoeS3rsrHQ} and trolling his friends in it has {v:8lchfUmm1lI}, so his audience knows the joke. Why the source did well: the game only works when everyone helps, so one friend ruining it is the whole show. What carries over: puzzles that need every player, and the blame when one person gets it wrong. What does not: Sonic and the Pico Park look, and the slow solo puzzling, which we turn into a race against another team.",
+  "beats": [
+   "Two teams of four start in matching rooms, each team its own colour.",
+   "The first door has a key on a high ledge: the team has to stack on each other's heads to reach it.",
+   "The next room has a lift that only rises when the whole team is on it, and a button that must be held while the rest cross.",
+   "Players can see the other team through a glass wall, so every mistake is public.",
+   "First team through the last door wins the room. Best of five rooms."
+  ],
+  "thumbnail": "Four players stacked on each other's heads reaching for a golden key, his avatar at the bottom wobbling, the rival team through a glass wall already at the door, one teammate falling off the stack.",
+  "lead": "IKbh7RgEN-I",
+  "proof": [
+   "9gAt3lXDmKI",
+   "mICRnwghkb8",
+   "DlBT8bN59Qc"
+  ],
+  "trend_match": "pico park",
+  "trend_label": "Pico Park videos",
+  "search": [
+   "sonic pico park"
+  ],
+  "players": {
+   "steam": 4304060,
+   "note": "Steam alone: the game is also on PlayStation, Xbox and Switch, which no public counter shows."
+  },
+  "own": {
+   "label": "His Pico Park videos",
+   "match": "pico park"
+  },
+  "hooks": [
+   {
+    "label": "\"Whole team\" and \"nobody\" titles",
+    "match": "whole team|\\bnobody\\b|\\beveryone\\b"
+   },
+   {
+    "label": "Ruined-friendship titles",
+    "match": "ruin(ed|s)?|friendship"
+   }
+  ],
+  "build": {
+   "size": "medium",
+   "text": "A handful of small rooms built twice, side by side: a stack-to-reach key, a lift that needs everyone, a held button and a shared rope. The stack is the part to get right: players must be able to stand on each other's heads without slipping off on a phone. Prove it with two rooms and teams of two first."
+  },
+  "all_out_like": [
+   {
+    "id": "6aa9b57426dcc38d3d68ebd9",
+    "why": "A platform course maker by its name",
+    "differs": "There each player runs a course; here nobody can finish alone, and two teams race the same rooms."
+   },
+   {
+    "id": "6acc57a773afe96a9ce26d64",
+    "why": "A climbing and jumping game by its name, quiet now",
+    "differs": "Climbing on your own for upgrades; ours is climbing on your team, for a door that needs everyone."
+   }
+  ],
+  "on_all_out": "Platform and obby games are there ({ao:6aa9b57426dcc38d3d68ebd9} and the quiet {ao:6acc57a773afe96a9ce26d64}). Nothing found by name is a puzzle race where the whole team is needed for every door. These were read from their names and figures, not played.",
+  "loop": {
+   "do": "Stack, push and press together to open a door that needs every player on the team.",
+   "get": "A room won by a few seconds, or lost because one friend jumped at the wrong time.",
+   "again": "A room takes about a minute, the next one has a new trick, and the blame needs settling."
+  },
+  "case": "Sonic Pico Park is still drawing new friend-group videos a month after release, level with its launch week, and he has played Pico Park before. All Out has courses you run alone, but none where a team can only win if nobody gets it wrong, raced against another team.",
+  "holds": "Every room has one moment where the whole team has to do the same thing at once, and the other team is watching through the glass when you fail.",
+  "risk": "ViewStats shows no outlier on it, so the case rests on our searches, and his own Pico Park videos ran at about his normal, not above it. Steam shows few players, though most play on consoles. Puzzles can be learned, so rooms must change often.",
+  "too_close": "No Sonic, no Pico Park characters, colours or level designs. Our own rooms and our own little players.",
+  "outside": [
+   {
+    "label": "YouTube",
+    "text": "In [our search of 14 Dec](https://www.youtube.com/results?search_query=sonic%20pico%20park&sp=CAMSBAgFEAE%3D) the newest uploads, such as [AQUISI's](https://www.youtube.com/watch?v=9gAt3lXDmKI) and [Animators VS Games'](https://www.youtube.com/watch?v=IKbh7RgEN-I), sit level with the launch videos three weeks before, such as [Çağrı Ergün's](https://www.youtube.com/watch?v=DlBT8bN59Qc)."
+   },
+   {
+    "label": "Steam",
+    "text": "The game is [on Steam for two to eight players, out since 12 Nov](https://store.steampowered.com/app/4304060/), and [77 were playing there on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=4304060); most of its players are on consoles."
+   },
+   {
+    "label": "Against",
+    "text": "His own [DONT PUSH THE BUTTON (Pico Park)](https://www.youtube.com/watch?v=YKoeS3rsrHQ) and [TROLLING My FRIENDS in PICO PARK](https://www.youtube.com/watch?v=8lchfUmm1lI) ran at about his normal, not above it, and [ViewStats' month sweep](https://www.viewstats.com/outliers) has no outlier on the game."
+   }
+  ],
+  "detail": [
+   "A new player gets it in the first room: a key sits on a ledge too high for anyone, and the only way up is to stand on a teammate's head. The game shows a glowing outline where the stack should go, and the door opens when the whole team walks through.",
+   "The middle of a game is the rooms getting harder. A lift that only moves with everyone on it, a button one player must hold while the others cross, a rope that only goes taut when everyone pulls. Each room needs a different person to lead, and a team that argues loses to a team that counts down together.",
+   "A game ends after five rooms. The other team is visible through glass the whole way, so a team that falls behind sees exactly how far, and one good room can swing it. The rooms are drawn from a larger set each game so nobody can learn them all."
+  ],
+  "options": [
+   {
+    "name": "Teams of two, two rooms",
+    "text": "The smallest version: two pairs, two rooms each, a stack and a held button. It proves the team-only door. First pair through wins."
+   },
+   {
+    "name": "One shared room",
+    "text": "Both teams in the same room, racing for the same key. You can help the other team by accident, or block them on purpose. First team through wins."
+   },
+   {
+    "name": "Swap a player",
+    "text": "After each room the winning team gives one player to the losing team, so teams never stay the same. The player who wins the most rooms wins."
+   },
+   {
+    "name": "No talking room",
+    "text": "One room per game where chat is off and the team has to solve it with emotes only. Same win."
+   },
+   {
+    "name": "Snow rooms",
+    "text": "A winter set of rooms for January where the floor is slippery and stacks wobble more. Won the same way."
+   }
+  ],
+  "attrs": {
+   "platform": "All Out",
+   "format": "race",
+   "session": "one-sitting",
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0,
+   "group_size": 8
+  }
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "id": "chop-egg-fruit-raid",
+  "title": "Steal My Friends' Fruit To Hatch The RAREST Pet (Roblox Chop a Tree and Grow an Egg)",
+  "alt_titles": [
+   "Whoever Hatches The RAREST Egg WINS (Roblox)",
+   "I Stole ALL My Friends' Fruit To Grow The Best Egg in Roblox"
+  ],
+  "game": "Chop a Tree and Grow an Egg",
+  "priority": "more",
+  "format": "chop and steal fruit, rarest hatch wins",
+  "tags": [
+   "Roblox",
+   "New game",
+   "Grow a X"
+  ],
+  "when": "Play this week: the Christmas update is live and players are still climbing",
+  "why_now": "Chop a Tree and Grow an Egg is a small new Roblox game, [made on 4 Nov 2026](https://games.roblox.com/v1/games?universeIds=10774649708), and it is still climbing. Our daily player log read [about 20,600 playing on 8 Dec](https://www.roblox.com/games/86473586185495), then [about 26,200, 31,000 and 35,300 on the next three days](https://www.roblox.com/games/86473586185495), and [about 54,000 on 14 Dec](https://www.roblox.com/games/86473586185495); Roblox's own counter showed [about 50,000 playing when we read it on 14 Dec](https://games.roblox.com/v1/games?universeIds=10774649708). Its Christmas update added a snowy map and chocolate trees. You chop fruit trees, run the fruit home, and feed it to an egg until it hatches a pet, and other players can bonk you and take your fruit on the way. The videos on it so far are small creators playing alone, such as {v:dtqbXzjRu5M} and {v:mOyPN6iVZGA}, plus code guides: nobody has put a group of friends against each other on it yet. It is his Grow a X kind, played once, with the stealing built in.",
+  "beats": [
+   "Everyone starts a fresh save in the same server. One clock for the whole video.",
+   "Chop, carry and feed: every fruit that reaches your base goes into your egg.",
+   "Stealing is allowed and encouraged: bonk a friend carrying a giant fruit and run it home yourself, or set a bear trap on his path.",
+   "When the clock runs out, everyone hatches what they have, one at a time, on camera.",
+   "The rarest pet wins. A tie goes to the bigger pet."
+  ],
+  "detail": [
+   "Everyone starts from nothing in one server, so the early chopping is a straight race to the better zones. The game lets players knock fruit out of each other's hands and set traps, so the friend with the biggest fruit spends the whole run being chased home.",
+   "Each player decides when to stop feeding and hatch, and the egg can be pushed further for a better roll, so there is a gamble at the end: hatch now, or risk one more trip past everyone else.",
+   "The ending is the hatching, one player at a time, from the worst pet to the best. The rarest pet takes it."
+  ],
+  "options": [
+   {
+    "name": "No stealing",
+    "title": "Who Can Grow The BEST Egg With NO Help? (Roblox)",
+    "text": "A clean run with no bonking or traps. Everyone chops alone and the rarest hatch wins."
+  },
+   {
+    "name": "Thief only",
+    "title": "I Can ONLY Feed My Egg STOLEN Fruit (Roblox)",
+    "text": "One player may only feed his egg fruit taken from the others. He wins if his pet beats the worst one in the group."
+  },
+   {
+    "name": "Pairs",
+    "title": "2v2v2: The Team With The RAREST Pet WINS (Roblox)",
+    "text": "Teams of two share one base: one chops, one guards the path home. Best team pet wins."
+  },
+   {
+    "name": "Giant fruit only",
+    "title": "Only GIANT Fruit Counts: Rarest Egg Wins (Roblox)",
+    "text": "Only giant or mutated fruit may be fed to the egg, so everyone fights over the same few trees."
+  }
+  ],
+  "thumbnail": "A cartoon egg glowing gold on a snowy base, one friend running with a huge fruit on his back while another swings to bonk him. Text: GIVE IT BACK.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is the game's player count from Roblox and our daily player log, and the only videos on it are small solo plays and code guides. The game sells a limited mount and boosts in its shop: keep the run to what everyone can earn in one sitting so nobody wins by paying. Check before filming that everyone can join the same server and that the egg can be fed and hatched inside the time you pick.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "race-or-challenge",
+   "session": "one-sitting",
+   "group_size": 6,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": "dtqbXzjRu5M",
+  "proof": [
+   "mOyPN6iVZGA",
+   "m0HjyVtPrtI"
+  ],
+  "players": {
+   "roblox": 86473586185495
+  },
+  "trend_match": "chop a tree|grow an egg",
+  "trend_label": "Chop a Tree and Grow an Egg videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox chop a tree and grow an egg"
+  ],
+  "own": {
+   "label": "Chop a Tree and Grow an Egg videos",
+   "match": "chop a tree|grow an egg"
+  },
+  "hooks": [
+   {
+    "label": "Grow a X titles on Roblox",
+    "match": "\\bgrow (a|an|the)\\b"
+   },
+   {
+    "label": "Rarest pet and egg titles",
+    "match": "rarest.*(pet|egg)|(pet|egg).*rarest"
+   }
+  ],
+  "contest": "Everyone against everyone on one clock, stealing allowed: whoever hatches the rarest pet when time runs out wins.",
+  "shelf": "Roblox: tycoons and simulators"
+ },
+ {
+  "id": "cross-country-two-wagons",
+  "title": "2 Cars, 1 Road: Whichever Car Gets FARTHEST West WINS (Roblox Cross Country)",
+  "alt_titles": [
+   "Our Car Keeps Breaking Down: Farthest Car Wins (Roblox)",
+   "My Friends vs My Other Friends: Last Car Still Driving WINS (Roblox)"
+  ],
+  "game": "Cross Country",
+  "priority": "more",
+  "format": "two car crews, farthest one wins",
+  "tags": [
+   "Roblox",
+   "New game",
+   "Cars"
+  ],
+  "when": "Play this week: the game is under a month old and still gaining players",
+  "why_now": "Cross Country is a new Roblox road-trip game, [made on 20 Nov 2026](https://games.roblox.com/v1/games?universeIds=10777975337): up to four friends in a station wagon drive across the country, stop for gas, food and parts, and patch the car up when it breaks down. Our daily player log read [about 9,100 playing on 8 Dec](https://www.roblox.com/games/89144409092527), then [about 14,400, 17,100 and 20,100 on the next three days](https://www.roblox.com/games/89144409092527), and [about 23,800 on 14 Dec](https://www.roblox.com/games/89144409092527); Roblox's counter showed [about 19,400 playing when we read it earlier on 14 Dec](https://games.roblox.com/v1/games?universeIds=10777975337). Nobody in our searches has posted a group video on it yet. A car that keeps breaking down is a contest by itself when there are two of them on the same road.",
+  "beats": [
+   "Two crews, one station wagon each, leaving town at the same moment in the same server.",
+   "Each crew splits the jobs: one drives, the others find gas, food and parts at every stop.",
+   "Cars break down. Whoever fixes theirs faster pulls ahead, and the other crew can see them go past.",
+   "Anything in the way on the road has to be dealt with by the crew, with no help from the other car.",
+   "When the clock runs out, or a car can go no further, the car farthest west wins."
+  ],
+  "detail": [
+   "The friends split into two crews and leave together, so for the whole video the two cars are within sight or just out of it. Every stop is a choice between grabbing more parts and getting back on the road first.",
+   "The fun is the breakdowns: one car stuck on the shoulder while the other drives past honking, then the roles flipping a few stops later.",
+   "It ends either when the clock runs out or when a car is finished for good. The car farther along the road wins, and the losing crew has to watch the replay of where it went wrong."
+  ],
+  "options": [
+   {
+    "name": "One car each",
+    "title": "Every Friend Gets His OWN Car: Farthest Wins (Roblox)",
+    "text": "No crews: every player drives a car alone and does every job himself. The farthest car wins."
+   },
+   {
+    "name": "Cheap crew",
+    "title": "My Car Can Only Use The CHEAPEST Parts (Roblox)",
+    "text": "One crew may only fit the worst parts they find. They win if they still beat the other car."
+   },
+   {
+    "name": "Switch at every stop",
+    "title": "We Switch Cars At EVERY Gas Station (Roblox)",
+    "text": "At every stop one player from each crew changes cars, so nobody knows which side he will finish on. The car that ends farthest wins for whoever is in it."
+   },
+   {
+    "name": "First to the coast",
+    "title": "First Car To The OCEAN Wins (Roblox Cross Country)",
+    "text": "No clock: the first car to reach the far side wins, however long it takes."
+   }
+  ],
+  "thumbnail": "Two wood-panelled station wagons on a desert road, one smoking on the shoulder with friends pushing it, the other speeding past with an arm out the window. Text: SEE YA.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is the game's player count from Roblox and our daily player log, and we found no videos of it in our searches. The game has zombies on the road: they are cartoon enemies, but check how it looks before filming for the main channel. Check that two cars can start in the same server and drive the same route, and how long a full run takes, before setting the clock. His race titles have run under his normal, so keep the word out of the title.",
+  "attrs": {
+   "platform": "Roblox",
+   "format": "versus",
+   "session": "one-sitting",
+   "group_size": 8,
+   "spends_money": 0,
+   "clear_winner": 1,
+   "thumb_before_after": 0,
+   "big_ip": 0
+  },
+  "lead": null,
+  "proof": [],
+  "players": {
+   "roblox": 89144409092527
+  },
+  "trend_match": "cross country.*(roblox|road trip)|roblox.*cross country",
+  "trend_label": "Cross Country (Roblox) videos",
+  "ready_to_play": true,
+  "family_friendly": true,
+  "search": [
+   "roblox cross country road trip"
+  ],
+  "own": {
+   "label": "Cross Country (Roblox) videos",
+   "match": "cross country.*(roblox|road trip)|roblox.*cross country"
+  },
+  "hooks": [
+   {
+    "label": "Car titles on Roblox",
+    "match": "roblox.*\\b(car|cars|drive|driving)\\b|\\b(car|cars|drive|driving)\\b.*roblox"
+   },
+   {
+    "label": "Road trip titles",
+    "match": "road ?trip"
+   }
+  ],
+  "contest": "Two crews in two cars on the same road: the car that gets farthest before the clock runs out, or before it breaks down for good, wins.",
+  "shelf": "Roblox: cars, planes and crashes"
+ }
+]

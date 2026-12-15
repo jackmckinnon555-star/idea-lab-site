@@ -1,0 +1,1222 @@
+{
+ "week": "2026-11-30",
+ "gathered_on": "2026-12-02",
+ "warnings": [],
+ "owner_notes": [],
+ "last_set": null,
+ "freshness": [
+  {
+   "what": "Channel scan (the trend test)",
+   "day": "2026-12-02",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  },
+  {
+   "what": "Daily trend report",
+   "day": "2026-12-02",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  },
+  {
+   "what": "Outlier sweep (ViewStats)",
+   "day": "2026-12-02",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  },
+  {
+   "what": "SSundee uploads",
+   "day": "2026-12-02",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  },
+  {
+   "what": "SSundee Plus uploads",
+   "day": "2026-12-02",
+   "age_days": 0,
+   "stale": false,
+   "fix": null
+  }
+ ],
+ "model": {
+  "day": "2026-12-02",
+  "videos": 247,
+  "skill_r2": 0.0974,
+  "permutation_p": 0.0033
+ },
+ "posted_since_last_set": [
+  {
+   "channel_key": "ssundee",
+   "video_id": "ZcFhXqUrj5A",
+   "title": "I Became The #1 Player in Roblox Volley Bomb",
+   "views": 201629,
+   "published": "2026-12-01",
+   "read_at": "2026-12-02"
+  },
+  {
+   "channel_key": "ssundee-plus",
+   "video_id": "e8cMW5sMMyU",
+   "title": "I Got a Job Scamming Innocent People (Scam With Your Friends)",
+   "views": 276826,
+   "published": "2026-12-01",
+   "read_at": "2026-12-02"
+  },
+  {
+   "channel_key": "ssundee",
+   "video_id": "4y24F_sKWhs",
+   "title": "CLIMB A MOUNTAIN in Roblox",
+   "views": 352320,
+   "published": "2026-11-30",
+   "read_at": "2026-12-02"
+  }
+ ],
+ "his_record": {
+  "runs_above": [
+   {
+    "label": "Among Us (against Roblox)",
+    "multiplier": 1.111,
+    "lo": 1.07,
+    "hi": 1.146
+   },
+   {
+    "label": "Minecraft (against Roblox)",
+    "multiplier": 1.098,
+    "lo": 1.023,
+    "hi": 1.17
+   },
+   {
+    "label": "longer video (per doubling)",
+    "multiplier": 1.093,
+    "lo": 1.02,
+    "hi": 1.263
+   },
+   {
+    "label": "modded-or-custom-rules (against race-or-challenge)",
+    "multiplier": 1.089,
+    "lo": 1.034,
+    "hi": 1.141
+   },
+   {
+    "label": "before-and-after thumbnail",
+    "multiplier": 1.074,
+    "lo": 1.031,
+    "hi": 1.12
+   },
+   {
+    "label": "lobby of 7 or more",
+    "multiplier": 1.064,
+    "lo": 1.03,
+    "hi": 1.094
+   },
+   {
+    "label": "each extra word in the title",
+    "multiplier": 1.01,
+    "lo": 1.002,
+    "hi": 1.019
+   }
+  ],
+  "runs_below": [
+   {
+    "label": "spends Robux or money on camera",
+    "multiplier": 0.971,
+    "lo": 0.944,
+    "hi": 0.998
+   }
+  ],
+  "catalogue": {
+   "videos": 3617,
+   "day": "2026-12-02"
+  }
+ },
+ "follow_ups": [],
+ "rising_words": [
+  {
+   "words": "funny",
+   "n": 37,
+   "channels": 6,
+   "lift": 1.63,
+   "lo": 1.26,
+   "hi": 1.99,
+   "q": 0.0531
+  }
+ ],
+ "falling_words": [
+  {
+   "words": "for eggs",
+   "n": 9,
+   "channels": 4,
+   "lift": 0.5,
+   "lo": 0.38,
+   "hi": 0.68,
+   "q": 0.0531
+  },
+  {
+   "words": "blox",
+   "n": 15,
+   "channels": 4,
+   "lift": 0.52,
+   "lo": 0.4,
+   "hi": 0.67,
+   "q": 0.0827
+  },
+  {
+   "words": "pro",
+   "n": 33,
+   "channels": 13,
+   "lift": 0.55,
+   "lo": 0.45,
+   "hi": 0.73,
+   "q": 0.0531
+  },
+  {
+   "words": "huevo",
+   "n": 50,
+   "channels": 9,
+   "lift": 0.64,
+   "lo": 0.5,
+   "hi": 0.79,
+   "q": 0.0531
+  }
+ ],
+ "concepts": [
+  {
+   "id": "gta6-money",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 money glitches, heists and robbery runs",
+   "videos": 20,
+   "channels": 18,
+   "total_views": 9327000,
+   "video_ids": [
+    "YF_Wv7TRMhM",
+    "bA6ft8ob3Gk",
+    "_3GoRmPGW8A",
+    "5f6c9HkezD8",
+    "pozUFVUCahs",
+    "TgXf67OVvqE",
+    "0zkiPTVjyX0",
+    "ylggSVrjzUw"
+   ]
+  },
+  {
+   "id": "gta6-hunting",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 hunting, exploring and map details",
+   "videos": 18,
+   "channels": 15,
+   "total_views": 7892000,
+   "video_ids": [
+    "dR_QaiQUW3A",
+    "rBBlSuJwA0g",
+    "A-otAd_R6RM",
+    "e6mMNb1zCSo",
+    "X__nIjIO-ek",
+    "0ikb_l7H47Y",
+    "SPEWG_g90-k",
+    "I7mNZv36mrQ"
+   ]
+  },
+  {
+   "id": "gta6-tries",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "GTA 6",
+   "title": "GTA 6 'try everything' tests and troll videos",
+   "videos": 4,
+   "channels": 4,
+   "total_views": 7769000,
+   "video_ids": [
+    "x5tBMkJJyL4",
+    "XojHJRk0Dog",
+    "2HUwMDkQJfs",
+    "z5pdLrtQT3s"
+   ]
+  },
+  {
+   "id": "roblox",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Roblox events, guides and stunts",
+   "videos": 19,
+   "channels": 18,
+   "total_views": 7374000,
+   "video_ids": [
+    "tyTkcbu0CPs",
+    "8aps8cz-Mko",
+    "gaRCRrpoSRg",
+    "gFJjpvVdeak",
+    "ATg9dij0i_w",
+    "BJLKpqSDumY",
+    "EUQtvGp_Pg8",
+    "yk6zG5_-hJI"
+   ]
+  },
+  {
+   "id": "party-coop",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Party",
+   "title": "Party and co-op games played with friends",
+   "videos": 14,
+   "channels": 14,
+   "total_views": 5525000,
+   "video_ids": [
+    "23IpKVc59pU",
+    "9nYyT1ASooo",
+    "qcidKGb5Aik",
+    "_1EXSiRyeGQ",
+    "HlZiK6yXWZY",
+    "ImJeixznDsc",
+    "9dZMump3aLk",
+    "LHcpURPHjvw"
+   ]
+  },
+  {
+   "id": "gta6-chaos",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "GTA 6",
+   "title": "GTA 6 NPC, police and ragdoll chaos",
+   "videos": 16,
+   "channels": 15,
+   "total_views": 5393000,
+   "video_ids": [
+    "1zPmx7bfpdQ",
+    "rBBlSuJwA0g",
+    "SPEWG_g90-k",
+    "lyKctcPyPZ0",
+    "MiWiwrvpEaY",
+    "h_EI_VH3hZI",
+    "RVeCS2_e_t4",
+    "zHCPenbcrAM"
+   ]
+  },
+  {
+   "id": "gta6-playthroughs",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 full playthroughs, endings and speedruns",
+   "videos": 13,
+   "channels": 12,
+   "total_views": 5168000,
+   "video_ids": [
+    "6r62rTzESks",
+    "DrnO2AHik1E",
+    "unQFNN9Eo9I",
+    "5PrRkHzRPmc",
+    "XRamJLAgtc0",
+    "2HUwMDkQJfs",
+    "-YRgIHb7QOo",
+    "d2jzljsgL4g"
+   ]
+  },
+  {
+   "id": "fortnite",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Fortnite 2 hype",
+   "videos": 3,
+   "channels": 3,
+   "total_views": 4535000,
+   "video_ids": [
+    "IBFXy5R_gzs",
+    "ax4WsGrtCng",
+    "050lSnZ-jqI"
+   ]
+  },
+  {
+   "id": "roblox-other",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "More Roblox games, a video or two each",
+   "videos": 19,
+   "channels": 17,
+   "total_views": 4312000,
+   "video_ids": [
+    "GGhU1sUW5ek",
+    "oqaVGcuZfMA",
+    "Llyxg1ZOKAI",
+    "rJ88ZmXSryU",
+    "g3_5aR7xv2g",
+    "2jksFsvUawo",
+    "vd7E0xXtn3E",
+    "4UWQo04KuYY"
+   ]
+  },
+  {
+   "id": "mobile-esports",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Mobile esports: Free Fire, PUBG Mobile and FC Mobile",
+   "videos": 9,
+   "channels": 9,
+   "total_views": 4269000,
+   "video_ids": [
+    "NMSNIa6sS2I",
+    "Nfe3rZAYIcU",
+    "HVLDdaZz3hY",
+    "o-u5pmxuQ8g",
+    "pxfyh7H_HoQ",
+    "UhY3hY2TVag",
+    "yoEo8drw3Oc",
+    "WeVLWKjLRuI"
+   ]
+  },
+  {
+   "id": "roblox-steal",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox's 'Steal' games: Steal an Egg and Steal a Brainrot",
+   "videos": 6,
+   "channels": 5,
+   "total_views": 4108000,
+   "video_ids": [
+    "aT6bA9bKI28",
+    "tyTkcbu0CPs",
+    "tlPgq5BQyJU",
+    "bjEeCZQcrDk",
+    "Ho4YPpjrg1s",
+    "krDxmEawpdM"
+   ]
+  },
+  {
+   "id": "gta6-npcs",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 NPC and ragdoll chaos",
+   "videos": 9,
+   "channels": 8,
+   "total_views": 3846000,
+   "video_ids": [
+    "1zPmx7bfpdQ",
+    "XXOwPLGsz_4",
+    "2GQbJApXDQ8",
+    "RVeCS2_e_t4",
+    "zHCPenbcrAM",
+    "uQbAxiP9zS8",
+    "kYS-JRPFhAE",
+    "C0ieeD8GzLY"
+   ]
+  },
+  {
+   "id": "gta6-news",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 patches, sales and Rockstar drama",
+   "videos": 10,
+   "channels": 10,
+   "total_views": 3312000,
+   "video_ids": [
+    "m1HCDm85r3I",
+    "m03FFgkFe5g",
+    "zljtqsqhstg",
+    "UDLh0oeDavw",
+    "7-Nd2rN9ad0",
+    "3ErRaHPZwsw",
+    "VOJBh2dVt9A",
+    "7XeojjuEZtI"
+   ]
+  },
+  {
+   "id": "cricket",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Cricket",
+   "title": "Cricket: the Asia Cup, the India v New Zealand Test and the Australia v England T20Is",
+   "videos": 8,
+   "channels": 2,
+   "total_views": 3263000,
+   "video_ids": [
+    "W7D1-YgEluI",
+    "RqJIz8NlW_M",
+    "shFiIulW53o",
+    "MiCsWDHttpA",
+    "leWAM_s9IK0",
+    "yOCollOnwX8",
+    "RTvSgj_wbuc",
+    "JbvrlZlVUMk"
+   ]
+  },
+  {
+   "id": "chess",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Chess",
+   "title": "Chess: the world championship and the streamers",
+   "videos": 3,
+   "channels": 2,
+   "total_views": 3243000,
+   "video_ids": [
+    "o9uGG13zFVw",
+    "nfjBTGgw4dI",
+    "om0WQuivhKw"
+   ]
+  },
+  {
+   "id": "minecraft",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Minecraft",
+   "videos": 6,
+   "channels": 6,
+   "total_views": 2996000,
+   "video_ids": [
+    "OGdOlKORZoA",
+    "9S51j8BWXk4",
+    "DYL5MYc5e0M",
+    "ReyCV16L9Oc",
+    "-UrZTXqHfEQ",
+    "2jUb28lKnKM"
+   ]
+  },
+  {
+   "id": "gilla",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Gilla, the VR monster game",
+   "videos": 9,
+   "channels": 6,
+   "total_views": 2973000,
+   "video_ids": [
+    "4ORNWCFUDXk",
+    "nSIjx56mudk",
+    "NHN4hmfMyDM",
+    "b5jBbJYgCvc",
+    "UtkTSuvpxE8",
+    "R7LM_xX9WME",
+    "gVH_HsGRI8c",
+    "l5tPol71Qos"
+   ]
+  },
+  {
+   "id": "gta6-story",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 story what-ifs and secrets",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 2652000,
+   "video_ids": [
+    "k2sLmEyWcDs",
+    "ay2VOeyol5Q",
+    "QyIKFxcZ0Qk",
+    "VfL-AfCa8fc",
+    "fk_hf5nFlzA",
+    "MMCsgj0OHxc",
+    "CavHi-rD6mw"
+   ]
+  },
+  {
+   "id": "gta6-cars",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "GTA 6 car lists and customization",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 2574000,
+   "video_ids": [
+    "DJcwWuTUtHY",
+    "RmuvXUffzPM",
+    "NEvnTKmZYjA",
+    "TU4cbSzWh5E",
+    "T5x9qb0b0nU",
+    "tKLpvh8n8cA",
+    "jCmEW2lzQrg"
+   ]
+  },
+  {
+   "id": "survival-pvp",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "Survival",
+   "title": "Survival PvP: Rust, Ark and Tarkov",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 2051000,
+   "video_ids": [
+    "NsocpSKKg2M",
+    "nyOzKj4SRyw",
+    "8s5U6xeDDD4",
+    "_5dE5CWtmwg",
+    "n3BUnSQl5jg",
+    "micaZsHC9MQ",
+    "Bbd4nE7lxtU"
+   ]
+  },
+  {
+   "id": "wow-arpg",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "World of Warcraft: Forever and the loot-RPG patches",
+   "videos": 8,
+   "channels": 8,
+   "total_views": 2045000,
+   "video_ids": [
+    "urm1ABNjP6o",
+    "SY2UoNcVCwo",
+    "r04VIQpIbSM",
+    "w5fRVkULt7g",
+    "xXbuaMev_dk",
+    "7qPa48pyU6U",
+    "PBl_G1163Tw",
+    "u9B6vD9XNdQ"
+   ]
+  },
+  {
+   "id": "roblox-in-this-world",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox: the 'In This World' videos",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 2028000,
+   "video_ids": [
+    "y15qKwTqRWU",
+    "gFJjpvVdeak",
+    "Qt5vbb3jXyo",
+    "EGNeGkxMrVU",
+    "wtPppWYoRW8"
+   ]
+  },
+  {
+   "id": "roblox-events",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox limited-time events and item hunts",
+   "videos": 12,
+   "channels": 11,
+   "total_views": 1977000,
+   "video_ids": [
+    "KNLCj_pXCd0",
+    "yk6zG5_-hJI",
+    "ag6nYQb0Qi8",
+    "IfcuXrTr8Xw",
+    "bm_34QjJLQ4",
+    "w4Be5N31kxA",
+    "l3yC5z91vhI",
+    "zXc8X4BB_3g"
+   ]
+  },
+  {
+   "id": "nintendo",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Nintendo and retro: Ocarina of Time, Mario, N64 and Game Boy",
+   "videos": 7,
+   "channels": 7,
+   "total_views": 1825000,
+   "video_ids": [
+    "rthiYyRsv6A",
+    "6kD47Z_WcXo",
+    "bbCXZrSgC_o",
+    "kZOYOAXCe6s",
+    "IYENdS3WiCo",
+    "qKQi8xmwHp8",
+    "I7s9UI0zQTE"
+   ]
+  },
+  {
+   "id": "gta5",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "GTA 5 and older GTA games riding the GTA 6 wave",
+   "videos": 4,
+   "channels": 4,
+   "total_views": 1772000,
+   "video_ids": [
+    "w1tLXU3tF5M",
+    "W66hbvXzObU",
+    "tQN58oWb83A",
+    "ymdXMUMqZkY"
+   ]
+  },
+  {
+   "id": "gta6-other",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "GTA 6",
+   "title": "More GTA 6",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 1472000,
+   "video_ids": [
+    "4yCdrS7McrM",
+    "AVMWbj_wkM8",
+    "sMiHSQEPhag",
+    "s4PzKkEsZFI",
+    "aaGoUM6xF8I"
+   ]
+  },
+  {
+   "id": "minecraft-challenges",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Minecraft",
+   "title": "Minecraft challenges and 'Minecraft, but...' ideas",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 1416000,
+   "video_ids": [
+    "nRGtmhj_Ia8",
+    "raNJG3I-6xo",
+    "ZSN8ceK1wL4",
+    "2jUb28lKnKM",
+    "nsgzdu7mSt8"
+   ]
+  },
+  {
+   "id": "i-am-cat",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "I Am Cat: the VR cat game",
+   "videos": 3,
+   "channels": 1,
+   "total_views": 986000,
+   "video_ids": [
+    "nKnuQf4hpF8",
+    "ZqNGKqrY0OU",
+    "1HOfp7TWCSY"
+   ]
+  },
+  {
+   "id": "clash-of-clans",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Clash of Clans and Supercell games",
+   "videos": 3,
+   "channels": 1,
+   "total_views": 963000,
+   "video_ids": [
+    "aMPWFnsSMXc",
+    "WO3XAqlSSW8",
+    "enC4W0nF2gU"
+   ]
+  },
+  {
+   "id": "deckbuilders",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Deckbuilders and card games: Slay the Spire 2, Balatro, Hearthstone and Magic",
+   "videos": 5,
+   "channels": 5,
+   "total_views": 844000,
+   "video_ids": [
+    "rKkfscH0GXs",
+    "LzZIQ04uhzM",
+    "hfdFvgxPYUM",
+    "ZEd2LOD7DMM",
+    "HK_HjXUFu6Y"
+   ]
+  },
+  {
+   "id": "kaiju",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Kaiju and Godzilla fan-made battles",
+   "videos": 3,
+   "channels": 2,
+   "total_views": 831000,
+   "video_ids": [
+    "nyOzKj4SRyw",
+    "jl3kQTxhr2Y",
+    "m00WkWmYRo0"
+   ]
+  },
+  {
+   "id": "roblox-td",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox tower defense: Toilet Tower Defense, TDS and TDX",
+   "videos": 5,
+   "channels": 4,
+   "total_views": 810000,
+   "video_ids": [
+    "3XDr3R7kCtc",
+    "UEmslPa_kVo",
+    "7sm1GNTTets",
+    "2ac7ITo19Og",
+    "1465N2PXNJQ"
+   ]
+  },
+  {
+   "id": "roblox-noob-troll",
+   "run": "2026-12-02-ssundee",
+   "lane": "main",
+   "kind": "Roblox",
+   "title": "Roblox noob, pretend and troll formats",
+   "videos": 4,
+   "channels": 3,
+   "total_views": 795000,
+   "video_ids": [
+    "yqfyKGn-Uvc",
+    "B3C_LEgGzQk",
+    "FE2J_lOIGVY",
+    "Cmyjj-mJyec"
+   ]
+  },
+  {
+   "id": "counter-strike",
+   "run": "2026-12-02",
+   "lane": null,
+   "kind": "Gaming",
+   "title": "Counter-Strike major highlights",
+   "videos": 3,
+   "channels": 1,
+   "total_views": 305000,
+   "video_ids": [
+    "4G0LsWFUYz0",
+    "IV96vv75bzw",
+    "-M1KOGgBOGM"
+   ]
+  },
+  {
+   "id": "call-of-duty",
+   "run": "2026-12-02-ssundee",
+   "lane": "plus",
+   "kind": "Call of Duty",
+   "title": "Call of Duty: Modern Warfare 4 and CODM",
+   "videos": 3,
+   "channels": 3,
+   "total_views": 176000,
+   "video_ids": [
+    "Mey98SwC90A",
+    "9-xCxg2IN7o",
+    "IP3il3QGpug"
+   ]
+  }
+ ],
+ "strong_unused_outliers": [
+  {
+   "video_id": "7XeojjuEZtI",
+   "title": "I'm DELETING GTA 6… I Can't Ignore This Anymore.",
+   "channel": "mslock3dtv",
+   "views": 103000,
+   "multiple": 1300,
+   "subs": 5300,
+   "age": "4 days ago",
+   "beats_percent": 100
+  },
+  {
+   "video_id": "v1Fh5E_MMlI",
+   "title": "Wardogs (Portrait)",
+   "channel": "grndpagaming",
+   "views": 3480000,
+   "multiple": 171,
+   "subs": 1600000,
+   "age": "4 days ago",
+   "beats_percent": 99
+  },
+  {
+   "video_id": "YF_Wv7TRMhM",
+   "title": "Meet the Richest Player in GTA 6!",
+   "channel": "swagg",
+   "views": 2450000,
+   "multiple": 41.4,
+   "subs": 3300000,
+   "age": "6 days ago",
+   "beats_percent": 99
+  },
+  {
+   "video_id": "QyIKFxcZ0Qk",
+   "title": "What Happens If Lucia STAYS At The Hurricane Bunker In GTA 6? (Secret)",
+   "channel": "dangtavi",
+   "views": 477000,
+   "multiple": 310,
+   "subs": 28000,
+   "age": "5 days ago",
+   "beats_percent": 98
+  },
+  {
+   "video_id": "pgMtJdEIYrU",
+   "title": "Silksong: Sea of Sorrow Will Be HUGE! - Full Trailer Analysis",
+   "channel": "stizzl",
+   "views": 218000,
+   "multiple": 505,
+   "subs": 21000,
+   "age": "5 days ago",
+   "beats_percent": 98
+  },
+  {
+   "video_id": "l5tPol71Qos",
+   "title": "10 Tips YOU Missed With Gilla's NEW SPIDER MONSTER... (UPDATE)",
+   "channel": "sk0l",
+   "views": 156000,
+   "multiple": 57.4,
+   "subs": 81000,
+   "age": "4 days ago",
+   "beats_percent": 98
+  },
+  {
+   "video_id": "4WutklK2SS4",
+   "title": "GTA 6 - 30+ GAME CHANGING Mechanics I Wish I Knew Sooner",
+   "channel": "icemanisaac",
+   "views": 2600000,
+   "multiple": 71.8,
+   "subs": 648000,
+   "age": "6 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "ajNRsFjiegs",
+   "title": "He Finally Said it...",
+   "channel": "kuraiyoutube",
+   "views": 469000,
+   "multiple": 109,
+   "subs": 23000,
+   "age": "5 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "9dZMump3aLk",
+   "title": "This Elden Ring randomizer race tested our friendship...",
+   "channel": "star0chris",
+   "views": 231000,
+   "multiple": 49.1,
+   "subs": 165000,
+   "age": "2 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "iMDgAeTlA-0",
+   "title": "GTA 6 HIGH LEVEL BODYBUILDER JASON | A NEW LOVE AT THE GYM",
+   "channel": "shadow-man",
+   "views": 150000,
+   "multiple": 46.6,
+   "subs": 97000,
+   "age": "6 days ago",
+   "beats_percent": 97
+  },
+  {
+   "video_id": "k2sLmEyWcDs",
+   "title": "GTA 6 - Who Should You Let In The Club? (EVERY OUTCOME + WHAT HAPPENS) | Best VIP To Choose",
+   "channel": "luhhaitigta",
+   "views": 837000,
+   "multiple": 280,
+   "subs": 4400,
+   "age": "4 days ago",
+   "beats_percent": 96
+  },
+  {
+   "video_id": "JKZsxk7rDwo",
+   "title": "Gilla horror game LiveStream | Road To 30K | #live #shorts #livestream #gilla",
+   "channel": "frostylizardlives",
+   "views": 127000,
+   "multiple": 99.3,
+   "subs": 23000,
+   "age": "1 week ago",
+   "beats_percent": 96
+  },
+  {
+   "video_id": "pesPYIHWITw",
+   "title": "GTA 6 - All Lucia's Magazine Styles Locations Guide (Unlock Makeup & Hairstyles)",
+   "channel": "harryninetyfour",
+   "views": 105000,
+   "multiple": 22,
+   "subs": 813000,
+   "age": "6 days ago",
+   "beats_percent": 96
+  },
+  {
+   "video_id": "bA6ft8ob3Gk",
+   "title": "I Robbed EVERY VAULT in GTA 6 and Nobody Noticed",
+   "channel": "luckychamuu",
+   "views": 1260000,
+   "multiple": 32.4,
+   "subs": 671000,
+   "age": "6 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "10AiyWbLBxU",
+   "title": "Deep Rock Galactic: Season 07 - Narrated Trailer",
+   "channel": "ghostshipgames",
+   "views": 364000,
+   "multiple": 35,
+   "subs": 182000,
+   "age": "6 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "ncMytHpFQM8",
+   "title": "I Solo Robbed EVERY TRAP in GTA 6",
+   "channel": "bigcartiieryt",
+   "views": 295000,
+   "multiple": 38.5,
+   "subs": 148000,
+   "age": "3 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "gVH_HsGRI8c",
+   "title": "Gilla horror game LiveStream | Road To 30K | #live #shorts #livestream #gilla",
+   "channel": "frostylizardlives",
+   "views": 198000,
+   "multiple": 99.2,
+   "subs": 23000,
+   "age": "6 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "d2jzljsgL4g",
+   "title": "GTA 6 - How to complete Gellhorn's Missing Tourists (Full Quest Walkthrough) | All Locations",
+   "channel": "guidinglight",
+   "views": 181000,
+   "multiple": 52.9,
+   "subs": 250000,
+   "age": "7 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "kYS-JRPFhAE",
+   "title": "GTA 6 - Jason vs Lucia Reaction to the Illuminati Man (Unkillable Guy)",
+   "channel": "scerebropsnu",
+   "views": 140000,
+   "multiple": 51.2,
+   "subs": 576000,
+   "age": "3 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "UeROn4FTELo",
+   "title": "What If Lester Hired Niko Bellic in GTA 5?",
+   "channel": "chasetothefinish",
+   "views": 112000,
+   "multiple": 197,
+   "subs": 7300,
+   "age": "3 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "N8fDxVieUEs",
+   "title": "¿Los NPCs realmente tienen una vida en GTA 6?",
+   "channel": "jomedyxd",
+   "views": 58000,
+   "multiple": 68,
+   "subs": 30000,
+   "age": "7 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "OWIAibkix1Y",
+   "title": "SM64 - Credits Warp using Proof of Concept ACE - TAS Console Verification (rcombs reupload)",
+   "channel": "videogamesmash12",
+   "views": 31000,
+   "multiple": 240,
+   "subs": 1900,
+   "age": "4 days ago",
+   "beats_percent": 95
+  },
+  {
+   "video_id": "0XRUHWj8f5M",
+   "title": "Steve Buscemi as Coldstone Cracked the Case for Holiday Ops | World of Tanks",
+   "channel": "worldoftanksofficialchannel",
+   "views": 2120000,
+   "multiple": 43.9,
+   "subs": 564000,
+   "age": "6 days ago",
+   "beats_percent": 94
+  },
+  {
+   "video_id": "2i6VADsUFOQ",
+   "title": "What Happened to TanqR?",
+   "channel": "hoopie",
+   "views": 360000,
+   "multiple": 40.9,
+   "subs": 286000,
+   "age": "4 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "nBzgnbRJFjE",
+   "title": "GTA VI - Leonida Highway Patrol",
+   "channel": "officialinvictus",
+   "views": 263000,
+   "multiple": 25.6,
+   "subs": 171000,
+   "age": "5 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "7MQu6Xft2xI",
+   "title": "DAY 8 - GTA 6 - WE ARE GETTING RICH",
+   "channel": "binzaidlive",
+   "views": 208000,
+   "multiple": 25.8,
+   "subs": 689000,
+   "age": "6 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "eRiR25cSphg",
+   "title": "The First Half-Life 3 Mod Has Released... is it Good?",
+   "channel": "1lucia",
+   "views": 138000,
+   "multiple": 21.5,
+   "subs": 88000,
+   "age": "3 days ago",
+   "beats_percent": 93
+  },
+  {
+   "video_id": "x9kbYPCezxw",
+   "title": "What your Deadlock Main says about you...",
+   "channel": "gooseegg",
+   "views": 115000,
+   "multiple": 21.1,
+   "subs": 79000,
+   "age": "3 days ago",
+   "beats_percent": 92
+  },
+  {
+   "video_id": "dR_QaiQUW3A",
+   "title": "BIG CHANGES GTA 6 vs GTA 5",
+   "channel": "comedystylegames",
+   "views": 1210000,
+   "multiple": 65.8,
+   "subs": 15000,
+   "age": "4 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "KYO3_mSne68",
+   "title": "Smosh stars Angela Giarratana and Shayne Topp will find and defeat God | Shelf Quest",
+   "channel": "polygon",
+   "views": 1100000,
+   "multiple": 16.3,
+   "subs": 1400000,
+   "age": "5 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "jCmEW2lzQrg",
+   "title": "GTA 6 – How to Find & Restore Abandoned Cars (Martha's Vamos)",
+   "channel": "gameriot",
+   "views": 201000,
+   "multiple": 14.9,
+   "subs": 2000000,
+   "age": "4 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "UUZ2upQkJFk",
+   "title": "Doomsday: Unleashed | Developer Update | December 2026",
+   "channel": "marvelsnap",
+   "views": 178000,
+   "multiple": 21,
+   "subs": 179000,
+   "age": "2 days ago",
+   "beats_percent": 91
+  },
+  {
+   "video_id": "yk6zG5_-hJI",
+   "title": "The Great Build Roblox Event FULL GUIDE - How To Get ALL ITEMS! Roblox The Great Build Event Guide!",
+   "channel": "cocajolaroblox",
+   "views": 314000,
+   "multiple": 38.3,
+   "subs": 387000,
+   "age": "7 days ago",
+   "beats_percent": 90
+  },
+  {
+   "video_id": "-i7lLRPvZZw",
+   "title": "I Played Ascendance all 14 Weapons",
+   "channel": "mikarai",
+   "views": 307000,
+   "multiple": 16.4,
+   "subs": 71000,
+   "age": "2 days ago",
+   "beats_percent": 90
+  },
+  {
+   "video_id": "IYENdS3WiCo",
+   "title": "Making a Realistic Ocarina of Time Link with Clay | The Legend of Zelda [kiArt]",
+   "channel": "kiart",
+   "views": 132000,
+   "multiple": 24.6,
+   "subs": 252000,
+   "age": "5 days ago",
+   "beats_percent": 90
+  },
+  {
+   "video_id": "DYL5MYc5e0M",
+   "title": "Minecraft Should NOT Be This SCARY... (Cursed Mikey and JJ)",
+   "channel": "jjmaizen1",
+   "views": 429000,
+   "multiple": 21.6,
+   "subs": 250000,
+   "age": "3 days ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "R7LM_xX9WME",
+   "title": "Gilla horror game LiveStream | Road To 30K | #live #shorts #livestream #gilla",
+   "channel": "frostylizardlives",
+   "views": 262000,
+   "multiple": 45.8,
+   "subs": 23000,
+   "age": "5 days ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "9XTSCMJy1HY",
+   "title": "How I Robbed 3 Bank Vaults in GTA 6 Without Stopping...",
+   "channel": "minmaxgamingyt",
+   "views": 209000,
+   "multiple": 15,
+   "subs": 70000,
+   "age": "1 week ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "zHCPenbcrAM",
+   "title": "20 Random & Funny NPC Encounters - GTA 6",
+   "channel": "zelexfps",
+   "views": 186000,
+   "multiple": 54.1,
+   "subs": 21000,
+   "age": "1 week ago",
+   "beats_percent": 89
+  },
+  {
+   "video_id": "RDD_JVKCHdo",
+   "title": "Terraria, but I'm the Specialist Class",
+   "channel": "cjdeathbot",
+   "views": 145000,
+   "multiple": 18.7,
+   "subs": 166000,
+   "age": "4 days ago",
+   "beats_percent": 89
+  }
+ ],
+ "already_used": {
+  "lead_videos": [],
+  "idea_titles": []
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "mc-nether-overworld-war",
+ "title": "NETHER Team vs OVERWORLD Team: Last Team Standing Wins (Minecraft)",
+ "alt_titles": [
+  "My Team Can ONLY Use The Nether vs My Friends' Overworld Team",
+  "Minecraft War: NETHER vs OVERWORLD With My Friends"
+ ],
+ "game": "Minecraft",
+ "priority": "more",
+ "format": "dimension-locked teams, then one war",
+ "tags": [
+  "Minecraft",
+  "Team war"
+ ],
+ "when": "Play today",
+ "why_now": "The two biggest Minecraft videos in ViewStats' sweeps are both dimension wars on a big server. Spokeishere's END vs NETHER player war has {v:FZcTjE_PdBU}, {m:FZcTjE_PdBU} its channel's normal on ViewStats, and two weeks earlier Parrot's Nether VS Overworld player war had {v:-YEo4K3UcRk}, {m:-YEo4K3UcRk} its channel's normal. Both are server events with thousands of players, not friends at home, but the hook is the same twice: pick a side by dimension, then fight. Shrunk to his group it needs no server and no mod, only a rule on where each team may gather. His team Minecraft videos with a clear side against side still read well: Sea Monster Bed Wars ran at {m:c5xx86vvXdc} against his normal at the time.",
+ "beats": [
+  "Two teams on one fresh survival world. Team Nether gets a portal at spawn and may only gather and craft from what the Nether gives.",
+  "Team Overworld may never step through a portal.",
+  "An hour and a half to gear up. Each team may raid the other's side once it is ready, at its own risk.",
+  "When the timer ends, both teams meet in an arena at spawn.",
+  "Last team with a player standing wins. Best of three fights in the arena if the first is close."
+ ],
+ "detail": [
+  "It opens with the split: the Nether team goes through the portal with nothing and has to find food and gear in the hardest place in the game, while the Overworld team has trees, iron and villages but no blaze rods, no netherite and no potions. Each side spends the first half hour sure it got the worse deal.",
+  "It turns when one team raids. The Overworld team can wait by the portal for anyone coming back, and the Nether team can come out to steal iron, so the middle of the game is short ambushes and arguments about whether it is worth the risk.",
+  "The last ten minutes are the war in the arena: netherite and fire resistance against enchanted iron, bows and golden apples, and the last player standing takes it for his side."
+ ],
+ "options": [
+  {
+   "name": "End team too",
+   "title": "NETHER vs OVERWORLD vs THE END in Minecraft",
+   "text": "Three teams of two. The End team starts with the eyes it needs and may only gather there once it arrives. Last team standing wins."
+  },
+  {
+   "name": "Swap sides",
+   "title": "We SWAPPED Dimensions And Fought Again (Minecraft)",
+   "text": "Play the war twice with the teams swapping dimensions. The team that wins more fights over both halves wins."
+  },
+  {
+   "name": "Captain only",
+   "title": "Protect Your CAPTAIN: Nether vs Overworld in Minecraft",
+   "text": "Each team names a captain. The war is won by the team whose captain is still alive at the end."
+  },
+  {
+   "name": "One against all",
+   "title": "I Got The Whole NETHER To Myself vs 4 Friends",
+   "text": "He takes the Nether alone and the others share the Overworld. He wins if he is the last one standing in the arena; they win if he falls."
+  }
+ ],
+ "thumbnail": "The screen split down the middle, red Nether on one side and green Overworld on the other, his team in netherite facing his friends in iron across the line. Text: PICK A SIDE.",
+ "caution": "The sweep's two war videos are server events with thousands of players, so the scale in their titles is not something a group of friends can show: sell the side against side, not the size. Give the Nether team a portal and a little food at the start, or the first half hour is only survival. Put the timer on screen. The war-video wave is past its best: each big one since the first has been smaller.",
+ "attrs": {
+  "platform": "Minecraft",
+  "format": "modded-or-custom-rules",
+  "session": "one-sitting",
+  "group_size": 6,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "FZcTjE_PdBU",
+ "proof": [
+  "-YEo4K3UcRk",
+  "c5xx86vvXdc"
+ ],
+ "trend_match": "nether vs\\.? (overworld|end)|(overworld|end) vs\\.? nether",
+ "trend_label": "Minecraft dimension war videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "minecraft nether vs overworld",
+  "minecraft end vs nether war"
+ ],
+ "own": {
+  "label": "Nether against Overworld or End videos",
+  "match": "nether vs\\.? (overworld|end)|(overworld|end) vs\\.? nether"
+ },
+ "hooks": [
+  {
+   "label": "Team against team titles",
+   "match": "\\bteam\\b.*\\bvs\\b|\\bvs\\b.*\\bteam\\b"
+  },
+  {
+   "label": "Last one standing titles",
+   "match": "last (team|one|player) standing"
+  }
+ ],
+ "contest": "Team Nether against Team Overworld, each geared only from its own dimension: the last team with a player standing in the final arena fight wins.",
+ "shelf": "Minecraft"
+}

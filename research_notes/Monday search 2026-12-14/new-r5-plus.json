@@ -1,0 +1,1604 @@
+[
+ {
+  "id": "sf-first-nether",
+  "title": "First To The NETHER Wins: Sky Factory 7 Race",
+  "alt_titles": [
+   "Sky Factory 7 Speedrun Against My Friends",
+   "One Tree To The Nether: Who Gets There First?"
+  ],
+  "game": "Minecraft (SkyFactory 7 modpack)",
+  "priority": "more",
+  "format": "modpack milestone race",
+  "tags": [
+   "Minecraft",
+   "Modpack"
+  ],
+  "when": "Play today",
+  "why_now": "Sky Factory is this channel's best-running series: Season 7 is up to episode 13, and episodes 12 and 11 have {v:I-xnosDPZmw} and {v:qeYXkEc2BpA}. The series is a slow co-op build. This is a side video in the same pack with a race and a winner, so it draws on the same audience without stepping on the episodes. ViewStats shows no outlier on this game in the last 30 days, so the case rests on his own record.",
+  "beats": [
+   "Four players, four fresh SkyFactory 7 islands: one tree each.",
+   "The goal: be the first to step into the Nether.",
+   "No helping each other, but everyone can see the others' islands.",
+   "A chat line on screen every time someone reaches a step on the way.",
+   "The first player through the portal wins."
+  ],
+  "thumbnail": "Four sky islands, one with a lit Nether portal and him diving through it, the others still chopping their first tree. Text: FIRST TO THE NETHER.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own record and the other channels in the backing. Play it on a fresh world, apart from the Season 7 save, and say so in the first minute so it reads as a side video.",
+  "history": {
+   "kind": "plus",
+   "key": "Sky Factory"
+  },
+  "lead": "hPixcczz3bc",
+  "proof": [
+   "I-xnosDPZmw",
+   "qeYXkEc2BpA"
+  ],
+  "trend_match": "sky ?factory",
+  "trend_label": "Sky Factory videos",
+  "ready_to_play": true,
+  "search": [
+   "skyfactory 7"
+  ],
+  "own": {
+   "label": "His Sky Factory videos",
+   "match": "sky ?factory"
+  },
+  "hooks": [
+   {
+    "label": "Race titles",
+    "match": "\\brace\\b|first to"
+   }
+  ],
+  "contest": "Everyone on their own island from one tree: the first to step into the Nether wins.",
+  "detail": [
+   "It is the same start as every Sky Factory season, one tree and nothing else, but four of them side by side and a finish line. Every step on the way to the Nether is a small race of its own, so there is always someone just ahead.",
+   "Being able to see the rivals' islands is what makes it watchable: a player who takes a risky shortcut is shown doing it."
+  ],
+  "options": [
+   {
+    "name": "Teams",
+    "title": "2v2 Sky Factory Race To The Nether",
+    "text": "Two islands, two players each. The first team through the portal wins."
+   },
+   {
+    "name": "To the End",
+    "title": "First To The END Wins (Sky Factory 7)",
+    "text": "A longer race, over two sessions, with the End as the finish."
+   },
+   {
+    "name": "One sabotage",
+    "title": "Sky Factory Race But We Can SABOTAGE Once",
+    "text": "Each player may wreck one thing on a rival's island once. The first through the portal wins."
+   },
+   {
+    "name": "Fewest blocks",
+    "title": "Who Reaches The Nether With The FEWEST Blocks?",
+    "text": "Everyone must reach the Nether; the one who used the fewest blocks wins."
+   }
+  ],
+  "carried": "2026-12-07"
+ },
+ {
+  "id": "mc-lucky-block-bracket",
+  "title": "Lucky Block 1v1 TOURNAMENT: Last One Unbeaten Wins",
+  "alt_titles": [
+   "Whatever The Lucky Block Gives You, You Fight With It",
+   "Minecraft Lucky Block Bracket Against My Friends"
+  ],
+  "game": "Minecraft (Lucky Block mod)",
+  "priority": "more",
+  "format": "lucky block duel bracket",
+  "tags": [
+   "Minecraft",
+   "Lucky Blocks"
+  ],
+  "when": "Play today",
+  "why_now": "Lucky Blocks are this channel's best run outside Sky Factory. COBBLEMON Lucky Blocks in Minecraft has {v:VMPYMYuGxms} and We Get Jump Scared in Minecraft Lucky Blocks has {v:NMddawnmg1A}, both well above the channel's other recent uploads, and the main channel has been making Lucky Block videos for over a decade. Other channels are still posting them in the last month: VanossGaming's Minecraft Funny Moments - Lucky Block Race! has {v:fCgfrjYx_rM} and Jazzghost's SURVIVING IN MINECRAFT WITH ONLY ONE LUCKY BLOCK! has {v:HREKSl0MmAY}, so it reads steady. His two Plus videos were open-ended; this one has a bracket and a winner. ViewStats shows no Lucky Block outlier in the last 30 days, so the case rests on his own record and our YouTube searches.",
+  "beats": [
+   "Everyone gets the same stack of Lucky Blocks and ten minutes to break them.",
+   "No crafting after the timer: you fight with what the blocks gave you.",
+   "A seeded bracket of one-on-one duels in a small arena, the rest watching.",
+   "Losers drop into a losers' bracket for one more chance.",
+   "The last player without two losses wins."
+  ],
+  "detail": [
+   "The first ten minutes are the opening of every Lucky Block video he has made: a pile of blocks, a lot of shouting and a few disasters. Then the twist: the loot is locked in, and the bracket is drawn on screen.",
+   "Each duel is short, so the video moves fast, and the player who got a terrible draw has to find a way to win with it. The last ten minutes are the final, with everyone watching and calling it."
+  ],
+  "options": [
+   {
+    "name": "Mystery bracket",
+    "title": "We Opened Lucky Blocks Without Knowing Who We Fight",
+    "text": "The bracket is drawn only after the looting, so nobody can plan for a rival."
+   },
+   {
+    "name": "Re-roll",
+    "title": "Every Round We Break NEW Lucky Blocks",
+    "text": "Before every duel both players break three fresh blocks, so a strong kit never lasts."
+   },
+   {
+    "name": "Teams",
+    "title": "2v2 Lucky Block Tournament",
+    "text": "Pairs pool their loot; the last pair standing wins."
+   },
+   {
+    "name": "Swap",
+    "title": "Lucky Block Duels But We SWAP Inventories",
+    "text": "Before each duel the two players trade everything, so your bad luck becomes your rival's."
+   }
+  ],
+  "thumbnail": "Him in a small arena holding a ridiculous Lucky Block weapon, a bracket on the wall behind with his name circled. Text: LUCKY BLOCK TOURNAMENT.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on Lucky Blocks; the case is his own two Lucky Block videos on this channel and our YouTube searches. The main channel has a Lucky Block Race already; this is a bracket of duels, so keep the race out of it. Use a plain Lucky Block pack, not a Cobblemon one: Cobblemon's audience has fallen off this month.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "VMPYMYuGxms",
+  "proof": [
+   "NMddawnmg1A",
+   "fCgfrjYx_rM",
+   "HREKSl0MmAY"
+  ],
+  "trend_match": "lucky ?blocks?",
+  "trend_label": "Lucky Block videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft lucky blocks"
+  ],
+  "own": {
+   "label": "His Lucky Block videos",
+   "match": "lucky ?blocks?"
+  },
+  "hooks": [
+   {
+    "label": "Tournament titles",
+    "match": "tournament|bracket|1v1"
+   }
+  ],
+  "contest": "Everyone loots the same Lucky Blocks, then one-on-one duels in a double-elimination bracket: the last player without two losses wins."
+ },
+ {
+  "id": "mc-murder-run-points",
+  "title": "Murder Run But We Keep SCORE: Most Points Wins",
+  "alt_titles": [
+   "Everyone Gets One Turn As The Murderer",
+   "The Murder Run Leaderboard Decides Who Is Best"
+  ],
+  "game": "Minecraft (Murder Run)",
+  "priority": "more",
+  "format": "murder run points league",
+  "tags": [
+   "Minecraft",
+   "Murder Run"
+  ],
+  "when": "Play today",
+  "why_now": "OG Murder Run is BACK has {v:EvBBB_PXFLU}, the most of any non Sky Factory upload in this channel's recent list, about a month after it went up. Murder Run is also one of the main channel's oldest series: I'm Trying TO KILL My Friends!? Murder Run! in Minecraft! has {v:XAl2hxfKNTU}. Crainer brought it back on his channel too, with {v:ixLy2Mnnoc8} on his newest one. Nobody else is posting it, so this is his own format and not a wave: the case is that his audience came back for it last month. What it never had is a running score. Everyone takes a turn as the murderer and the points decide who is best at both sides.",
+  "beats": [
+   "One round each as the murderer, the rest as runners.",
+   "Runners score a point for every escape; the murderer scores one for every catch.",
+   "The table goes on screen after every round.",
+   "The last round is played by whoever is in last place, as the murderer, for double points.",
+   "Most points after everyone has been the murderer wins."
+  ],
+  "detail": [
+   "Every round is the Murder Run he already knows, so the first minute needs no explaining. The table on screen turns the night into a league: a player who is great at running can still lose it all in his turn as the murderer.",
+   "The double-points last round gives the bottom player one real chance to steal it, so the final ten minutes are always live."
+  ],
+  "options": [
+   {
+    "name": "Draft",
+    "title": "The Leader Picks The Next Murderer",
+    "text": "After each round the player in first place chooses who hunts next."
+   },
+   {
+    "name": "Two murderers",
+    "title": "Murder Run With TWO Murderers Who Compete",
+    "text": "Two murderers per round, scored against each other as well as the runners."
+   },
+   {
+    "name": "Elimination",
+    "title": "Last Place After Every Round Is OUT",
+    "text": "Lowest score after each round sits out until one runner is left."
+   },
+   {
+    "name": "Map tour",
+    "title": "A Different Murder Run Map Every Round",
+    "text": "Same scoring, but each round is a different map from the old series."
+   }
+  ],
+  "thumbnail": "A leaderboard on a sign in the Murder Run map, his name at the top, the murderer right behind him. Text: MOST POINTS WINS.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on Murder Run; the case is his own video of last month and the old main-channel series. Use the same map set as the November video. Keep it to the chase: no blood, and pick bright maps over the scariest ones.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "EvBBB_PXFLU",
+  "proof": [
+   "XAl2hxfKNTU",
+   "ixLy2Mnnoc8",
+   "kTWB_9GD2L4"
+  ],
+  "trend_match": "murder run",
+  "trend_label": "Murder Run videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft murder run"
+  ],
+  "own": {
+   "label": "His Murder Run videos",
+   "match": "murder run"
+  },
+  "hooks": [
+   {
+    "label": "Score titles",
+    "match": "score|points|most"
+   }
+  ],
+  "contest": "Everyone takes one turn as the murderer; runners score for escapes and the murderer for catches, and the most points at the end wins."
+ },
+ {
+  "id": "mc-random-recipes-race",
+  "title": "Minecraft, But Every Recipe Is RANDOM: First To Full Armor Wins",
+  "alt_titles": [
+   "Nothing Crafts What It Should",
+   "We Have To Find Out What Every Recipe Makes Now"
+  ],
+  "game": "Minecraft (random recipes datapack)",
+  "priority": "more",
+  "format": "random-recipe armor race",
+  "tags": [
+   "Minecraft",
+   "Minecraft But"
+  ],
+  "when": "Play today",
+  "why_now": "The Minecraft But format is this channel's second line after Sky Factory: Minecraft, But We Can't Stop Gambling... has {v:75qM7w-ZLZA} in its first days. Its recipe twist is running above normal on ViewStats: Zud's Minecraft, But Recipes are Backwards... has {v:_KgqN_Idxg0}, {m:_KgqN_Idxg0} its channel's normal on ViewStats, two weeks old, and BiffleWiffle's Minecraft But, Sheering Sheep Gives Infinity Items has {v:prmpWtv7jPE}, {m:prmpWtv7jPE} its channel's normal on ViewStats, a week old. The wider format is still rising in our searches: Carry Depie's Minecraft But We Are Becoming Ultra Realistic... has {v:eZrS2TbRojk} at nine days. {f:w14-r5p-random-recipes}. Random is a different rule from backwards: nobody can work out a recipe in their head, so it becomes a race of guesses.",
+  "beats": [
+   "Fresh world, every crafting recipe shuffled by a public datapack.",
+   "Four players, one shared world, separate starts.",
+   "Anyone who finds what a recipe really makes can keep it secret or trade it.",
+   "A chat line goes up every time someone crafts an armor piece.",
+   "The first player in a full set of iron armor wins."
+  ],
+  "detail": [
+   "The first ten minutes are pure confusion: a crafting table makes a boat, sticks make something useless. Then the players start to learn, and the secrets start to matter.",
+   "The middle is the trading: a player who has cracked the helmet recipe can sell it for something he needs. The last ten minutes are a race for the last piece, with everyone shouting guesses."
+  ],
+  "options": [
+   {
+    "name": "Dragon",
+    "title": "Random Recipes: First To Kill The Ender Dragon",
+    "text": "A longer race over two sessions, with the dragon as the finish."
+   },
+   {
+    "name": "No trading",
+    "title": "Random Recipes But Nobody Can Share",
+    "text": "Every player keeps what they learn; no deals."
+   },
+   {
+    "name": "Reshuffle",
+    "title": "The Recipes Change Every 10 Minutes",
+    "text": "A recipe mod that reshuffles on a timer, so whatever you learned stops working."
+   },
+   {
+    "name": "Teams",
+    "title": "2v2: Which Team Cracks The Recipes First?",
+    "text": "Pairs share what they find; the first pair both in iron armor wins."
+   }
+  ],
+  "thumbnail": "A crafting table making something absurd from iron ingots while he stares at it, a friend already in half an armor set behind him. Text: EVERY RECIPE IS RANDOM.",
+  "caution": "Zud's backwards-recipes video is two weeks old: if he is in the lobby, say in the first minute that this is the random version. Test the datapack on the Minecraft version you play the day before, and use one seed so every player has the same shuffled recipes. This and the farthest-from-spawn race are both Minecraft But mod races: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "_KgqN_Idxg0",
+  "proof": [
+   "prmpWtv7jPE",
+   "eZrS2TbRojk",
+   "75qM7w-ZLZA"
+  ],
+  "trend_match": "minecraft,? but",
+  "trend_label": "Minecraft But videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft but"
+  ],
+  "own": {
+   "label": "His Minecraft But videos",
+   "match": "minecraft,? but"
+  },
+  "hooks": [
+   {
+    "label": "Recipe titles",
+    "match": "recipes?"
+   }
+  ],
+  "contest": "Everyone in one world with shuffled crafting recipes: the first player in a full set of iron armor wins."
+ },
+ {
+  "id": "mc-farthest-from-spawn",
+  "title": "Whoever Gets FARTHEST From Spawn In 30 Minutes Wins (Minecraft)",
+  "alt_titles": [
+   "We Raced To The Edge Of The Minecraft World",
+   "How Far Can You Get In 30 Minutes?"
+  ],
+  "game": "Minecraft",
+  "priority": "more",
+  "format": "farthest-from-spawn race",
+  "tags": [
+   "Minecraft",
+   "Minecraft But"
+  ],
+  "when": "Play today",
+  "why_now": "Distance videos are a main-channel hit for him: his video going millions of blocks deep in Minecraft has {v:jwErk-4HFyk}. On ViewStats this week, Dash's Minecraft But We Can Travel a million blocks video has {v:1ukJww1ijaE}, {m:1ukJww1ijaE} its channel's normal on ViewStats, three days old, and in our searches PrestonPlayz's travel-a-billion-blocks video has {v:ia3jWJi_Tk4}. That is one outlier on ViewStats, a little above normal, so the read is level, not a rising wave. Those videos are one player going far; four friends from the same spawn with the same timer is a race anyone can follow from the coordinates on screen.",
+  "beats": [
+   "Same spawn, same empty inventory, a thirty-minute timer on screen.",
+   "Any way out is allowed: boats, horses, ender pearls, a nether shortcut.",
+   "Coordinates stay on screen, so everyone can see the leader.",
+   "In the last five minutes, anyone may stop to block a rival's route.",
+   "Farthest from spawn when the timer ends wins."
+  ],
+  "detail": [
+   "It starts as a sprint, then splits: one player builds a boat, one goes for horses, one risks the Nether, where every block counts for eight. Each choice is a gamble the others can see on the coordinates.",
+   "The last ten minutes are the comeback window: the Nether player is either far ahead or stuck, and the table on screen settles it."
+  ],
+  "options": [
+   {
+    "name": "Nether only",
+    "title": "Farthest In The NETHER Wins",
+    "text": "Everyone starts in the Nether; the overworld distance of the exit decides it."
+   },
+   {
+    "name": "Elytra",
+    "title": "Everyone Gets Elytra: Farthest Flight Wins",
+    "text": "Elytra and a stack of rockets each, nothing else."
+   },
+   {
+    "name": "Straight line",
+    "title": "Farthest In A STRAIGHT Line Wins",
+    "text": "Only one direction counts, so every mountain and ocean is in the way."
+   },
+   {
+    "name": "Deepest",
+    "title": "Whoever Digs DEEPEST In 10 Minutes Wins",
+    "text": "The short version: straight down, with lava in the way."
+   }
+  ],
+  "thumbnail": "Four players running away from one spawn in four directions, giant coordinates over his head. Text: FARTHEST WINS.",
+  "caution": "Not aligned with evidence from ViewStats: it shows only one outlier on this format, a little above normal; the case is his own distance video on the main channel and our YouTube searches. Agree before recording whether the Nether counts at eight to one. This and the random-recipe race are both Minecraft But races: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "1ukJww1ijaE",
+  "proof": [
+   "ia3jWJi_Tk4",
+   "jwErk-4HFyk"
+  ],
+  "trend_match": "travel .*blocks|blocks (deep|away|far)",
+  "trend_label": "Minecraft distance videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft but"
+  ],
+  "own": {
+   "label": "His Minecraft distance videos",
+   "match": "travel .*blocks|blocks (deep|away|far)"
+  },
+  "hooks": [
+   {
+    "label": "Farthest titles",
+    "match": "farthest|furthest|how far"
+   }
+  ],
+  "contest": "Four players leave the same spawn with a thirty-minute timer: whoever is farthest from spawn when it ends wins."
+ },
+ {
+  "id": "crazy-craft-boss-race",
+  "title": "Crazy Craft Is BACK: First To Kill A BOSS Wins",
+  "alt_titles": [
+   "We Went Back To Crazy Craft After Years",
+   "Crazy Craft Boss Race Against My Friends"
+  ],
+  "game": "Minecraft (Crazy Craft modpack)",
+  "priority": "more",
+  "format": "modpack boss race",
+  "tags": [
+   "Minecraft",
+   "Modpack"
+  ],
+  "when": "Play today",
+  "why_now": "Crazy Craft is one of the biggest series the main channel ever ran: OVERPOWERED Armor in Crazy Craft (UNBEATABLE) has {v:VIAz21Q5DuU} and FIGHTING Crazy Craft BOSSES (Minecraft) has {v:kwK15xmIwek}. The older viewers who watch SSundee Plus are the ones who grew up on it. Going back to old mods is running above normal on ViewStats: JeromeASF's Surviving 1000 Days in Crazy Craft has {v:Qbo_tY55G40}, {m:Qbo_tY55G40} its channel's normal on ViewStats, three weeks old, and Skippy's I Revisited Minecraft Mods From Our Childhood AGAIN has {v:QN3hFqeKPQU}, {m:QN3hFqeKPQU} its channel's normal on ViewStats, two days old. Modded series in general are too: FTB Evolution 2 EP1 has {v:NGmUamFP9w0}, {m:NGmUamFP9w0} its channel's normal, two weeks old. {f:w14-r5p-crazy-craft}. A return with a race to the first boss kill gives it a winner.",
+  "beats": [
+   "Fresh Crazy Craft world, four players, separate starts.",
+   "The pack's bosses are the finish line; any one of them counts.",
+   "Gear, pets and traps are all fair, and so is stealing a rival's kill.",
+   "A chat line goes up whenever someone spots a boss.",
+   "The first player to land the killing blow on a boss wins."
+  ],
+  "detail": [
+   "The first minute is the nostalgia: the old mobs, the old ores, and him remembering what he did in this pack years ago. Then the timer starts and it becomes a race to gear up.",
+   "The middle is everyone finding out how far the pack's power has crept; the last ten minutes are a boss fight where all four turn up and only one can get the kill."
+  ],
+  "options": [
+   {
+    "name": "The Queen",
+    "title": "First To Kill THE QUEEN Wins (Crazy Craft)",
+    "text": "Only the pack's hardest boss counts: a two-session race."
+   },
+   {
+    "name": "Richest",
+    "title": "Richest Player After 1 Hour Of Crazy Craft Wins",
+    "text": "A shorter race: whoever holds the most valuable gear when the timer ends."
+   },
+   {
+    "name": "Pet battle",
+    "title": "Strongest Crazy Craft Pet Wins",
+    "text": "An hour to tame something, then the pets fight; last pet standing wins."
+   },
+   {
+    "name": "Teams",
+    "title": "2v2 Crazy Craft Boss Race",
+    "text": "Pairs share a base; the first pair to kill a boss wins."
+   }
+  ],
+  "thumbnail": "A giant Crazy Craft boss towering over him and three friends, him landing the hit. Text: CRAZY CRAFT IS BACK.",
+  "caution": "Crazy Craft has several versions on different Minecraft versions: pick one that still has the bosses from his old videos, install it on every machine and spawn a boss in a test world before recording. This and the Sky Factory Nether race are both modpack races: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "Qbo_tY55G40",
+  "proof": [
+   "QN3hFqeKPQU",
+   "NGmUamFP9w0",
+   "kwK15xmIwek"
+  ],
+  "trend_match": "crazy ?craft",
+  "trend_label": "Crazy Craft videos",
+  "ready_to_play": true,
+  "search": [
+   "crazy craft minecraft"
+  ],
+  "own": {
+   "label": "His Crazy Craft videos",
+   "match": "crazy ?craft"
+  },
+  "hooks": [
+   {
+    "label": "Boss titles",
+    "match": "\\bboss(es)?\\b"
+   }
+  ],
+  "contest": "Four players start fresh in Crazy Craft: the first to land the killing blow on one of the pack's bosses wins."
+ },
+ {
+  "id": "mc-one-block-showdown",
+  "title": "We Each Got ONE Block, Then We Fought: Last One Alive Wins",
+  "alt_titles": [
+   "One Block Each, Then A Bridge Battle",
+   "40 Minutes On One Block, Then War"
+  ],
+  "game": "Minecraft (One Block map)",
+  "priority": "more",
+  "format": "one block build-up, then a bridge fight",
+  "tags": [
+   "Minecraft",
+   "One Block"
+  ],
+  "when": "Play today",
+  "why_now": "One Block is running above normal on ViewStats this month. monco2's 100 Days on Jujutsu Kaisen One Block has {v:gbk87BcSxRQ}, {m:gbk87BcSxRQ} its channel's normal on ViewStats, three weeks old; BixUwU's One Block video with a friend has {v:fV3ouUDm3Ig}, {m:fV3ouUDm3Ig} its channel's normal on ViewStats, two weeks old; and Techy's Techy Becomes a BABY in OP One Block... has {v:rLL4YLZzC6w}, {m:rLL4YLZzC6w} its channel's normal on ViewStats, a day old. It reads level: new ones every week, the newest just above normal. This channel already knows the start from Sky Factory, one tiny island and nothing else. Four blocks side by side and a fight at the end turn it from a slow build into a contest.",
+  "beats": [
+   "Four One Block islands in a row, forty minutes on the clock.",
+   "Break your block, build what it gives you, gear up.",
+   "At the bell, everyone may bridge to the others.",
+   "Knock a rival off his island or out of the fight.",
+   "The last player alive wins."
+  ],
+  "detail": [
+   "The first half is four people racing the same luck: one gets armor early, one gets nothing but dirt. Everyone can see the others' islands, so the trash talk starts before the fight.",
+   "The second half is the bridge war, with the void under everyone: one good knock-back ends a run. The last ten minutes are the last two players on one island."
+  ],
+  "options": [
+   {
+    "name": "Shared block",
+    "title": "ONE Block For All Four Of Us",
+    "text": "Everyone on one block; whoever grabs the drop keeps it, last alive wins."
+   },
+   {
+    "name": "Rounds",
+    "title": "One Block Best Of Three",
+    "text": "Three short rounds, fresh blocks every time."
+   },
+   {
+    "name": "No weapons",
+    "title": "One Block But Only Knock-back",
+    "text": "No swords: you win by pushing everyone else into the void."
+   },
+   {
+    "name": "Teams",
+    "title": "2v2 One Block War",
+    "text": "Two islands, two players each, last team standing."
+   }
+  ],
+  "thumbnail": "Four floating single blocks with players on them over the void, him bridging toward a rival with a sword. Text: LAST ONE ALIVE.",
+  "caution": "Use the plain One Block map, not the horror One Block versions that fill this week's searches. This and the Hunger Games idea are both Minecraft last-alive fights: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "gbk87BcSxRQ",
+  "proof": [
+   "fV3ouUDm3Ig",
+   "rLL4YLZzC6w"
+  ],
+  "trend_match": "one ?block",
+  "trend_label": "One Block videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft one block with friends"
+  ],
+  "own": {
+   "label": "His One Block videos",
+   "match": "one ?block"
+  },
+  "hooks": [
+   {
+    "label": "Last-one titles",
+    "match": "\\blast (one|to)\\b|alive"
+   }
+  ],
+  "contest": "Forty minutes on your own One Block, then everyone bridges over and fights: the last player alive wins."
+ },
+ {
+  "id": "mc-hunger-games-bo5",
+  "title": "Minecraft Hunger Games With My Friends: Best Of 5",
+  "alt_titles": [
+   "We Brought Back Minecraft Hunger Games",
+   "Last One Alive, Five Rounds, One Winner"
+  ],
+  "game": "Minecraft (Hunger Games)",
+  "priority": "more",
+  "format": "hunger games, best of five",
+  "tags": [
+   "Minecraft",
+   "PvP"
+  ],
+  "when": "Play today",
+  "why_now": "Hunger Games is where this channel's story starts: the main channel's first upload was Survival Games with SkyDoesMinecraft, and Minecraft Hunger Games Catching Fire 14 has {v:mbMykp10mfs}. Minecraft PvP among creators is running above normal on ViewStats: CaptainSparklez's Minecraft Hunger Games has {v:LyEyhNgLfck}, {m:LyEyhNgLfck} its channel's normal on ViewStats, three weeks old, and spongs' I Ragebaited a Professional Minecraft Tournament has {v:ZSN8ceK1wL4}, {m:ZSN8ceK1wL4} its channel's normal on ViewStats, two weeks old. The newest of them is two weeks old, so this reads level rather than rising. The older viewers on SSundee Plus are the ones who watched the originals, and a best of five gives it one clear winner.",
+  "beats": [
+   "A classic Hunger Games map: chests in the middle, everyone on a pedestal.",
+   "Each round, the last player alive takes the round.",
+   "Fresh map or fresh chests between rounds.",
+   "A scoreboard on screen after every round.",
+   "First to three round wins takes the series."
+  ],
+  "detail": [
+   "Round one is the classic rush for the middle chests, and most of the group does not survive it. Then the rounds start to change: players who lost the rush learn to run and hide.",
+   "By round four someone is one win away, and everyone teams up on him. The last ten minutes are the deciding round."
+  ],
+  "options": [
+   {
+    "name": "Sky Wars",
+    "title": "Minecraft Sky Wars Tournament: Best Of 7",
+    "text": "His old tournament format: islands in the sky, last one standing each round."
+   },
+   {
+    "name": "Loser picks",
+    "title": "Hunger Games But The Loser Picks The Next Map",
+    "text": "The last-place player chooses where the next round is played."
+   },
+   {
+    "name": "No armor",
+    "title": "Hunger Games With NO Armor",
+    "text": "Weapons only, so every fight is short."
+   },
+   {
+    "name": "Teams",
+    "title": "2v2 Minecraft Hunger Games",
+    "text": "Pairs; the last pair standing takes the round."
+   }
+  ],
+  "thumbnail": "Him on a pedestal at the start of a Hunger Games map, three friends sprinting for the middle chests. Text: BEST OF 5.",
+  "caution": "The newest outlier behind it is two weeks old, so this is a level read, not a rising one. Two of these videos also back a parkour idea on the SSundee tab. Use a public Hunger Games map or server mode, and test chest refills before recording. This and the One Block fight are both Minecraft last-alive fights: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "LyEyhNgLfck",
+  "proof": [
+   "ZSN8ceK1wL4",
+   "mbMykp10mfs",
+   "eERTUsfHBhY"
+  ],
+  "trend_match": "hunger games|survival games|sky ?wars",
+  "trend_label": "Minecraft Hunger Games videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft hunger games"
+  ],
+  "own": {
+   "label": "His Hunger Games videos",
+   "match": "hunger games|survival games|sky ?wars"
+  },
+  "hooks": [
+   {
+    "label": "Best-of titles",
+    "match": "best of"
+   }
+  ],
+  "contest": "Five rounds of Minecraft Hunger Games, last alive takes each round: the first to three round wins takes the series."
+ },
+ {
+  "id": "mc-hardcore-last-alive",
+  "title": "Last One ALIVE Wins: Minecraft Hardcore With My Friends",
+  "alt_titles": [
+   "One Life Each: Who Survives Minecraft Hardcore Longest?",
+   "Minecraft Hardcore But The Danger Goes UP Every Day"
+  ],
+  "game": "Minecraft (Hardcore mode)",
+  "priority": "more",
+  "format": "shared hardcore, last one alive",
+  "tags": [
+   "Minecraft",
+   "Hardcore"
+  ],
+  "when": "Play today",
+  "why_now": "Hardcore is the Minecraft format older viewers keep coming back to, and it has outliers in every week of the last month. CheapPickle's Ruin My Hardcore Run For Charity has {v:8Qisb8JN-0Y}, {m:8Qisb8JN-0Y} its channel's normal on ViewStats, a week old; Witty's NOT ENDING UNTIL I BEAT MINECRAFT HARDCORE has {v:xdgdoG9-tIU}, {m:xdgdoG9-tIU} its channel's normal, a week old; fWhip's Connecting my 5 Year Hardcore World with Roads has {v:fVvPSPFHGRo}, {m:fVvPSPFHGRo} its channel's normal, two weeks old; and fru.'s Starting My FOREVER WORLD in Minecraft Hardcore has {v:59qo2HUTA-M}, {m:59qo2HUTA-M} its channel's normal, three weeks old. It reads as steady rather than a spike: a long-running format with a new outlier each week. All of these are one player alone. Four friends with one life each, and a winner, is the contest.",
+  "beats": [
+   "Four friends, one fresh hardcore world, one life each.",
+   "Every in-game day a new dare is drawn that everyone must do: a night outside, a trip to the Nether, a fight with a raid.",
+   "Refuse a dare and you are out.",
+   "Anyone who dies watches from spectator and calls out the others' mistakes.",
+   "The last one alive wins."
+  ],
+  "detail": [
+   "It opens slowly and safely, everyone building a hut and nobody wanting to be first to die. The first dare breaks that: a night with no shelter, and the first friend gone before the sun comes up.",
+   "It turns when the dead players start commentating from spectator and the dares get worse. The last ten minutes are two players left in the Nether on the final dare, one careful and one in a hurry."
+  ],
+  "options": [
+   {
+    "name": "To the dragon",
+    "title": "Minecraft Hardcore Race To The Ender Dragon",
+    "text": "No dares: the first to kill the Ender Dragon wins, and dying anywhere on the way puts you out."
+   },
+   {
+    "name": "Shared hearts",
+    "title": "Minecraft Hardcore But We SHARE Hearts",
+    "text": "Two teams of two who share damage. The last team with a player alive wins."
+   },
+   {
+    "name": "Revenge",
+    "title": "Die In Minecraft Hardcore And You Pick The Next Dare",
+    "text": "Each player who dies writes the next dare for the ones still alive. The last one alive wins."
+   },
+   {
+    "name": "Hundred days",
+    "title": "100 Days Of Minecraft Hardcore: Last One Standing",
+    "text": "A longer run over several sessions, one in-game day per dare. The last one alive at day one hundred, or the last alive before it, wins."
+   }
+  ],
+  "thumbnail": "Four players in a dark Minecraft forest at night, three of them with ghostly spectator outlines and one still holding a torch, hearts bar empty but one. Text: ONE LIFE.",
+  "caution": "Play it on a fresh world, apart from the Sky Factory save, and write the dare list before recording so no one can say it was made up to fit.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "8Qisb8JN-0Y",
+  "proof": [
+   "xdgdoG9-tIU",
+   "fVvPSPFHGRo",
+   "59qo2HUTA-M"
+  ],
+  "trend_match": "minecraft hardcore|hardcore minecraft|hardcore (run|world)",
+  "trend_label": "Minecraft Hardcore videos",
+  "ready_to_play": true,
+  "search": [
+   "minecraft hardcore with friends"
+  ],
+  "own": {
+   "label": "His Minecraft Hardcore videos",
+   "match": "hardcore"
+  },
+  "hooks": [
+   {
+    "label": "Last one alive titles",
+    "match": "last (one|man|player) (alive|standing)"
+   }
+  ],
+  "contest": "Four friends in one Minecraft Hardcore world with one life each and a new dare every day: the last one alive wins."
+ },
+ {
+  "id": "gmod-prop-hunt-last-found",
+  "title": "Last One FOUND Wins: Garry's Mod Prop Hunt",
+  "alt_titles": [
+   "Hide And Seek But We're FURNITURE (Gmod)",
+   "My Friends Couldn't Find Me As a Prop"
+  ],
+  "game": "Garry's Mod (Prop Hunt)",
+  "priority": "more",
+  "format": "prop hide-and-seek",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Hide and seek among friends is running above normal in the ViewStats sweeps. Gentoi's Garry's Mod hide and seek has {v:sDI1jDeg-jI}, {m:sDI1jDeg-jI} his channel's normal on ViewStats, and in the 2 Dec sweep cheappickle's Minecraft hide and seek mode has {v:raNJG3I-6xo}, {m:raNJG3I-6xo} its channel's normal on ViewStats. Neither is a guide or news. Only the first is Garry's Mod, so the game rests on one video and the format on both. Prop Hunt is the Garry's Mod way to play it: [hiders turn into props found around the map, and a hunter who shoots a real prop hurts himself](https://wiki.facepunch.com/gmod/gamemodes/PropHunt), so every wrong guess costs the seeker, which is the joke and the tension in one rule.",
+  "beats": [
+   "One hunter, everyone else a prop. The hunter waits while the props pick their disguise.",
+   "Shooting a real prop costs the hunter health, so guesses have to be careful.",
+   "The last prop found wins the round and is the next hunter.",
+   "A point for each round won; after the last map, the most points wins.",
+   "The player with the fewest points hunts alone on a final, bigger map for the forfeit."
+  ],
+  "detail": [
+   "The opening rounds are on a small map so everyone learns the trick: a mug on a desk is fine, a mug on the ceiling is not. The laughs come early from bad disguises and from the hunter shooting a real filing cabinet and losing half his health.",
+   "It turns when the players start reading each other: the friend who always hides in the kitchen, the one who never moves. By the last map the hunter knows every habit and the props have to break them, and the final rounds are decided by who dares to hide somewhere silly in plain sight."
+  ],
+  "options": [
+   {
+    "name": "Two hunters",
+    "title": "2 Hunters vs 4 Props: Last One FOUND Wins",
+    "text": "Two hunters share the search and race each other for finds. The last prop found wins, and the hunter with more finds beats the other hunter."
+   },
+   {
+    "name": "Never move",
+    "title": "Prop Hunt But If You MOVE You're Out",
+    "text": "Once a prop is placed it may not move again for the round. The last prop found wins."
+   },
+   {
+    "name": "Pick for a rival",
+    "title": "We Picked Each Other's DISGUISES in Prop Hunt",
+    "text": "Each player chooses the prop the player on his left must be. The last prop found wins the round."
+   },
+   {
+    "name": "Taunt timer",
+    "title": "Prop Hunt But We Have To TAUNT Every Minute",
+    "text": "Every prop must play a taunt sound once a minute. The last prop found wins the round."
+   }
+  ],
+  "thumbnail": "An office full of chairs and mugs, one mug with eyes, and his character aiming at the wrong chair. Text: FIND ME.",
+  "caution": "Prop Hunt is a Workshop add-on and not part of Garry's Mod itself: put the same version on every machine and play one round on a private server before recording. Read Gentoi's video for how the mode he used is set up, since it is the only Garry's Mod video behind this idea.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "sDI1jDeg-jI",
+  "proof": [
+   "raNJG3I-6xo"
+  ],
+  "trend_match": "prop ?hunt|hide (and|&|n) seek",
+  "trend_label": "Hide and seek videos",
+  "ready_to_play": true,
+  "search": [
+   "gmod prop hunt",
+   "gmod hide and seek"
+  ],
+  "own": {
+   "label": "His Prop Hunt videos",
+   "match": "prop ?hunt"
+  },
+  "hooks": [
+   {
+    "label": "Last-one titles",
+    "match": "\\blast (one|to)\\b"
+   }
+  ],
+  "players": {
+   "steam": 4000
+  },
+  "contest": "One hunter against everyone hidden as props: the last prop found wins each round, and the most rounds won takes the video."
+ },
+ {
+  "id": "chess-new-account-race",
+  "title": "We Each Made a NEW Chess Account: Highest Rating In 1 Hour Wins",
+  "alt_titles": [
+   "Who Can Climb The Chess Ladder Fastest?",
+   "4 Friends Speedrun Chess"
+  ],
+  "game": "Chess (chess.com)",
+  "priority": "more",
+  "format": "fresh-account rating race",
+  "tags": [
+   "Strategy",
+   "Chess"
+  ],
+  "when": "Play today",
+  "why_now": "Chess has a new world champion this week: {f:w14-r4pd-chess-champ}. Around it, the videos on friends and streamers playing chess are running well above normal in the ViewStats sweep. The Jynxzi reaction to GothamChess's Jynxzi Is Speedrunning Chess has {v:N8gNUFNCHSU}, {m:N8gNUFNCHSU} its channel's normal on ViewStats, four days old; Witty's charity stream and match with Gotham has {v:4PmMffQAXbM}, {m:4PmMffQAXbM} its channel's normal, a day old; and Chess.com's Sindarov And Gukesh PLAY CHESS TRIVIA has {v:W67uiSb2FTc}, {m:W67uiSb2FTc} its channel's normal, a week old. The speedrun is the format: a fresh account and a climb. With four friends on four new accounts it becomes a race. This is plain chess on separate accounts, not the four-player board idea of earlier weeks.",
+  "beats": [
+   "Four friends make brand-new accounts on the same site, live.",
+   "One hour of rated games against strangers, at the same time control.",
+   "Ratings go up on screen after every game.",
+   "Halfway, the lowest rating picks the opening everyone must play next game.",
+   "Highest rating when the hour ends wins."
+  ],
+  "detail": [
+   "It opens with four new accounts at the same starting rating and four very different ideas of how good they are. The first games are fast and loud, one friend losing to the oldest trap there is and the others watching the replay.",
+   "It turns at the halfway pick, when last place forces everyone into an opening none of them know. The last ten minutes are each player's final game, played one at a time with the group watching and the ratings close."
+  ],
+  "options": [
+   {
+    "name": "First to a number",
+    "title": "First To 1000 Rating Wins",
+    "text": "No time limit: the first to reach a set rating wins, however long it takes."
+   },
+   {
+    "name": "Bullet only",
+    "title": "1 Minute Chess Speedrun Against My Friends",
+    "text": "Only one-minute games for the hour. Highest rating at the end wins."
+   },
+   {
+    "name": "Friends final",
+    "title": "We Climbed Chess For An Hour, Then Played EACH OTHER",
+    "text": "The hour sets the seeds, then a bracket between the four. The winner of the final takes it."
+   },
+   {
+    "name": "Bad openings",
+    "title": "Chess Speedrun But We Must Play The WORST Opening",
+    "text": "Every game must start with a move the group picks as the worst. Highest rating after the hour wins."
+   }
+  ],
+  "thumbnail": "Four chess rating counters side by side, three low and one shooting up, him in front with a pawn in his hand. Text: NEW ACCOUNT.",
+  "caution": "The games are against strangers on a public site: blur usernames and keep the chat hidden. Chess has a short history on the main channel's page in other formats; this one is new to this channel, so there is no record of his on it either way.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "N8gNUFNCHSU",
+  "proof": [
+   "4PmMffQAXbM",
+   "W67uiSb2FTc",
+   "KDINtVCi8l4"
+  ],
+  "trend_match": "\\bchess\\b",
+  "trend_label": "Chess videos",
+  "ready_to_play": true,
+  "search": [
+   "chess with friends",
+   "chess but"
+  ],
+  "own": {
+   "label": "His chess videos",
+   "match": "\\bchess\\b"
+  },
+  "hooks": [
+   {
+    "label": "Speedrun titles",
+    "match": "speedrun"
+   }
+  ],
+  "contest": "Four friends start new chess accounts at the same time and play rated games for an hour: the highest rating at the end wins."
+ },
+ {
+  "id": "cah-knockout",
+  "title": "Cards Against Humanity But The LOSER Of Every Round Is OUT",
+  "alt_titles": [
+   "Lowest Score Goes Home",
+   "Last One Left At The Table Wins"
+  ],
+  "game": "Cards Against Humanity (online)",
+  "priority": "more",
+  "format": "card game knockout",
+  "tags": [
+   "Party",
+   "Card game"
+  ],
+  "when": "Play today",
+  "why_now": "This Is Going To Get Us Cancelled, his Cards Against Humanity video from 12 Nov, has {v:zR6SgcU6-b0}, the most of any SSundee Plus upload of the last two months outside Sky Factory and Murder Run. It is the clearest older-audience video on the channel: the jokes are the reason people watch, and nobody else in his lane posts it often. Other channels have big Cards Against Humanity videos, such as Kevin Langue's I Bought Cards Against Humanity... Again. with {v:x6eK3E2W39w}, but none in the last month, so this rests on his own video. The first one had no stakes; a knockout gives every round one.",
+  "beats": [
+   "Normal rounds, but a short game: five black cards per stage.",
+   "Lowest score at the end of a stage is out and becomes a permanent judge.",
+   "Knocked-out players judge together, by vote.",
+   "Ties are settled by one sudden-death card.",
+   "The last player still in wins."
+  ],
+  "detail": [
+   "The first stage plays like his last video, then the first player goes out, and from then on the out players judge. They know the remaining players' humour, which changes what wins.",
+   "By the last stage it is two players writing for a panel of their own friends; the last ten minutes are a head-to-head."
+  ],
+  "options": [
+   {
+    "name": "Custom deck",
+    "title": "Cards Against Humanity But We Wrote The Cards",
+    "text": "Each player adds blank cards about the others before the game."
+   },
+   {
+    "name": "Reverse",
+    "title": "The LEAST Funny Answer Wins",
+    "text": "Judges pick the worst card each round; the most wins still takes it."
+   },
+   {
+    "name": "Speed",
+    "title": "10 Seconds To Answer Or You Lose The Round",
+    "text": "A timer on every pick, so nobody gets to think."
+   },
+   {
+    "name": "Teams",
+    "title": "2v2 Cards Against Humanity",
+    "text": "Pairs agree on one card together."
+   }
+  ],
+  "thumbnail": "A card table with one empty chair and his name card face down on it, his friends laughing. Text: LOSER IS OUT.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own Cards Against Humanity video of 12 Nov. Use the same online version as that video and set the private room before recording. This and the Gartic Phone knockout are both browser party games with a knockout: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "zR6SgcU6-b0",
+  "proof": [
+   "x6eK3E2W39w"
+  ],
+  "trend_match": "cards against humanity",
+  "trend_label": "Cards Against Humanity videos",
+  "ready_to_play": true,
+  "search": [
+   "cards against humanity with friends"
+  ],
+  "own": {
+   "label": "His Cards Against Humanity videos",
+   "match": "cards against humanity"
+  },
+  "hooks": [
+   {
+    "label": "Elimination titles",
+    "match": "\\bout\\b|eliminat|loser"
+   }
+  ],
+  "contest": "Short stages of Cards Against Humanity: the lowest score after each stage is out and joins the judges, and the last player still in wins."
+ },
+ {
+  "id": "gartic-chain-knockout",
+  "title": "Gartic Phone But If Your Drawing BREAKS The Chain You're OUT",
+  "alt_titles": [
+   "Whoever Ruins The Chain Goes Home",
+   "Last Artist Standing Wins"
+  ],
+  "game": "Gartic Phone",
+  "priority": "more",
+  "format": "drawing chain knockout",
+  "tags": [
+   "Party",
+   "Drawing"
+  ],
+  "when": "Play today",
+  "why_now": "Gartic Phone Was a Bad Idea, from 29 Oct, has {v:uw_9qiFsD5I} on SSundee Plus, and on the main channel The Worst Among Us Drawings... (Gartic Phone) has {v:4fLYU1hxzTg}. It is a game his group already knows works with a bigger lobby. The first Plus video had no winner, and Gartic Phone has none on its own. Voting out the player whose drawing broke each chain gives it one, and gives every drawing stakes.",
+  "beats": [
+   "A normal Gartic Phone round with the whole group.",
+   "At the reveal, everyone votes on where the chain broke.",
+   "The player who broke it loses a life; three lives each.",
+   "Out players keep playing but cannot win, so they can sabotage.",
+   "The last player with a life left wins."
+  ],
+  "detail": [
+   "The reveals are the fun of Gartic Phone already. The vote adds an argument to every one: was it the drawing or the guess that broke it?",
+   "Players who are out keep drawing and can wreck the chains on purpose, so the last two still in have to survive the others. The last ten minutes are a one-on-one chain."
+  ],
+  "options": [
+   {
+    "name": "Secret saboteur",
+    "title": "One Of Us Is Breaking The Chains On Purpose",
+    "text": "One secret player tries to break chains without being voted out."
+   },
+   {
+    "name": "Speed",
+    "title": "Gartic Phone With 5 Seconds To Draw",
+    "text": "The shortest timer, so every chain breaks; most lives left wins."
+   },
+   {
+    "name": "Theme",
+    "title": "We Can Only Draw Things From Our Old Videos",
+    "text": "Every prompt is a moment from the channel's history."
+   },
+   {
+    "name": "Points",
+    "title": "Best Drawing Of Every Chain Gets A Point",
+    "text": "A vote for the best drawing in each chain; most points wins."
+   }
+  ],
+  "thumbnail": "A chain of drawings going from a horse to something unrecognisable, a big red X on his drawing in the middle. Text: YOU BROKE IT.",
+  "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own Gartic Phone videos on both channels. Drawing games in general are past their November high on YouTube, so this rests on his group and not a wave. This and the Cards Against Humanity knockout are both browser party games with a knockout: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "uw_9qiFsD5I",
+  "proof": [
+   "4fLYU1hxzTg"
+  ],
+  "trend_match": "gartic",
+  "trend_label": "Gartic Phone videos",
+  "ready_to_play": true,
+  "search": [
+   "gartic phone with friends"
+  ],
+  "own": {
+   "label": "His Gartic Phone videos",
+   "match": "gartic"
+  },
+  "hooks": [
+   {
+    "label": "Elimination titles",
+    "match": "\\bout\\b|eliminat|last"
+   }
+  ],
+  "contest": "Gartic Phone with three lives each: the player voted as breaking a chain loses a life, and the last player with a life left wins."
+ },
+ {
+  "id": "sun-two-crews",
+  "title": "2 Crews, 1 Job: Who Puts Out The SUN First? (Put Out The Sun)",
+  "alt_titles": [
+   "First Team To Put Out The Sun Wins",
+   "We Raced To Put Out The Sun"
+  ],
+  "game": "Put Out The Sun",
+  "priority": "more",
+  "format": "two crews, first to finish the job",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Put Out The Sun is a new co-op job game: {f:w14-r4c-sun}. Three channels played it in the last week and all ran above their normal on ViewStats: BeckBroPlays's We Got Hired to Put Out the Sun has {v:B6pHBeNldr4}, {m:B6pHBeNldr4} its channel's normal on ViewStats; Blitz's I was hired to extinguish the sun has {v:QV35kvWabWw}, {m:QV35kvWabWw} its channel's normal on ViewStats; and graystillplays's i literally put out the sun has {v:7GQkmbPGRbM}, {m:7GQkmbPGRbM} its channel's normal on ViewStats, posted the day before the sweep. The newest of the three is the most recent, so the wave is still going. All three are one crew working together. Split the group into two crews in two games and the same job becomes a race with a winner. Steam had [about 1,500 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5575420); that is one read, so the direction of its players is not known.",
+  "beats": [
+   "Four friends split into two crews of two, each crew in its own fresh game.",
+   "Both crews start at the same moment, with both screens shown side by side.",
+   "No rules beyond the game's own: spit, spray, mine ice, build the lines.",
+   "A call-out on screen each time a crew darkens a new part of its sun.",
+   "The first crew to put its sun out wins."
+  ],
+  "detail": [
+   "It opens with both crews landing on a burning sun with nothing, and the first ten minutes are two pairs working out what the job even is. Whoever builds the first ice line pulls ahead, and the other crew can see it on the split screen.",
+   "It turns when one crew automates and the other is still spraying by hand. The last ten minutes are the trailing crew trying a risky shortcut to catch up while the leaders' sun flickers down to its last patch."
+  ],
+  "options": [
+   {
+    "name": "Solo suns",
+    "title": "Everyone Gets Their OWN Sun: First To Put It Out Wins",
+    "text": "Four separate games, one player each. The first to put out his sun alone wins."
+   },
+   {
+    "name": "One hour",
+    "title": "Who Can Make The Sun DARKEST In 1 Hour?",
+    "text": "No finish line: after one hour, whichever crew's sun is darker wins, judged by the game's own meter."
+   },
+   {
+    "name": "Hand only",
+    "title": "Put Out The Sun But One Crew Can't Build Machines",
+    "text": "One crew may only spit and spray by hand; the other gets the whole game. If the hand crew still wins, they take double."
+   },
+   {
+    "name": "Swap",
+    "title": "We SWAP Crews Halfway Through Putting Out The Sun",
+    "text": "At the halfway call, one player from each crew moves to the other game. The crew that finishes first wins."
+   }
+  ],
+  "thumbnail": "Two suns side by side, one nearly black with his crew cheering on top of it, the other still blazing with two friends spraying at it. Text: OUR SUN vs THEIR SUN.",
+  "caution": "Check in one short test that two separate games can run at once with two players each, and that the game shows how much of the sun is left, so the race has a scoreboard. Earlier today the All Out games tab left this game out because it could not be named and its loop looked like a chore; as a played video the job is the joke, but keep the cuts tight.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "B6pHBeNldr4",
+  "proof": [
+   "QV35kvWabWw",
+   "7GQkmbPGRbM"
+  ],
+  "trend_match": "put out the sun|extinguish the sun",
+  "trend_label": "Put Out The Sun videos",
+  "ready_to_play": true,
+  "search": [
+   "put out the sun game",
+   "hired to put out the sun"
+  ],
+  "own": {
+   "label": "Put Out The Sun videos",
+   "match": "put out the sun|extinguish the sun"
+  },
+  "hooks": [
+   {
+    "label": "\"First to\" titles",
+    "match": "\\bfirst (team|crew|to)\\b"
+   },
+   {
+    "label": "Team against team titles",
+    "match": "\\bvs\\b|\\b2 crews\\b|\\bteams?\\b"
+   }
+  ],
+  "players": {
+   "steam": 5575420
+  },
+  "contest": "Two crews of two in two games at once: the first crew to put its sun out wins."
+ },
+ {
+  "id": "dirt-town-track-off",
+  "title": "We Each Built A DIRT BIKE Track, Then Raced On All Of Them (Dirt Town)",
+  "alt_titles": [
+   "Whose Dirt Track Is The WORST?",
+   "4 Diggers, 4 Tracks, 1 Winner"
+  ],
+  "game": "Dirt Town",
+  "priority": "more",
+  "format": "track build-off, then race",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "A digging game is climbing among the channels that play new Steam sandboxes. Ryastream's Pipe Laying In Dirt Town has {v:aSkDC-frAzY}, {m:aSkDC-frAzY} its channel's normal on ViewStats, and Drae's Literally Moving Mountains to Build a Mining Empire has {v:yFKEE-u3wIo}, {m:yFKEE-u3wIo} its channel's normal; both are about a week old or less, and both are people playing, not guides. {f:w14-r3pa-dirt-page}. That last part is the contest: the game hands every player the tools to build a track, so four friends can each build one and then race on all four. [About 15,900 were playing when we read Steam's counter on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5275590); that is one read, so we cannot yet say which way it is moving. Neither video is a friend group, so the format here is ours, not copied.",
+  "beats": [
+   "Four players, one shared site, a quarter of the land each.",
+   "Half an hour to dig, pile and shape a dirt bike track with the machines.",
+   "Then everyone races once on every track, the builder included.",
+   "Fastest lap on each track scores; the builder of a track nobody can finish loses points.",
+   "Most points after all four tracks wins."
+  ],
+  "detail": [
+   "It opens as a building race against the clock: four plots, four sets of diggers and loaders, and everyone glancing over the fence at what the others are making. The early laughs come from the machines themselves, a bulldozer stuck in its own hole and a friend towing it out while asking for something in return.",
+   "It turns when the racing starts and each builder has to ride his own track in front of the others. A jump that looked great from the cab sends him into a wall, and the friend with the plain oval suddenly looks clever. The last ten minutes are the final track, with the points close and the slowest rider of the day needing one clean lap to stay off the bottom."
+  ],
+  "options": [
+   {
+    "name": "Swap plots",
+    "title": "We Had To Finish Each Other's Dirt Tracks",
+    "text": "Halfway through the build every player moves to the plot on his left and finishes that track. Fastest total over all four tracks wins."
+   },
+   {
+    "name": "One machine",
+    "title": "Build A Track With ONLY A Shovel Truck",
+    "text": "Each player may use one machine for the whole build. The track with the fastest winning lap scores the builder a bonus; most points wins."
+   },
+   {
+    "name": "Vote on looks",
+    "title": "The Best Looking Track Wins, The Slowest Rider Loses",
+    "text": "The group votes on the best looking track, then races it; the best track's builder wins, the slowest rider on it does the forfeit."
+   },
+   {
+    "name": "2v2",
+    "title": "2v2 Dirt Town Track Build Off",
+    "text": "Two teams of two build one track each, then both teams race both tracks. The team with the faster total wins."
+   }
+  ],
+  "thumbnail": "A muddy dirt bike in mid air over a badly built jump, a yellow digger stuck nose down in a hole behind it. Text: MY TRACK.",
+  "caution": "It is Early Access and the store page says some of its 3D models use AI made art. Check in one test session that a dirt bike can be ridden on a player built track with all four players before recording. The other channel's page has a Dirt Town idea too: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "8rusBoDeIqk",
+  "proof": [
+   "aSkDC-frAzY",
+   "yFKEE-u3wIo"
+  ],
+  "trend_match": "dirt town",
+  "trend_label": "Dirt Town videos",
+  "ready_to_play": true,
+  "search": [
+   "dirt town game",
+   "dirt town co op"
+  ],
+  "own": {
+   "label": "His Dirt Town videos",
+   "match": "dirt town"
+  },
+  "hooks": [
+   {
+    "label": "Build-then-race titles",
+    "match": "built .*track|track .*rac(e|ed)"
+   }
+  ],
+  "players": {
+   "steam": 5275590
+  },
+  "contest": "Four friends each build a dirt bike track, then everyone races on all four: the most points from fastest laps wins, and a track nobody can finish costs its builder."
+ },
+ {
+  "id": "beamng-last-car-moving",
+  "title": "Last Car Still MOVING Wins: BeamNG Demolition Derby With Friends",
+  "alt_titles": [
+   "We Destroyed Each Other's Cars in BeamNG",
+   "4 Friends, 4 Cars, 1 Arena: BeamNG Derby"
+  ],
+  "game": "BeamNG.drive",
+  "priority": "more",
+  "format": "demolition derby, last car moving",
+  "tags": [
+   "Racing",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "BeamNG videos are running above their channels' normal across the month, and the newest is a week old. Skyfall's I Spent 2 Years Building This BeamNG Map has {v:7JqxTbwwhqQ}, {m:7JqxTbwwhqQ} its channel's normal on ViewStats, a week old; CrashBoomPunk's Massive Spike Strip Pileup Car Crashes has {v:7Zb6lflzh1Q}, {m:7Zb6lflzh1Q} its channel's normal, four weeks old; camodo's BeamNG Drive's 1:1 SCALE EARTH Just Got a HUGE UPDATE! has {v:pbiGYhM5pOY}, {m:pbiGYhM5pOY} its channel's normal; and CarsVsChannel's GHOST MINING TRUCK has {v:H_xTo_YEfSU}, {m:H_xTo_YEfSU} its channel's normal, a month old. Crash physics is also the big wave on Roblox this fortnight, where ft_playz's This Roblox Game Is Basically BeamNG.Drive has {v:f4nQwJdfuRA}, {m:f4nQwJdfuRA} its channel's normal. {f:w14-r4pd-beamng-040}. [About 23,000 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=284160), one read only, so the direction on Steam is not known; on YouTube it reads steady. These videos are one driver and a camera; a derby between friends is the contest.",
+  "beats": [
+   "Four friends on one BeamMP server in a derby arena.",
+   "Each picks a car from the same short list.",
+   "Ram anyone; a car that cannot move under its own power for ten seconds is out.",
+   "Best of three rounds, a different car class each round.",
+   "Most rounds won takes it."
+  ],
+  "detail": [
+   "It opens with the car picks, someone taking the heaviest truck and someone the fastest small car. The first round is chaos, everyone hitting everyone, and the first car out with its wheels pointing the wrong way.",
+   "It turns when two players quietly team up on the leader and then turn on each other. The last ten minutes are the deciding round, two wrecks barely moving, each trying to land one last hit."
+  ],
+  "options": [
+   {
+    "name": "Bus vs cars",
+    "title": "1 BUS vs 3 Cars: BeamNG Derby",
+    "text": "One friend in a bus against three small cars. The bus wins if it is the last moving; otherwise the last car does."
+   },
+   {
+    "name": "Shrinking ring",
+    "title": "BeamNG Derby On A Platform That Gets SMALLER",
+    "text": "The derby on a raised platform; falling off counts as out. The last car on top wins."
+   },
+   {
+    "name": "Cheapest car",
+    "title": "Cheapest Car Wins The Derby?",
+    "text": "Everyone buys a car from the in-game list with the same small budget. The last car moving wins."
+   },
+   {
+    "name": "Pileup",
+    "title": "Who Can Cause The Biggest Pileup in BeamNG?",
+    "text": "One run each into the same busy highway. The friends vote on the worst pileup and its driver wins."
+   }
+  ],
+  "thumbnail": "Four crumpled cars in a dirt arena, three smoking and stopped, one still rolling with him leaning out the window. Text: LAST CAR MOVING.",
+  "caution": "Online play needs the free BeamMP mod and a server: install and test it with all four before recording, as an update can break it. Keep the crashes to cars: BeamNG can show drivers, so leave them out. This and the Quickdrive last car idea are both last-car-standing contests: make one of the two.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "7JqxTbwwhqQ",
+  "proof": [
+   "7Zb6lflzh1Q",
+   "pbiGYhM5pOY",
+   "H_xTo_YEfSU"
+  ],
+  "trend_match": "beamng",
+  "trend_label": "BeamNG videos",
+  "ready_to_play": true,
+  "search": [
+   "beamng multiplayer derby"
+  ],
+  "own": {
+   "label": "His BeamNG videos",
+   "match": "beamng"
+  },
+  "hooks": [
+   {
+    "label": "Derby titles",
+    "match": "\\bderby\\b"
+   }
+  ],
+  "players": {
+   "steam": 284160
+  },
+  "contest": "Four friends ram each other in a BeamNG derby arena: a car that cannot move is out, the last one moving wins the round, and most rounds won takes it."
+ },
+ {
+  "id": "brawlhalla-random-legend",
+  "title": "Brawlhalla But Our Fighter Is RANDOM Every Round: First To 5 Wins",
+  "alt_titles": [
+   "8 Friends, 1 Brawlhalla Room, Random Legends",
+   "Who Is The Best At Brawlhalla When Nobody Picks?"
+  ],
+  "game": "Brawlhalla",
+  "priority": "more",
+  "format": "random-fighter free-for-all",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "Brawlhalla is a free platform fighter: {f:w14-r4c-brawlhalla}. It is running above normal for the channels that play it: Pavelski's Pavelski VS Sandstorm, two days old in the sweep, has {v:8y0eYHgvz_Q}, {m:8y0eYHgvz_Q} its channel's normal on ViewStats, only a little above; geometrydashsandstorm's I Came Back to Brawlhalla Ranked With Mordex has {v:jfFGo4Dzg3Q}, {m:jfFGo4Dzg3Q} its channel's normal on ViewStats; and the World Championship grand final on the game's own channel has {v:JA92D7Q8Mms}, {m:JA92D7Q8Mms} its channel's normal on ViewStats. These are skilled players and a tournament, not friends. Steam had [about 11,800 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=291550), one read, and [recent reviews on its store page are Mixed](https://store.steampowered.com/app/291550/), so this is an old game holding level, not a rising one. The draw for a friend group is that it is free, so nobody has to buy anything to join.",
+  "beats": [
+   "Up to eight friends in one private room.",
+   "Every round, every fighter is random.",
+   "Free-for-all, stocks on, items on.",
+   "A round win is a point on a board on screen.",
+   "The first to five round wins takes it."
+  ],
+  "detail": [
+   "Random fighters level the room: the friend who plays this game every night gets a hammer he has never used, and the one who has never played gets something that suits button-mashing. The first rounds are chaos and anyone can win them.",
+   "It turns when one player reaches four and the whole room turns on him. The last ten minutes are every round being seven against one until someone finally takes the fifth."
+  ],
+  "options": [
+   {
+    "name": "Teams",
+    "title": "4v4 Brawlhalla With My Friends, Losers Pick Our Fighters",
+    "text": "Two teams of four. The losing team picks the winners' fighters for the next round. Best of seven wins."
+   },
+   {
+    "name": "One stock",
+    "title": "Brawlhalla But You Only Get ONE Life",
+    "text": "One stock each, eight in the room. The last one standing takes the round; most rounds wins."
+   },
+   {
+    "name": "Volleybrawl",
+    "title": "We Played Brawlhalla's VOLLEYBALL Mode",
+    "text": "The game's Volleybrawl mode in pairs, a bracket to one winning pair."
+   },
+   {
+    "name": "Winner stays",
+    "title": "Winner Stays On: How Long Can I Last In Brawlhalla?",
+    "text": "One against one; the winner keeps fighting the next friend. The longest run of wins takes it."
+   }
+  ],
+  "thumbnail": "Eight fighters on one stage, his in the middle with a crown and seven arrows pointing at him. Text: 7 vs ME.",
+  "caution": "It runs kernel-level anti-cheat, so check every friend's machine installs it before the day. Recent reviews on Steam are Mixed and the game is old: the case is the outliers and the fact that it costs nothing, not a rising player count.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "8y0eYHgvz_Q",
+  "proof": [
+   "jfFGo4Dzg3Q",
+   "JA92D7Q8Mms"
+  ],
+  "trend_match": "brawlhalla",
+  "trend_label": "Brawlhalla videos",
+  "ready_to_play": true,
+  "search": [
+   "brawlhalla with friends",
+   "brawlhalla"
+  ],
+  "own": {
+   "label": "Brawlhalla videos",
+   "match": "brawlhalla"
+  },
+  "hooks": [
+   {
+    "label": "Random titles",
+    "match": "\\brandom\\b"
+   },
+   {
+    "label": "\"First to\" titles",
+    "match": "first to \\d+"
+   }
+  ],
+  "players": {
+   "steam": 291550
+  },
+  "contest": "Up to eight friends, a random fighter for everyone every round: the first to five round wins takes it."
+ },
+ {
+  "id": "volleyball-king-court",
+  "title": "Everyone Partners With Everyone: Who's The REAL Best Volleyball Player?",
+  "alt_titles": [
+   "King Of The Court With My Friends (just volleyball)",
+   "2v2 Volleyball But Partners Change Every Game"
+  ],
+  "game": "just volleyball",
+  "priority": "more",
+  "format": "rotating-partner 2v2",
+  "tags": [
+   "Party",
+   "PC game"
+  ],
+  "when": "Play today",
+  "why_now": "just volleyball is the sports party game of the month on Steam: {f:w14-r4c-volley}. In today's saved YouTube search it is still being posted every day by different channels: Thầy Giáo Ba's amateur team video, a day old, has {v:TTGVWHaa4G4}, ABEN's second part, two against two, has {v:rsXd3a1fEYg}, a six-a-side stream against O2H has {v:8JGSvaCXe6Y}, and xQc's ranked video has {v:jjV836grmKs}. Only one of these, xQc's I'm Going Pro in This Game, is in the ViewStats sweep, at {m:pdun2xNrW_c} its channel's normal, so it falls short of two. Steam had [about 4,900 playing at 18:02 UTC on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5037200), against [about 4,600 at an earlier read the same day](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5037200): level or a little up, four weeks after release. Teams hide who is actually good. Rotating partners so everyone plays with and against everyone, and counting each player's own wins, finds out.",
+  "beats": [
+   "Four friends, three short 2v2 games so every pair plays together once.",
+   "Then three more, so every pair also plays against every other pair.",
+   "Each player gets a point for every game his side wins.",
+   "A board on screen after every game.",
+   "Most points wins; a tie goes to a 1v1 to three points."
+  ],
+  "detail": [
+   "The first game decides nothing, but it shows who can serve. After that the talk is all about who carried whom: a player on a winning streak gets a weaker partner next and has to prove it was him.",
+   "It turns halfway, when the player who has won every game is paired with the friend who has lost every game. The last ten minutes are the final rotation with the board close and partners blaming each other out loud."
+  ],
+  "options": [
+   {
+    "name": "Six friends",
+    "title": "3v3 Volleyball But Captains Pick Teams Every Game",
+    "text": "With six, the two players with the most points so far captain and pick teams before each game. Most points at the end wins."
+   },
+   {
+    "name": "Worst carry",
+    "title": "Volleyball But The Best Player Gets The WORST Partner",
+    "text": "After every game the leader is paired with whoever is last. Most points at the end wins."
+   },
+   {
+    "name": "Ranked",
+    "title": "We All Played Ranked Volleyball For 1 Hour: Who Got Highest?",
+    "text": "Everyone plays ranked on his own for an hour. The highest rank at the end wins."
+   }
+  ],
+  "thumbnail": "Him spiking over the net while his own partner lies face down behind him, a points board in the corner with his name on top. Text: WHO'S ACTUALLY GOOD?",
+  "caution": "Not aligned with evidence from ViewStats: only one outlier on this game; the case is our YouTube searches of 14 Dec and its Steam player count. Earlier today a main-channel idea on this game came out for that reason; this one is for SSundee Plus with a different format. Every friend needs a copy, and check in a private game that teams can be set by hand.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "rsXd3a1fEYg",
+  "proof": [
+   "TTGVWHaa4G4",
+   "8JGSvaCXe6Y",
+   "pdun2xNrW_c"
+  ],
+  "trend_match": "just volleyball",
+  "trend_label": "just volleyball videos",
+  "ready_to_play": true,
+  "search": [
+   "just volleyball game"
+  ],
+  "own": {
+   "label": "just volleyball videos",
+   "match": "just volleyball"
+  },
+  "hooks": [
+   {
+    "label": "\"Best player\" titles",
+    "match": "best (volleyball )?player|who'?s (the )?(real )?best"
+   },
+   {
+    "label": "2v2 titles",
+    "match": "\\b2 ?v ?2\\b|partners?"
+   }
+  ],
+  "players": {
+   "steam": 5037200
+  },
+  "contest": "Four friends play 2v2 with partners rotated so everyone plays with and against everyone: each player scores for every game his side wins, and the most points wins."
+ },
+ {
+  "id": "marathon-loot-out",
+  "title": "Most Loot OUT Wins: Marathon Free Week Against My Friends",
+  "alt_titles": [
+   "3 Runs Each: Who Brings Out The Most In Marathon?",
+   "We All Tried Marathon For Free, Richest Runner Wins"
+  ],
+  "game": "Marathon",
+  "priority": "more",
+  "format": "solo runs, most loot value brought out",
+  "tags": [
+   "Shooter",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Marathon is having a comeback week: {f:w14-r4ps-marathon-symbiosis}, and {f:w14-r4ps-marathon-free}. Two ViewStats outliers on it are a week old: Kruzer's Marathon Haters... you failed has {v:mPURgO1cQZc}, {m:mPURgO1cQZc} his channel's normal on ViewStats, and FalloutPlays' Marathons Symbiosis Update: EVERYTHING You Need to Know! has {v:GCI-3glN6OM}, {m:GCI-3glN6OM} its channel's normal. The first is a reaction to the comeback and the second a guide, so neither is friends playing. The players are rising fast: [16,533 were playing on Steam when we read it on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=3065800), against [a November average of 1,935 and a peak of 50,503 in the last 30 days on SteamCharts](https://steamcharts.com/app/3065800). Some of that will fall away when the free week ends. Four friends new to the game, each trying to bring out more than the others, is the contest.",
+  "beats": [
+   "Four friends, all new to Marathon, each queue on their own.",
+   "Three runs each. Only what you bring out alive counts.",
+   "After every run the value of what each player brought out goes up on a board.",
+   "A run that ends in death adds nothing.",
+   "The highest total after three runs wins."
+  ],
+  "detail": [
+   "It opens with four people who have never played it reading the map and the loadout screens, then splitting up. Cutting between four solo runs keeps it moving: one is sneaking with a full bag, one is in a fight he cannot win, one is lost.",
+   "It turns on the second run, when the leader has to decide whether to play safe or go for more, and the player at the bottom has nothing to lose. The last ten minutes are the third runs, cut side by side, with the board waiting at the end."
+  ],
+  "options": [
+   {
+    "name": "Crews of two",
+    "title": "2v2 Marathon: Which Crew Brings Out More?",
+    "text": "Two crews of two run together. The crew with the highest total after three runs wins."
+   },
+   {
+    "name": "Duel pit final",
+    "title": "Marathon Loot Race, Then A DUEL For The Win",
+    "text": "The top two after the runs meet in the dueling pit in the social hub. The winner of the duel takes it."
+   },
+   {
+    "name": "One run",
+    "title": "One Run, No Second Chances (Marathon)",
+    "text": "A single run each, sudden death. The most brought out wins, and dying means last place."
+   },
+   {
+    "name": "Team Deathmatch",
+    "title": "3v3 Marathon Team Deathmatch With My Friends",
+    "text": "Six friends in the new Team Deathmatch mode, three against three. Best of five matches wins."
+   }
+  ],
+  "thumbnail": "Four runners standing over four piles of loot, one pile towering over the rest, him on top of it. Text: MOST LOOT WINS.",
+  "caution": "Record this week: the free week ends very soon, and after it every friend needs to buy the game. The players will likely drop when it ends, so this is a now-or-never video. It is a shooter; Steam lists no blood warning for it, but keep any death shots short. The section has no extraction shooter left (Tarkov was taken out), and this is scored differently: three solo runs, most brought out.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "mPURgO1cQZc",
+  "proof": [
+   "GCI-3glN6OM"
+  ],
+  "trend_match": "\\bmarathons?\\b.*(?:symbiosis|bungie|runner|haters)|bungie'?s marathon|marathon symbiosis",
+  "trend_label": "Marathon videos",
+  "ready_to_play": true,
+  "search": [
+   "marathon symbiosis",
+   "marathon free week"
+  ],
+  "own": {
+   "label": "His Marathon videos",
+   "match": "\\bmarathon\\b"
+  },
+  "hooks": [
+   {
+    "label": "Most loot titles",
+    "match": "most (?:loot|money)|richest"
+   }
+  ],
+  "players": {
+   "steam": 3065800
+  },
+  "contest": "Four friends each play three solo runs in Marathon: whoever brings out the most loot value across the three wins, and a run that ends in death counts for nothing."
+ },
+ {
+  "id": "wowf-gold-hour",
+  "title": "Most GOLD In 1 Hour Wins: WoW Forever With My Friends",
+  "alt_titles": [
+   "4 Brand New Characters, 1 Hour: Richest Wins",
+   "We Raced To Get RICH In World of Warcraft"
+  ],
+  "game": "World of Warcraft: Forever",
+  "priority": "more",
+  "format": "fresh-character gold race",
+  "tags": [
+   "MMO",
+   "Blizzard"
+  ],
+  "when": "Play today",
+  "why_now": "WoW Forever is the old-world version of World of Warcraft that Blizzard opened this autumn: {f:w14-r4pe-wow-forever}. It has filled the ViewStats sweep all month and still adds outliers every week. Xaryu's Xaryu Reacts to the DUMBEST WoW Forever Loot Drama Yet has {v:p-1dg03EpY4}, {m:p-1dg03EpY4} its channel's normal on ViewStats, six days old, and RageGamingVideos' WoW Forever - WARNING: New BIG Class Changes has {v:9yYUAWuVBeQ}, {m:9yYUAWuVBeQ} its channel's normal, about a week old. Money is where its biggest outliers sit: Venruki's Loot From 8 Hours Of Fishing In WoW: Forever has {v:r04VIQpIbSM}, {m:r04VIQpIbSM} its channel's normal, three weeks old, and Frostadamus' This Is BY FAR My Best Gold Farm Yet! has {v:yEzJNfQ5-8Q}, {m:yEzJNfQ5-8Q} its channel's normal, two weeks old. The direction is steady, past its launch peak: the biggest multiples are three and four weeks old, but the newest videos draw as many views as the early ones, and new outliers keep coming each week. The game has no public player counter. Every one of these is a single player chasing gold or loot; four friends racing for the most gold from nothing is the contest.",
+  "beats": [
+   "Four friends make brand-new characters on the same realm, live.",
+   "One hour on the clock. Any way of making gold counts: quests, fishing, selling what drops.",
+   "No help between players, no mail, no trading with each other.",
+   "Every fifteen minutes everyone shows his bags and his gold on screen.",
+   "The most gold when the hour ends wins."
+  ],
+  "detail": [
+   "It opens with four level-one characters in the same starting zone and four plans: one going straight for quests, one heading to the water with a fishing pole, one killing everything in sight for drops. The first bag check is the first laugh, someone with a pile of junk and almost no coin.",
+   "It turns halfway, when the one who found the auction house starts pulling ahead and the others try to copy him. The last ten minutes are a scramble to sell everything before the clock runs out, with the totals read out one by one."
+  ],
+  "options": [
+   {
+    "name": "Fishing only",
+    "title": "Biggest Fishing Haul Wins (WoW Forever)",
+    "text": "Everyone may only fish for the hour. The highest value of the catch when it is sold wins."
+   },
+   {
+    "name": "First to ten",
+    "title": "First To Level 10 In WoW Forever Wins",
+    "text": "No gold count: the first friend to reach level ten wins, however he gets there."
+   },
+   {
+    "name": "Random class",
+    "title": "Random Class, Random Race: Richest In 1 Hour Wins",
+    "text": "A wheel picks each friend's race and class before the hour starts. The most gold at the end wins."
+   },
+   {
+    "name": "Spend it",
+    "title": "We Made Gold For An Hour, Then Bought The Best Gear",
+    "text": "After the hour, ten minutes to spend it all, then a duel bracket in what each bought. The winner of the final takes it."
+   }
+  ],
+  "thumbnail": "Four low-level characters side by side, three holding a few copper coins and one sitting on a heap of gold with a fishing rod. Text: RICHEST WINS.",
+  "caution": "Every friend needs a World of Warcraft subscription or game time; check before the day that all four can log in to the same realm. Buying gold for real money is against the game's rules and is never part of it: only gold made in the hour counts. Agree before recording whether the auction house is allowed.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "p-1dg03EpY4",
+  "proof": [
+   "9yYUAWuVBeQ",
+   "r04VIQpIbSM",
+   "yEzJNfQ5-8Q"
+  ],
+  "trend_match": "wow:? ?forever|warcraft:? ?forever",
+  "trend_label": "WoW Forever videos",
+  "ready_to_play": true,
+  "search": [
+   "wow forever",
+   "wow forever gold farm"
+  ],
+  "own": {
+   "label": "His World of Warcraft videos",
+   "match": "\\bwow\\b|world of warcraft"
+  },
+  "hooks": [
+   {
+    "label": "Gold titles",
+    "match": "\\bgold\\b"
+   }
+  ],
+  "contest": "Four friends start brand-new characters in WoW Forever and have one hour to make money any way they can: the most gold when the hour ends wins."
+ }
+]

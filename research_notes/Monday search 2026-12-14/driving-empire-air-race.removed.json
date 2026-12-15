@@ -1,0 +1,95 @@
+{
+ "id": "driving-empire-air-race",
+ "title": "Same Money, Buy Any PLANE: First Around The Map Wins (Driving Empire)",
+ "alt_titles": [
+  "Who Buys The FASTEST Plane With The Same Money? (Roblox)",
+  "Cheap Plane vs Expensive Plane RACE in Driving Empire"
+ ],
+ "game": "Driving Empire",
+ "priority": "more",
+ "format": "same budget, buy a plane, checkpoint air race",
+ "tags": [
+  "Roblox",
+  "New update"
+ ],
+ "when": "Play today: the Air Update came out on 11 Dec",
+ "why_now": "Driving Empire, a Roblox driving game that has been running for years, added planes and helicopters in its Air Update on Friday. Players more than doubled on the day: [about 24,900 were playing on Monday 7 Dec, about 59,000 on Friday 11 Dec, and about 29,800 on Monday 14 Dec, when its visits per day were still about twice the week before](https://games.roblox.com/v1/games?universeIds=1202096104). So the peak of the first day has passed, but the game sits well above where it was a week ago. ViewStats has two outliers on it: ProjectSupreme's video spending a fortune on planes in Driving Empire, three days old, has {v:Uf42WawPq-Q}, {m:Uf42WawPq-Q} its channel's normal on ViewStats, and carterdacar's video on what was coming to the game, two weeks ago, has {v:Bwna1wjIolM}, {m:Bwna1wjIolM} its channel's normal on ViewStats. The newer one is about planes and scores higher. His record on Roblox planes and cars is solid: I Bought The Most EXPENSIVE Plane in Roblox ran at {m:GmI8bc4j_jY} against his normal at the time.",
+ "beats": [
+  "Four friends, each handed the same amount of in-game cash.",
+  "Ten minutes in the dealership: buy any plane or helicopter the money covers, and upgrades if there is cash left.",
+  "Everyone lines up on the same runway. The course is a set of landmarks around the map, called out before the start.",
+  "Touch each landmark in order, then land back on the runway. Crash and you respawn at the last landmark.",
+  "First wheels down on the runway wins. Best of three races, a new course each time."
+ ],
+ "detail": [
+  "The opening is the shopping. One friend spends everything on the fastest plane he can afford, one buys a helicopter for the tight turns, and one buys something cheap and pours the rest into upgrades. Nobody knows yet which of them is right.",
+  "It turns in the first race, when the fast plane overshoots every landmark and the helicopter starts picking them off. By the second race everyone is rethinking what they bought, and the loser of each race may sell and buy again.",
+  "The last race decides it, on the longest course of the three, with every landmark called out before the start. It ends on the runway, on the first landing."
+ ],
+ "options": [
+  {
+   "name": "Cheapest only",
+   "title": "Racing The CHEAPEST Planes in Driving Empire",
+   "text": "Everyone must buy the cheapest plane in the game. Same course, best of three, and it is all flying."
+  },
+  {
+   "name": "Helicopters vs planes",
+   "title": "HELICOPTERS vs PLANES Race (Driving Empire)",
+   "text": "Two teams of two, one in helicopters and one in planes. The team whose last flier lands first wins."
+  },
+  {
+   "name": "Landing on the spot",
+   "title": "First To Land On The ROOF Wins (Driving Empire)",
+   "text": "No course: the group picks a rooftop and the first to land on it and stop wins. Best of five rooftops."
+  },
+  {
+   "name": "Loser upgrades",
+   "title": "Every Time I LOSE I Get a Better Plane",
+   "text": "After each race, the last finisher is given more cash to upgrade. First to win three races wins."
+  }
+ ],
+ "thumbnail": "A tiny cheap plane and a huge jet side by side on a runway, both with friends' avatars in the cockpit, a checkered flag over the runway. Text: SAME MONEY.",
+ "caution": "The day-one peak has passed: players on Monday were about half of Friday's. Read the game again on the day. Check that a plane can be bought with a set amount of cash on a fresh save, or agree a spending cap on whatever cash each friend already has. The two ViewStats videos are a spending run and a news video, so nothing yet shows a race in it working. An earlier week had a plane-landing idea on another game: this one is a race, not a landing contest.",
+ "attrs": {
+  "platform": "Roblox",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "Uf42WawPq-Q",
+ "proof": [
+  "Bwna1wjIolM",
+  "GmI8bc4j_jY"
+ ],
+ "trend_match": "driving empire",
+ "trend_label": "Driving Empire videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "driving empire air update",
+  "driving empire planes"
+ ],
+ "own": {
+  "label": "Driving Empire videos",
+  "match": "driving empire"
+ },
+ "hooks": [
+  {
+   "label": "Plane titles",
+   "match": "\\bplanes?\\b|helicopter|\\bjet\\b"
+  },
+  {
+   "label": "Race titles",
+   "match": "\\brace\\b|first to"
+  }
+ ],
+ "players": {
+  "roblox": 3351674303
+ },
+ "contest": "Everyone against everyone: the same money to buy any plane, then a race around called-out landmarks, and the first to land back on the runway wins. Best of three races wins.",
+ "shelf": "Roblox: cars, planes and crashes"
+}

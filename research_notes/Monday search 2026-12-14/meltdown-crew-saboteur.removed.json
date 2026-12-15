@@ -1,0 +1,81 @@
+{
+ "id": "meltdown-crew-saboteur",
+ "title": "One of Us Is BREAKING The Reactor",
+ "alt_titles": [
+  "Don't Let The REACTOR Melt Down",
+  "We Were Put In Charge of a Nuclear Reactor"
+ ],
+ "game": "Meltdown Crew",
+ "priority": "more",
+ "format": "co-op with one hidden saboteur",
+ "tags": [
+  "Party",
+  "Steam"
+ ],
+ "when": "Play today: it came out on Steam on 10 Dec",
+ "why_now": "Meltdown Crew [came out on Steam on 10 Dec, at $6.79 when read on 14 Dec](https://store.steampowered.com/app/4824220/): up to six friends run a barely stable nuclear reactor, fixing systems and managing radiation before it melts down. SMii7Y's video on it from before release has {v:byyrywdt9_0}. Since then there is almost nothing: the videos of the last month that we hold are demo plays on very small channels. So when read on 14 Dec nobody large had played the release. On this channel co-op job games are a lane already: Scam With Your Friends has {v:e8cMW5sMMyU}.",
+ "beats": [
+  "Six seats, every station staffed. One friend, drawn in secret, is the saboteur.",
+  "The saboteur must set off exactly one alarm each shift without being named.",
+  "After every shift the crew votes. A right vote benches the saboteur for the next shift; a wrong one benches whoever was accused.",
+  "Radiation and power cuts do the rest: the game is hard enough that an honest mistake looks like sabotage.",
+  "The crew wins if the reactor is still standing after three shifts. The saboteur wins if it melts down."
+ ],
+ "detail": [
+  "The first shift is everyone learning the stations, which is funny by itself: wrong levers, phones ringing, somebody locked in a room. The saboteur's one alarm is buried in that noise, so the first vote is a guess.",
+  "It turns once a wrong vote benches an honest player. The crew is a seat short, the reactor is harder to hold, and the saboteur has more room. By the third shift the argument about who it is matters as much as the reactor."
+ ],
+ "options": [
+  {
+   "name": "No saboteur",
+   "title": "How Many Shifts Can We Survive Before The MELTDOWN?",
+   "text": "Play it straight and count: the crew wins if it gets through more shifts than its first attempt before the meltdown."
+  },
+  {
+   "name": "Two crews",
+   "title": "2 Crews, 1 Reactor: Who Lasts LONGER?",
+   "text": "Two crews of three take turns on the same reactor. The crew that lasts more shifts wins."
+  },
+  {
+   "name": "The boss",
+   "title": "The Boss Can't TOUCH Anything in Meltdown Crew",
+   "text": "One player may only give orders and may not touch anything. The crew wins if the reactor survives three shifts; the boss changes every shift."
+  },
+  {
+   "name": "Silent station",
+   "title": "One of Us Can't TALK While The Reactor Melts Down",
+   "text": "One station's player may not speak for a whole shift, chosen by the last vote's loser. The crew wins if the reactor is standing after three shifts."
+  }
+ ],
+ "thumbnail": "A control room lit red, five friends pointing at each other, one in the corner with a hand on a big lever. Text: WHO DID IT?",
+ "caution": "Nothing here has been played by us. The saboteur is a house rule, and it only works if an alarm can be set off without the game showing who did it: check that first, and if it cannot, use the No saboteur option. Read the first reviews before buying six copies.",
+ "history": {
+  "kind": "plus",
+  "key": "Party and co-op games"
+ },
+ "lead": "byyrywdt9_0",
+ "proof": [
+  "e8cMW5sMMyU"
+ ],
+ "trend_match": "meltdown crew|reactor",
+ "trend_label": "Reactor game videos",
+ "ready_to_play": true,
+ "search": [
+  "meltdown crew"
+ ],
+ "own": {
+  "label": "Meltdown Crew videos",
+  "match": "meltdown crew"
+ },
+ "hooks": [
+  {
+   "label": "\"One of us\" titles",
+   "match": "one of us\\b"
+  }
+ ],
+ "players": {
+  "steam": 4824220
+ },
+ "contest": "Five against one: the crew wins if the reactor is still standing after three shifts, and the saboteur wins if it melts down.",
+ "carried": "2026-12-07"
+}

@@ -1,0 +1,96 @@
+{
+ "id": "golden-pixel-race",
+ "title": "First To Find The ONE Golden Pixel Wins (10 Million Pixels)",
+ "alt_titles": [
+  "1 Golden Pixel Hidden in 10 MILLION: Who Finds It First?",
+  "Racing My Friends To The Golden Pixel"
+ ],
+ "game": "10 Million Pixels",
+ "priority": "more",
+ "format": "side-by-side race to one hidden pixel",
+ "tags": [
+  "Other games",
+  "New game"
+ ],
+ "when": "Play today: it came out on 10 Dec",
+ "why_now": "{f:w14-pixels-release}. Three channels in ViewStats' sweep played it in its first days: IdleCub's hunt for the Golden One has {v:F-GqsKw4Aw4}, {m:F-GqsKw4Aw4} its channel's normal, Skoottie's full clear of the game has {v:alILSJDlpAQ}, {m:alILSJDlpAQ}, and IdleCub's Galactic God Ball video has {v:Bp13ewJhP7U}, {m:Bp13ewJhP7U}. All three are one player alone, and the multiples are modest. The game is single-player, but the goal is a finish line: everyone on his own copy, cameras side by side, first to the golden pixel wins. His find-the-rare-one titles read above his normal: his rare-ore find in Minecraft ran at {m:RDdUg79wsoE} against his normal at the time.",
+ "beats": [
+  "Everyone buys the game the same day and starts a fresh save at the same moment, on a call.",
+  "Each player's screen is shown side by side.",
+  "Silver pixels give clues to the golden one; a player may read his clue out loud to bluff, or keep it quiet.",
+  "The first player to break the golden pixel wins.",
+  "Second place is decided by who has broken the most pixels when the winner finds it."
+ ],
+ "detail": [
+  "The opening is everyone shooting his first ball at the same moment and the first arguments about upgrades: spend on more balls now, or save for the fast ones.",
+  "It turns at the first silver pixel, when the clues start pointing somewhere and a player who was behind can jump ahead by reading his clue well. Bluffing about where your clue points is half the fun.",
+  "The last ten minutes are everyone closing in on a corner of the map, the screens filling with chain lightning, until one of them hits gold."
+ ],
+ "options": [
+  {
+   "name": "Same upgrades",
+   "title": "Same Upgrades, Only LUCK: Find The Golden Pixel",
+   "text": "Everyone must buy the same upgrades in the same order, so it comes down to where they aim. First to the golden pixel wins."
+  },
+  {
+   "name": "Loser rules",
+   "title": "Last Place Picks My Upgrades in 10 Million Pixels",
+   "text": "Every ten minutes the player in last place bans one upgrade for the leader. First to the golden pixel wins."
+  },
+  {
+   "name": "Demo race",
+   "title": "Who Can Find The Golden Pixel in The DEMO Fastest?",
+   "text": "A short race on the free demo, best of three. Most demo wins takes it."
+  },
+  {
+   "name": "Hundred percent",
+   "title": "First To Break EVERY Pixel Wins",
+   "text": "Ignore the golden pixel: the first player to clear the whole map wins. A long one, for a stream or a two-part video."
+  }
+ ],
+ "thumbnail": "Four screens side by side, each a storm of coloured pixels, one with a tiny glowing golden pixel circled in red and his face screaming beside it. Text: FOUND IT?",
+ "caution": "The game is single-player and new, so the race is four copies side by side and has not been shown by anyone yet. The three sweep videos are one player each and the multiples are low. One of his idle-game videos, Idle Gears, ran below his normal, so sell the race and the golden pixel, not the idle game. A reviewer took hours to clear the whole map, so cap the session or race on the demo first.",
+ "attrs": {
+  "platform": "Other game",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "group_size": 4,
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 0,
+  "big_ip": 0
+ },
+ "lead": "F-GqsKw4Aw4",
+ "proof": [
+  "alILSJDlpAQ",
+  "Bp13ewJhP7U",
+  "RDdUg79wsoE"
+ ],
+ "trend_match": "10 million pixels|golden pixel",
+ "trend_label": "10 Million Pixels videos",
+ "ready_to_play": true,
+ "family_friendly": true,
+ "search": [
+  "10 million pixels",
+  "golden pixel game"
+ ],
+ "own": {
+  "label": "10 Million Pixels videos",
+  "match": "10 million pixels|golden pixel"
+ },
+ "hooks": [
+  {
+   "label": "First to find titles",
+   "match": "first to (find|break|get)"
+  },
+  {
+   "label": "One in many titles",
+   "match": "\\b(1|one) (in|golden)\\b"
+  }
+ ],
+ "players": {
+  "steam": 4738100
+ },
+ "contest": "Everyone on his own copy, started together and shown side by side: the first player to break the one golden pixel wins.",
+ "shelf": "PC, browser and card games"
+}

@@ -1,0 +1,22 @@
+{
+ "w14-r4h-hn-steam": {
+  "text": "only about 410 people were playing the original Hello Neighbor on Steam when read on 14 Dec",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=521890"
+ },
+ "w14-r4h-glass": {
+  "text": "TROLL Hug Glass Bridge, a Roblox game where you grab other players and throw them onto the breaking tiles, went from about 8,800 playing on 3 Dec to about 13,600 on 14 Dec",
+  "source": "https://www.roblox.com/games/121972252276523"
+ },
+ "w14-r4h-bwi": {
+  "text": "Battle With Ideas, a Roblox game made on 8 Nov where whatever you type comes to life, had about 2,400 playing when read on 14 Dec, against about 3,200 on 11 Dec",
+  "source": "https://www.roblox.com/games/90504535298738"
+ },
+ "w14-r4h-wordduel": {
+  "text": "Think Fast! Word Duel, a Roblox typing duel 18 days old, had about 7,300 playing on 11 Dec and was one of the chart's risers that day",
+  "source": "https://www.roblox.com/games/73228667647696"
+ },
+ "w14-r4h-rl-steam": {
+  "text": "about 27,800 people were playing Rocket League on Steam when read on 14 Dec, a counter that misses everyone who plays it through Epic or on a console",
+  "source": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=252950"
+ }
+}

@@ -1,0 +1,280 @@
+[
+  {
+    "id": "base-squatters",
+    "title": "We Secretly Moved Into Each Other's Minecraft Bases",
+    "alt_titles": [
+      "Living In My Friend's Minecraft Base Until He Notices",
+      "Whoever Hides In A Rival's Base The LONGEST Wins (Minecraft)"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "live unnoticed in a rival's base",
+    "tags": [
+      "Minecraft",
+      "Secret rooms"
+    ],
+    "when": "Play today",
+    "why_now": "A hidden room in a place somebody else lives is beating normal on unrelated channels this month. CashClips living inside a friend's base until she notices has {v:WQR2WC3NK1k}, well above that channel's normal. Overstrand's hide and seek with secret rooms has {v:zpftGIZ2XKw}, fiveuy finding an owner's secret base has {v:Gge_aHMiiFs} and ItsFunneh's don't-get-caught sleepover has {v:AL034R_-cDM}. The same thing does the work in each: the viewer knows where the hider is and the owner does not, so every time the owner walks past is a near miss. That needs no mod and no new game, only a shared Minecraft world, which is where his own record is.",
+    "beats": [
+      "Four friends, one survival world, one base each, built in the opening stretch.",
+      "Each draws a rival's name in secret. Some time in the next hour they have to move in: a hidden room with a bed, a chest and a furnace, inside that rival's base.",
+      "A squatter banks a point for every night slept there, and one more for every item lifted from the owner's chests.",
+      "Owners may search their own base whenever they like. Find the room and that squatter is out, with the points banked so far.",
+      "At the end everyone tours every base. Most points wins, and the longest stay breaks a tie."
+    ],
+    "thumbnail": "A cutaway of a Minecraft house: the owner asleep upstairs, his avatar grinning in a tiny hidden room under the floor with a bed and a stolen diamond. Text: HE HAS NO IDEA.",
+    "caution": "Thin on his own record: the hook is other channels', and his own titles about not getting caught ran at about his normal. It is a cousin of hide and seek, which is already on the pages twice this week, so it is the one to leave out if that is too much hiding. In the source one creator hides from one friend who does not know; here everyone knows the rule, which is fairer but gives up some of the surprise.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "hide-and-seek",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "WQR2WC3NK1k",
+    "proof": [
+      "zpftGIZ2XKw",
+      "Gge_aHMiiFs",
+      "AL034R_-cDM"
+    ],
+    "trend_match": "secret (base|room|bunker|house|door)s?|living (in|inside|under)|until (she|he|they) notic",
+    "trend_label": "Secret-room and living-in-their-base videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "living in my friend's minecraft base until they notice",
+      "hide and seek but with secret rooms"
+    ],
+    "own": {
+      "label": "His hiding and secret-base videos",
+      "match": "hide (and|&|n) seek|hiding|secret (base|room|bunker|house|lair|hideout)|sneak"
+    },
+    "hooks": [
+      {
+        "label": "Without-getting-caught titles",
+        "match": "get(ting)? caught|sneak(ing)?|stealth|without (getting|being) (caught|seen|noticed)"
+      },
+      {
+        "label": "Secret-room titles",
+        "match": "secret (base|room|bunker|house|door)s?"
+      }
+    ],
+    "contest": "Friend against friend: the most points for nights slept unnoticed inside a rival's base wins.",
+    "detail": [
+      "It opens as an ordinary survival start, which is the point: everyone is building a base they are proud of and showing it off, and nobody knows whose name the others drew. The viewer is told straight away who is moving in on whom, so every friendly visit to borrow some wood is really a scouting trip.",
+      "The middle is the moving in. Each squatter has to dig, build and furnish a room while the owner is home, so the tension is all footsteps and doors, and the laughs are the excuses when someone is caught standing in a hallway with a bed in their hand. An owner who gets suspicious starts tearing their own walls down, which is funny whether or not anyone is behind them.",
+      "The last ten minutes are the tour. Everyone walks through every base together and each squatter who was never found opens their own door, shows how long they were there and what they took. The count is settled on the spot."
+    ],
+    "options": [
+      {
+        "name": "Two pairs",
+        "text": "Play as two pairs with one base each. One partner keeps the rival owners busy while the other moves in, and the pair with more nights banked wins."
+      },
+      {
+        "name": "One squatter only",
+        "text": "Only one friend draws the squatter's slip and nobody knows who. They win by lasting the hour in any base; if an owner finds the room first, that owner wins instead."
+      },
+      {
+        "name": "Rent is due",
+        "text": "Each squatter must leave a written sign somewhere in the base every night they stay. More clues for the owner, more nerve needed, same count at the end."
+      },
+      {
+        "name": "Loser's forfeit",
+        "text": "The first squatter found hands their own base over to the owner who found them, chests and all, and finishes the video living in a dirt hut."
+      },
+      {
+        "name": "A series",
+        "text": "Keep the world and play it over three sessions with new names drawn each time. Bases get bigger, so rooms get easier to hide, and the points carry over to one winner."
+      }
+    ]
+  },
+  {
+    "id": "one-body-trial",
+    "title": "We All Had To Control ONE Body in Roblox",
+    "alt_titles": [
+      "One Ragdoll, Four Players: Fastest Crew Wins (Roblox)",
+      "Roblox, But My Friends Control My Arms And Legs"
+    ],
+    "game": "Control a Ragdoll Together!",
+    "priority": "more",
+    "format": "shared-body time trial",
+    "tags": [
+      "Roblox",
+      "Shared controls"
+    ],
+    "when": "Play today",
+    "why_now": "Sharing one body is a small hook with a clean result. An obby where squareheads' whole crew shares one body has {v:1ev316nb5r8}, above that channel's normal, a chained run on a Mikey and JJ Roblox channel has {v:ALKIhg6G3Po}, well above its normal, and a Death Swap played with a shared inventory has {v:7CcCRQPw7R4} on a smaller channel. The argument does the work: nobody can move without the others, so every fall is somebody's fault, and that carries to any crew that talks over each other. Ragdoll titles are also running above normal on dozens of channels this month, and [a Roblox game built for steering one ragdoll together had about 300 playing on 4 Dec](https://www.roblox.com/games/135073285528385). His own chained video ran at {m:khjfac4PGyQ} of his normal at the time.",
+    "beats": [
+      "Split into two crews. Each crew steers one ragdoll between them.",
+      "Crew one runs the course on the clock while crew two watches and heckles. Then they swap.",
+      "Second run, harder rule: the crew that lost picks who steers what on the other side.",
+      "Last run: both crews pick their worst steerer and those two share one body, against the clock, for a bonus.",
+      "Fastest total time wins."
+    ],
+    "thumbnail": "One Roblox ragdoll mid-fall off a platform, each arm and leg a different friend's colour with their face beside it, all four shouting. Text: WHO MOVED?!",
+    "caution": "Thin. Three videos on three channels, one of them under twice its normal, and his own chained video ran just under his normal. The game is small, which matters less than usual because a crew fills its own server, but it needs opening first to see that it still loads, how it shares the controls and that two crews can run the same course. It is not confirmed to be the game the source video used.",
+    "attrs": {
+      "platform": "Roblox",
+      "format": "race-or-challenge",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "1ev316nb5r8",
+    "proof": [
+      "ALKIhg6G3Po",
+      "7CcCRQPw7R4"
+    ],
+    "trend_match": "share (one|a|1)|one body|shared? (control|body|inventory|health|hearts)|chained|handcuffed|tied together|stuck together",
+    "trend_label": "Shared-body and chained-together videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "roblox obby but we all share one body",
+      "control a ragdoll together roblox"
+    ],
+    "own": {
+      "label": "His chained and shared-control videos",
+      "match": "chained|handcuff|tied together|stuck together|shared? (one|a|health|hearts|inventory|body)"
+    },
+    "hooks": [
+      {
+        "label": "Ragdoll titles",
+        "match": "ragdoll"
+      },
+      {
+        "label": "Obby titles",
+        "match": "\\bobby\\b|parkour"
+      }
+    ],
+    "players": {
+      "roblox": 135073285528385
+    },
+    "contest": "Crew against crew on the clock: the faster total time steering one shared body wins.",
+    "detail": [
+      "The first minutes are the crew finding out how little they can do alone. One of them calls a jump, another one moves too early, the ragdoll folds, and the blame starts before the first checkpoint. Let that run: the opening is funniest while nobody has a system yet.",
+      "It turns when a crew finds a rhythm, usually by putting one person in charge of calling. The second run breaks that on purpose, because the losing crew chooses who steers what for the winners, and the caller ends up on a job they are bad at.",
+      "The last ten minutes are the two worst steerers sharing one body with everyone else watching. The clock is close enough by then that the bonus decides it, so the two people least able to do it are the ones the result hangs on."
+    ],
+    "options": [
+      {
+        "name": "One crew, one clock",
+        "text": "With only three or four friends, play as a single crew and race the clock three times, swapping who steers what each run. The friend who was steering on the fastest run wins."
+      },
+      {
+        "name": "Silent run",
+        "text": "One run each with microphones muted, so the crew has to steer by guessing what the others will do. The crew that loses less time on its silent run wins."
+      },
+      {
+        "name": "Captain's call",
+        "text": "Only one friend per crew may speak, and the others must do exactly what they hear, even when it is wrong. Fastest crew wins and captains change every run."
+      },
+      {
+        "name": "Falls cost",
+        "text": "Count falls as well as time. The crew with more falls takes a forfeit picked by the winners before the last run."
+      },
+      {
+        "name": "Another game",
+        "text": "The same rule fits any game one player can hand part of the controls away in, such as a platformer on one shared keyboard. Fastest pair through the first world wins."
+      }
+    ]
+  },
+  {
+    "id": "mob-gauntlet",
+    "title": "We Fought EVERY Minecraft Mob With Our Bare Hands (And Ranked Them)",
+    "alt_titles": [
+      "Ranking Every Minecraft Mob By Who It Beat",
+      "Bare Hands vs EVERY Mob in Minecraft: Most Wins Takes It"
+    ],
+    "game": "Minecraft",
+    "priority": "more",
+    "format": "bare-hand gauntlet through every mob",
+    "tags": [
+      "Minecraft",
+      "Ranking every"
+    ],
+    "when": "Play today",
+    "why_now": "Four videos that rank or test every one of something ran well above their channels' normal this month: Swift ranking every sniper skin in RIVALS has {v:woN9mvA_7qc}, MoreBeckBros ranking space sounds has {v:z_NN09OLr1E}, DHGamer ranking every tower in a tower defence game has {v:G1ThEetp3ZA} on a small channel and KTG testing every limited emote in The Strongest Battlegrounds has {v:S6ofH2nBrjk}. Across every channel that tried the title, though, it runs at about normal, so this is four good results and not a wave. What worked in those four is a complete set and an order to argue with. A plain ranking has no winner, so this one is earned: each friend fights every mob with nothing in their hands, and the list is built from who lost to what.",
+    "beats": [
+      "A flat arena in a creative world, a spawn egg for every mob, and nothing in anyone's hands.",
+      "One mob at a time, weakest first. Each friend takes it on alone, on survival, with the others watching from the wall.",
+      "Beat it and score a point. Lose and the mob is ranked above that friend for the rest of the video.",
+      "After each mob the crew places it on the list by how many of them it beat.",
+      "The gauntlet ends at the bosses. Most wins takes it, and the finished ranking goes on screen."
+    ],
+    "thumbnail": "His avatar with empty fists facing a row of Minecraft mobs lined up from a chicken to the Warden, a ranking strip along the bottom half filled in. Text: BARE HANDS.",
+    "caution": "Thin, and the weakest of this batch. Ranking and testing-every titles as a whole run at about their channels' normal, and his own ranking titles ran well under his. The case rests on four videos and on Minecraft being where his record is, so the fights have to be the video and the ranking only the scoreboard. One more Minecraft video in a set that has several.",
+    "attrs": {
+      "platform": "Minecraft",
+      "format": "race-or-challenge",
+      "session": "one-sitting",
+      "group_size": 4,
+      "spends_money": 0,
+      "clear_winner": 1,
+      "thumb_before_after": 0,
+      "big_ip": 0
+    },
+    "lead": "woN9mvA_7qc",
+    "proof": [
+      "z_NN09OLr1E",
+      "G1ThEetp3ZA",
+      "S6ofH2nBrjk"
+    ],
+    "trend_match": "ranking (every|all)\\b|test(ing|ed) every",
+    "trend_label": "Ranking-every and testing-every videos",
+    "ready_to_play": true,
+    "family_friendly": true,
+    "search": [
+      "ranking every minecraft mob",
+      "fighting every minecraft mob with fists"
+    ],
+    "own": {
+      "label": "His ranking and every-mob videos",
+      "match": "rank(ing|ed)\\b|tier list|every mob|mob battle|test(ing|ed) every"
+    },
+    "hooks": [
+      {
+        "label": "Mob battle titles",
+        "match": "mob battle|every mob|vs every"
+      },
+      {
+        "label": "Bare-hands and using-only titles",
+        "match": "bare hands?|fists?\\b|using only|with only"
+      }
+    ],
+    "contest": "Friend against friend: the most mobs beaten with bare hands wins.",
+    "detail": [
+      "It starts easy on purpose. The first few mobs are a chicken and a cow and everybody wins, so the opening is the crew being smug and predicting how far each of them will get. Those predictions get read back later.",
+      "It turns around the first mob that fights back properly. Someone loses to something small, the list gets its first argument, and from then on every fight has two things riding on it: the point, and whether the mob gets ranked above a friend for good.",
+      "The last ten minutes are the bosses, which nobody should beat bare-handed, so the question becomes who lasts longest. The scores are usually close enough that one lucky fight decides it, and the video ends on the finished list with every friend's name pinned under the mob that stopped them."
+    ],
+    "options": [
+      {
+        "name": "Tag team",
+        "text": "Fight in pairs and tag in and out at the wall. The pair that beats more mobs wins, and a mob that beats both of them goes straight to the top of the list."
+      },
+      {
+        "name": "One life each",
+        "text": "Run it as a knockout: lose a fight and that friend is out for good. The mob that knocks out the last friend is ranked first and the last friend standing wins."
+      },
+      {
+        "name": "Loser arms the winner",
+        "text": "After every mob, the friend who did worst hands one item to the friend who did best. The leader gets stronger, so the others have to gang up on the list to catch them."
+      },
+      {
+        "name": "Forfeit for last",
+        "text": "Whoever finishes bottom fights the final boss again at the end, alone, wearing whatever the others choose."
+      },
+      {
+        "name": "Another game",
+        "text": "The same gauntlet fits any game with a full roster to work through, such as every enemy in a tower defence game with one starter unit. Most beaten wins."
+      }
+    ]
+  }
+]

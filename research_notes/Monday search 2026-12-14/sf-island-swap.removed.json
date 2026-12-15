@@ -1,0 +1,78 @@
+{
+ "id": "sf-island-swap",
+ "title": "Sky Factory 7 But We SWAP Islands Every 10 Minutes",
+ "alt_titles": [
+  "Whose Island Is It Anyway? (Sky Factory 7)",
+  "We Kept Stealing Each Other's Sky Islands"
+ ],
+ "game": "Minecraft (SkyFactory 7 modpack)",
+ "priority": "more",
+ "format": "island swap",
+ "tags": [
+  "Minecraft",
+  "Modpack"
+ ],
+ "when": "Play today",
+ "why_now": "The channel's Sky Factory episodes run above its other videos: episode 12 has {v:I-xnosDPZmw}. This side video keeps the pack and adds the one thing a co-op series cannot have: everyone working on everyone else's island in turn. ViewStats shows no outlier on this game in the last 30 days, so the case rests on his own record.",
+ "beats": [
+  "Four players, four fresh islands, one hour.",
+  "Every ten minutes, everyone moves to the next island along and carries on from where its last owner left off.",
+  "Anything you build helps whoever stands there when the hour ends.",
+  "At the hour, everyone is on an island they did not start on.",
+  "Whoever is standing on the richest island at the end wins."
+ ],
+ "thumbnail": "Four players mid-jump between sky islands, one island glowing with machines. Text: WE SWAP EVERY 10 MINUTES.",
+ "caution": "Not aligned with evidence from ViewStats: it shows no outlier on this game; the case is his own record and the other channels in the backing. Agree on how islands are valued before the start and keep the timer on screen.",
+ "history": {
+  "kind": "plus",
+  "key": "Sky Factory"
+ },
+ "lead": "qeYXkEc2BpA",
+ "proof": [
+  "I-xnosDPZmw"
+ ],
+ "trend_match": "sky ?factory",
+ "trend_label": "Sky Factory videos",
+ "ready_to_play": true,
+ "search": [
+  "skyfactory 7"
+ ],
+ "own": {
+  "label": "His Sky Factory videos",
+  "match": "sky ?factory"
+ },
+ "hooks": [
+  {
+   "label": "Swap titles",
+   "match": "\\bswap"
+  }
+ ],
+ "contest": "Everyone builds, every ten minutes the islands rotate, and whoever is standing on the richest island at the end wins.",
+ "detail": [
+  "Nobody knows which island they will end on, so every player has to choose between building well for whoever comes next and leaving traps. The first swap is the moment it clicks.",
+  "The count at the end is only of the island each player stands on, so the last ten minutes are a scramble to make the final island worth something."
+ ],
+ "options": [
+  {
+   "name": "Random swap",
+   "title": "Sky Factory But We Swap To a RANDOM Island",
+   "text": "Swaps go to a random island, not the next one. The richest island at the end wins."
+  },
+  {
+   "name": "Faster swaps",
+   "title": "We Swap Islands Every 2 MINUTES (Sky Factory)",
+   "text": "Swaps every two minutes for half an hour. The richest island at the end wins."
+  },
+  {
+   "name": "Last stand",
+   "title": "Swap Islands, Then DEFEND Yours",
+   "text": "After the last swap, five minutes to defend your island from the others. The richest island left wins."
+  },
+  {
+   "name": "Keep one item",
+   "title": "Swap Islands But Keep ONE Item",
+   "text": "Each swap, carry one item with you. The richest island at the end wins."
+  }
+ ],
+ "carried": "2026-12-07"
+}

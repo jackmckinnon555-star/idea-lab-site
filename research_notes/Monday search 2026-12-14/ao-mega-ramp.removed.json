@@ -1,0 +1,144 @@
+{
+ "game": "All Out",
+ "priority": "more",
+ "family_friendly": true,
+ "id": "ao-mega-ramp",
+ "title": "Mega Ramp",
+ "format": "longest landed jump, the ramp grows each round",
+ "tags": [
+  "Race",
+  "2 to 12 players"
+ ],
+ "topic": {
+  "name": "Mega ramps (the ramp-jump and stunt videos)",
+  "kind": "game-trend",
+  "source": "kids-youtube",
+  "owned_by": null,
+  "match": "\\bramps?\\b|mega ?ramp|stunts?\\b",
+  "search": [
+   "mega ramp jump",
+   "every ramp gets bigger"
+  ]
+ },
+ "pitch": "Everyone lines up at the top of a giant ramp on a board, a bike or a sled. Go down, fly off the end and land it. The longest landed jump wins the round, and after every round the ramp gets bigger.",
+ "video_title": "Every Round The Ramp Gets BIGGER",
+ "alt_titles": [
+  "Longest Jump Wins, But You Have To LAND It",
+  "We Jumped Off The World's Biggest Ramp"
+ ],
+ "contest": "Every player for themselves on one giant ramp: the longest jump you land wins the round, a crash scores nothing, and the most rounds won takes the game.",
+ "why_now": "Ramp videos are running above normal on ViewStats. Sam Tabor's skateboarding video where every ramp gets bigger has {v:E7VP8Kq0GCU}, {m:E7VP8Kq0GCU} its channel's normal on ViewStats, and Hudson's Playground's video launching random cars off a huge ramp has {v:GwmPVvnafDM}, {m:GwmPVvnafDM} its channel's normal on ViewStats. Both are two to three weeks old. The newer ones are close cousins rather than ramps: hazardous's recreations of viral stunts, a week old, have {v:98Q7wt4YSvY}, {m:98Q7wt4YSvY} its channel's normal on ViewStats, and a video on the new update to the Hill Climb Racing sequel, six days old, has {v:2zc3qhBJwg0}, {m:2zc3qhBJwg0} its channel's normal on ViewStats. Why they did well: a jump that keeps getting bigger is easy to understand in one look, and every one could end in a crash. Strike what will not carry: the channels' own audiences and the games they played. What is left is the growing ramp, which nobody owns. Sam Tabor's own title is the rule of our game.",
+ "beats": [
+  "Everyone starts at the top of one ramp, each on a board, a bike or a sled.",
+  "Ride down, pick your moment to jump and fly off the end. Land on your wheels or your board and the distance counts.",
+  "Crash on landing and the jump scores nothing, so the bravest line is also the riskiest.",
+  "After every round the ramp gets bigger, so the jumps get longer and the crashes get funnier.",
+  "The player who wins the most rounds wins the game."
+ ],
+ "thumbnail": "His avatar on a skateboard high above a gigantic ramp, the landing far below, friends small at the bottom with their arms up.",
+ "attrs": {
+  "platform": "All Out",
+  "format": "race-or-challenge",
+  "session": "one-sitting",
+  "spends_money": 0,
+  "clear_winner": 1,
+  "thumb_before_after": 1,
+  "big_ip": 0,
+  "group_size": 12
+ },
+ "lead": "E7VP8Kq0GCU",
+ "proof": [
+  "GwmPVvnafDM",
+  "98Q7wt4YSvY",
+  "2zc3qhBJwg0"
+ ],
+ "trend_match": "\\bramps?\\b|mega ?ramp",
+ "trend_label": "Ramp-jump videos",
+ "search": [
+  "mega ramp jump",
+  "every ramp gets bigger"
+ ],
+ "own": {
+  "label": "Ramp, jump and stunt videos",
+  "match": "\\bramps?\\b|mega ?ramp|longest jump|\\bstunts?\\b"
+ },
+ "hooks": [
+  {
+   "label": "Gets bigger every round",
+   "match": "gets? (\\dx |2x )?(bigger|longer)|every (round|time)"
+  },
+  {
+   "label": "\"But\" rule titles",
+   "match": "\\bbut\\b"
+  }
+ ],
+ "build": {
+  "size": "small",
+  "text": "One ramp that can be scaled up between rounds, three ride types with the same controls, a landing check and a tape that measures the jump. The landing check is the part to get right: a near-miss has to look like a near-miss."
+ },
+ "all_out_like": [
+  {
+   "id": "6b131eedbcf7a47c8742ddff",
+   "why": "A flying race",
+   "differs": "By its name a race through the air; ours is one jump at a time off a ramp that grows, judged on a landing."
+  },
+  {
+   "id": "6af226edd3b5c8157baa1c9c",
+   "why": "A hill-climb game",
+   "differs": "By its name and kind a click-to-climb game; ours has rounds and a winner."
+  },
+  {
+   "id": "6b0730bf02a4506434e5a49d",
+   "why": "A jumping game",
+   "differs": "By its name a jump-per-click game; ours is one big jump with a landing to make."
+  }
+ ],
+ "on_all_out": "Jumping and flying games are here already, most of them click-to-grow games going by their names ({ao:6b131eedbcf7a47c8742ddff}, {ao:6af226edd3b5c8157baa1c9c}, {ao:6b0730bf02a4506434e5a49d}). Nothing found by name is a ramp-jump contest. These were read from their names and figures, not played.",
+ "loop": {
+  "do": "Ride down the ramp, jump at the right moment and try to land it.",
+  "get": "A distance on the board, or a huge crash everyone watches, every half minute.",
+  "again": "The ramp gets bigger every round, so the next jump is always the biggest yet."
+ },
+ "case": "Two ramp videos ran well above their channels' normal this month, and stunt and hill-climb videos are doing the same this week. A ramp that grows every round is one rule anyone gets in a look, every jump is a small bet, and the crashes are the clip.",
+ "holds": "Each round takes seconds, the ramp is bigger every time, and a crash on the last round can turn the whole game.",
+ "risk": "The two ramp outliers are two and three weeks old, and the newest backing is stunt and hill-climb videos rather than ramps, so this rests on a format that keeps coming back more than on a wave rising now. A one-jump game can feel thin unless the landings are varied.",
+ "too_close": "Nothing from Sam Tabor's video or the games it was played in: not a name or a skate park. The ramp and the rides are our own.",
+ "outside": [
+  {
+   "label": "Ramps on YouTube",
+   "text": "Sam Tabor's growing-ramp video ran at {m:E7VP8Kq0GCU} against its channel's normal, and Hudson's Playground's at {m:GwmPVvnafDM}."
+  },
+  {
+   "label": "Against",
+   "text": "Both ramp videos are older than two weeks, and the newest cousins are stunts in a different game."
+  }
+ ],
+ "detail": [
+  "A new player learns the game on the first ride: the ramp is small, everyone goes at once on their own lane, and the tape shows who flew furthest. Someone always crashes on the first landing, so everyone learns that a crash scores nothing.",
+  "The middle of a game is the ramp growing. By the third round the landing is far away and steep, and players start holding back to land safely while the leader has to go big to stay ahead.",
+  "The last round is on a ramp that is too big to be sensible, and one landing can swing the game. Rounds take seconds, so the group goes again straight away with a new ride."
+ ],
+ "options": [
+  {
+   "name": "One ramp, one ride",
+   "text": "The smallest first version: skateboards only, three rounds, three sizes of ramp. The longest landed jumps over the three rounds win."
+  },
+  {
+   "name": "Ski jump",
+   "text": "A winter coat for January: skis and a snowy ramp, with the landing judged on how cleanly you land as well as how far. The best total wins."
+  },
+  {
+   "name": "Pick your ramp",
+   "text": "Three ramps side by side, small, big and huge. A landed jump on the huge ramp scores triple, a crash scores nothing. The highest total wins."
+  },
+  {
+   "name": "Through the ring",
+   "text": "A ring hangs in the air past the end of the ramp. Fly through it and land for a bonus. The best score wins."
+  },
+  {
+   "name": "A new ramp each week",
+   "text": "A new ramp shape each week, with the longest landed jump of the week on a board in the lobby. Games are still won on rounds."
+  }
+ ],
+ "caution": "Not aligned with evidence from ViewStats: its two ramp outliers are two to three weeks old, so the wave is steady at best. "
+}

@@ -1,0 +1,413 @@
+[
+ {
+  "id": "dirt-town-track-off",
+  "title": "We Each Built A DIRT BIKE Track, Then Raced On All Of Them (Dirt Town)",
+  "alt_titles": [
+   "Whose Dirt Track Is The WORST?",
+   "4 Diggers, 4 Tracks, 1 Winner"
+  ],
+  "game": "Dirt Town",
+  "priority": "more",
+  "format": "track build-off, then race",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "A digging game is climbing among the channels that play new Steam sandboxes. Ryastream's Pipe Laying In Dirt Town has {v:aSkDC-frAzY}, {m:aSkDC-frAzY} its channel's normal on ViewStats, and Drae's Literally Moving Mountains to Build a Mining Empire has {v:yFKEE-u3wIo}, {m:yFKEE-u3wIo} its channel's normal; both are about a week old or less, and both are people playing, not guides. {f:w14-r3pa-dirt-page}. That last part is the contest: the game hands every player the tools to build a track, so four friends can each build one and then race on all four. [About 15,900 were playing when we read Steam's counter on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=5275590); that is one read, so we cannot yet say which way it is moving. Neither video is a friend group, so the format here is ours, not copied.",
+  "beats": [
+   "Four players, one shared site, a quarter of the land each.",
+   "Half an hour to dig, pile and shape a dirt bike track with the machines.",
+   "Then everyone races once on every track, the builder included.",
+   "Fastest lap on each track scores; the builder of a track nobody can finish loses points.",
+   "Most points after all four tracks wins."
+  ],
+  "detail": [
+   "It opens as a building race against the clock: four plots, four sets of diggers and loaders, and everyone glancing over the fence at what the others are making. The early laughs come from the machines themselves, a bulldozer stuck in its own hole and a friend towing it out while asking for something in return.",
+   "It turns when the racing starts and each builder has to ride his own track in front of the others. A jump that looked great from the cab sends him into a wall, and the friend with the plain oval suddenly looks clever. The last ten minutes are the final track, with the points close and the slowest rider of the day needing one clean lap to stay off the bottom."
+  ],
+  "options": [
+   {
+    "name": "Swap plots",
+    "title": "We Had To Finish Each Other's Dirt Tracks",
+    "text": "Halfway through the build every player moves to the plot on his left and finishes that track. Fastest total over all four tracks wins."
+   },
+   {
+    "name": "One machine",
+    "title": "Build A Track With ONLY A Shovel Truck",
+    "text": "Each player may use one machine for the whole build. The track with the fastest winning lap scores the builder a bonus; most points wins."
+   },
+   {
+    "name": "Vote on looks",
+    "title": "The Best Looking Track Wins, The Slowest Rider Loses",
+    "text": "The group votes on the best looking track, then races it; the best track's builder wins, the slowest rider on it does the forfeit."
+   },
+   {
+    "name": "2v2",
+    "title": "2v2 Dirt Town Track Build Off",
+    "text": "Two teams of two build one track each, then both teams race both tracks. The team with the faster total wins."
+   }
+  ],
+  "thumbnail": "A muddy dirt bike in mid air over a badly built jump, a yellow digger stuck nose down in a hole behind it. Text: MY TRACK.",
+  "caution": "It is Early Access and the store page says some of its 3D models use AI made art. Check in one test session that a dirt bike can be ridden on a player built track with all four players before recording.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "aSkDC-frAzY",
+  "proof": [
+   "yFKEE-u3wIo"
+  ],
+  "trend_match": "dirt town",
+  "trend_label": "Dirt Town videos",
+  "ready_to_play": true,
+  "search": [
+   "dirt town game",
+   "dirt town co op"
+  ],
+  "own": {
+   "label": "His Dirt Town videos",
+   "match": "dirt town"
+  },
+  "hooks": [
+   {
+    "label": "Build-then-race titles",
+   "match": "built .*track|track .*rac(e|ed)"
+   }
+  ],
+  "players": {
+   "steam": 5275590
+  },
+  "contest": "Four friends each build a dirt bike track, then everyone races on all four: the most points from fastest laps wins, and a track nobody can finish costs its builder."
+ },
+ {
+  "id": "er-randomizer-race",
+  "title": "First To Beat A RANDOMIZED Elden Ring Wins",
+  "alt_titles": [
+   "Elden Ring But Everything Is Random (Race Against My Friends)",
+   "This Randomizer Race Ended Our Friendship"
+  ],
+  "game": "Elden Ring (community randomizer)",
+  "priority": "more",
+  "format": "randomizer race",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Friend groups racing through randomized games are running well above their channels' normal. Yojosherino's Randomizing these 3 Souls games together was a mistake has {v:IZMQW0JG8pM}, {m:IZMQW0JG8pM} its channel's normal on ViewStats at six days old, and his earlier four-player Dark Souls 2 randomizer video has {v:cw3V8EYq2bI}, {m:cw3V8EYq2bI} its channel's normal, so his newest one beat his last. Star0chris's This Elden Ring randomizer race tested our friendship has {v:9dZMump3aLk}, {m:9dZMump3aLk} its channel's normal, and Majinphil's Zelda but it's Randomized has {v:vPnxoLltpIA}, {m:vPnxoLltpIA} its channel's normal at two days old. That is four channels and three games on one format; it is a long-running format rather than a fresh wave, so there is no peak to fall off. Elden Ring is the one game in that set his friends can all own on PC, and [about 19,400 were playing it when we read Steam on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=1245620), one read only.",
+  "beats": [
+   "Everyone runs the same randomizer seed, so the scrambled world is the same for all.",
+   "Items, enemies and bosses are shuffled; nobody knows where anything is.",
+   "Voice chat stays on, so every find and every death is heard by the rivals.",
+   "Checkpoints along the way are called out on screen as each player reaches them.",
+   "The first player to beat the final boss wins."
+  ],
+  "detail": [
+   "It opens with everyone in the same spot and a world none of them know any more. The first laughs come fast: a starting area boss that should be easy is now something huge, and one friend finds a great weapon in the first five minutes while another is still dying to the first enemy.",
+   "It turns when the leader is stuck on a wall of a boss and the others catch up, all listening to him lose over and over. The last ten minutes are two players on the final fight at the same moment, each hearing the other's attempts over voice chat."
+  ],
+  "options": [
+   {
+    "name": "Shared seed, shared finds",
+    "title": "We Must Tell Each Other EVERYTHING We Find",
+    "text": "Players must call out every good item they find. Lying is allowed. First to the final boss kill wins."
+   },
+   {
+    "name": "Death counter",
+    "title": "Fewest DEATHS Wins This Randomizer",
+    "text": "A set time on the clock; when it runs out, the player furthest along wins, and ties go to the fewest deaths."
+   },
+   {
+    "name": "Pairs",
+    "title": "2v2 Elden Ring Randomizer Race",
+    "text": "Two teams of two in seamless co-op worlds race the same seed. The first team to beat the final boss wins."
+   },
+   {
+    "name": "Boss count",
+    "title": "Who Can Kill The Most Random Bosses In 2 Hours?",
+    "text": "No finish line: after the time limit the player with the most bosses beaten wins."
+   }
+  ],
+  "thumbnail": "Four split screens of the same character in four very different fights, one with a tiny enemy, one facing a giant. Text: RANDOM.",
+  "caution": "The randomizer is a free community tool, not part of the game, and needs offline play: set it up on every PC with the same seed and settings before recording. Elden Ring is a dark fantasy game rated for older players; keep it on SSundee Plus, and skip a seed that drops the players into the gorier areas early.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "IZMQW0JG8pM",
+  "proof": [
+   "9dZMump3aLk",
+   "cw3V8EYq2bI",
+   "vPnxoLltpIA"
+  ],
+  "trend_match": "randomi[sz]",
+  "trend_label": "Randomizer videos",
+  "ready_to_play": true,
+  "search": [
+   "elden ring randomizer race",
+   "randomizer race friends"
+  ],
+  "own": {
+   "label": "His randomizer videos",
+   "match": "randomi[sz](er|ed|ing)"
+  },
+  "hooks": [
+   {
+    "label": "First-to titles",
+    "match": "first to|\\brace\\b"
+   }
+  ],
+  "players": {
+   "steam": 1245620
+  },
+  "contest": "Every friend plays the same randomized Elden Ring: the first to beat the final boss wins."
+ },
+ {
+  "id": "rl-mutator-ladder",
+  "title": "Rocket League 1v1s But The Rules CHANGE Every Game",
+  "alt_titles": [
+   "Loser Picks The Next Rocket League Mutator",
+   "I Have To Beat My Friends On The WEIRDEST Settings"
+  ],
+  "game": "Rocket League",
+  "priority": "more",
+  "format": "mutator 1v1 ladder",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Changing the field or the rules of a Rocket League match is running above normal this week. Lethamyr's Rocket League pro 1v1, but I changed the field to a PERFECT BOX has {v:KXw2iSe1_Eg}, {m:KXw2iSe1_Eg} its channel's normal on ViewStats at six days old, and Feer's This is the HIGHEST Level of Rocket League Ever, also six days old, has {v:AMjWawY-kYU}, {m:AMjWawY-kYU} its channel's normal. A month back, Brycexd's Can The LOWEST Ranked Rocket League Player Beat A PRO? has {v:HQUbhVyGqeM}, {m:HQUbhVyGqeM} its channel's normal. All three are skilled players, not a friend group, and none is far above normal, so this is a steady game and a thin read, not a wave. The rule changes need no mod: private matches have mutators built in (ball size, gravity, boost and more). [About 20,800 were on Rocket League's Steam counter on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=252950), one read, and that counter misses everyone on Epic.",
+  "beats": [
+   "A ladder of 1v1s between the friends, short games.",
+   "Before every game the loser of the last one picks a mutator.",
+   "Big ball, low gravity, no boost, cube ball: the rules keep moving.",
+   "A win moves you up the ladder; two losses in a row and you drop.",
+   "Top of the ladder at the end of the session wins."
+  ],
+  "detail": [
+   "It opens on normal settings so everyone sees who is actually good, then the first loser gets to pick, and he picks the rule that hurts the winner most. The laughs come from the picks as much as the play: a friend who cannot drive on a normal field suddenly scoring on a beach ball in low gravity.",
+   "It turns when the best player falls down the ladder on a rule he hates and has to climb back. The last ten minutes are the final rung, two friends on the worst mutator anyone has picked all day."
+  ],
+  "options": [
+   {
+    "name": "Two on two",
+    "title": "2v2 Rocket League But The Losers Pick The Rules",
+    "text": "Teams of two; the losing team picks the next mutator. The first team to five game wins takes it."
+   },
+   {
+    "name": "Secret pick",
+    "title": "We Secretly Picked Each Other's Rocket League Settings",
+    "text": "Each player writes down a mutator for his next opponent without saying it. Most wins after a round of everyone against everyone wins."
+   },
+   {
+    "name": "Everyone against the best",
+    "title": "The Best Player Has To Win On EVERY Setting",
+    "text": "The best player must beat each friend once on a mutator that friend chose. If he loses once, the friend who beat him wins."
+   },
+   {
+    "name": "Free for all",
+    "title": "Rocket League Free For All On The Weirdest Rules",
+    "text": "Everyone in one private match, one goal each; the first to a set number of goals wins."
+   }
+  ],
+  "thumbnail": "A huge beach ball of a Rocket League ball crushing a tiny car against the goal, his car flying the wrong way. Text: LOSER PICKS.",
+  "caution": "The evidence is thin: three skilled-player videos, none a friend group and none far above normal. Check in one private match that every mutator you plan to use is in the current build.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "KXw2iSe1_Eg",
+  "proof": [
+   "AMjWawY-kYU",
+   "HQUbhVyGqeM"
+  ],
+  "trend_match": "rocket league",
+  "trend_label": "Rocket League videos",
+  "ready_to_play": true,
+  "search": [
+   "rocket league 1v1 friends",
+   "rocket league mutators"
+  ],
+  "own": {
+   "label": "His Rocket League videos",
+   "match": "rocket league"
+  },
+  "hooks": [
+   {
+    "label": "Rule-change titles",
+    "match": "\\bbut\\b|changed|rules"
+   }
+  ],
+  "players": {
+   "steam": 252950,
+   "note": "Rocket League is no longer sold on Steam; most players are on Epic and are not counted."
+  },
+  "contest": "A 1v1 ladder between the friends where the loser of each game picks the next mutator: whoever is top of the ladder at the end wins."
+ },
+ {
+  "id": "acevo-sprint-series",
+  "title": "4 Friends, 4 Supercars, Open Roads: Who Wins The Sprint? (Assetto Corsa EVO)",
+  "alt_titles": [
+   "Last Place Picks The Next Car",
+   "We Raced On REAL Roads Around The Nurburgring"
+  ],
+  "game": "Assetto Corsa EVO",
+  "priority": "more",
+  "format": "open-road sprint series",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "A free roam update landed five days ago and the videos on it are all running above normal. {f:w14-r3pa-acevo-roam}. AR12 Gaming's Assetto Corsa EVO Open World is Good, But has {v:0H4p-at2JOw}, {m:0H4p-at2JOw} its channel's normal on ViewStats; Project Sim Racing's Driving Like a Maniac in Assetto Corsa EVO Free Roam has {v:-Qdn_yTBwq0}, {m:-Qdn_yTBwq0} its channel's normal; Eerieissss's AC EVO's Free Roam is Absolutely Insane has {v:qhysse1fBtw}, {m:qhysse1fBtw} its channel's normal, all under a week old. They are first looks and reviews, not friends racing, so the race is ours to add. [About 4,700 were playing when we read Steam on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=3058630), one read only. The store page's reviews were mixed overall and better over the last month.",
+  "beats": [
+   "Four friends on one free roam server, each in a car the group picks for him.",
+   "A run of point-to-point sprint races on the open roads, traffic included.",
+   "Points for each finish; hitting traffic costs nothing but time.",
+   "Last place in each sprint picks the next car for the leader.",
+   "Most points after the last sprint wins."
+  ],
+  "detail": [
+   "It opens with a slow cruise to the first start line, so everyone learns that a real driving game does not forgive what an arcade game would. The first laughs come early, a supercar spun out on the first bend and a slow hatchback passing it.",
+   "It turns when last place starts picking the leader's car and the leader ends up in something heavy and slow. The last ten minutes are the final sprint with the points close, through traffic, where the safest driver of the day might win it just by staying on the road."
+  ],
+  "options": [
+   {
+    "name": "Cheapest car",
+    "title": "Cheapest Car vs Fastest Car On Open Roads",
+    "text": "One player in the slowest car, the others in the fastest, with a long head start. If the slow car finishes first, its driver wins."
+   },
+   {
+    "name": "Time attack",
+    "title": "Who Can Set The FASTEST Time On The Nordschleife Roads?",
+    "text": "Each player gets a set number of tries on the same time attack route; the fastest single run wins."
+   },
+   {
+    "name": "Swap every sprint",
+    "title": "We Swap Cars Every Race",
+    "text": "The cars rotate round the group after each sprint so everyone drives each one. Most points wins."
+   },
+   {
+    "name": "No crashes",
+    "title": "Touch ANYTHING And You're Out",
+    "text": "Any contact with traffic or a wall and that driver is out of the sprint. The last driver still racing wins each sprint; most sprint wins takes it."
+   }
+  ],
+  "thumbnail": "Four cars side by side on a narrow country road, one of them sideways into a hedge, a slow family car sneaking past. Text: OPEN ROADS.",
+  "caution": "It is a sim in Early Access: set up the server and test the sprint mode with all four before recording, and check that everyone can drive well enough on a pad, or the video is four people spinning out.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "0H4p-at2JOw",
+  "proof": [
+   "-Qdn_yTBwq0",
+   "qhysse1fBtw",
+   "T0wcR7QrQ5g"
+  ],
+  "trend_match": "assetto corsa evo|ac evo",
+  "trend_label": "Assetto Corsa EVO videos",
+  "ready_to_play": true,
+  "search": [
+   "assetto corsa evo free roam",
+   "assetto corsa evo multiplayer"
+  ],
+  "own": {
+   "label": "His Assetto Corsa videos",
+   "match": "assetto corsa"
+  },
+  "hooks": [
+   {
+    "label": "Who-wins titles",
+    "match": "who wins|\\bvs\\b"
+   }
+  ],
+  "players": {
+   "steam": 3058630
+  },
+  "contest": "Four friends race point-to-point sprints on Assetto Corsa EVO's new open roads, last place picks the leader's next car, and the most points after the last sprint wins."
+ },
+ {
+  "id": "arma-manhunt",
+  "title": "Can I Reach The Helicopter Before My Friends HUNT Me Down? (Arma 3)",
+  "alt_titles": [
+   "1 Runner vs 4 Hunters On A Huge Map",
+   "Escape Across Altis Or Get Caught"
+  ],
+  "game": "Arma 3",
+  "priority": "more",
+  "format": "one runner against hunters",
+  "tags": [
+   "Party",
+   "Steam"
+  ],
+  "when": "Play today",
+  "why_now": "Operator Drewski's I Turned Arma 3 Into a Manhunt 100 Miles Behind Enemy Lines has {v:PDTZsGvNjao}, {m:PDTZsGvNjao} its channel's normal on ViewStats at a week old, and the same format in Minecraft, truoriginal's Never Invite a Hacker to a Manhunt, has {v:clnIQeS0Sw0}, {m:clnIQeS0Sw0} its channel's normal at two weeks. A runner against a group of hunters is a format that keeps working; it is an old one and slowly fading in Minecraft, which is why this card puts it in a game his audience has not seen him in. Arma 3's map is big enough that a chase there is a whole session. [About 5,750 were playing Arma 3 when we read Steam on 14 Dec](https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=107410), one read only. Only one Arma video sits behind this, so the game rests on one video and the format on two.",
+  "beats": [
+   "One runner starts at one corner of the map with a head start.",
+   "An extraction point is marked on the far side; the hunters know where it is too.",
+   "The hunters get vehicles and a map ping on the runner every few minutes.",
+   "The runner wins by reaching the helicopter; the hunters win by catching him first.",
+   "Everyone takes a turn as the runner; the longest run before being caught wins the video."
+  ],
+  "detail": [
+   "It opens with the runner alone in a field and the hunters loading up and arguing over a map. The first laughs are the hunters driving straight past a bush he is lying in, and him getting cocky over voice chat.",
+   "It turns at each map ping, when the hunters close in and the runner has to choose between hiding and moving. The last ten minutes are the final runner near the extraction with the hunters arriving from every side, and the helicopter either taking off with him or not."
+  ],
+  "options": [
+   {
+    "name": "Two runners",
+    "title": "2 Runners vs 3 Hunters: Last One Free Wins",
+    "text": "Two runners, one helicopter seat. If both are caught the hunters win; if one escapes, that runner wins."
+   },
+   {
+    "name": "On foot only",
+    "title": "Manhunt But Nobody Gets A Car",
+    "text": "No vehicles for anyone. The runner wins by reaching the extraction on foot; the hunters win by catching him."
+   },
+   {
+    "name": "Hidden hunter",
+    "title": "One Of The Hunters Is SECRETLY Helping Me",
+    "text": "One hunter is secretly on the runner's side. If the runner escapes, he and the secret helper win; if the hunters catch him and name the helper, they win."
+   },
+   {
+    "name": "Time to beat",
+    "title": "Who Can Survive The LONGEST Against 4 Hunters?",
+    "text": "No extraction: each player takes a turn as the runner and the longest time before being caught wins."
+   }
+  ],
+  "thumbnail": "Him in a ghillie suit flat in tall grass, a jeep of his friends driving past a few feet away, a helicopter on the hill behind. Text: DON'T SEE ME.",
+  "caution": "Set the chase up in Arma 3's built-in editor (or with its Zeus mode) with no add-ons, so it is play-now, and test the map ping rule once. It is a military game: keep it on SSundee Plus and keep the runner's catch to a tag, not a kill.",
+  "history": {
+   "kind": "plus",
+   "key": "Party and co-op games"
+  },
+  "lead": "PDTZsGvNjao",
+  "proof": [
+   "clnIQeS0Sw0"
+  ],
+  "trend_match": "manhunt",
+  "trend_label": "Manhunt videos",
+  "ready_to_play": true,
+  "search": [
+   "arma 3 manhunt",
+   "manhunt with friends"
+  ],
+  "own": {
+   "label": "His Arma 3 videos",
+   "match": "arma (3|iii)\\b"
+  },
+  "hooks": [
+   {
+    "label": "Hunted titles",
+    "match": "hunt(s|ed|ing)?\\b|manhunt"
+   }
+  ],
+  "players": {
+   "steam": 107410
+  },
+  "contest": "One runner against the rest of the friends on Arma 3's big map: reach the extraction helicopter and the runner wins, get caught and the hunters win; the longest run of the day takes the video."
+ }
+]
